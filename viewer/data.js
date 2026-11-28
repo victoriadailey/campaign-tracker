@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-27T21:54:33Z";
+window.LAST_REFRESHED = "2026-11-28T18:45:13Z";
 
 
 
@@ -380,8 +380,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Players",
     "type": "content",
     "flight": "Jan 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 90.7,
-    "daysLeft": 34,
+    "elapsedPct": 90.9,
+    "daysLeft": 33,
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
@@ -3298,8 +3298,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "BrandX",
     "type": "brandx",
     "flight": "Jun 26 \u2014 Dec 31, 2026",
-    "elapsedPct": 81.9,
-    "daysLeft": 34,
+    "elapsedPct": 82.4,
+    "daysLeft": 33,
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
@@ -4729,8 +4729,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Banking",
     "type": "social",
     "flight": "Aug 1 \u2014 Nov 30, 2026",
-    "elapsedPct": 97.5,
-    "daysLeft": 3,
+    "elapsedPct": 98.3,
+    "daysLeft": 2,
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
@@ -4859,7 +4859,7 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 3 days left.",
+        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 2 days left.",
         "body": "Impressions are 88% delivered while only 76% of budget has been spent \u2014 only 458K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
         "meta": "Huntington Bank \u00b7 Budget surplus"
       }
@@ -5130,8 +5130,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Partner",
     "type": "social",
     "flight": "Sep 1 \u2014 Nov 30, 2026",
-    "elapsedPct": 96.7,
-    "daysLeft": 3,
+    "elapsedPct": 97.8,
+    "daysLeft": 2,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -5311,14 +5311,6 @@ window.CAMPAIGNS = [
         "headline": "Instagram at 7.7% ER \u2014 2.3\u00d7 the benchmark.",
         "body": "1.7M impressions, 133K engagements at 7.7% ER vs. the 3.3% Instagram FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
         "meta": "Accenture \u00b7 Instagram"
-      },
-      {
-        "tag": "WIN",
-        "kind": "pos",
-        "milestone": true,
-        "headline": "Goal hit with $5K (22%) of budget still unspent.",
-        "body": "Delivered the 5.6M impression goal on only 78% of the $23K budget \u2014 $5K in savings that can shift to other components of the campaign or be banked. Strong efficiency win; call it out in the partner update.",
-        "meta": "Accenture \u00b7 Goal hit"
       }
     ],
     "brandxObjective": "",
@@ -5749,8 +5741,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "There",
     "type": "social",
     "flight": "Sep 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 71.9,
-    "daysLeft": 34,
+    "elapsedPct": 72.7,
+    "daysLeft": 33,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -6000,8 +5992,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 82% of goal (28.9M of 35.0M) with 34 days left.",
-        "body": "At the current rate the campaign will fall ~6.1M impressions short of the 35.0M goal. Need to deliver 419K impr/day (1.8\u00d7 the current 239K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 82% of goal (28.5M of 35.0M) with 33 days left.",
+        "body": "At the current rate the campaign will fall ~6.5M impressions short of the 35.0M goal. Need to deliver 432K impr/day (1.8\u00d7 the current 236K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "State Street \u00b7 Pacing"
       }
     ],
@@ -6662,10 +6654,10 @@ window.CAMPAIGNS = [
     "seriesItalic": "1",
     "type": "social",
     "flight": "Oct 1 \u2014 Nov 30, 2026",
-    "elapsedPct": 95.0,
-    "daysLeft": 3,
-    "status": "On Track",
-    "statusKind": "on",
+    "elapsedPct": 96.7,
+    "daysLeft": 2,
+    "status": "At Risk",
+    "statusKind": "warn",
     "impressions": {
       "delivered": 4007055,
       "goal": 4200000
@@ -7026,8 +7018,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "BrandX",
     "type": "brandx",
     "flight": "Oct 1 \u2014 Nov 30, 2026",
-    "elapsedPct": 95.0,
-    "daysLeft": 3,
+    "elapsedPct": 96.7,
+    "daysLeft": 2,
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
@@ -7087,8 +7079,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Tonight",
     "type": "social",
     "flight": "Sep 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 71.9,
-    "daysLeft": 34,
+    "elapsedPct": 72.7,
+    "daysLeft": 33,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -7233,8 +7225,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 41% of goal (824K of 2.0M) with 34 days left.",
-        "body": "At the current rate the campaign will fall ~1.2M impressions short of the 2.0M goal. Need to deliver 41K impr/day (6.1\u00d7 the current 7K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 41% of goal (815K of 2.0M) with 33 days left.",
+        "body": "At the current rate the campaign will fall ~1.2M impressions short of the 2.0M goal. Need to deliver 43K impr/day (6.3\u00d7 the current 7K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Stifel \u00b7 Pacing"
       },
       {
@@ -7260,8 +7252,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Partner",
     "type": "presenting",
     "flight": "Nov 19 \u2014 Dec 31, 2026",
-    "elapsedPct": 19.0,
-    "daysLeft": 34,
+    "elapsedPct": 21.4,
+    "daysLeft": 33,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -7465,8 +7457,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Explains",
     "type": "social",
     "flight": "Nov 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 43.3,
-    "daysLeft": 34,
+    "elapsedPct": 45.0,
+    "daysLeft": 33,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -7707,8 +7699,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Squash",
     "type": "social",
     "flight": "Nov 1 \u2014 Nov 30, 2026",
-    "elapsedPct": 89.7,
-    "daysLeft": 3,
+    "elapsedPct": 93.1,
+    "daysLeft": 2,
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
@@ -7856,8 +7848,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Dreams",
     "type": "social",
     "flight": "Nov 25 \u2014 Dec 31, 2026",
-    "elapsedPct": 5.6,
-    "daysLeft": 34,
+    "elapsedPct": 8.3,
+    "daysLeft": 33,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -7900,8 +7892,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Game",
     "type": "content",
     "flight": "Nov 25 \u2014 Dec 31, 2026",
-    "elapsedPct": 5.6,
-    "daysLeft": 34,
+    "elapsedPct": 8.3,
+    "daysLeft": 33,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -8390,8 +8382,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 5% of goal (386K of 8.5M) with 34 days left.",
-    "body": "At the current rate the campaign will fall ~8.1M impressions short of the 8.5M goal. Need to deliver 243K impr/day (57.2\u00d7 the current 4K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 4% of goal (379K of 8.5M) with 33 days left.",
+    "body": "At the current rate the campaign will fall ~8.1M impressions short of the 8.5M goal. Need to deliver 250K impr/day (60.0\u00d7 the current 4K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Heinz \u00b7 Pacing",
     "campaignId": "heinz_stadiumeats",
     "campaignPartner": "Heinz"
@@ -8399,8 +8391,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 41% of goal (824K of 2.0M) with 34 days left.",
-    "body": "At the current rate the campaign will fall ~1.2M impressions short of the 2.0M goal. Need to deliver 41K impr/day (6.1\u00d7 the current 7K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 41% of goal (815K of 2.0M) with 33 days left.",
+    "body": "At the current rate the campaign will fall ~1.2M impressions short of the 2.0M goal. Need to deliver 43K impr/day (6.3\u00d7 the current 7K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Stifel \u00b7 Pacing",
     "campaignId": "stifel_fostonight",
     "campaignPartner": "Stifel"
@@ -8408,8 +8400,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 82% of goal (28.9M of 35.0M) with 34 days left.",
-    "body": "At the current rate the campaign will fall ~6.1M impressions short of the 35.0M goal. Need to deliver 419K impr/day (1.8\u00d7 the current 239K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 82% of goal (28.5M of 35.0M) with 33 days left.",
+    "body": "At the current rate the campaign will fall ~6.5M impressions short of the 35.0M goal. Need to deliver 432K impr/day (1.8\u00d7 the current 236K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "State Street \u00b7 Pacing",
     "campaignId": "state_street",
     "campaignPartner": "State Street"
@@ -8431,16 +8423,6 @@ window.SIGNALS = [
     "meta": "Comcast \u00b7 Facebook",
     "campaignId": "comcast_us_squash",
     "campaignPartner": "Comcast"
-  },
-  {
-    "tag": "WIN",
-    "kind": "pos",
-    "milestone": true,
-    "headline": "Goal hit with $5K (22%) of budget still unspent.",
-    "body": "Delivered the 5.6M impression goal on only 78% of the $23K budget \u2014 $5K in savings that can shift to other components of the campaign or be banked. Strong efficiency win; call it out in the partner update.",
-    "meta": "Accenture \u00b7 Goal hit",
-    "campaignId": "accenture_external_creator",
-    "campaignPartner": "Accenture"
   }
 ];
 
@@ -49567,7 +49549,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "adp_cutdown_yt_paid.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 16
   },
@@ -49578,7 +49560,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "adp_full_episode_yt_paid.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 16
   },
@@ -49589,7 +49571,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "adp_cutdown_x_ads.csv",
     "fileSizeKb": 2.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 12
   },
@@ -49600,7 +49582,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "adp_full_episode_x_ads.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 12
   },
@@ -49611,7 +49593,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "portfolio_players_ms.csv",
     "fileSizeKb": 294.1,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 416
   },
@@ -49622,7 +49604,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "etrade_yt_paid.csv",
     "fileSizeKb": 10.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 20
   },
@@ -49633,7 +49615,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "portfolio_players_x_ads.csv",
     "fileSizeKb": 10.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -49644,7 +49626,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "spectrum_yt_paid.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -49655,7 +49637,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "spectrum_x_ads.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -49666,7 +49648,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "spectrum_meta_ads.csv",
     "fileSizeKb": 1.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49677,7 +49659,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "etrade_brandx_meta_ads.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -49688,7 +49670,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "morgan_morgan_yt_paid.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -49699,7 +49681,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "morgan_morgan_x_ads.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -49710,7 +49692,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "sportclips_yt_paid.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49721,7 +49703,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "sportclips_x_ads.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -49732,7 +49714,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "TikTok Ads",
     "filename": "sportclips_tiktok_ads.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49743,7 +49725,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "onlocation_fifa_yt_paid.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49754,7 +49736,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "onlocation_fifa_x_ads.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49765,7 +49747,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "onlocation_fifa_meta_ads.csv",
     "fileSizeKb": 0.7,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -49776,7 +49758,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "LinkedIn Ads",
     "filename": "onlocation_fifa_linkedin_ads.csv",
     "fileSizeKb": 11.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49787,7 +49769,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "heineken_yt_paid.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 6
   },
@@ -49798,7 +49780,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "heineken_meta_ads.csv",
     "fileSizeKb": 0.9,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -49809,7 +49791,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "rbc_tst_yt_paid.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 9
   },
@@ -49820,7 +49802,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "rbc_tst_x_ads.csv",
     "fileSizeKb": 1.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 8
   },
@@ -49831,7 +49813,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "thrivent_x_ads.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -49842,7 +49824,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "betmgm_yt_paid.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -49853,7 +49835,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "betmgm_x_ads.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49864,7 +49846,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "betmgm_meta_ads.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -49875,7 +49857,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "state_farm_yt_paid.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 5
   },
@@ -49886,7 +49868,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "state_farm_x_ads.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49897,7 +49879,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "microsoft_yt_paid.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49908,7 +49890,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "microsoft_x_ads.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 6
   },
@@ -49919,7 +49901,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "microsoft_meta_ads.csv",
     "fileSizeKb": 1.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49930,7 +49912,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "TikTok Ads",
     "filename": "microsoft_tiktok_ads.csv",
     "fileSizeKb": 0.9,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -49941,7 +49923,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "prudential_yt_paid.csv",
     "fileSizeKb": 0.7,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 5
   },
@@ -49952,7 +49934,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "prudential_meta_ads.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -49963,7 +49945,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "betmgm_brandx_meta_ads.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -49974,7 +49956,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "att_brandx_meta_ads.csv",
     "fileSizeKb": 3.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 10
   },
@@ -49985,7 +49967,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "ally_nwsl_yt_paid.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -49996,7 +49978,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "dow_lpga_impact_award_yt_paid.csv",
     "fileSizeKb": 0.4,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -50007,7 +49989,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "dow_lpga_impact_award_x_ads.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -50018,7 +50000,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "ehp_avp_yt_paid.csv",
     "fileSizeKb": 0.4,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -50029,7 +50011,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "ehp_avp_x_ads.csv",
     "fileSizeKb": 0.7,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -50040,7 +50022,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "threem_yt_paid.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 5
   },
@@ -50051,7 +50033,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "apollo_gloabl_brandx_meta_ads.csv",
     "fileSizeKb": 1.1,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -50062,7 +50044,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "ssim_wnba_allstar_event_yt_paid.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -50073,7 +50055,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "ssim_wnba_allstar_event_x_ads.csv",
     "fileSizeKb": 0.9,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -50084,7 +50066,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "ubs_huddleinthehamptons_yt_paid.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 5
   },
@@ -50095,7 +50077,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "huntington_bank_2026_ms.csv",
     "fileSizeKb": 10.4,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 14
   },
@@ -50106,7 +50088,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "huntington_bank_2026_yt_paid.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -50117,7 +50099,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "huntington_bank_2026_x_ads.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -50128,7 +50110,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "next_league_future_of_sports_yt_paid.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 3
   },
@@ -50139,7 +50121,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "next_league_future_of_sports_x_ads.csv",
     "fileSizeKb": 0.4,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50150,7 +50132,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "accenture_external_creator_ms.csv",
     "fileSizeKb": 12.9,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 16
   },
@@ -50161,7 +50143,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "accenture_external_creator_yt_paid.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -50172,7 +50154,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "whirlpool_pll_stadium_status_yt_paid.csv",
     "fileSizeKb": 0.3,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50183,7 +50165,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "orlando_health_brandx_meta_ads.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   },
@@ -50194,7 +50176,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "next_league_brandx_meta_ads.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50205,7 +50187,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "state_street_ms.csv",
     "fileSizeKb": 13.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 18
   },
@@ -50216,7 +50198,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "state_street_yt_paid.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50227,7 +50209,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "state_street_x_ads.csv",
     "fileSizeKb": 0.4,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -50238,7 +50220,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "just_ingredients_2026_ms.csv",
     "fileSizeKb": 20.4,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 25
   },
@@ -50249,7 +50231,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "just_ingredients_2026_yt_paid.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -50260,7 +50242,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "jlab_thecomeup_yt_paid.csv",
     "fileSizeKb": 0.3,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50271,7 +50253,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "heinz_stadiumeats_yt_paid.csv",
     "fileSizeKb": 0.3,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50282,7 +50264,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "pwc_formula1_ms.csv",
     "fileSizeKb": 12.8,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 17
   },
@@ -50293,7 +50275,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "pwc_formula1_yt_paid.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -50304,7 +50286,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "pwc_formula1_x_ads.csv",
     "fileSizeKb": 1.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -50315,7 +50297,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "zoom_fosexplains_mlb_yt_paid.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -50326,7 +50308,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "sportradar_brandx_meta_ads.csv",
     "fileSizeKb": 0.7,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50337,7 +50319,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "stifel_fostonight_ms.csv",
     "fileSizeKb": 13.9,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 20
   },
@@ -50348,7 +50330,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "stifel_fostonight_meta_ads.csv",
     "fileSizeKb": 0.7,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -50359,7 +50341,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "nylim_fosexplains_ms.csv",
     "fileSizeKb": 5.0,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 4
   },
@@ -50370,7 +50352,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "nylim_fosexplains_yt_paid.csv",
     "fileSizeKb": 0.5,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50381,7 +50363,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "nylim_fosexplains_x_ads.csv",
     "fileSizeKb": 0.7,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50392,7 +50374,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "nwsl_championship_brandx_meta_ads.csv",
     "fileSizeKb": 0.7,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 1
   },
@@ -50403,7 +50385,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "comcast_us_squash_ms.csv",
     "fileSizeKb": 6.6,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 7
   },
@@ -50414,7 +50396,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "comcast_us_squash_yt_paid.csv",
     "fileSizeKb": 0.4,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 0
   },
@@ -50425,7 +50407,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "state_farm_football_q4_ms.csv",
     "fileSizeKb": 4.2,
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-11-28",
     "exists": true,
     "postsContributed": 2
   }
