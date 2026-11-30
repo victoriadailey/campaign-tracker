@@ -17,6 +17,7 @@ from typing import Any
 import yaml
 
 from app.compute.episodes import EpisodeDef, attribute_posts_to_episodes, rollup_episode
+from app.compute.episodes import _pick_impressions
 from app.compute.rollup import (
     CampaignConfig,
     aggregate_portfolio_signals,
@@ -1143,8 +1144,15 @@ def main() -> int:
         # Apply per-video YouTube organic overrides before attribution so episode
         # rollups and per-post tables both see the corrected numbers.
         _apply_youtube_organic_overrides(posts, yt_organic_overrides)
+        # A pacing component can claim posts directly by native id
+        # (`pacing_components[].post_ids`) without being an episode: those posts
+        # feed only that component's card and are kept out of episode attribution
+        # (so they don't add an episode row or inflate another episode).
+        _comp_pids = {str(x) for b in (c.get("pacing_components") or [])
+                      for x in (b.get("post_ids") or [])}
         if ep_defs and posts:
-            attributed = attribute_posts_to_episodes(posts, ep_defs)
+            attributed = attribute_posts_to_episodes(
+                [p for p in posts if str(p.post_id_native) not in _comp_pids], ep_defs)
             # Apply hardcoded YT organic-impressions overrides to the in-feed
             # long-form video in each episode. These are pulled from YouTube
             # Studio directly because MS / GAds don't surface a reliable
@@ -1171,10 +1179,16 @@ def main() -> int:
                 buckets = []
                 for b in pc_cfg:
                     delivered = sum(delivered_by_ep.get(eid, 0) for eid in (b.get("episode_ids") or []))
-                    buckets.append({
+                    _bp = {str(x) for x in (b.get("post_ids") or [])}
+                    _direct = [p for p in posts if str(p.post_id_native) in _bp] if _bp else []
+                    delivered += sum(int(_pick_impressions(p) or 0) for p in _direct)
+                    _bucket = {
                         "label": b["label"],
                         "impressions": {"delivered": int(delivered), "goal": int(b.get("impression_goal", 0))},
-                    })
+                    }
+                    if _direct:
+                        _bucket["posts"] = len(_direct)
+                    buckets.append(_bucket)
                 for summary in campaigns:
                     if summary.id == c_id:
                         summary.pacing_components = buckets

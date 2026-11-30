@@ -2401,12 +2401,22 @@ campaigns:
       - label: "Brandon Copeland — Full Ep + Cutdowns"
         impression_goal: 12_000_000
         episode_ids: [copeland_long]
+      # Made-for-social cuts aren't episodes: each card takes its posts straight
+      # by native id (`post_ids`), so they add no episode row and stay out of the
+      # Full Ep + Cutdowns card.
       - label: "Justin Tuck — Made for Social Cut"
         impression_goal: 1_500_000
-        episode_ids: [tuck_social]
+        # "Former New York Giants star Justin Tuck shares the biggest lessons he
+        # has learned in his transition from the NFL to wealth management at
+        # Goldman Sachs" + its matching posts on the other platforms.
+        post_ids:
+          - "4041376464618937135"   # Instagram 11/29
+          - "7713693351157009677"   # TikTok 11/29
+          - "2126443453202481432"   # X 11/27
+          - "x02RhKJvL8A"           # YouTube Short 11/27 ("…biggest lessons going from the NFL to Wall Street")
       - label: "Brandon Copeland — Made for Social Cut"
         impression_goal: 1_500_000
-        episode_ids: [copeland_social]
+        post_ids: []   # add the Copeland cut's native post ids once live in Measure
       - label: "Added Value — Kristyn Cook (Episode + Cutdown)"
         impression_goal: 3_000_000
         episode_ids: [cook_added]
@@ -2429,31 +2439,6 @@ campaigns:
         match: [Brandon Copeland]
         exclude: []
         impression_goal: 12_000_000
-      # Made-for-social cuts: no keyword match on purpose (the cut shares the
-      # guest's name with the longform, so name matching would land it in the
-      # longform card). Pin each cut by native post id in manual_posts once
-      # the cut is live in Measure.
-      - id: tuck_social
-        n: Cut 01
-        title: Justin Tuck — Made for Social Cut
-        match: []
-        exclude: []
-        # "Former New York Giants star Justin Tuck shares the biggest lessons he
-        # has learned in his transition from the NFL to wealth management at
-        # Goldman Sachs" + its matching posts on the other platforms.
-        manual_posts:
-          - "4041376464618937135"   # Instagram 11/29
-          - "7713693351157009677"   # TikTok 11/29
-          - "2126443453202481432"   # X 11/27
-          - "x02RhKJvL8A"           # YouTube Short 11/27 ("…biggest lessons going from the NFL to Wall Street")
-        impression_goal: 1_500_000
-      - id: copeland_social
-        n: Cut 02
-        title: Brandon Copeland — Made for Social Cut
-        match: []
-        exclude: []
-        manual_posts: []
-        impression_goal: 1_500_000
       - id: cook_added
         n: Added Value
         title: Kristyn Cook — Added Value Episode + Cutdown
