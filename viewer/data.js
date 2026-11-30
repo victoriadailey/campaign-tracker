@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T18:48:50Z";
+window.LAST_REFRESHED = "2026-11-30T22:01:08Z";
 
 
 
@@ -6667,22 +6667,22 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 4078249,
+      "delivered": 4090572,
       "goal": 4200000
     },
     "budget": {
-      "delivered": 13714.02,
+      "delivered": 13732.21,
       "goal": 12000.0
     },
     "color": "ft-10",
     "leadFormat": "Short-form Video",
     "topChannel": "YouTube",
-    "er": 3.13,
-    "cpm": 3.5,
+    "er": 3.12,
+    "cpm": 3.49,
     "episodes": 0,
     "posts": 17,
     "blurb": "4 unique videos breaking down news during the Formula 1 race season",
-    "views": 3322975,
+    "views": 3329603,
     "engagements": 127514,
     "goalSplit": [],
     "benchmarkCategory": "Custom Multimedia Reporter-Led - Non-Franchise (Tentpole Event, Custom Series, etc.)",
@@ -6707,18 +6707,18 @@ window.CAMPAIGNS = [
       {
         "name": "Facebook",
         "italic": "book",
-        "impressions": 935650,
+        "impressions": 947973,
         "eng": 1170,
-        "er": 0.13,
-        "cpm": 2.97,
+        "er": 0.12,
+        "cpm": 2.95,
         "color": "#1877F2",
-        "delta": -91.8,
+        "delta": -91.9,
         "bench": {
           "er": 1.53,
           "cpm": 4.8
         },
         "organicImpressions": 1922,
-        "views": 867007
+        "views": 873635
       },
       {
         "name": "X",
@@ -6851,7 +6851,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-30T18:47:49Z"
+    "lastUpdatedExports": "2026-11-30T19:02:51Z"
   },
   {
     "id": "zoom_fosexplains_mlb",
@@ -7738,7 +7738,7 @@ window.CAMPAIGNS = [
     "engagements": 3877,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
-    "lifecycle": "active",
+    "lifecycle": "wrapped",
     "channels": [
       {
         "name": "Instagram",
@@ -8374,7 +8374,7 @@ window.CHANNELS = [
   {
     "name": "Facebook",
     "italic": "book",
-    "impressions": 9934434,
+    "impressions": 9946757,
     "eng": 32949,
     "er": 0.33,
     "cpm": 3.71,
@@ -8385,7 +8385,7 @@ window.CHANNELS = [
       "cpm": 4.8
     },
     "organicImpressions": 5704,
-    "views": 4734666
+    "views": 4741294
   },
   {
     "name": "LinkedIn",
@@ -47568,14 +47568,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Facebook",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 337766,
-      "paidImpr": 337209,
+      "impr": 343461,
+      "paidImpr": 342904,
       "orgImpr": 557,
       "views": 313701,
-      "reach": 0,
+      "reach": 247458,
       "eng": 813,
       "er": 0.24,
-      "spend": 1027.52,
+      "spend": 1045.71,
       "watchTimeMin": null,
       "clicks": 3,
       "ctr": 0.72,
@@ -47844,10 +47844,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Facebook",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 184574,
-      "paidImpr": 184037,
+      "impr": 191202,
+      "paidImpr": 190665,
       "orgImpr": 537,
-      "views": 184574,
+      "views": 191202,
       "reach": 0,
       "eng": 61,
       "er": 0.03,
@@ -47856,7 +47856,7 @@ window.POSTS_BY_CAMPAIGN = {
       "clicks": 0,
       "ctr": null,
       "cpc": null,
-      "cpm": 2.71,
+      "cpm": 2.62,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1652793586860225/",
@@ -49330,6 +49330,10 @@ window.UPLOAD_TARGETS = {
     {
       "file": "pwc_formula1_x_ads.csv",
       "label": "X Ads"
+    },
+    {
+      "file": "pwc_formula1_meta_ads.csv",
+      "label": "Meta Ads"
     }
   ],
   "zoom_fosexplains_mlb": [
@@ -50405,7 +50409,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "pwc_formula1_ms.csv",
-    "fileSizeKb": 12.8,
+    "fileSizeKb": 13.2,
     "lastModified": "2026-11-30",
     "exists": true,
     "postsContributed": 17
@@ -50428,6 +50432,17 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "pwc_formula1_x_ads.csv",
     "fileSizeKb": 1.0,
+    "lastModified": "2026-11-30",
+    "exists": true,
+    "postsContributed": 0
+  },
+  {
+    "campaignId": "pwc_formula1",
+    "partner": "PwC",
+    "sourceKind": "meta_ads",
+    "sourceLabel": "Meta Ads",
+    "filename": "pwc_formula1_meta_ads.csv",
+    "fileSizeKb": 0.8,
     "lastModified": "2026-11-30",
     "exists": true,
     "postsContributed": 0
