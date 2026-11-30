@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T17:35:57Z";
+window.LAST_REFRESHED = "2026-11-30T17:39:52Z";
 
 
 
@@ -7028,26 +7028,26 @@ window.CAMPAIGNS = [
     "flight": "Oct 1 \u2014 Nov 30, 2026",
     "elapsedPct": 100.0,
     "daysLeft": 0,
-    "status": "Goal Missed",
-    "statusKind": "danger",
+    "status": "Goal Exceeded",
+    "statusKind": "on",
     "impressions": {
-      "delivered": 174102,
+      "delivered": 214894,
       "goal": 200000
     },
     "budget": {
-      "delivered": 507.03,
+      "delivered": 649.3,
       "goal": 550.0
     },
     "color": "ft-5",
     "leadFormat": "Paid Social",
     "topChannel": "Instagram",
     "er": 0.15,
-    "cpm": 2.91,
+    "cpm": 3.02,
     "episodes": 0,
     "posts": 1,
     "blurb": "Sportradar BrandX",
-    "views": 174102,
-    "engagements": 255,
+    "views": 214894,
+    "engagements": 332,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -7055,18 +7055,18 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 174102,
-        "eng": 255,
+        "impressions": 214894,
+        "eng": 332,
         "er": 0.15,
-        "cpm": 2.91,
+        "cpm": 3.02,
         "color": "#E4405F",
-        "delta": -95.6,
+        "delta": -95.3,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 174102
+        "views": 214894
       }
     ],
     "topPosts": [],
@@ -7078,7 +7078,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-25T16:06:00Z"
+    "lastUpdatedExports": "2026-11-30T17:39:27Z"
   },
   {
     "id": "stifel_fostonight",
@@ -8274,8 +8274,8 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 42049443,
-    "eng": 731301,
+    "impressions": 42090235,
+    "eng": 731378,
     "er": 1.74,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -8285,7 +8285,7 @@ window.CHANNELS = [
       "cpm": 5.1
     },
     "organicImpressions": 151062,
-    "views": 38606952
+    "views": 38647744
   },
   {
     "name": "X",
@@ -48010,19 +48010,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 174102,
-      "paidImpr": 174102,
+      "impr": 214894,
+      "paidImpr": 214894,
       "orgImpr": 0,
-      "views": 174102,
-      "reach": 91662,
-      "eng": 255,
+      "views": 214894,
+      "reach": 116263,
+      "eng": 332,
       "er": 0.15,
-      "spend": 507.03,
+      "spend": 649.3,
       "watchTimeMin": null,
-      "clicks": 205,
-      "ctr": 0.12,
-      "cpc": 2.47,
-      "cpm": 2.91,
+      "clicks": 272,
+      "ctr": 0.13,
+      "cpc": 2.39,
+      "cpm": 3.02,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -49526,6 +49526,10 @@ window.PULSE_STATE = {
     {
       "id": "sportclips",
       "date": "2026-09-01"
+    },
+    {
+      "id": "sportradar_brandx",
+      "date": "2026-11-30"
     },
     {
       "id": "ssim_wnba_allstar_event",
