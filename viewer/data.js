@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T18:03:15Z";
+window.LAST_REFRESHED = "2026-11-30T18:22:45Z";
 
 
 
@@ -7265,7 +7265,7 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 5385,
+      "delivered": 15463,
       "goal": 14346300
     },
     "budget": {
@@ -7274,54 +7274,62 @@ window.CAMPAIGNS = [
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
-    "topChannel": "Unknown",
-    "er": 0.0,
+    "topChannel": "X",
+    "er": 0.13,
     "cpm": 0.0,
     "episodes": 0,
     "posts": 37,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
-    "views": 0,
-    "engagements": 0,
+    "views": 1713,
+    "engagements": 20,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
     "channels": [
       {
-        "name": "Instagram Stories",
-        "italic": "Instagram Stories",
-        "impressions": 0,
-        "eng": 0,
-        "er": 0.0,
-        "cpm": 0.0,
-        "color": "#C13584",
-        "delta": -100.0,
-        "bench": {
-          "er": 3.31,
-          "cpm": 5.1
-        },
-        "organicImpressions": 0,
-        "views": 0
-      },
-      {
         "name": "X",
         "italic": "X",
-        "impressions": 0,
-        "eng": 0,
-        "er": 0.0,
+        "impressions": 7365,
+        "eng": 19,
+        "er": 0.26,
         "cpm": 0.0,
         "color": "#1d1d1f",
-        "delta": -100.0,
+        "delta": -72.0,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 0,
+        "organicImpressions": 7365,
         "views": 0
+      },
+      {
+        "name": "Instagram Stories",
+        "italic": "Instagram Stories",
+        "impressions": 1713,
+        "eng": 1,
+        "er": 0.06,
+        "cpm": 0.0,
+        "color": "#C13584",
+        "delta": -98.2,
+        "bench": {
+          "er": 3.31,
+          "cpm": 5.1
+        },
+        "organicImpressions": 1713,
+        "views": 1713
       }
     ],
     "topPosts": [],
     "topPostsOrganic": [],
-    "callouts": [],
+    "callouts": [
+      {
+        "tag": "WATCH",
+        "kind": "warn",
+        "headline": "Campaign averaging 0.13% ER \u2014 below the 1% floor.",
+        "body": "0.13% engagement rate across 15K impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
+        "meta": "Microsoft Copilot \u00b7 Engagement"
+      }
+    ],
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [
@@ -7332,7 +7340,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "impressions": {
-          "delivered": 0,
+          "delivered": 7365,
           "goal": 7200000
         }
       },
@@ -7420,7 +7428,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "impressions": {
-          "delivered": 0,
+          "delivered": 1713,
           "goal": 100000
         }
       },
@@ -7462,9 +7470,9 @@ window.CAMPAIGNS = [
         "group": "listens",
         "card": "Megaphone",
         "inTotal": true,
-        "posts": 23,
+        "posts": 1,
         "impressions": {
-          "delivered": 0,
+          "delivered": 1000,
           "goal": 63000
         }
       },
@@ -7516,7 +7524,7 @@ window.CAMPAIGNS = [
     "placements": 38,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-30T17:41:18Z"
+    "lastUpdatedExports": "2026-11-30T18:22:06Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -8350,8 +8358,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 31718872,
-    "eng": 652721,
+    "impressions": 31726237,
+    "eng": 652740,
     "er": 2.06,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -8360,7 +8368,7 @@ window.CHANNELS = [
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": -99507,
+    "organicImpressions": -92142,
     "views": 1281909
   },
   {
@@ -48551,6 +48559,54 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": "2026-10-27T11:11:00"
     }
   ],
+  "microsoft_copilot": [
+    {
+      "title": "\u2022 What does Aaron Rodgers do next? \u2022 CFB buyouts top $110M \u2022 NBC defends Goo Goo Dolls halftime cut  Get your daily brie",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 7365,
+      "paidImpr": 0,
+      "orgImpr": 7365,
+      "views": 0,
+      "reach": 0,
+      "eng": 19,
+      "er": 0.26,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2127398491618251090",
+      "postedAt": "2026-11-30T14:45:00"
+    },
+    {
+      "title": "WITH @BAKERMACHADO",
+      "platform": "Instagram Stories",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 1713,
+      "paidImpr": 0,
+      "orgImpr": 1713,
+      "views": 1713,
+      "reach": 1422,
+      "eng": 1,
+      "er": 0.06,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": "2026-11-30T14:45:00"
+    }
+  ],
   "nylim_fosexplains": [
     {
       "title": "How NIL Deals Really Work",
@@ -50426,7 +50482,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "microsoft_copilot_ms.csv",
-    "fileSizeKb": 20.0,
+    "fileSizeKb": 19.9,
     "lastModified": "2026-11-30",
     "exists": true,
     "postsContributed": 2
