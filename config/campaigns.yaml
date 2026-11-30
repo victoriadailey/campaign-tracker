@@ -2026,10 +2026,11 @@ campaigns:
       measure_studio:
         - pwc_formula1_ms.csv   # Measure export (new template, incl. YT thumbnail impressions)
     # Video 4 (11/21 "F1 generated more money for Vegas…"): when the Facebook
-    # Reel was boosted, Measure reported the organic Reel plus TWO dark-ad
-    # copies (11/23) as three rows. Fold all three into the Reel's row.
+    # Reel was boosted, Measure reported the organic Reel plus dark-ad copies
+    # (11/23, one per Meta placement) as separate rows. Fold them all into the
+    # Reel's row. Add any further dark copy's id here as Measure surfaces it.
     merge_posts:
-      - ids: [1652793586860225, 1121395430602296, 1841174237139970]
+      - ids: [1652793586860225, 1121395430602296, 1841174237139970, 1584576603688012]
 
   - id: zoom_fosexplains_mlb
     partner: Zoom
