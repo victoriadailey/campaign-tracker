@@ -2420,6 +2420,10 @@ campaigns:
       - label: "Added Value — Kristyn Cook (Episode + Cutdown)"
         impression_goal: 3_000_000
         episode_ids: [cook_added]
+    # Measure lists the boosted Facebook "Justin Tuck tells FOS…" ad once per Meta
+    # placement (two dark rows for the same ad). Fold them into one row.
+    merge_posts:
+      - ids: [1236451312379332, 2030644947564063]
     episodes:
       - id: tuck_long
         n: Ep 01
