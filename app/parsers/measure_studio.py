@@ -307,6 +307,13 @@ def _row_to_post(raw: dict[str, Any], platform: Platform) -> NormalizedPost:
             and post.impressions_paid:
         post.impressions_total = post.impressions_paid + (post.views_organic or 0)
 
+    # IG Stories and X don't expose an impressions column in the export (IG
+    # Stories report Views/Reach; X "impressions" == Views). Use Views as the
+    # delivered-impressions proxy when nothing else set a total, so these posts
+    # don't read 0. (User-confirmed mapping for the Copilot campaign.)
+    if post.impressions_total is None and platform in (Platform.INSTAGRAM, Platform.X):
+        post.impressions_total = post.views_total
+
     # Facebook dark ads: Measure leaves "Total Engagements - Total" blank and
     # reports the paid interactions piecemeal (reactions, Reels comments, shares).
     # Engagements = their sum (NYLI "NIL Toolkit": 9 likes + 1 comment + 1 share =

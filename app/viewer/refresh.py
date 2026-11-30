@@ -1208,6 +1208,11 @@ def main() -> int:
                     # Most rows are one placement/episode; an aggregate row (e.g.
                     # the back-catalog roll-up) carries its real episode_count.
                     _inc = int(r.raw.get("episode_count", 1)) if isinstance(r.raw, dict) else 1
+                    # Per-episode rows (ep-YYYY-MM-DD) only count once they've
+                    # aired (have delivery) — seeded future-episode placeholders
+                    # shouldn't inflate the episode count or the avg listens/ep.
+                    if str(r.episode_id).startswith("ep-") and not r.delivered:
+                        _inc = 0
                     count_by_channel[r.channel] = count_by_channel.get(r.channel, 0) + _inc
                 tagged = len(dl.tagged_rows)
                 total = len(dl.rows)
@@ -1495,7 +1500,7 @@ def main() -> int:
         # surface per-post rows so the campaign page can render its table.
         # Content campaigns get it too — the page shows the flat post table when
         # a content campaign has no episode breakdown (e.g. Microsoft, State Farm).
-        if c["type"] in ("social", "brandx", "content"):
+        if c["type"] in ("social", "brandx", "content", "presenting"):
             _ep_order = [
                 EpisodeDef(
                     id=e["id"], n=e["n"], title=e["title"], date=e.get("date", ""),
