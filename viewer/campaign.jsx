@@ -240,7 +240,7 @@ function CampaignPage({ campaignId, onBack }) {
           Number sizing scales with viewport but caps lower so long full-integer
           values like "15,279,181" stay readable. */}
       {c.type === 'presenting' ? (() => {
-        const _sz = {fontSize:'clamp(22px, 2.1vw, 30px)', lineHeight:1.1};
+        const _sz = {fontSize:'clamp(20px, 1.9vw, 28px)', lineHeight:1.1};
         const _lis = (c.pacingComponents || []).filter(b => b.group === 'listens');
         const _imp = (c.pacingComponents || []).filter(b => b.group !== 'listens');
         const totalListens = _lis.reduce((s,b)=>s+(b.impressions.delivered||0),0);
@@ -248,6 +248,11 @@ function CampaignPage({ campaignId, onBack }) {
         const _lisG = _lisS.reduce((s,b)=>s+(b.impressions.goal||0),0);
         const _lisD = _lisS.reduce((s,b)=>s+(b.impressions.delivered||0),0);
         const listensPct = _lisG ? (_lisD/_lisG*100) : 0;
+        // Audio impressions = in-show :30 Copilot ads (DAI). No goal, tracked
+        // separately from both the impressions and listens goals, so it gets its
+        // own hero tile instead of a channel card.
+        const _audio = _imp.filter(b => b.inTotal === false);
+        const audioImpr = _audio.reduce((s,b)=>s+(b.impressions.delivered||0),0);
         // Episodes = in-flight podcast episodes (the Megaphone Listens bucket).
         // Social posts = promo placements on social platforms.
         // Both count only placements that have actually delivered, so seeded
@@ -256,11 +261,16 @@ function CampaignPage({ campaignId, onBack }) {
         const _social = new Set(['X','LinkedIn','IG Stories','Threads','Baker & Dan']);
         const totalSocialPosts = _imp.filter(b => _social.has(b.label) && b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
         return (
-          <div className="kpi-row" style={{gridTemplateColumns:'repeat(4, minmax(0, 1fr))'}}>
+          <div className="kpi-row" style={{gridTemplateColumns:'repeat(5, minmax(0, 1fr))'}}>
             <div className="kpi">
               <div className="kpi-lbl">Total Impressions</div>
               <div className="kpi-val" style={_sz}>{fmt.numFull(c.impressions.delivered)}</div>
               <div className="kpi-foot"><span className="muted">{impPct.toFixed(1)}% to goal</span></div>
+            </div>
+            <div className="kpi">
+              <div className="kpi-lbl">Audio Impressions</div>
+              <div className="kpi-val" style={_sz}>{fmt.numFull(audioImpr)}</div>
+              <div className="kpi-foot"><span className="muted">Copilot :30 ads · tracked separately</span></div>
             </div>
             <div className="kpi">
               <div className="kpi-lbl">Total Listens</div>
@@ -476,14 +486,20 @@ function CampaignPage({ campaignId, onBack }) {
             </div>
           );
         }
-        const imprItems = c.pacingComponents.filter(b => b.group !== 'listens');
-        const lisItems = rollup(c.pacingComponents.filter(b => b.group === 'listens'));
+        // In-Show Audio Ads (inTotal === false) is surfaced as its own hero tile
+        // (Audio Impressions), so it's excluded from the per-channel grid here.
+        const imprItems = c.pacingComponents.filter(b => b.group !== 'listens' && b.inTotal !== false);
+        const lisRaw = c.pacingComponents.filter(b => b.group === 'listens');
+        const lisItems = rollup(lisRaw);
+        // Delivered-placement counts for the section headers.
+        const imprPosts = imprItems.filter(b => b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
+        const lisEps = lisRaw.filter(b => b.label === 'Megaphone Listens' && b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
         return (
           <>
             <div className="sec">
               <div className="sec-h"><div>
                 <div className="sec-title">Impressions <em>by channel</em></div>
-                <div className="sec-sub" style={{marginTop:6}}>Any placement where Microsoft is mentioned or featured in the key art. <strong>{subtotal(imprItems)}</strong></div>
+                <div className="sec-sub" style={{marginTop:6}}>Impressions of the Microsoft Copilot branded key art. <strong>{subtotal(imprItems)}</strong>{imprPosts > 0 ? ` · ${imprPosts} ${imprPosts === 1 ? 'post' : 'posts'}` : ''}</div>
               </div></div>
               {grid(imprItems)}
             </div>
@@ -491,7 +507,7 @@ function CampaignPage({ campaignId, onBack }) {
               <div className="sec">
                 <div className="sec-h"><div>
                   <div className="sec-title">Listens <em>/ downloads / streams</em></div>
-                  <div className="sec-sub" style={{marginTop:6}}>Podcast audio delivery. <strong>{subtotal(lisItems)}</strong></div>
+                  <div className="sec-sub" style={{marginTop:6}}>Impressions of the Microsoft Copilot mention within the podcast. <strong>{subtotal(lisItems)}</strong>{lisEps > 0 ? ` · ${lisEps} ${lisEps === 1 ? 'episode' : 'episodes'}` : ''}</div>
                 </div></div>
                 {grid(lisItems)}
               </div>

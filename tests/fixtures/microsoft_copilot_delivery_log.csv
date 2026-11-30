@@ -24,10 +24,10 @@ ep-2026-12-30,2026-12-30,FOS Today — Wed Dec 30,Megaphone Listens,podcast,,,TR
 ep-2026-12-31,2026-12-31,FOS Today — Thu Dec 31,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed
 (back catalog),,,Back Catalog,podcast,,,TRUE,,,,,,,"pre-window episodes w/ Copilot ad read — in-flight listens (tracked separately, no goal). = show-level window Downloads MINUS the new-episode rows above"
 (flight),,,AudienceLift,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
-(flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,3810,,,,,Overcast paid spend — flight to date
+(flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,,,,,,"flight scaffold — paid spend to be pro-rated; enter impressions here or per-post"
 (flight),,,Threads,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
 (flight),,,.com display,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
-(flight),,,Baker & Dan,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
+ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127447833498558927,2026-11-30T11:01,TRUE,,,4494,,,,"Baker X post — Rodgers legacy clip; public Views at pull"
 (flight),,,.com homepage,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
 (flight),,,Spotify Discovery Events,,,,TRUE,,,4801,,,,Spotify discovery events — data from 2026-11-26
 (flight),,,FOS App,,,,TRUE,,,584,,,,App integration (Now & Listen) — data from 2026-11-19 (live since 11-18)
