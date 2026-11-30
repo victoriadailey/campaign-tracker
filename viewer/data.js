@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T14:25:44Z";
+window.LAST_REFRESHED = "2026-11-30T17:11:48Z";
 
 
 
@@ -7259,11 +7259,11 @@ window.CAMPAIGNS = [
     "series": "FOS Today Presenting Partner",
     "seriesItalic": "Partner",
     "type": "presenting",
-    "flight": "Nov 19 \u2014 Dec 31, 2026",
-    "elapsedPct": 26.2,
+    "flight": "Nov 30 \u2014 Dec 31, 2026",
+    "elapsedPct": 0.0,
     "daysLeft": 31,
-    "status": "Behind Pace",
-    "statusKind": "danger",
+    "status": "On Track",
+    "statusKind": "on",
     "impressions": {
       "delivered": 0,
       "goal": 14346300
@@ -7278,8 +7278,8 @@ window.CAMPAIGNS = [
     "er": 0.0,
     "cpm": 0.0,
     "episodes": 0,
-    "posts": 43,
-    "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~28 weekday episodes, Nov 19\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
+    "posts": 38,
+    "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 0,
     "engagements": 0,
     "goalSplit": [],
@@ -7288,15 +7288,7 @@ window.CAMPAIGNS = [
     "channels": [],
     "topPosts": [],
     "topPostsOrganic": [],
-    "callouts": [
-      {
-        "tag": "WATCH",
-        "kind": "warn",
-        "headline": "On pace for 0% of goal (0 of 14.3M) with 31 days left.",
-        "body": "At the current rate the campaign will fall ~14.3M impressions short of the 14.3M goal. Need to ramp delivery significantly to hit the 14.3M goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
-        "meta": "Microsoft Copilot \u00b7 Pacing"
-      }
-    ],
+    "callouts": [],
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [
@@ -7424,7 +7416,7 @@ window.CAMPAIGNS = [
         "label": "Megaphone Listens",
         "group": "listens",
         "card": "Megaphone",
-        "posts": 28,
+        "posts": 23,
         "impressions": {
           "delivered": 0,
           "goal": 63000
@@ -7461,7 +7453,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
-    "placements": 43,
+    "placements": 38,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
     "lastUpdatedExports": ""
@@ -8395,15 +8387,6 @@ window.SOURCES = [
 ];
 
 window.SIGNALS = [
-  {
-    "tag": "WATCH",
-    "kind": "warn",
-    "headline": "On pace for 0% of goal (0 of 14.3M) with 31 days left.",
-    "body": "At the current rate the campaign will fall ~14.3M impressions short of the 14.3M goal. Need to ramp delivery significantly to hit the 14.3M goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
-    "meta": "Microsoft Copilot \u00b7 Pacing",
-    "campaignId": "microsoft_copilot",
-    "campaignPartner": "Microsoft Copilot"
-  },
   {
     "tag": "WATCH",
     "kind": "warn",
