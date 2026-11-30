@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T23:03:39Z";
+window.LAST_REFRESHED = "2026-11-30T23:04:33Z";
 
 
 
@@ -7986,7 +7986,7 @@ window.CAMPAIGNS = [
     "er": 1.67,
     "cpm": 1.23,
     "episodes": 1,
-    "posts": 17,
+    "posts": 16,
     "blurb": "",
     "views": 1401958,
     "engagements": 89727,
@@ -8061,18 +8061,18 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 156455,
-        "eng": 10164,
-        "er": 6.5,
-        "cpm": 7.79,
+        "impressions": 267059,
+        "eng": 10918,
+        "er": 4.09,
+        "cpm": 1.74,
         "color": "#E4405F",
-        "delta": 96.3,
+        "delta": 23.5,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 149527,
-        "views": 156309
+        "views": 266913
       },
       {
         "name": "YouTube Shorts",
@@ -8089,44 +8089,12 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 1302,
         "views": 91428
-      },
-      {
-        "name": "Facebook",
-        "italic": "book",
-        "impressions": 110604,
-        "eng": 754,
-        "er": 0.68,
-        "cpm": 1.36,
-        "color": "#1877F2",
-        "delta": -55.4,
-        "bench": {
-          "er": 1.53,
-          "cpm": 4.8
-        },
-        "organicImpressions": 0,
-        "views": 110604
       }
     ],
     "topPosts": [
       {
-        "id": "4038431802181860472",
-        "rank": 1,
-        "partner": "State Farm",
-        "platform": "Instagram",
-        "format": "Reels/Shorts",
-        "quote": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the\u2026",
-        "er": 9.79,
-        "eng": 1451,
-        "reach": 14821,
-        "organic": 54,
-        "metric": "er",
-        "insight": "",
-        "url": "https://www.instagram.com/p/DgLZFPasLx4/",
-        "postedAt": "2026-11-25T14:33:00"
-      },
-      {
         "id": "4039896512023887418",
-        "rank": 2,
+        "rank": 1,
         "partner": "State Farm",
         "platform": "Instagram",
         "format": "Reels/Shorts",
@@ -8175,16 +8143,9 @@ window.CAMPAIGNS = [
       {
         "tag": "WIN",
         "kind": "pos",
-        "headline": "Instagram post at 9.8% ER \u2014 3.0\u00d7 the benchmark.",
-        "body": "\"Former New York Giants star Justin Tuck tells FOS how his NFL career has helped \u2026\" \u2014 15K reach, 1K engagements (54% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
-        "meta": "State Farm \u00b7 Instagram"
-      },
-      {
-        "tag": "OPPORTUNITY",
-        "kind": "info",
-        "headline": "Instagram resonating \u2014 96% of delivery is organic.",
-        "body": "150K organic impressions on Instagram (6.5% ER) \u2014 the algorithm is rewarding this content. Strong signal that the creative direction and cadence fit Instagram; lean into more of the same.",
-        "meta": "State Farm \u00b7 Instagram"
+        "headline": "X at 2.2% ER \u2014 2.4\u00d7 the benchmark.",
+        "body": "363K impressions, 8K engagements at 2.2% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
+        "meta": "State Farm \u00b7 X"
       }
     ],
     "brandxObjective": "",
@@ -8500,18 +8461,18 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 42256258,
-    "eng": 741982,
-    "er": 1.76,
+    "impressions": 42366862,
+    "eng": 742736,
+    "er": 1.75,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -46.8,
+    "delta": -47.1,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
     "organicImpressions": 304490,
-    "views": 38813498
+    "views": 38924102
   },
   {
     "name": "X",
@@ -8532,18 +8493,18 @@ window.CHANNELS = [
   {
     "name": "Facebook",
     "italic": "book",
-    "impressions": 10057361,
-    "eng": 33703,
-    "er": 0.34,
+    "impressions": 9946757,
+    "eng": 32949,
+    "er": 0.33,
     "cpm": 3.71,
     "color": "#1877F2",
-    "delta": -77.8,
+    "delta": -78.4,
     "bench": {
       "er": 1.53,
       "cpm": 4.8
     },
     "organicImpressions": 5704,
-    "views": 4851898
+    "views": 4741294
   },
   {
     "name": "LinkedIn",
@@ -8659,22 +8620,13 @@ window.SIGNALS = [
     "campaignPartner": "PwC"
   },
   {
-    "tag": "OPPORTUNITY",
-    "kind": "info",
-    "headline": "Instagram resonating \u2014 96% of delivery is organic.",
-    "body": "150K organic impressions on Instagram (6.5% ER) \u2014 the algorithm is rewarding this content. Strong signal that the creative direction and cadence fit Instagram; lean into more of the same.",
-    "meta": "State Farm \u00b7 Instagram",
-    "campaignId": "state_farm_football_q4",
-    "campaignPartner": "State Farm"
-  },
-  {
     "tag": "WIN",
     "kind": "pos",
-    "headline": "Instagram post at 9.8% ER \u2014 3.0\u00d7 the benchmark.",
-    "body": "\"Former New York Giants star Justin Tuck tells FOS how his NFL career has helped \u2026\" \u2014 15K reach, 1K engagements (54% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
-    "meta": "State Farm \u00b7 Instagram",
-    "campaignId": "state_farm_football_q4",
-    "campaignPartner": "State Farm"
+    "headline": "Facebook post at 4.2% ER \u2014 2.8\u00d7 the benchmark.",
+    "body": "\"Front Office Sports\" \u2014 352K reach, 149 engagements (0% organic). Strongest single asset on the campaign and well clear of the Facebook benchmark. Feature it in the partner update.",
+    "meta": "Comcast \u00b7 Facebook",
+    "campaignId": "comcast_us_squash",
+    "campaignPartner": "Comcast"
   }
 ];
 
@@ -26800,16 +26752,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 148522,
-          "paidImpr": 6928,
+          "impr": 259126,
+          "paidImpr": 117532,
           "orgImpr": 141594,
-          "views": 148376,
-          "eng": 10044,
-          "paidEng": 0,
+          "views": 258980,
+          "eng": 10798,
+          "paidEng": 754,
           "orgEng": 8727,
-          "er": 6.76,
-          "cpm": 7.79,
-          "spend": 54.0,
+          "er": 4.17,
+          "cpm": 1.74,
+          "spend": 204.0,
           "posts": 2
         },
         {
@@ -26826,21 +26778,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 4.63,
           "spend": 674.01,
           "posts": 2
-        },
-        {
-          "name": "Facebook",
-          "distKind": "paid",
-          "impr": 110604,
-          "paidImpr": 110604,
-          "orgImpr": 0,
-          "views": 110604,
-          "eng": 754,
-          "paidEng": 754,
-          "orgEng": 0,
-          "er": 0.68,
-          "cpm": 1.36,
-          "spend": 150.0,
-          "posts": 1
         },
         {
           "name": "YouTube Pre-roll",
@@ -26909,13 +26846,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 14967,
-          "paidImpr": 6928,
+          "impr": 125571,
+          "paidImpr": 117532,
           "orgImpr": 8039,
-          "views": 14821,
-          "eng": 1451,
-          "er": 9.69,
-          "spend": 54.0,
+          "views": 125425,
+          "eng": 2205,
+          "er": 1.76,
+          "spend": 204.0,
           "url": "https://www.instagram.com/p/DgLZFPasLx4/",
           "postedAt": "2026-11-25T14:33:00"
         },
@@ -26995,21 +26932,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "postedAt": "2026-11-27T15:03:00"
         },
         {
-          "title": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the pressures of working o",
-          "platform": "Facebook",
-          "accountName": "Front Office Sports",
-          "distKind": "paid",
-          "impr": 110604,
-          "paidImpr": 110604,
-          "orgImpr": 0,
-          "views": 110604,
-          "eng": 754,
-          "er": 0.68,
-          "spend": 150.0,
-          "url": "https://www.facebook.com/1236451312379332/",
-          "postedAt": "2026-11-27T16:02:00"
-        },
-        {
           "title": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild relationships when you\u2019re hot.\u201d",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
@@ -27057,13 +26979,6 @@ window.EPISODES_BY_CAMPAIGN = {
       ],
       "topPosts": [
         {
-          "quote": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal w",
-          "platform": "Instagram",
-          "er": 9.79,
-          "reach": 14821,
-          "url": "https://www.instagram.com/p/DgLZFPasLx4/"
-        },
-        {
           "quote": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild r",
           "platform": "Instagram",
           "er": 6.43,
@@ -27074,7 +26989,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "callouts": [
         {
           "kind": "pos",
-          "text": "Instagram leading with 6.8% ER on 148.5K impr."
+          "text": "Instagram leading with 4.2% ER on 259.1K impr."
         }
       ],
       "impressionGoal": 12000000
@@ -49438,19 +49353,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 14967,
-      "paidImpr": 6928,
+      "impr": 125571,
+      "paidImpr": 117532,
       "orgImpr": 8039,
-      "views": 14821,
+      "views": 125425,
       "reach": 13288,
-      "eng": 1451,
-      "er": 9.69,
-      "spend": 54.0,
+      "eng": 2205,
+      "er": 1.76,
+      "spend": 204.0,
       "watchTimeMin": null,
-      "clicks": null,
+      "clicks": 2,
       "ctr": 0.35,
       "cpc": 2.25,
-      "cpm": 7.79,
+      "cpm": 1.74,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLZFPasLx4/",
@@ -49570,29 +49485,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgQmHkwhf46/",
       "postedAt": "2026-11-27T15:03:00"
-    },
-    {
-      "title": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the pressures of working o",
-      "platform": "Facebook",
-      "accountName": "Front Office Sports",
-      "distKind": "paid",
-      "impr": 110604,
-      "paidImpr": 110604,
-      "orgImpr": 0,
-      "views": 110604,
-      "reach": 0,
-      "eng": 754,
-      "er": 0.68,
-      "spend": 150.0,
-      "watchTimeMin": null,
-      "clicks": 2,
-      "ctr": 12.38,
-      "cpc": 0.01,
-      "cpm": 1.36,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.facebook.com/1236451312379332/",
-      "postedAt": "2026-11-27T16:02:00"
     },
     {
       "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -51357,7 +51249,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 11.8,
     "lastModified": "2026-11-30",
     "exists": true,
-    "postsContributed": 15
+    "postsContributed": 14
   },
   {
     "campaignId": "state_farm_football_q4",
