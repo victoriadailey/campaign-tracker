@@ -392,7 +392,7 @@ function CampaignPage({ campaignId, onBack }) {
               })()}
               {noGoal ? (
                 <div style={{display:'flex', justifyContent:'flex-end', alignItems:'center', marginTop:2}}>
-                  <span style={{fontFamily:'var(--mono)', fontSize:10, letterSpacing:'0.08em', fontWeight:600, color:'var(--ink-3)', background:'var(--bg-soft)', padding:'3px 8px', borderRadius:4, textTransform:'uppercase'}}>Tracked · counts toward total</span>
+                  <span style={{fontFamily:'var(--mono)', fontSize:10, letterSpacing:'0.08em', fontWeight:600, color:'var(--ink-3)', background:'var(--bg-soft)', padding:'3px 8px', borderRadius:4, textTransform:'uppercase'}}>{b.inTotal === false ? 'Tracked · separate from goals' : 'Tracked · counts toward total'}</span>
                 </div>
               ) : (<>
                 <div style={{height:6, background:'var(--bg-soft)', borderRadius:999, overflow:'hidden'}}>

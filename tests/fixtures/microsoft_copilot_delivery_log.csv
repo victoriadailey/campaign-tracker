@@ -34,3 +34,4 @@ ep-2026-12-31,2026-12-31,FOS Today — Thu Dec 31,Megaphone Listens,podcast,,,TR
 (flight),,,AudienceLift Audio,,,,TRUE,,,,,,,"flight scaffold — enter cumulative listens in listens_attributed, or split into per-post rows"
 (flight),,,Paid Promo,,,,TRUE,,,,,,,"flight scaffold — enter cumulative listens in listens_attributed, or split into per-post rows"
 (flight),,,Organic App,,,,TRUE,,,,,,,"flight scaffold — enter cumulative listens in listens_attributed, or split into per-post rows"
+(flight),,,In-Show Audio Ads,,,,TRUE,,,6415,,,,Audio ads served within the show (DAI) — data from 2026-11-25. Tracked separately; no goal.

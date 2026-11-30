@@ -54,6 +54,8 @@ CHANNEL_ALIASES: dict[str, str] = {
     "paid promo": "Paid Promo", "paid promo (above)": "Paid Promo",
     "organic app": "Organic App", "organic (app)": "Organic App", "app listens": "Organic App", "fos app listens": "Organic App",
     "back catalog": "Back Catalog", "backcatalog": "Back Catalog", "back-catalog": "Back Catalog", "catalog": "Back Catalog",
+    "in-show audio ads": "In-Show Audio Ads", "in show audio ads": "In-Show Audio Ads",
+    "audio ad impressions": "In-Show Audio Ads", "audio ads": "In-Show Audio Ads", "in-show audio": "In-Show Audio Ads",
 }
 
 

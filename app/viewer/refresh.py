@@ -574,7 +574,15 @@ def main() -> int:
             parse_warnings.extend(f"[{c_id}] {w}" for w in dl.warnings)
             delivery_by_campaign[c_id] = dl
             from app.parsers.base import Boosting as _DB
+            # Channels flagged `in_total: false` still render as tracked cards
+            # (fed from the delivery rows), but are kept out of the campaign's
+            # delivered total — e.g. Copilot "In-Show Audio Ads", deliberately
+            # separate from the impressions/listens goals.
+            _excl_total = {b["label"] for b in (c.get("channel_targets") or [])
+                           if b.get("in_total") is False}
             for r in dl.tagged_rows:
+                if r.channel in _excl_total:
+                    continue
                 posts_by_campaign[c_id].append(NormalizedPost(
                     source=Source.MANUAL,
                     platform=Platform.UNKNOWN,
@@ -1239,6 +1247,9 @@ def main() -> int:
                 # Catalog). The underlying buckets stay separate in the data so the
                 # campaign total and back-catalog tracking are unaffected.
                 "card": b.get("card"),
+                # False → tracked but excluded from the campaign total (shown so
+                # the card can label itself "separate from goals" vs "counts toward total").
+                "in_total": b.get("in_total", True) is not False,
                 "posts": int(count_by_channel.get(b["label"], 0)),
                 "impressions": {"delivered": int(delivered_by_channel.get(b["label"], 0)),
                                 "goal": int(b.get("impression_goal", 0))},

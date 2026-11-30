@@ -2168,6 +2168,10 @@ campaigns:
       # overall 14.3M total, but is excluded from the Megaphone card's % to goal
       # (shown as a sub-line) so in-flight per-episode listens stay undistorted.
       - { group: listens, label: "Back Catalog",       impression_goal: 0,       card: "Megaphone" }
+      # Audio ads served *within* the show (DAI reads/spots). Tracked on its own
+      # card with no goal — deliberately separate from both the impressions and
+      # listens goals, so it never scores against either.
+      - { group: impressions, label: "In-Show Audio Ads", impression_goal: 0, in_total: false }
     # Megaphone API (podcast performance). The Bearer token lives in the
     # MEGAPHONE_API_TOKEN env var (.env locally + GitHub Actions secret), NEVER
     # in config. The IDs below are not secret. Once the token is set, the
