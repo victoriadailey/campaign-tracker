@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T18:35:42Z";
+window.LAST_REFRESHED = "2026-11-30T18:48:12Z";
 
 
 
@@ -6667,23 +6667,23 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 4007055,
+      "delivered": 4016331,
       "goal": 4200000
     },
     "budget": {
-      "delivered": 13478.82,
+      "delivered": 13524.04,
       "goal": 12000.0
     },
     "color": "ft-10",
     "leadFormat": "Short-form Video",
     "topChannel": "YouTube",
-    "er": 3.14,
+    "er": 3.13,
     "cpm": 3.5,
     "episodes": 0,
     "posts": 17,
     "blurb": "4 unique videos breaking down news during the Formula 1 race season",
-    "views": 3231569,
-    "engagements": 125701,
+    "views": 3238085,
+    "engagements": 125722,
     "goalSplit": [],
     "benchmarkCategory": "Custom Multimedia Reporter-Led - Non-Franchise (Tentpole Event, Custom Series, etc.)",
     "lifecycle": "active",
@@ -6707,10 +6707,10 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 910776,
-        "eng": 1514,
+        "impressions": 920052,
+        "eng": 1535,
         "er": 0.17,
-        "cpm": 3.41,
+        "cpm": 3.43,
         "color": "#1d1d1f",
         "delta": -81.9,
         "bench": {
@@ -6718,7 +6718,7 @@ window.CAMPAIGNS = [
           "cpm": 1.1
         },
         "organicImpressions": 29798,
-        "views": 605721
+        "views": 612237
       },
       {
         "name": "Facebook",
@@ -6840,8 +6840,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "X CPM at $3.41 \u2014 3.1\u00d7 the benchmark.",
-        "body": "$3.41 CPM vs. $1.10 FOS benchmark. At 3.1\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
+        "headline": "X CPM at $3.43 \u2014 3.1\u00d7 the benchmark.",
+        "body": "$3.43 CPM vs. $1.10 FOS benchmark. At 3.1\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
         "meta": "PwC \u00b7 X"
       }
     ],
@@ -6851,7 +6851,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-27T21:50:50Z"
+    "lastUpdatedExports": "2026-11-30T18:47:46Z"
   },
   {
     "id": "zoom_fosexplains_mlb",
@@ -8358,8 +8358,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 31726237,
-    "eng": 652740,
+    "impressions": 31735513,
+    "eng": 652761,
     "er": 2.06,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -8369,7 +8369,7 @@ window.CHANNELS = [
       "cpm": 1.1
     },
     "organicImpressions": -92142,
-    "views": 1281909
+    "views": 1288425
   },
   {
     "name": "Facebook",
@@ -8494,8 +8494,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "X CPM at $3.41 \u2014 3.1\u00d7 the benchmark.",
-    "body": "$3.41 CPM vs. $1.10 FOS benchmark. At 3.1\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
+    "headline": "X CPM at $3.43 \u2014 3.1\u00d7 the benchmark.",
+    "body": "$3.43 CPM vs. $1.10 FOS benchmark. At 3.1\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
     "meta": "PwC \u00b7 X",
     "campaignId": "pwc_formula1",
     "campaignPartner": "PwC"
@@ -47591,19 +47591,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 382023,
-      "paidImpr": 374863,
+      "impr": 382619,
+      "paidImpr": 375459,
       "orgImpr": 7160,
-      "views": 228124,
+      "views": 228581,
       "reach": 0,
-      "eng": 364,
+      "eng": 369,
       "er": 0.1,
-      "spend": 798.76,
+      "spend": 802.14,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 2.13,
+      "cpm": 2.14,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2116636334555070822",
@@ -47821,19 +47821,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 146383,
-      "paidImpr": 139026,
+      "impr": 155063,
+      "paidImpr": 147706,
       "orgImpr": 7357,
-      "views": 103876,
+      "views": 109935,
       "reach": 0,
-      "eng": 363,
-      "er": 0.25,
-      "spend": 707.9,
+      "eng": 379,
+      "er": 0.24,
+      "spend": 749.74,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 5.09,
+      "cpm": 5.08,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2124216274402062723",
