@@ -2438,7 +2438,14 @@ campaigns:
         title: Justin Tuck — Made for Social Cut
         match: []
         exclude: []
-        manual_posts: []
+        # "Former New York Giants star Justin Tuck shares the biggest lessons he
+        # has learned in his transition from the NFL to wealth management at
+        # Goldman Sachs" + its matching posts on the other platforms.
+        manual_posts:
+          - "4041376464618937135"   # Instagram 11/29
+          - "7713693351157009677"   # TikTok 11/29
+          - "2126443453202481432"   # X 11/27
+          - "x02RhKJvL8A"           # YouTube Short 11/27 ("…biggest lessons going from the NFL to Wall Street")
         impression_goal: 1_500_000
       - id: copeland_social
         n: Cut 02
