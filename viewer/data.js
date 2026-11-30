@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T17:41:45Z";
+window.LAST_REFRESHED = "2026-11-30T18:03:15Z";
 
 
 
@@ -7329,6 +7329,7 @@ window.CAMPAIGNS = [
         "label": "X",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7339,6 +7340,7 @@ window.CAMPAIGNS = [
         "label": "AudienceLift",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7349,6 +7351,7 @@ window.CAMPAIGNS = [
         "label": "Spotify/Reddit/Overcast (Paid)",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7359,6 +7362,7 @@ window.CAMPAIGNS = [
         "label": "LinkedIn",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 0,
         "impressions": {
           "delivered": 0,
@@ -7369,6 +7373,7 @@ window.CAMPAIGNS = [
         "label": "Threads",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7379,6 +7384,7 @@ window.CAMPAIGNS = [
         "label": ".com display",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7389,6 +7395,7 @@ window.CAMPAIGNS = [
         "label": "Baker & Dan",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7399,6 +7406,7 @@ window.CAMPAIGNS = [
         "label": ".com homepage",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7409,6 +7417,7 @@ window.CAMPAIGNS = [
         "label": "IG Stories",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7419,6 +7428,7 @@ window.CAMPAIGNS = [
         "label": "Spotify Discovery Events",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 4801,
@@ -7429,6 +7439,7 @@ window.CAMPAIGNS = [
         "label": "FOS App",
         "group": "impressions",
         "card": null,
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 584,
@@ -7439,6 +7450,7 @@ window.CAMPAIGNS = [
         "label": "AudienceLift Audio",
         "group": "listens",
         "card": "AudienceLift",
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7449,6 +7461,7 @@ window.CAMPAIGNS = [
         "label": "Megaphone Listens",
         "group": "listens",
         "card": "Megaphone",
+        "inTotal": true,
         "posts": 23,
         "impressions": {
           "delivered": 0,
@@ -7459,6 +7472,7 @@ window.CAMPAIGNS = [
         "label": "Paid Promo",
         "group": "listens",
         "card": "Megaphone",
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7469,6 +7483,7 @@ window.CAMPAIGNS = [
         "label": "Organic App",
         "group": "listens",
         "card": "App",
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
@@ -7479,14 +7494,26 @@ window.CAMPAIGNS = [
         "label": "Back Catalog",
         "group": "listens",
         "card": "Megaphone",
+        "inTotal": true,
         "posts": 1,
         "impressions": {
           "delivered": 0,
           "goal": 0
         }
+      },
+      {
+        "label": "In-Show Audio Ads",
+        "group": "impressions",
+        "card": null,
+        "inTotal": false,
+        "posts": 1,
+        "impressions": {
+          "delivered": 6415,
+          "goal": 0
+        }
       }
     ],
-    "placements": 37,
+    "placements": 38,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-11-30T17:41:18Z"
