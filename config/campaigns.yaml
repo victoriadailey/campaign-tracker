@@ -2381,6 +2381,8 @@ campaigns:
     color: ft-1
     lead_format: Longform Video
     sources:
+      youtube_paid:
+        - state_farm_football_q4_yt_paid.csv
       x_ads:
         - state_farm_football_q4_x_ads.csv
       measure_studio:
