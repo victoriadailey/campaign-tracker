@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T18:22:45Z";
+window.LAST_REFRESHED = "2026-11-30T18:34:58Z";
 
 
 
@@ -6047,11 +6047,11 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 7883076,
+      "delivered": 7885247,
       "goal": 6300000
     },
     "budget": {
-      "delivered": 14399.04,
+      "delivered": 14406.17,
       "goal": 14774.0
     },
     "color": "ft-9",
@@ -6063,7 +6063,7 @@ window.CAMPAIGNS = [
     "posts": 25,
     "blurb": "The Come Up and Breaking Barriers \u2014 bringing Just Ingredients' athlete roster to life through creator-led video and static storytelling",
     "views": 6635519,
-    "engagements": 173682,
+    "engagements": 173838,
     "goalSplit": [],
     "benchmarkCategory": "Multimedia Reporter-Led - Franchise",
     "lifecycle": "active",
@@ -6119,12 +6119,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 982625,
-        "eng": 107021,
-        "er": 10.89,
+        "impressions": 984796,
+        "eng": 107177,
+        "er": 10.88,
         "cpm": 3.62,
         "color": "#FF0033",
-        "delta": -45.5,
+        "delta": -45.6,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -6347,7 +6347,7 @@ window.CAMPAIGNS = [
       {
         "label": "The Come Up \u2014 Video",
         "impressions": {
-          "delivered": 3668797,
+          "delivered": 3670968,
           "goal": 3750000
         }
       }
@@ -6355,7 +6355,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-27T21:44:20Z"
+    "lastUpdatedExports": "2026-11-30T18:34:19Z"
   },
   {
     "id": "jlab_thecomeup",
@@ -8310,8 +8310,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 131916597,
-    "eng": 3167222,
+    "impressions": 131918768,
+    "eng": 3167378,
     "er": 2.4,
     "cpm": 1.13,
     "color": "#E00922",
@@ -26055,11 +26055,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "The Come Up \u2014 McAvoy, Stafford, Smith",
       "date": "Sep 2026",
       "total": {
-        "impr": 3668797,
+        "impr": 3670968,
         "views": 3606242,
         "er": 2.03,
-        "eng": 74483,
-        "spend": 6846.17
+        "eng": 74639,
+        "spend": 6853.3
       },
       "perChannel": [
         {
@@ -26080,16 +26080,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 662315,
-          "paidImpr": 659232,
+          "impr": 664486,
+          "paidImpr": 661403,
           "orgImpr": 3083,
           "views": 574709,
-          "eng": 46664,
-          "paidEng": 46342,
+          "eng": 46820,
+          "paidEng": 46498,
           "orgEng": 322,
           "er": 7.05,
           "cpm": 3.5,
-          "spend": 2306.16,
+          "spend": 2313.29,
           "posts": 3
         },
         {
@@ -26249,13 +26249,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 283778,
-          "paidImpr": 283016,
+          "impr": 285949,
+          "paidImpr": 285187,
           "orgImpr": 762,
           "views": 191982,
-          "eng": 13349,
-          "er": 4.7,
-          "spend": 886.76,
+          "eng": 13505,
+          "er": 4.72,
+          "spend": 893.89,
           "url": "https://www.youtube.com/shorts/7xhVnh4y0uE",
           "postedAt": "2026-11-20T14:58:00"
         },
@@ -47194,14 +47194,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 283778,
-      "paidImpr": 283016,
+      "impr": 285949,
+      "paidImpr": 285187,
       "orgImpr": 762,
       "views": 191982,
       "reach": 0,
-      "eng": 13349,
-      "er": 4.7,
-      "spend": 886.76,
+      "eng": 13505,
+      "er": 4.72,
+      "spend": 893.89,
       "watchTimeMin": 12730.0,
       "clicks": null,
       "ctr": 0.25,
