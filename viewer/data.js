@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T17:11:48Z";
+window.LAST_REFRESHED = "2026-11-30T17:35:57Z";
 
 
 
@@ -4736,11 +4736,11 @@ window.CAMPAIGNS = [
     "series": "NIL Banking",
     "seriesItalic": "Banking",
     "type": "social",
-    "flight": "Aug 1 \u2014 Nov 30, 2026",
-    "elapsedPct": 100.0,
-    "daysLeft": 0,
-    "status": "Goal Missed",
-    "statusKind": "danger",
+    "flight": "Aug 1 \u2014 Dec 31, 2026",
+    "elapsedPct": 79.6,
+    "daysLeft": 31,
+    "status": "On Track",
+    "statusKind": "on",
     "impressions": {
       "delivered": 3392055,
       "goal": 3850000
@@ -4867,7 +4867,7 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 0 days left.",
+        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 31 days left.",
         "body": "Impressions are 88% delivered while only 76% of budget has been spent \u2014 only 458K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
         "meta": "Huntington Bank \u00b7 Budget surplus"
       }
@@ -5751,8 +5751,8 @@ window.CAMPAIGNS = [
     "flight": "Sep 1 \u2014 Dec 31, 2026",
     "elapsedPct": 74.4,
     "daysLeft": 31,
-    "status": "Behind Pace",
-    "statusKind": "danger",
+    "status": "On Pace",
+    "statusKind": "on",
     "impressions": {
       "delivered": 20750173,
       "goal": 35000000
@@ -7089,8 +7089,8 @@ window.CAMPAIGNS = [
     "flight": "Sep 1 \u2014 Dec 31, 2026",
     "elapsedPct": 74.4,
     "daysLeft": 31,
-    "status": "Behind Pace",
-    "statusKind": "danger",
+    "status": "On Pace",
+    "statusKind": "on",
     "impressions": {
       "delivered": 592612,
       "goal": 2000000
