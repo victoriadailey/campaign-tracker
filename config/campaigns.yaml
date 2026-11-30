@@ -2197,6 +2197,12 @@ campaigns:
     #     - /t/now/now
     #     - /t/watch/listen
     sources:
+      # Social promo posts (Copilot post group) from Measure Studio — bucketed
+      # by platform into X / IG Stories / LinkedIn cards. Replaces those scaffold
+      # rows in the delivery log (removed). Swap to measure_studio_group_ids once
+      # we have the group's numeric id for an auto-refreshing feed.
+      measure_studio:
+        - microsoft_copilot_ms.csv
       delivery_log:
         - microsoft_copilot_delivery_log.csv
       # Megaphone Custom report (per-episode downloads+streams) auto-fills the

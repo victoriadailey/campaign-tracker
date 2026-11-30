@@ -23,17 +23,14 @@ ep-2026-12-29,2026-12-29,FOS Today — Tue Dec 29,Megaphone Listens,podcast,,,TR
 ep-2026-12-30,2026-12-30,FOS Today — Wed Dec 30,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed
 ep-2026-12-31,2026-12-31,FOS Today — Thu Dec 31,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed
 (back catalog),,,Back Catalog,podcast,,,TRUE,,,,,,,"pre-window episodes w/ Copilot ad read — in-flight listens (tracked separately, no goal). = show-level window Downloads MINUS the new-episode rows above"
-(flight),,,X,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
 (flight),,,AudienceLift,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
-(flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
-(flight),,,LinkedIn,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
+(flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,3810,,,,,Overcast paid spend — flight to date
 (flight),,,Threads,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
 (flight),,,.com display,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
 (flight),,,Baker & Dan,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
 (flight),,,.com homepage,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
-(flight),,,IG Stories,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
-(flight),,,Spotify Discovery Events,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows"
-(flight),,,FOS App,,,,TRUE,,,,,,,App integration (Now & Listen tabs) LIVE since 2026-11-18 — enter cumulative impressions here (first channel to accrue).
+(flight),,,Spotify Discovery Events,,,,TRUE,,,4801,,,,Spotify discovery events — data from 2026-11-26
+(flight),,,FOS App,,,,TRUE,,,584,,,,App integration (Now & Listen) — data from 2026-11-19 (live since 11-18)
 (flight),,,AudienceLift Audio,,,,TRUE,,,,,,,"flight scaffold — enter cumulative listens in listens_attributed, or split into per-post rows"
 (flight),,,Paid Promo,,,,TRUE,,,,,,,"flight scaffold — enter cumulative listens in listens_attributed, or split into per-post rows"
 (flight),,,Organic App,,,,TRUE,,,,,,,"flight scaffold — enter cumulative listens in listens_attributed, or split into per-post rows"
