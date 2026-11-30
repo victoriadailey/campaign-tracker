@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T23:04:33Z";
+window.LAST_REFRESHED = "2026-11-30T23:21:59Z";
 
 
 
@@ -7265,17 +7265,17 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 15463,
+      "delivered": 19957,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 3810.0,
+      "delivered": 0,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
-    "topChannel": "X",
-    "er": 0.13,
+    "topChannel": "Unknown",
+    "er": 0.1,
     "cpm": 0.0,
     "episodes": 0,
     "posts": 37,
@@ -7325,8 +7325,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "Campaign averaging 0.13% ER \u2014 below the 1% floor.",
-        "body": "0.13% engagement rate across 15K impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
+        "headline": "Campaign averaging 0.10% ER \u2014 below the 1% floor.",
+        "body": "0.10% engagement rate across 20K impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
         "meta": "Microsoft Copilot \u00b7 Engagement"
       }
     ],
@@ -7406,7 +7406,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "impressions": {
-          "delivered": 0,
+          "delivered": 4494,
           "goal": 200000
         }
       },
