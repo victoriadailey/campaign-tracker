@@ -134,6 +134,13 @@ class CampaignConfig:
     # on the overview with whatever delivery numbers are in flight, but pacing
     # math is suppressed because there's no goal to pace against.
     flight_tbd: bool = False
+    # Manual pace-status override. The pace badge is a linear forecast
+    # (delivered% / elapsed%), which misreads campaigns whose delivery is
+    # back-loaded or whose goal is a soft/aspirational target. Set
+    # `pace_override: on` to force a behind/at-risk campaign to read "On Pace";
+    # a campaign already pacing on/ahead (incl. Goal Hit) keeps its stronger
+    # label, so this only ever upgrades, never downgrades.
+    pace_override: str = ""
     # Component-comparison campaigns can mark a component as "added value": its
     # impressions/spend still show in the component cards + per-post table, but
     # are EXCLUDED from the campaign's goal-delivered totals (so the headline
@@ -324,6 +331,10 @@ def rollup_campaign(
         else:
             impressions_pct = goal_impressions / config.impression_goal * 100
             status_kind, status_label = _status(elapsed_pct, impressions_pct)
+            # Manual override: upgrade a behind/at-risk campaign to "On Pace"
+            # (never downgrade one already pacing on/ahead).
+            if config.pace_override == "on" and status_kind != "on":
+                status_kind, status_label = "on", "On Pace"
 
     by_platform = _group_impressions_by_platform(posts)
     top_channel = max(by_platform.items(), key=lambda kv: kv[1])[0] if by_platform else "unknown"

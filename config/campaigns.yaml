@@ -1523,7 +1523,7 @@ campaigns:
     benchmark_category: Branded Content
     lifecycle: active
     flight_start: 2026-08-01
-    flight_end: 2026-11-30
+    flight_end: 2026-12-31
     impression_goal: 3850000
     budget_goal: 11225
     color: ft-1
@@ -1810,6 +1810,7 @@ campaigns:
         - next_league_brandx_meta_ads.csv
 
   - id: state_street
+    pace_override: "on"   # manual: delivery back-loaded / soft goal — treat as on pace
     partner: State Street
     series: From Here to There
     series_italic: There
@@ -1972,6 +1973,7 @@ campaigns:
         - 9229
 
   - id: heinz_stadiumeats
+    pace_override: "on"   # manual: delivery back-loaded / soft goal — treat as on pace
     partner: Heinz
     series: Stadium Eats
     series_italic: Eats
@@ -2075,6 +2077,7 @@ campaigns:
         - sportradar_brandx_meta_ads.csv
 
   - id: stifel_fostonight
+    pace_override: "on"   # manual: delivery back-loaded / soft goal — treat as on pace
     partner: Stifel
     series: FOS Tonight
     series_italic: Tonight

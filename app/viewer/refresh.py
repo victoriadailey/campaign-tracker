@@ -1024,6 +1024,7 @@ def main() -> int:
             paid_only=bool(c.get("paid_only", False)),
             paid_only_post_ids=[str(x) for x in (c.get("paid_only_post_ids") or [])],
             flight_tbd=bool(c.get("flight_tbd", False)),
+            pace_override=str(c.get("pace_override", "") or ""),
             # Match keywords of any component flagged `added_value: true` —
             # excluded from the campaign's goal-delivered totals (still shown
             # in the component cards + per-post table).
