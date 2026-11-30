@@ -2025,10 +2025,16 @@ campaigns:
         - pwc_formula1_yt_paid.csv
       measure_studio:
         - pwc_formula1_ms.csv   # Measure export (new template, incl. YT thumbnail impressions)
+      # Meta Ads export: the single "PwC: Video 1 - F1 Academy (FB)" ad, i.e. the
+      # 10/26 Facebook Reel "What makes Austin's track so unique?". Its totals
+      # (342,904 impr / $1,045.71) top up that post below.
+      meta_ads:
+        - pwc_formula1_meta_ads.csv
     # Video 4 (11/21 "F1 generated more money for Vegas…"): when the Facebook
     # Reel was boosted, Measure reported the organic Reel plus dark-ad copies
     # (11/23, one per Meta placement) as separate rows. Fold them all into the
     # Reel's row. Add any further dark copy's id here as Measure surfaces it.
+    meta_ads_top_up: 1622603646545886   # FB 10/26 Video 1 (Austin) Reel
     merge_posts:
       - ids: [1652793586860225, 1121395430602296, 1841174237139970, 1584576603688012]
 
