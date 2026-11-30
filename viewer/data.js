@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-11-30T17:40:25Z";
+window.LAST_REFRESHED = "2026-11-30T17:41:45Z";
 
 
 
@@ -7265,11 +7265,11 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 0,
+      "delivered": 5385,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 0,
+      "delivered": 3810.0,
       "goal": 58500.0
     },
     "color": "ft-copilot",
@@ -7278,14 +7278,47 @@ window.CAMPAIGNS = [
     "er": 0.0,
     "cpm": 0.0,
     "episodes": 0,
-    "posts": 38,
+    "posts": 37,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 0,
     "engagements": 0,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
-    "channels": [],
+    "channels": [
+      {
+        "name": "Instagram Stories",
+        "italic": "Instagram Stories",
+        "impressions": 0,
+        "eng": 0,
+        "er": 0.0,
+        "cpm": 0.0,
+        "color": "#C13584",
+        "delta": -100.0,
+        "bench": {
+          "er": 3.31,
+          "cpm": 5.1
+        },
+        "organicImpressions": 0,
+        "views": 0
+      },
+      {
+        "name": "X",
+        "italic": "X",
+        "impressions": 0,
+        "eng": 0,
+        "er": 0.0,
+        "cpm": 0.0,
+        "color": "#1d1d1f",
+        "delta": -100.0,
+        "bench": {
+          "er": 0.92,
+          "cpm": 1.1
+        },
+        "organicImpressions": 0,
+        "views": 0
+      }
+    ],
     "topPosts": [],
     "topPostsOrganic": [],
     "callouts": [],
@@ -7326,7 +7359,7 @@ window.CAMPAIGNS = [
         "label": "LinkedIn",
         "group": "impressions",
         "card": null,
-        "posts": 1,
+        "posts": 0,
         "impressions": {
           "delivered": 0,
           "goal": 1250000
@@ -7388,7 +7421,7 @@ window.CAMPAIGNS = [
         "card": null,
         "posts": 1,
         "impressions": {
-          "delivered": 0,
+          "delivered": 4801,
           "goal": 125000
         }
       },
@@ -7398,7 +7431,7 @@ window.CAMPAIGNS = [
         "card": null,
         "posts": 1,
         "impressions": {
-          "delivered": 0,
+          "delivered": 584,
           "goal": 30000
         }
       },
@@ -7453,10 +7486,10 @@ window.CAMPAIGNS = [
         }
       }
     ],
-    "placements": 38,
+    "placements": 37,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": ""
+    "lastUpdatedExports": "2026-11-30T17:41:18Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -49242,7 +49275,12 @@ window.UPLOAD_TARGETS = {
       "label": "Meta Ads"
     }
   ],
-  "microsoft_copilot": [],
+  "microsoft_copilot": [
+    {
+      "file": "microsoft_copilot_ms.csv",
+      "label": "Measure Studio"
+    }
+  ],
   "nylim_fosexplains": [
     {
       "file": "nylim_fosexplains_ms.csv",
@@ -50354,6 +50392,17 @@ window.DATA_ARCHIVE = [
     "lastModified": "2026-11-30",
     "exists": true,
     "postsContributed": 0
+  },
+  {
+    "campaignId": "microsoft_copilot",
+    "partner": "Microsoft Copilot",
+    "sourceKind": "measure_studio",
+    "sourceLabel": "Measure Studio",
+    "filename": "microsoft_copilot_ms.csv",
+    "fileSizeKb": 20.0,
+    "lastModified": "2026-11-30",
+    "exists": true,
+    "postsContributed": 2
   },
   {
     "campaignId": "nylim_fosexplains",
