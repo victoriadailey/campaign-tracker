@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T22:31:05Z";
+window.LAST_REFRESHED = "2026-12-01T22:32:18Z";
 
 
 
@@ -6667,11 +6667,11 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 4079223,
+      "delivered": 4079267,
       "goal": 4200000
     },
     "budget": {
-      "delivered": 13914.79,
+      "delivered": 13915.01,
       "goal": 12000.0
     },
     "color": "ft-10",
@@ -6683,7 +6683,7 @@ window.CAMPAIGNS = [
     "posts": 17,
     "blurb": "4 unique videos breaking down news during the Formula 1 race season",
     "views": 3305945,
-    "engagements": 128322,
+    "engagements": 128326,
     "goalSplit": [],
     "benchmarkCategory": "Custom Multimedia Reporter-Led - Non-Franchise (Tentpole Event, Custom Series, etc.)",
     "lifecycle": "active",
@@ -6691,8 +6691,8 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1583821,
-        "eng": 93707,
+        "impressions": 1583865,
+        "eng": 93711,
         "er": 5.92,
         "cpm": 3.5,
         "color": "#FF0033",
@@ -6851,7 +6851,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-01T15:24:13Z"
+    "lastUpdatedExports": "2026-12-01T22:31:43Z"
   },
   {
     "id": "zoom_fosexplains_mlb",
@@ -8631,8 +8631,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 137560395,
-    "eng": 3289707,
+    "impressions": 137560439,
+    "eng": 3289711,
     "er": 2.39,
     "cpm": 1.13,
     "color": "#E00922",
@@ -48340,14 +48340,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 365062,
-      "paidImpr": 360574,
+      "impr": 365106,
+      "paidImpr": 360618,
       "orgImpr": 4488,
       "views": 352618,
       "reach": 0,
-      "eng": 20866,
+      "eng": 20870,
       "er": 5.72,
-      "spend": 1425.31,
+      "spend": 1425.53,
       "watchTimeMin": 28610.1,
       "clicks": null,
       "ctr": 0.0,
