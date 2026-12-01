@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T17:09:38Z";
+window.LAST_REFRESHED = "2026-12-01T17:10:07Z";
 
 
 
@@ -7942,7 +7942,7 @@ window.CAMPAIGNS = [
     "er": 2.5,
     "cpm": 4.7,
     "episodes": 0,
-    "posts": 4,
+    "posts": 3,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
     "views": 968218,
     "engagements": 32670,
@@ -49361,39 +49361,16 @@ window.POSTS_BY_CAMPAIGN = {
   ],
   "spectrum_fueling_dreams": [
     {
-      "title": "We take a look inside one of the most popular vintage sports apparel shops @mrthrowback in NYC, powered by @SpectrumBiz.",
-      "platform": "X",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 5149,
-      "paidImpr": 0,
-      "orgImpr": 5149,
-      "views": 1354,
-      "reach": 0,
-      "eng": 5,
-      "er": 0.1,
-      "spend": 0,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://twitter.com/FOS/status/2125620634185314522",
-      "postedAt": "2026-11-25T10:00:00"
-    },
-    {
       "title": "We take a look inside one of the most popular vintage sports apparel shops in NYC, powered by @SpectrumBiz.",
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 632459,
+      "impr": 637608,
       "paidImpr": 626138,
-      "orgImpr": 6321,
-      "views": 452591,
+      "orgImpr": 11470,
+      "views": 453945,
       "reach": 0,
-      "eng": 1715,
+      "eng": 1720,
       "er": 0.27,
       "spend": 2583.37,
       "watchTimeMin": null,
@@ -49404,7 +49381,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2125634504765415473",
-      "postedAt": "2026-11-25T10:55:00"
+      "postedAt": "2026-11-25T10:00:00"
     },
     {
       "title": "Inside one of the most popular vintage sports apparel shops in NYC",
@@ -51411,7 +51388,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 5.1,
     "lastModified": "2026-12-01",
     "exists": true,
-    "postsContributed": 4
+    "postsContributed": 3
   },
   {
     "campaignId": "spectrum_fueling_dreams",
