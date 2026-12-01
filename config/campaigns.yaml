@@ -2374,6 +2374,11 @@ campaigns:
         - spectrum_fueling_dreams_ms.csv
       x_ads:
         - spectrum_fueling_dreams_x_ads.csv
+    # The same X video (video 13_2125615681852895232) was posted twice (10:00 and
+    # 10:55 on 11/25); the X Ads boost is tied to the 10:55 post. Show it as one row.
+    merge_posts:
+      - ids: [2125634504765415473, 2125620634185314522]
+
   - id: state_farm_football_q4
     partner: State Farm
     series: Ahead of the Game
