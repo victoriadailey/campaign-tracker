@@ -2368,6 +2368,8 @@ campaigns:
     blurb: Two Fueling Dreams videos for Spectrum Business
 
     sources:
+      measure_studio:
+        - spectrum_fueling_dreams_ms.csv
       x_ads:
         - spectrum_fueling_dreams_x_ads.csv
   - id: state_farm_football_q4
