@@ -94,6 +94,7 @@ class DeliveryRow:
     listens_attributed: int
     post_url: str = ""
     post_type: str = ""
+    updated_at: str = ""      # ISO date the metric was last entered/refreshed
     raw: dict = field(default_factory=dict)
 
     @property
@@ -156,6 +157,11 @@ def parse(file: IO[bytes] | str | bytes) -> DeliveryLogResult:
             listens_attributed=_int(r.get("listens_attributed")),
             post_url=(r.get("post_url") or "").strip(),
             post_type=(r.get("post_type") or "").strip(),
+            # When the number was last refreshed. Explicit `updated_at` wins;
+            # otherwise fall back to the post/publish date, then the episode date.
+            updated_at=((r.get("updated_at") or "").strip()
+                        or (r.get("published_at") or "").strip()[:10]
+                        or (r.get("episode_date") or "").strip()),
             raw=dict(r),
         ))
 

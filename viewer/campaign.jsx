@@ -16,6 +16,27 @@ function fmtLastUpdated(iso) {
   }
 }
 
+// Small per-card freshness note. Channels are updated manually at different
+// times, so each card shows when ITS number was last entered — muted normally,
+// red once it's a few days stale (3+ days vs the build date).
+function freshNote(lastUpdated, staleDays, opts) {
+  opts = opts || {};
+  if (!lastUpdated) {
+    return opts.showEmpty
+      ? <div style={{fontSize:10, marginTop:4, color:'var(--ink-3)', letterSpacing:'0.02em'}}>No data yet</div>
+      : null;
+  }
+  const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const p = String(lastUpdated).split('-').map(Number);
+  const lbl = p.length === 3 ? `${MON[p[1]-1]} ${p[2]}` : String(lastUpdated);
+  const stale = (staleDays || 0) >= 3;
+  return (
+    <div style={{fontSize:10, marginTop:4, color: stale ? '#c0392b' : 'var(--ink-3)', fontWeight: stale ? 600 : 400, letterSpacing:'0.02em'}}>
+      {stale ? '⚠ ' : ''}Updated {lbl}{stale ? ` · ${staleDays}d ago` : ''}
+    </div>
+  );
+}
+
 // Campaign card colours — one distinct hue per client (see styles.css
 // --pal-* + .cmp-card.ft-*). Dark fills (denim, ink) use light text + tracks;
 // the rest use dark text on the colour. Shared by the regular + BrandX heroes.
@@ -253,6 +274,9 @@ function CampaignPage({ campaignId, onBack }) {
         // own hero tile instead of a channel card.
         const _audio = _imp.filter(b => b.inTotal === false);
         const audioImpr = _audio.reduce((s,b)=>s+(b.impressions.delivered||0),0);
+        const _audioUpd = _audio.map(b => b.lastUpdated).filter(Boolean).sort();
+        const audioLU = _audioUpd.length ? _audioUpd[_audioUpd.length - 1] : null;
+        const audioSD = _audio.reduce((min,b)=> (b.lastUpdated && b.staleDays != null && (min==null || b.staleDays<min)) ? b.staleDays : min, null);
         // Episodes = in-flight podcast episodes (the Megaphone Listens bucket).
         // Social posts = promo placements on social platforms.
         // Both count only placements that have actually delivered, so seeded
@@ -271,6 +295,7 @@ function CampaignPage({ campaignId, onBack }) {
               <div className="kpi-lbl">Audio Impressions</div>
               <div className="kpi-val" style={_sz}>{fmt.numFull(audioImpr)}</div>
               <div className="kpi-foot"><span className="muted">Copilot :30 ads · tracked separately</span></div>
+              {freshNote(audioLU, audioSD)}
             </div>
             <div className="kpi">
               <div className="kpi-lbl">Total Listens</div>
@@ -413,6 +438,7 @@ function CampaignPage({ campaignId, onBack }) {
                   <span style={{fontFamily:'var(--mono)', fontSize:10, letterSpacing:'0.08em', fontWeight:600, color:tagColor, background:tagBg, padding:'3px 8px', borderRadius:4, textTransform:'uppercase'}}>{done ? '✓ ' : ''}{tag}</span>
                 </div>
               </>)}
+              {freshNote(b.lastUpdated, b.staleDays, {showEmpty:true})}
             </div>
           );
         };
@@ -458,8 +484,14 @@ function CampaignPage({ campaignId, onBack }) {
             tracked.filter(m => m.impressions.delivered > 0).forEach(m => {
               detail.push(`${m.label.toLowerCase()} = ${fmt.numFull(m.impressions.delivered)} listens`);
             });
+            // Freshness for the merged card = the most recent member update.
+            const _upd = members.map(m => m.lastUpdated).filter(Boolean).sort();
+            const lastUpdated = _upd.length ? _upd[_upd.length - 1] : null;
+            const staleDays = members.reduce((min, m) =>
+              (m.lastUpdated && m.staleDays != null && (min == null || m.staleDays < min)) ? m.staleDays : min, null);
             return { label: key, group: 'listens', posts: 0,
                      impressions: { delivered, goal },
+                     lastUpdated, staleDays,
                      detailLine: detail.join(' · ') };
           });
         };

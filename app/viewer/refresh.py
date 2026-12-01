@@ -1222,10 +1222,17 @@ def main() -> int:
             dl = delivery_by_campaign.get(c_id)
             delivered_by_channel: dict[str, int] = {}
             count_by_channel: dict[str, int] = {}   # placements (posts) / episodes per channel
+            updated_by_channel: dict[str, str] = {}  # latest refresh date (ISO) per channel
             tagged = total = 0
             if dl is not None:
                 for r in dl.tagged_rows:
                     delivered_by_channel[r.channel] = delivered_by_channel.get(r.channel, 0) + r.delivered
+                    # Track the most recent refresh date among rows that actually
+                    # carry data (a blank scaffold shouldn't count as "updated").
+                    if (r.delivered or r.paid_spend_usd) and r.updated_at:
+                        prev = updated_by_channel.get(r.channel, "")
+                        if r.updated_at > prev:
+                            updated_by_channel[r.channel] = r.updated_at
                     # Most rows are one placement/episode; an aggregate row (e.g.
                     # the back-catalog roll-up) carries its real episode_count.
                     _inc = int(r.raw.get("episode_count", 1)) if isinstance(r.raw, dict) else 1
@@ -1262,6 +1269,9 @@ def main() -> int:
                     ch = "Other" if "Other" in _labels else ch
                 delivered_by_channel[ch] = delivered_by_channel.get(ch, 0) + int(p.impressions_total or 0)
                 count_by_channel[ch] = count_by_channel.get(ch, 0) + 1
+                _pdate = str(getattr(p, "posted_at", "") or "")[:10]
+                if _pdate and _pdate > updated_by_channel.get(ch, ""):
+                    updated_by_channel[ch] = _pdate
                 tagged += 1
                 total += 1
             buckets = [{
@@ -1277,6 +1287,11 @@ def main() -> int:
                 # the card can label itself "separate from goals" vs "counts toward total").
                 "in_total": b.get("in_total", True) is not False,
                 "posts": int(count_by_channel.get(b["label"], 0)),
+                # Freshness: when this channel's number was last entered, and how
+                # many days stale vs the build date (viewer turns the note red at 3+).
+                "last_updated": updated_by_channel.get(b["label"]) or None,
+                "stale_days": ((today - date.fromisoformat(updated_by_channel[b["label"]])).days
+                               if updated_by_channel.get(b["label"]) else None),
                 "impressions": {"delivered": int(delivered_by_channel.get(b["label"], 0)),
                                 "goal": int(b.get("impression_goal", 0))},
             } for b in c["channel_targets"]]
