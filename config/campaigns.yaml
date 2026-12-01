@@ -2368,6 +2368,8 @@ campaigns:
     blurb: Two Fueling Dreams videos for Spectrum Business
 
     sources:
+      youtube_paid:
+        - spectrum_fueling_dreams_yt_paid.csv
       measure_studio:
         - spectrum_fueling_dreams_ms.csv
       x_ads:
