@@ -732,7 +732,7 @@ a { color: inherit; }
 
 
 
-window.LAST_REFRESHED = "2026-12-01T17:24:21Z";
+window.LAST_REFRESHED = "2026-12-01T18:19:39Z";
 
 
 
@@ -8985,7 +8985,69 @@ window.CAMPAIGNS = [
           "delivered": 18652,
           "goal": 1500000
         },
-        "posts": 4
+        "posts": 4,
+        "postRows": [
+          {
+            "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
+            "platform": "X",
+            "accountName": "Front Office Sports",
+            "distKind": "organic",
+            "impr": 7808,
+            "paidImpr": 0,
+            "orgImpr": 7808,
+            "views": 1026,
+            "eng": 12,
+            "er": 0.15,
+            "spend": 0,
+            "url": "https://twitter.com/FOS/status/2126443453202481432",
+            "postedAt": "2026-11-27T16:30:00"
+          },
+          {
+            "title": "Justin Tuck shares his biggest lessons going from the NFL to Wall Street",
+            "platform": "YouTube Shorts",
+            "accountName": "Front Office Sports",
+            "distKind": "organic",
+            "impr": 485,
+            "paidImpr": 0,
+            "orgImpr": 485,
+            "views": 161,
+            "eng": 0,
+            "er": 0.0,
+            "spend": 0,
+            "url": "https://www.youtube.com/shorts/x02RhKJvL8A",
+            "postedAt": "2026-11-27T16:30:00"
+          },
+          {
+            "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
+            "platform": "TikTok",
+            "accountName": "Front Office Sports",
+            "distKind": "organic",
+            "impr": 274,
+            "paidImpr": 0,
+            "orgImpr": 274,
+            "views": 274,
+            "eng": 12,
+            "er": 4.38,
+            "spend": 0,
+            "url": "https://tiktok.com/@frontofficesports/video/7713693351157009677",
+            "postedAt": "2026-11-29T14:30:00"
+          },
+          {
+            "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
+            "platform": "Instagram",
+            "accountName": "Front Office Sports",
+            "distKind": "organic",
+            "impr": 10085,
+            "paidImpr": 0,
+            "orgImpr": 10085,
+            "views": 10085,
+            "eng": 164,
+            "er": 1.63,
+            "spend": 0,
+            "url": "https://www.instagram.com/p/DgV2nuBPFsv/",
+            "postedAt": "2026-11-29T16:03:00"
+          }
+        ]
       },
       {
         "label": "Brandon Copeland \u2014 Made for Social Cut",
@@ -59018,6 +59080,28 @@ function CampaignPage({ campaignId, onBack }) {
         <EpisodePerformanceTable episodes={EPISODES} channels={channels}/>
       </div>
       )}
+
+      {/* COMPONENT POSTS — posts a pacing component claims directly by post id
+          (e.g. State Farm "Made for Social Cut"). They have no episode row to
+          expand, so each such component gets its own post-by-post table. */}
+      {(c.pacingComponents || []).filter(b => b.postRows && b.postRows.length > 0).map(b => {
+        const distLabel = (k) =>
+          k === 'organic' ? { txt: 'Organic only', bg: 'rgba(143,199,102,0.18)', fg: '#2f7a3f' } :
+          k === 'paid'    ? { txt: 'Paid only',    bg: 'rgba(36,28,23,0.10)',    fg: 'var(--liquorice)' } :
+                            { txt: 'Organic + Boosted', bg: 'rgba(92,181,242,0.20)', fg: '#0a4f7a' };
+        const chColor = (name) => (channels.find(x => x.name === name) || {}).color || '#666';
+        return (
+          <div className="sec" key={'cp-' + b.label}>
+            <div className="sec-h">
+              <div>
+                <div className="sec-title">{b.label} <em>posts</em></div>
+                <div className="sec-sub" style={{marginTop:6}}>Every post counted toward this component, with distribution, paid vs organic split, spend, and ER.</div>
+              </div>
+            </div>
+            <PerPostTable rows={b.postRows} distLabel={distLabel} chColor={chColor}/>
+          </div>
+        );
+      })}
 
       {/* POST-LEVEL PERFORMANCE — flat table of every post in the campaign
           (no episode wrapper). Always shown for social; also shown for content
