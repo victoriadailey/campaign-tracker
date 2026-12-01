@@ -2428,6 +2428,7 @@ campaigns:
           - "x02RhKJvL8A"           # YouTube Short 11/27 ("…biggest lessons going from the NFL to Wall Street")
       - label: "Brandon Copeland — Made for Social Cut"
         impression_goal: 1_500_000
+        # (post_ids components also get their own per-post table under the cards)
         post_ids: []   # add the Copeland cut's native post ids once live in Measure
       - label: "Added Value — Kristyn Cook (Episode + Cutdown)"
         impression_goal: 3_000_000
