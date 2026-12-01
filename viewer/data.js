@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T15:26:09Z";
+window.LAST_REFRESHED = "2026-12-01T15:27:01Z";
 
 
 
@@ -6884,7 +6884,7 @@ window.CAMPAIGNS = [
     "engagements": 200846,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
-    "lifecycle": "active",
+    "lifecycle": "wrapped",
     "channels": [
       {
         "name": "YouTube In-feed",
@@ -50002,10 +50002,6 @@ window.UPLOAD_TARGETS = {
   ],
   "zoom_fosexplains_mlb": [
     {
-      "file": "zoom_fosexplains_mlb_ms.csv",
-      "label": "Measure Studio"
-    },
-    {
       "file": "zoom_fosexplains_mlb_yt_paid.csv",
       "label": "Google Ads"
     }
@@ -50221,7 +50217,8 @@ window.DATA_HEALTH = {
     {
       "id": "zoom_fosexplains_mlb",
       "partner": "Zoom",
-      "asOf": "2026-11-16"
+      "asOf": "2026-11-16",
+      "wrapped": true
     }
   ]
 };
