@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T15:35:45Z";
+window.LAST_REFRESHED = "2026-12-01T15:56:40Z";
 
 
 
@@ -50085,6 +50085,7 @@ window.DATA_HEALTH = {
     "microsoft_copilot_delivery_log.csv",
     "next_league_future_of_sports_meta_ads.csv",
     "portfolio_players_yt_paid.csv",
+    "spectrum_fueling_dreams_x_ads.csv",
     "stifel_fostonight_yt_organic.csv"
   ],
   "potentialDuplicates": [],
