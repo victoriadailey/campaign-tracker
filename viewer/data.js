@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T19:10:26Z";
+window.LAST_REFRESHED = "2026-12-01T19:40:07Z";
 
 
 
@@ -7355,6 +7355,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 4,
+        "lastUpdated": "2026-12-01",
+        "staleDays": 0,
         "impressions": {
           "delivered": 259183,
           "goal": 7200000
@@ -7366,6 +7368,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 2400000
@@ -7377,6 +7381,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 2000000
@@ -7388,6 +7394,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": "2026-12-01",
+        "staleDays": 0,
         "impressions": {
           "delivered": 0,
           "goal": 1250000
@@ -7399,6 +7407,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 500000
@@ -7410,6 +7420,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 200000
@@ -7421,6 +7433,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": "2026-11-30",
+        "staleDays": 1,
         "impressions": {
           "delivered": 4494,
           "goal": 200000
@@ -7432,6 +7446,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 150000
@@ -7443,6 +7459,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": "2026-11-30",
+        "staleDays": 1,
         "impressions": {
           "delivered": 3227,
           "goal": 100000
@@ -7454,6 +7472,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": "2026-11-30",
+        "staleDays": 1,
         "impressions": {
           "delivered": 4801,
           "goal": 125000
@@ -7465,6 +7485,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": "2026-11-30",
+        "staleDays": 1,
         "impressions": {
           "delivered": 584,
           "goal": 30000
@@ -7476,6 +7498,8 @@ window.CAMPAIGNS = [
         "card": "AudienceLift",
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 100000
@@ -7487,6 +7511,8 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": "2026-11-30",
+        "staleDays": 1,
         "impressions": {
           "delivered": 1000,
           "goal": 63000
@@ -7498,6 +7524,8 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 42000
@@ -7509,6 +7537,8 @@ window.CAMPAIGNS = [
         "card": "App",
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 600
@@ -7520,6 +7550,8 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "inTotal": true,
         "posts": 1,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
           "delivered": 0,
           "goal": 0
@@ -7531,6 +7563,8 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": false,
         "posts": 1,
+        "lastUpdated": "2026-11-30",
+        "staleDays": 1,
         "impressions": {
           "delivered": 6415,
           "goal": 0
