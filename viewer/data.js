@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T15:35:03Z";
+window.LAST_REFRESHED = "2026-12-01T15:35:45Z";
 
 
 
@@ -7780,11 +7780,11 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 6072607,
+      "delivered": 6072538,
       "goal": 6500000
     },
     "budget": {
-      "delivered": 16245.55,
+      "delivered": 16245.35,
       "goal": 17000.0
     },
     "color": "ft-1",
@@ -7796,7 +7796,7 @@ window.CAMPAIGNS = [
     "posts": 7,
     "blurb": "Comcast Business and U.S. Squash had 1x Stadium Status video and one DITL video hosted by Lauren Withrow",
     "views": 3270359,
-    "engagements": 78711,
+    "engagements": 78710,
     "goalSplit": [],
     "benchmarkCategory": "Custom Creator-Led - Non-Franchise",
     "lifecycle": "active",
@@ -7804,8 +7804,8 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 2616046,
-        "eng": 70032,
+        "impressions": 2615977,
+        "eng": 70031,
         "er": 2.68,
         "cpm": 2.43,
         "color": "#FF0033",
@@ -7915,7 +7915,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-01T15:34:12Z"
+    "lastUpdatedExports": "2026-12-01T15:34:14Z"
   },
   {
     "id": "spectrum_fueling_dreams",
@@ -8429,8 +8429,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 135884249,
-    "eng": 3239865,
+    "impressions": 135884180,
+    "eng": 3239864,
     "er": 2.38,
     "cpm": 1.13,
     "color": "#E00922",
@@ -49235,14 +49235,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 1339222,
-      "paidImpr": 1339222,
+      "impr": 1339153,
+      "paidImpr": 1339153,
       "orgImpr": 0,
       "views": 13217,
       "reach": 0,
-      "eng": 44168,
+      "eng": 44167,
       "er": 3.3,
-      "spend": 3491.1,
+      "spend": 3490.9,
       "watchTimeMin": 38093.0,
       "clicks": null,
       "ctr": 0.65,
