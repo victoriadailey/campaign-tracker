@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T15:12:47Z";
+window.LAST_REFRESHED = "2026-12-01T15:24:49Z";
 
 
 
@@ -6667,7 +6667,7 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 4078596,
+      "delivered": 4079133,
       "goal": 4200000
     },
     "budget": {
@@ -6682,8 +6682,8 @@ window.CAMPAIGNS = [
     "episodes": 0,
     "posts": 17,
     "blurb": "4 unique videos breaking down news during the Formula 1 race season",
-    "views": 3305408,
-    "engagements": 128315,
+    "views": 3305945,
+    "engagements": 128318,
     "goalSplit": [],
     "benchmarkCategory": "Custom Multimedia Reporter-Led - Non-Franchise (Tentpole Event, Custom Series, etc.)",
     "lifecycle": "active",
@@ -6723,18 +6723,18 @@ window.CAMPAIGNS = [
       {
         "name": "Facebook",
         "italic": "book",
-        "impressions": 917408,
-        "eng": 1241,
+        "impressions": 917945,
+        "eng": 1244,
         "er": 0.14,
         "cpm": 3.14,
         "color": "#1877F2",
-        "delta": -91.2,
+        "delta": -91.1,
         "bench": {
           "er": 1.53,
           "cpm": 4.8
         },
-        "organicImpressions": 1391,
-        "views": 844120
+        "organicImpressions": 1928,
+        "views": 844657
       },
       {
         "name": "Instagram",
@@ -6819,24 +6819,8 @@ window.CAMPAIGNS = [
         "postedAt": "2026-11-21T17:03:00"
       },
       {
-        "id": "1121395430602296",
-        "rank": 4,
-        "partner": "PwC",
-        "platform": "Facebook",
-        "format": "Feed video",
-        "quote": "F1 generated more money for Vegas than the Super Bowl did in 2023. Here\u2019s the history behind its\u2026",
-        "er": 4.14,
-        "eng": 58,
-        "reach": 140130,
-        "organic": 0,
-        "metric": "er",
-        "insight": "",
-        "url": "https://www.facebook.com/1121395430602296/",
-        "postedAt": "2026-11-23T20:00:00"
-      },
-      {
         "id": "4015193727022958860",
-        "rank": 5,
+        "rank": 4,
         "partner": "PwC",
         "platform": "Instagram",
         "format": "Reels/Shorts",
@@ -6867,7 +6851,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-01T15:11:38Z"
+    "lastUpdatedExports": "2026-12-01T15:24:12Z"
   },
   {
     "id": "zoom_fosexplains_mlb",
@@ -8509,8 +8493,8 @@ window.CHANNELS = [
   {
     "name": "Facebook",
     "italic": "book",
-    "impressions": 9916192,
-    "eng": 33020,
+    "impressions": 9916729,
+    "eng": 33023,
     "er": 0.33,
     "cpm": 3.71,
     "color": "#1877F2",
@@ -8519,8 +8503,8 @@ window.CHANNELS = [
       "er": 1.53,
       "cpm": 4.8
     },
-    "organicImpressions": 5173,
-    "views": 4711779
+    "organicImpressions": 5710,
+    "views": 4712316
   },
   {
     "name": "LinkedIn",
@@ -48198,6 +48182,29 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": "2026-11-21T13:00:00"
     },
     {
+      "title": "F1 generated more money for Vegas than the Super Bowl did in 2023. Here\u2019s the history behind its growth.  Presented by P",
+      "platform": "Facebook",
+      "accountName": "Front Office Sports",
+      "distKind": "organic+boosted",
+      "impr": 140667,
+      "paidImpr": 140130,
+      "orgImpr": 537,
+      "views": 140667,
+      "reach": 0,
+      "eng": 61,
+      "er": 0.04,
+      "spend": 498.71,
+      "watchTimeMin": null,
+      "clicks": 0,
+      "ctr": null,
+      "cpc": null,
+      "cpm": 3.56,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.facebook.com/1652793586860225/",
+      "postedAt": "2026-11-21T17:00:00"
+    },
+    {
       "title": "F1 generated more money for Vegas than the Super Bowl did in 2023. Here\u2019s the history behind its growth \ud83c\udfce\ufe0f\u2060 \u2060 Presented ",
       "platform": "Instagram",
       "accountName": "Front Office Sports",
@@ -48219,29 +48226,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgBXLFLkoad/",
       "postedAt": "2026-11-21T17:03:00"
-    },
-    {
-      "title": "F1 generated more money for Vegas than the Super Bowl did in 2023. Here\u2019s the history behind its growth \ud83c\udfce\ufe0f\u2060 \u2060 Presented ",
-      "platform": "Facebook",
-      "accountName": "Front Office Sports",
-      "distKind": "paid",
-      "impr": 140130,
-      "paidImpr": 140130,
-      "orgImpr": 0,
-      "views": 140130,
-      "reach": 0,
-      "eng": 58,
-      "er": 0.04,
-      "spend": 498.71,
-      "watchTimeMin": null,
-      "clicks": 0,
-      "ctr": 0.24,
-      "cpc": 1.51,
-      "cpm": 3.56,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.facebook.com/1121395430602296/",
-      "postedAt": "2026-11-23T20:00:00"
     }
   ],
   "zoom_fosexplains_mlb": [
@@ -51097,7 +51081,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "pwc_formula1_ms.csv",
-    "fileSizeKb": 12.0,
+    "fileSizeKb": 12.4,
     "lastModified": "2026-12-01",
     "exists": true,
     "postsContributed": 17
