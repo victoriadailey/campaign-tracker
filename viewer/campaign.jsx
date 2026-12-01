@@ -589,6 +589,28 @@ function CampaignPage({ campaignId, onBack }) {
       </div>
       )}
 
+      {/* COMPONENT POSTS — posts a pacing component claims directly by post id
+          (e.g. State Farm "Made for Social Cut"). They have no episode row to
+          expand, so each such component gets its own post-by-post table. */}
+      {(c.pacingComponents || []).filter(b => b.postRows && b.postRows.length > 0).map(b => {
+        const distLabel = (k) =>
+          k === 'organic' ? { txt: 'Organic only', bg: 'rgba(143,199,102,0.18)', fg: '#2f7a3f' } :
+          k === 'paid'    ? { txt: 'Paid only',    bg: 'rgba(36,28,23,0.10)',    fg: 'var(--liquorice)' } :
+                            { txt: 'Organic + Boosted', bg: 'rgba(92,181,242,0.20)', fg: '#0a4f7a' };
+        const chColor = (name) => (channels.find(x => x.name === name) || {}).color || '#666';
+        return (
+          <div className="sec" key={'cp-' + b.label}>
+            <div className="sec-h">
+              <div>
+                <div className="sec-title">{b.label} <em>posts</em></div>
+                <div className="sec-sub" style={{marginTop:6}}>Every post counted toward this component, with distribution, paid vs organic split, spend, and ER.</div>
+              </div>
+            </div>
+            <PerPostTable rows={b.postRows} distLabel={distLabel} chColor={chColor}/>
+          </div>
+        );
+      })}
+
       {/* POST-LEVEL PERFORMANCE — flat table of every post in the campaign
           (no episode wrapper). Always shown for social; also shown for content
           campaigns that have no episode breakdown (e.g. Microsoft, State Farm),

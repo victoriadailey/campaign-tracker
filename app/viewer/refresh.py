@@ -1188,6 +1188,13 @@ def main() -> int:
                     }
                     if _direct:
                         _bucket["posts"] = len(_direct)
+                        # Per-post rows for the dashboard's component post table
+                        # (these posts have no episode row to expand).
+                        _synth = EpisodeDef(id="_comp", n="", title=b["label"], date="",
+                                            match=[], exclude=[])
+                        _ru = rollup_episode(_synth, _direct)
+                        if _ru:
+                            _bucket["postRows"] = _ru.get("posts") or []
                     buckets.append(_bucket)
                 for summary in campaigns:
                     if summary.id == c_id:
