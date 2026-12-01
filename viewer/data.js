@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T16:06:35Z";
+window.LAST_REFRESHED = "2026-12-01T16:07:15Z";
 
 
 
@@ -7929,23 +7929,23 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 815796,
+      "delivered": 1305230,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 3994.37,
+      "delivered": 6041.21,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "X",
-    "er": 0.82,
-    "cpm": 5.02,
+    "er": 2.5,
+    "cpm": 4.7,
     "episodes": 0,
     "posts": 4,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
     "views": 968218,
-    "engagements": 6717,
+    "engagements": 32670,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -7967,6 +7967,22 @@ window.CAMPAIGNS = [
         "views": 453945
       },
       {
+        "name": "YouTube Shorts",
+        "italic": "YouTube Shorts",
+        "impressions": 489977,
+        "eng": 26015,
+        "er": 5.31,
+        "cpm": 4.18,
+        "color": "#FF0033",
+        "delta": -73.5,
+        "bench": {
+          "er": 20.0,
+          "cpm": 3.25
+        },
+        "organicImpressions": 543,
+        "views": 339420
+      },
+      {
         "name": "Instagram",
         "italic": "gram",
         "impressions": 177645,
@@ -7981,22 +7997,6 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 7477,
         "views": 174853
-      },
-      {
-        "name": "YouTube Shorts",
-        "italic": "YouTube Shorts",
-        "impressions": 543,
-        "eng": 62,
-        "er": 11.42,
-        "cpm": 0.0,
-        "color": "#FF0033",
-        "delta": -42.9,
-        "bench": {
-          "er": 20.0,
-          "cpm": 3.25
-        },
-        "organicImpressions": 543,
-        "views": 339420
       }
     ],
     "topPosts": [
@@ -8025,13 +8025,6 @@ window.CAMPAIGNS = [
         "headline": "X CPM at $4.13 \u2014 3.8\u00d7 the benchmark.",
         "body": "$4.13 CPM vs. $1.10 FOS benchmark. At 3.8\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
         "meta": "Spectrum \u00b7 X"
-      },
-      {
-        "tag": "WATCH",
-        "kind": "warn",
-        "headline": "Campaign averaging 0.82% ER \u2014 below the 1% floor.",
-        "body": "0.82% engagement rate across 816K impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
-        "meta": "Spectrum \u00b7 Engagement"
       }
     ],
     "brandxObjective": "",
@@ -8040,7 +8033,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-01T15:56:10Z"
+    "lastUpdatedExports": "2026-12-01T16:06:01Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -8510,12 +8503,12 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 135884723,
-    "eng": 3239926,
-    "er": 2.38,
+    "impressions": 136374157,
+    "eng": 3265879,
+    "er": 2.39,
     "cpm": 1.13,
     "color": "#E00922",
-    "delta": -88.1,
+    "delta": -88.0,
     "bench": {
       "er": 20.0,
       "cpm": 3.5
@@ -49410,19 +49403,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 543,
-      "paidImpr": 339186,
+      "impr": 489977,
+      "paidImpr": 489434,
       "orgImpr": 543,
       "views": 339420,
       "reach": 0,
-      "eng": 62,
-      "er": 11.42,
-      "spend": 0,
+      "eng": 26015,
+      "er": 5.31,
+      "spend": 2046.84,
       "watchTimeMin": 27105.0,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": null,
+      "cpm": 4.18,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/5guaOI4cOjo",
@@ -50238,6 +50231,10 @@ window.UPLOAD_TARGETS = {
       "label": "Measure Studio"
     },
     {
+      "file": "spectrum_fueling_dreams_yt_paid.csv",
+      "label": "Google Ads"
+    },
+    {
       "file": "spectrum_fueling_dreams_x_ads.csv",
       "label": "X Ads"
     }
@@ -50268,7 +50265,6 @@ window.DATA_HEALTH = {
     "microsoft_copilot_delivery_log.csv",
     "next_league_future_of_sports_meta_ads.csv",
     "portfolio_players_yt_paid.csv",
-    "spectrum_fueling_dreams_yt_paid.csv",
     "stifel_fostonight_yt_organic.csv"
   ],
   "potentialDuplicates": [],
@@ -51431,6 +51427,17 @@ window.DATA_ARCHIVE = [
     "lastModified": "2026-12-01",
     "exists": true,
     "postsContributed": 4
+  },
+  {
+    "campaignId": "spectrum_fueling_dreams",
+    "partner": "Spectrum",
+    "sourceKind": "youtube_paid",
+    "sourceLabel": "Google Ads (YT Paid)",
+    "filename": "spectrum_fueling_dreams_yt_paid.csv",
+    "fileSizeKb": 0.3,
+    "lastModified": "2026-12-01",
+    "exists": true,
+    "postsContributed": 0
   },
   {
     "campaignId": "spectrum_fueling_dreams",
