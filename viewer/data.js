@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T19:40:07Z";
+window.LAST_REFRESHED = "2026-12-01T22:13:01Z";
 
 
 
@@ -7265,7 +7265,7 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 273289,
+      "delivered": 275699,
       "goal": 14346300
     },
     "budget": {
@@ -7275,10 +7275,10 @@ window.CAMPAIGNS = [
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 0.42,
+    "er": 0.41,
     "cpm": 0.0,
     "episodes": 0,
-    "posts": 41,
+    "posts": 42,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 3227,
     "engagements": 1144,
@@ -7341,8 +7341,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "Campaign averaging 0.42% ER \u2014 below the 1% floor.",
-        "body": "0.42% engagement rate across 273K impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
+        "headline": "Campaign averaging 0.41% ER \u2014 below the 1% floor.",
+        "body": "0.41% engagement rate across 276K impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
         "meta": "Microsoft Copilot \u00b7 Engagement"
       }
     ],
@@ -7432,11 +7432,11 @@ window.CAMPAIGNS = [
         "group": "impressions",
         "card": null,
         "inTotal": true,
-        "posts": 1,
-        "lastUpdated": "2026-11-30",
-        "staleDays": 1,
+        "posts": 2,
+        "lastUpdated": "2026-12-01",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 4494,
+          "delivered": 8855,
           "goal": 200000
         }
       },
@@ -7472,10 +7472,10 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-11-30",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-01",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 4801,
+          "delivered": 1030,
           "goal": 125000
         }
       },
@@ -7485,10 +7485,10 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-11-30",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-01",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 584,
+          "delivered": 611,
           "goal": 30000
         }
       },
@@ -7510,11 +7510,11 @@ window.CAMPAIGNS = [
         "group": "listens",
         "card": "Megaphone",
         "inTotal": true,
-        "posts": 1,
-        "lastUpdated": "2026-11-30",
-        "staleDays": 1,
+        "posts": 2,
+        "lastUpdated": "2026-12-01",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 1000,
+          "delivered": 2780,
           "goal": 63000
         }
       },
@@ -7537,10 +7537,10 @@ window.CAMPAIGNS = [
         "card": "App",
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": null,
-        "staleDays": null,
+        "lastUpdated": "2026-12-01",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 0,
+          "delivered": 13,
           "goal": 600
         }
       },
@@ -7563,15 +7563,15 @@ window.CAMPAIGNS = [
         "card": null,
         "inTotal": false,
         "posts": 1,
-        "lastUpdated": "2026-11-30",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-01",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 6415,
+          "delivered": 9052,
           "goal": 0
         }
       }
     ],
-    "placements": 42,
+    "placements": 43,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-12-01T19:09:03Z"
