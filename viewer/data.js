@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-01T17:07:33Z";
+window.LAST_REFRESHED = "2026-12-01T17:08:28Z";
 
 
 
@@ -7538,11 +7538,11 @@ window.CAMPAIGNS = [
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
-      "delivered": 4424901,
+      "delivered": 4426528,
       "goal": 4250000
     },
     "budget": {
-      "delivered": 7194.71,
+      "delivered": 7194.7,
       "goal": 6000.0
     },
     "color": "ft-10",
@@ -7553,8 +7553,8 @@ window.CAMPAIGNS = [
     "episodes": 2,
     "posts": 6,
     "blurb": "1x FOS Explains video posted in-feed and 1 cutdown posted dark",
-    "views": 1172718,
-    "engagements": 61226,
+    "views": 1172864,
+    "engagements": 61233,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -7562,18 +7562,18 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 2684920,
-        "eng": 4782,
+        "impressions": 2686547,
+        "eng": 4789,
         "er": 0.18,
         "cpm": 0.78,
         "color": "#E00922",
-        "delta": -64.4,
+        "delta": -64.3,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
         },
-        "organicImpressions": 5099,
-        "views": 24022
+        "organicImpressions": 6726,
+        "views": 24168
       },
       {
         "name": "YouTube Pre-roll",
@@ -7671,7 +7671,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.facebook.com/1632729282199989/",
-        "postedAt": "2026-11-04T09:11:00"
+        "postedAt": "2026-11-04T10:11:00"
       }
     ],
     "topPostsOrganic": [],
@@ -7690,7 +7690,7 @@ window.CAMPAIGNS = [
       {
         "label": "FOS Explains Full Episode",
         "impressions": {
-          "delivered": 3179365,
+          "delivered": 3180992,
           "goal": 3250000
         }
       },
@@ -7705,7 +7705,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-01T17:07:05Z"
+    "lastUpdatedExports": "2026-12-01T17:07:11Z"
   },
   {
     "id": "nwsl_championship_brandx",
@@ -8519,8 +8519,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 137245854,
-    "eng": 3279024,
+    "impressions": 137247481,
+    "eng": 3279031,
     "er": 2.39,
     "cpm": 1.13,
     "color": "#E00922",
@@ -8529,8 +8529,8 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 30738,
-    "views": 28082417
+    "organicImpressions": 32365,
+    "views": 28082563
   },
   {
     "name": "TikTok",
@@ -26556,23 +26556,23 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How NIL Deals Really Work",
       "date": "Nov 4",
       "total": {
-        "impr": 3179365,
-        "views": 385313,
+        "impr": 3180992,
+        "views": 385459,
         "er": 0.16,
-        "eng": 52089,
-        "spend": 4512.37
+        "eng": 52096,
+        "spend": 4512.36
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 2684920,
+          "impr": 2686547,
           "paidImpr": 2679821,
-          "orgImpr": 5099,
-          "views": 24022,
-          "eng": 4782,
+          "orgImpr": 6726,
+          "views": 24168,
+          "eng": 4789,
           "paidEng": 4745,
-          "orgEng": 37,
+          "orgEng": 44,
           "er": 0.18,
           "cpm": 0.78,
           "spend": 2103.08,
@@ -26590,7 +26590,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "orgEng": 0,
           "er": 0.1,
           "cpm": 2.27,
-          "spend": 572.01,
+          "spend": 572.0,
           "posts": 1
         },
         {
@@ -26630,15 +26630,15 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 2684920,
+          "impr": 2686547,
           "paidImpr": 2679821,
-          "orgImpr": 5099,
-          "views": 24022,
-          "eng": 4782,
+          "orgImpr": 6726,
+          "views": 24168,
+          "eng": 4789,
           "er": 0.18,
           "spend": 2103.08,
           "url": "https://youtu.be/QgXx6XEsDiE",
-          "postedAt": "2026-11-04T14:01:00"
+          "postedAt": "2026-11-04T15:01:00"
         },
         {
           "title": "NYLI: FOS Explains (Pre-roll)",
@@ -26668,7 +26668,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 1069.6,
           "url": "https://www.facebook.com/1632729282199989/",
-          "postedAt": "2026-11-04T09:11:00"
+          "postedAt": "2026-11-04T10:11:00"
         },
         {
           "title": "NYLI: FOS Explains full ep",
@@ -26681,7 +26681,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "views": 151648,
           "eng": 249,
           "er": 0.1,
-          "spend": 572.01,
+          "spend": 572.0,
           "url": null,
           "postedAt": null
         }
@@ -26755,7 +26755,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.21,
           "spend": 933.34,
           "url": "https://www.youtube.com/shorts/BFFa_l3FbZw",
-          "postedAt": "2026-11-05T14:53:00"
+          "postedAt": "2026-11-05T15:53:00"
         },
         {
           "title": "",
@@ -26770,7 +26770,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.03,
           "spend": 1749.0,
           "url": null,
-          "postedAt": "2026-11-05T23:05:00"
+          "postedAt": "2026-11-06T00:05:00"
         }
       ],
       "topPosts": [],
@@ -49037,15 +49037,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 2684920,
+      "impr": 2686547,
       "paidImpr": 2679821,
-      "orgImpr": 5099,
-      "views": 24022,
+      "orgImpr": 6726,
+      "views": 24168,
       "reach": 0,
-      "eng": 4782,
+      "eng": 4789,
       "er": 0.18,
       "spend": 2103.08,
-      "watchTimeMin": 97670.5,
+      "watchTimeMin": 97878.2,
       "clicks": null,
       "ctr": 0.6,
       "cpc": 1.75,
@@ -49053,7 +49053,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/QgXx6XEsDiE",
-      "postedAt": "2026-11-04T14:01:00"
+      "postedAt": "2026-11-04T15:01:00"
     },
     {
       "title": "NYLI: FOS Explains (Pre-roll)",
@@ -49099,7 +49099,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1632729282199989/",
-      "postedAt": "2026-11-04T09:11:00"
+      "postedAt": "2026-11-04T10:11:00"
     },
     {
       "title": "NYLI: FOS Explains full ep",
@@ -49113,7 +49113,7 @@ window.POSTS_BY_CAMPAIGN = {
       "reach": 0,
       "eng": 249,
       "er": 0.1,
-      "spend": 572.01,
+      "spend": 572.0,
       "watchTimeMin": null,
       "clicks": 0,
       "ctr": null,
@@ -49145,7 +49145,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/BFFa_l3FbZw",
-      "postedAt": "2026-11-05T14:53:00"
+      "postedAt": "2026-11-05T15:53:00"
     },
     {
       "title": "",
@@ -49168,7 +49168,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-11-05T23:05:00"
+      "postedAt": "2026-11-06T00:05:00"
     }
   ],
   "nwsl_championship_brandx": [
@@ -51364,7 +51364,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "nylim_fosexplains_x_ads.csv",
-    "fileSizeKb": 0.7,
+    "fileSizeKb": 6.2,
     "lastModified": "2026-12-01",
     "exists": true,
     "postsContributed": 1
