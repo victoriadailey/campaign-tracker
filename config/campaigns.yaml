@@ -2367,6 +2367,9 @@ campaigns:
     lead_format: Social Video
     blurb: Two Fueling Dreams videos for Spectrum Business
 
+    sources:
+      x_ads:
+        - spectrum_fueling_dreams_x_ads.csv
   - id: state_farm_football_q4
     partner: State Farm
     series: Ahead of the Game
