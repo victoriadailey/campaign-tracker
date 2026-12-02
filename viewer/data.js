@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-02T15:14:31Z";
+window.LAST_REFRESHED = "2026-12-02T15:15:05Z";
 
 
 
@@ -7971,23 +7971,23 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 1407900,
+      "delivered": 1516415,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 6630.21,
+      "delivered": 7106.82,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "X",
-    "er": 2.44,
-    "cpm": 4.78,
+    "er": 2.66,
+    "cpm": 4.75,
     "episodes": 0,
     "posts": 3,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
     "views": 1383788,
-    "engagements": 34401,
+    "engagements": 40376,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8011,12 +8011,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 490045,
-        "eng": 26086,
-        "er": 5.32,
-        "cpm": 4.18,
+        "impressions": 598560,
+        "eng": 32061,
+        "er": 5.36,
+        "cpm": 4.22,
         "color": "#FF0033",
-        "delta": -73.4,
+        "delta": -73.2,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -8075,7 +8075,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-02T15:13:46Z"
+    "lastUpdatedExports": "2026-12-02T15:13:47Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -8623,8 +8623,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 137753211,
-    "eng": 3294060,
+    "impressions": 137861726,
+    "eng": 3300035,
     "er": 2.39,
     "cpm": 1.13,
     "color": "#E00922",
@@ -49774,19 +49774,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 490045,
-      "paidImpr": 489434,
+      "impr": 598560,
+      "paidImpr": 597949,
       "orgImpr": 611,
       "views": 654011,
       "reach": 0,
-      "eng": 26086,
-      "er": 5.32,
-      "spend": 2046.84,
+      "eng": 32061,
+      "er": 5.36,
+      "spend": 2523.45,
       "watchTimeMin": 54519.5,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 4.18,
+      "cpm": 4.22,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/5guaOI4cOjo",
