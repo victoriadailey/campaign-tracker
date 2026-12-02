@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-02T14:54:58Z";
+window.LAST_REFRESHED = "2026-12-02T15:14:31Z";
 
 
 
@@ -7971,23 +7971,23 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 1305230,
+      "delivered": 1407900,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 6041.21,
+      "delivered": 6630.21,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "X",
-    "er": 2.5,
-    "cpm": 4.7,
+    "er": 2.44,
+    "cpm": 4.78,
     "episodes": 0,
     "posts": 3,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
-    "views": 968218,
-    "engagements": 32670,
+    "views": 1383788,
+    "engagements": 34401,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -7995,50 +7995,50 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 637608,
-        "eng": 1720,
+        "impressions": 637825,
+        "eng": 1714,
         "er": 0.27,
         "cpm": 4.13,
         "color": "#1d1d1f",
-        "delta": -70.7,
+        "delta": -70.8,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 11470,
-        "views": 453945
+        "organicImpressions": 11687,
+        "views": 453981
       },
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 489977,
-        "eng": 26015,
-        "er": 5.31,
+        "impressions": 490045,
+        "eng": 26086,
+        "er": 5.32,
         "cpm": 4.18,
         "color": "#FF0033",
-        "delta": -73.5,
+        "delta": -73.4,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
         },
-        "organicImpressions": 543,
-        "views": 339420
+        "organicImpressions": 611,
+        "views": 654011
       },
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 177645,
-        "eng": 4935,
-        "er": 2.78,
-        "cpm": 8.29,
+        "impressions": 280030,
+        "eng": 6601,
+        "er": 2.36,
+        "cpm": 7.34,
         "color": "#E4405F",
-        "delta": -16.1,
+        "delta": -28.8,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
-        "organicImpressions": 7477,
-        "views": 174853
+        "organicImpressions": 7681,
+        "views": 275796
       }
     ],
     "topPosts": [
@@ -8049,10 +8049,10 @@ window.CAMPAIGNS = [
         "platform": "Instagram",
         "format": "Reels/Shorts",
         "quote": "We take a look inside one of the most popular vintage sports apparel shops @mr.throwback in NYC,\u2026",
-        "er": 2.82,
-        "eng": 4935,
-        "reach": 174853,
-        "organic": 4,
+        "er": 2.39,
+        "eng": 6601,
+        "reach": 275796,
+        "organic": 3,
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DgLIAMwTtmA/",
@@ -8075,7 +8075,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-01T16:06:01Z"
+    "lastUpdatedExports": "2026-12-02T15:13:46Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -8623,8 +8623,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 137753143,
-    "eng": 3293989,
+    "impressions": 137753211,
+    "eng": 3294060,
     "er": 2.39,
     "cpm": 1.13,
     "color": "#E00922",
@@ -8633,8 +8633,8 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 39569,
-    "views": 28184813
+    "organicImpressions": 39637,
+    "views": 28499404
   },
   {
     "name": "TikTok",
@@ -8655,8 +8655,8 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 42835907,
-    "eng": 761059,
+    "impressions": 42938292,
+    "eng": 762725,
     "er": 1.78,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -8665,14 +8665,14 @@ window.CHANNELS = [
       "er": 3.31,
       "cpm": 5.1
     },
-    "organicImpressions": 328836,
-    "views": 39321367
+    "organicImpressions": 329040,
+    "views": 39422310
   },
   {
     "name": "X",
     "italic": "X",
-    "impressions": 33168381,
-    "eng": 669969,
+    "impressions": 33168598,
+    "eng": 669963,
     "er": 2.02,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -8681,8 +8681,8 @@ window.CHANNELS = [
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": -1813,
-    "views": 1983514
+    "organicImpressions": -1596,
+    "views": 1983550
   },
   {
     "name": "Facebook",
@@ -49751,12 +49751,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 637608,
+      "impr": 637825,
       "paidImpr": 626138,
-      "orgImpr": 11470,
-      "views": 453945,
+      "orgImpr": 11687,
+      "views": 453981,
       "reach": 0,
-      "eng": 1720,
+      "eng": 1714,
       "er": 0.27,
       "spend": 2583.37,
       "watchTimeMin": null,
@@ -49774,15 +49774,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 489977,
+      "impr": 490045,
       "paidImpr": 489434,
-      "orgImpr": 543,
-      "views": 339420,
+      "orgImpr": 611,
+      "views": 654011,
       "reach": 0,
-      "eng": 26015,
-      "er": 5.31,
+      "eng": 26086,
+      "er": 5.32,
       "spend": 2046.84,
-      "watchTimeMin": 27105.0,
+      "watchTimeMin": 54519.5,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -49797,19 +49797,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 177645,
-      "paidImpr": 170168,
-      "orgImpr": 7477,
-      "views": 174853,
-      "reach": 127973,
-      "eng": 4935,
-      "er": 2.78,
-      "spend": 1411.0,
+      "impr": 280030,
+      "paidImpr": 272349,
+      "orgImpr": 7681,
+      "views": 275796,
+      "reach": 190575,
+      "eng": 6601,
+      "er": 2.36,
+      "spend": 2000.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": 0.06,
-      "cpc": 14.85,
-      "cpm": 8.29,
+      "ctr": 0.05,
+      "cpc": 13.79,
+      "cpm": 7.34,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLIAMwTtmA/",
