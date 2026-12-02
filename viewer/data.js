@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-02T14:47:58Z";
+window.LAST_REFRESHED = "2026-12-02T14:48:38Z";
 
 
 
@@ -7830,23 +7830,23 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 6197268,
+      "delivered": 6389646,
       "goal": 6500000
     },
     "budget": {
-      "delivered": 16442.35,
+      "delivered": 16820.09,
       "goal": 17000.0
     },
     "color": "ft-1",
     "leadFormat": "Short-form Video",
     "topChannel": "YouTube",
-    "er": 1.27,
-    "cpm": 2.79,
+    "er": 1.3,
+    "cpm": 2.76,
     "episodes": 0,
     "posts": 7,
     "blurb": "Comcast Business and U.S. Squash had 1x Stadium Status video and one DITL video hosted by Lauren Withrow",
-    "views": 3393190,
-    "engagements": 78747,
+    "views": 3394093,
+    "engagements": 83014,
     "goalSplit": [],
     "benchmarkCategory": "Custom Creator-Led - Non-Franchise",
     "lifecycle": "active",
@@ -7854,18 +7854,18 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 2615992,
-        "eng": 70030,
-        "er": 2.68,
-        "cpm": 2.43,
+        "impressions": 2808370,
+        "eng": 74297,
+        "er": 2.65,
+        "cpm": 2.4,
         "color": "#FF0033",
-        "delta": -86.6,
+        "delta": -86.8,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
         },
         "organicImpressions": 2721,
-        "views": 462817
+        "views": 463720
       },
       {
         "name": "TikTok",
@@ -7957,7 +7957,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-02T14:47:20Z"
+    "lastUpdatedExports": "2026-12-02T14:47:21Z"
   },
   {
     "id": "spectrum_fueling_dreams",
@@ -8623,8 +8623,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 137560454,
-    "eng": 3289710,
+    "impressions": 137752832,
+    "eng": 3293977,
     "er": 2.39,
     "cpm": 1.13,
     "color": "#E00922",
@@ -8634,7 +8634,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 39256,
-    "views": 28170658
+    "views": 28171561
   },
   {
     "name": "TikTok",
@@ -49588,19 +49588,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 1276839,
-      "paidImpr": 1274118,
+      "impr": 1400383,
+      "paidImpr": 1397662,
       "orgImpr": 2721,
       "views": 449600,
       "reach": 0,
-      "eng": 25863,
-      "er": 2.03,
-      "spend": 2858.82,
+      "eng": 28008,
+      "er": 2.0,
+      "spend": 3103.1,
       "watchTimeMin": 29058.1,
       "clicks": null,
       "ctr": 0.61,
       "cpc": 3.64,
-      "cpm": 2.24,
+      "cpm": 2.22,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/eOQwM2X_EBo",
@@ -49703,19 +49703,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 1339153,
-      "paidImpr": 1339153,
+      "impr": 1407987,
+      "paidImpr": 1407987,
       "orgImpr": 0,
-      "views": 13217,
+      "views": 14120,
       "reach": 0,
-      "eng": 44167,
-      "er": 3.3,
-      "spend": 3490.9,
+      "eng": 46289,
+      "er": 3.29,
+      "spend": 3624.36,
       "watchTimeMin": 38093.5,
       "clicks": null,
       "ctr": 0.66,
       "cpc": 3.92,
-      "cpm": 2.61,
+      "cpm": 2.57,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/mpH0rqVJU-M",
