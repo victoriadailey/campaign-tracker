@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-02T15:15:05Z";
+window.LAST_REFRESHED = "2026-12-02T15:20:28Z";
 
 
 
@@ -7971,23 +7971,23 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 1516415,
+      "delivered": 1683216,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 7106.82,
+      "delivered": 7808.97,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "X",
-    "er": 2.66,
-    "cpm": 4.75,
+    "er": 2.42,
+    "cpm": 4.7,
     "episodes": 0,
     "posts": 3,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
-    "views": 1383788,
-    "engagements": 40376,
+    "views": 1502050,
+    "engagements": 40710,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -7995,18 +7995,18 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 637825,
-        "eng": 1714,
-        "er": 0.27,
-        "cpm": 4.13,
+        "impressions": 804626,
+        "eng": 2048,
+        "er": 0.25,
+        "cpm": 4.14,
         "color": "#1d1d1f",
-        "delta": -70.8,
+        "delta": -72.3,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 11687,
-        "views": 453981
+        "views": 572243
       },
       {
         "name": "YouTube Shorts",
@@ -8064,8 +8064,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "X CPM at $4.13 \u2014 3.8\u00d7 the benchmark.",
-        "body": "$4.13 CPM vs. $1.10 FOS benchmark. At 3.8\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
+        "headline": "X CPM at $4.14 \u2014 3.8\u00d7 the benchmark.",
+        "body": "$4.14 CPM vs. $1.10 FOS benchmark. At 3.8\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
         "meta": "Spectrum \u00b7 X"
       }
     ],
@@ -8075,7 +8075,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-02T15:13:47Z"
+    "lastUpdatedExports": "2026-12-02T15:19:51Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -8671,18 +8671,18 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 33168598,
-    "eng": 669963,
-    "er": 2.02,
+    "impressions": 33335399,
+    "eng": 670297,
+    "er": 2.01,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 119.6,
+    "delta": 118.5,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
     "organicImpressions": -1596,
-    "views": 1983550
+    "views": 2101812
   },
   {
     "name": "Facebook",
@@ -8807,8 +8807,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "X CPM at $4.13 \u2014 3.8\u00d7 the benchmark.",
-    "body": "$4.13 CPM vs. $1.10 FOS benchmark. At 3.8\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
+    "headline": "X CPM at $4.14 \u2014 3.8\u00d7 the benchmark.",
+    "body": "$4.14 CPM vs. $1.10 FOS benchmark. At 3.8\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
     "meta": "Spectrum \u00b7 X",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
@@ -49751,19 +49751,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 637825,
-      "paidImpr": 626138,
+      "impr": 804626,
+      "paidImpr": 792939,
       "orgImpr": 11687,
-      "views": 453981,
+      "views": 572243,
       "reach": 0,
-      "eng": 1714,
-      "er": 0.27,
-      "spend": 2583.37,
+      "eng": 2048,
+      "er": 0.25,
+      "spend": 3285.52,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 4.13,
+      "cpm": 4.14,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2125634504765415473",
