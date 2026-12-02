@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-02T14:54:19Z";
+window.LAST_REFRESHED = "2026-12-02T14:54:58Z";
 
 
 
@@ -6667,7 +6667,7 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 4108196,
+      "delivered": 4108194,
       "goal": 4200000
     },
     "budget": {
@@ -6691,7 +6691,7 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1584178,
+        "impressions": 1584176,
         "eng": 93723,
         "er": 5.92,
         "cpm": 3.5,
@@ -6851,7 +6851,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-02T14:53:40Z"
+    "lastUpdatedExports": "2026-12-02T14:53:42Z"
   },
   {
     "id": "zoom_fosexplains_mlb",
@@ -8623,7 +8623,7 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 137753145,
+    "impressions": 137753143,
     "eng": 3293989,
     "er": 2.39,
     "cpm": 1.13,
@@ -48332,8 +48332,8 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 365350,
-      "paidImpr": 360618,
+      "impr": 365348,
+      "paidImpr": 360616,
       "orgImpr": 4732,
       "views": 365838,
       "reach": 0,
