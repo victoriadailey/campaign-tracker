@@ -1,5 +1,5 @@
 FOS Reporting
-"September 1, 2026 - December 1, 2026"
+"September 1, 2026 - December 2, 2026"
 Campaign,Currency code,Budget,Campaign status,Campaign type,TrueView avg. CPV,TrueView views,Avg. CPM,Impr.,Cost,Engagements
-Comcast: US Squash Stadium Status (shorts),USD,0,Paused,Video,0.258,"11,064",2.24,"1,274,118",2858.82,"25,713"
-Comcast: US Squash DITL (shorts),USD,0,Ended,Video,0.264,"13,217",2.61,"1,339,153",3490.90,"44,167"
+Comcast: US Squash DITL (shorts),USD,0,Eligible,Video,0.257,"14,120",2.57,"1,407,987",3624.36,"46,289"
+Comcast: US Squash Stadium Status (shorts),USD,0,Eligible,Video,0.256,"12,098",2.22,"1,397,662",3103.10,"27,858"
