@@ -2211,6 +2211,11 @@ campaigns:
     sources:
       x_ads:
         - microsoft_copilot_x_ads.csv
+      # Threads promos run as Meta ads (campaign names "Copilot x FOST - <date> -
+      # Threads"). Measure only sees the organic Threads post (views), so the Meta
+      # export supplies the paid impressions / spend; both feed the Threads card.
+      meta_ads:
+        - microsoft_copilot_meta_ads.csv
       # Social promo posts (Copilot post group) from Measure Studio — bucketed
       # by platform into X / IG Stories / LinkedIn cards. Replaces those scaffold
       # rows in the delivery log (removed). Swap to measure_studio_group_ids once

@@ -120,6 +120,8 @@ def parse(file: IO[bytes] | str | bytes) -> ParseResult:
             platform = Platform.FACEBOOK
         elif plat_col == "instagram":
             platform = Platform.INSTAGRAM
+        elif plat_col == "threads" or "threads" in campaign_name.lower():
+            platform = Platform.THREADS
         else:
             platform = _detect_platform(campaign_name)
         # With a platform split, two rows share the same ad-set name — make
@@ -216,8 +218,12 @@ def _detect_platform(name: str) -> Platform:
       <Partner>_<Series>_<Component>_<Variant> (FB)
 
     Without a suffix, defaults to Instagram (Meta's typical primary placement).
+    A campaign name containing "Threads" is a Threads promo (Meta serves
+    Threads ads from the same Ads Manager).
     """
     n = name.strip()
+    if "threads" in n.lower():
+        return Platform.THREADS
     if n.endswith("(FB)") or " (Facebook)" in n.lower() or "_fb" in n.lower():
         return Platform.FACEBOOK
     if n.endswith("(IG)") or " (Instagram)" in n.lower() or "_ig" in n.lower():
