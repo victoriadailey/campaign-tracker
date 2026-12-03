@@ -116,7 +116,10 @@ def parse(file: IO[bytes] | str | bytes) -> ParseResult:
         # (Facebook / Instagram) — one row per platform per ad set. Prefer it
         # over guessing from the name suffix.
         plat_col = str(raw.get("Platform") or "").strip().lower()
-        if plat_col == "facebook":
+        # "Uncategorized" = placements Meta can't attribute to a surface
+        # (Audience Network, Messenger, …). Fold it into Facebook, which the
+        # consolidation step below then sums into the same row.
+        if plat_col in ("facebook", "uncategorized"):
             platform = Platform.FACEBOOK
         elif plat_col == "instagram":
             platform = Platform.INSTAGRAM
