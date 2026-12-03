@@ -2209,6 +2209,8 @@ campaigns:
     #     - /t/now/now
     #     - /t/watch/listen
     sources:
+      x_ads:
+        - microsoft_copilot_x_ads.csv
       # Social promo posts (Copilot post group) from Measure Studio — bucketed
       # by platform into X / IG Stories / LinkedIn cards. Replaces those scaffold
       # rows in the delivery log (removed). Swap to measure_studio_group_ids once
