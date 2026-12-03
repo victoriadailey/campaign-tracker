@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-03T19:08:51Z";
+window.LAST_REFRESHED = "2026-12-03T19:21:50Z";
 
 
 
@@ -7846,7 +7846,7 @@ window.CAMPAIGNS = [
     "posts": 7,
     "blurb": "Comcast Business and U.S. Squash had 1x Stadium Status video and one DITL video hosted by Lauren Withrow",
     "views": 3496529,
-    "engagements": 85176,
+    "engagements": 85246,
     "goalSplit": [],
     "benchmarkCategory": "Custom Creator-Led - Non-Franchise",
     "lifecycle": "active",
@@ -7887,11 +7887,11 @@ window.CAMPAIGNS = [
         "name": "Instagram",
         "italic": "gram",
         "impressions": 1100839,
-        "eng": 7856,
-        "er": 0.71,
+        "eng": 7926,
+        "er": 0.72,
         "cpm": 4.37,
         "color": "#E4405F",
-        "delta": -78.4,
+        "delta": -78.2,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
@@ -7957,7 +7957,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-03T19:07:44Z"
+    "lastUpdatedExports": "2026-12-03T19:21:11Z"
   },
   {
     "id": "spectrum_fueling_dreams",
@@ -8704,7 +8704,7 @@ window.CHANNELS = [
     "name": "Instagram",
     "italic": "gram",
     "impressions": 42962727,
-    "eng": 764095,
+    "eng": 764165,
     "er": 1.78,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -49877,8 +49877,8 @@ window.POSTS_BY_CAMPAIGN = {
       "orgImpr": 0,
       "views": 33528,
       "reach": 583601,
-      "eng": 0,
-      "er": 0.0,
+      "eng": 70,
+      "er": 0.01,
       "spend": 2684.0,
       "watchTimeMin": null,
       "clicks": null,
@@ -51968,7 +51968,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "comcast_us_squash_ms.csv",
-    "fileSizeKb": 6.6,
+    "fileSizeKb": 6.7,
     "lastModified": "2026-12-03",
     "exists": true,
     "postsContributed": 7
