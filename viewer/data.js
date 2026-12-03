@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-03T18:41:45Z";
+window.LAST_REFRESHED = "2026-12-03T18:46:02Z";
 
 
 
@@ -6018,7 +6018,7 @@ window.CAMPAIGNS = [
       {
         "label": "The Come Up",
         "impressions": {
-          "delivered": 2659436,
+          "delivered": 2663320,
           "goal": 6500000
         }
       },
@@ -25715,27 +25715,27 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "The Come Up",
       "date": "2026",
       "total": {
-        "impr": 2659436,
-        "views": 2630952,
+        "impr": 2663320,
+        "views": 2634836,
         "er": 2.84,
-        "eng": 75529,
+        "eng": 75619,
         "spend": 4723.03
       },
       "perChannel": [
         {
           "name": "TikTok",
           "distKind": "organic+boosted",
-          "impr": 1817724,
+          "impr": 1818044,
           "paidImpr": 970391,
-          "orgImpr": 847333,
-          "views": 1794784,
-          "eng": 2026,
+          "orgImpr": 847653,
+          "views": 1795104,
+          "eng": 2056,
           "paidEng": 6023,
-          "orgEng": 347,
+          "orgEng": 377,
           "er": 0.11,
           "cpm": 1.48,
           "spend": 1434.0,
-          "posts": 1
+          "posts": 2
         },
         {
           "name": "YouTube Shorts",
@@ -25750,22 +25750,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 13.55,
           "cpm": 3.53,
           "spend": 1608.03,
-          "posts": 1
+          "posts": 2
         },
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 383808,
+          "impr": 387372,
           "paidImpr": 373460,
-          "orgImpr": 10348,
-          "views": 378395,
-          "eng": 11458,
+          "orgImpr": 13912,
+          "views": 381959,
+          "eng": 11518,
           "paidEng": 0,
-          "orgEng": 255,
-          "er": 2.99,
+          "orgEng": 315,
+          "er": 2.97,
           "cpm": 4.5,
           "spend": 1681.0,
-          "posts": 1
+          "posts": 2
         }
       ],
       "posts": [
@@ -25813,6 +25813,51 @@ window.EPISODES_BY_CAMPAIGN = {
           "spend": 1681.0,
           "url": "https://www.instagram.com/p/DefaCdFFKX_/",
           "postedAt": "2026-10-14T17:03:00"
+        },
+        {
+          "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp Presented by State Street Investmen",
+          "platform": "TikTok",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 320,
+          "paidImpr": 0,
+          "orgImpr": 320,
+          "views": 320,
+          "eng": 30,
+          "er": 9.38,
+          "spend": 0,
+          "url": "https://tiktok.com/@frontofficesports/video/7714832169193032973",
+          "postedAt": "2026-12-02T19:30:00"
+        },
+        {
+          "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp",
+          "platform": "YouTube Shorts",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 0,
+          "paidImpr": 0,
+          "orgImpr": 0,
+          "views": 0,
+          "eng": 0,
+          "er": 0.0,
+          "spend": 0,
+          "url": "https://www.youtube.com/shorts/aHspbIlCADk",
+          "postedAt": "2026-12-02T19:30:00"
+        },
+        {
+          "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp\u2060 \u2060 Presented by @statestreetim_us S",
+          "platform": "Instagram",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 3564,
+          "paidImpr": 0,
+          "orgImpr": 3564,
+          "views": 3564,
+          "eng": 60,
+          "er": 1.68,
+          "spend": 0,
+          "url": "https://www.instagram.com/p/Dgd8-yjpAvZ/",
+          "postedAt": "2026-12-02T19:33:00"
         }
       ],
       "topPosts": [
@@ -25827,7 +25872,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "callouts": [
         {
           "kind": "pos",
-          "text": "Instagram leading with 3.0% ER on 383.8K impr."
+          "text": "Instagram leading with 3.0% ER on 387.4K impr."
         }
       ],
       "impressionGoal": 6500000
@@ -47363,6 +47408,75 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": "2026-10-14T17:03:00"
     },
     {
+      "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp Presented by State Street Investmen",
+      "platform": "TikTok",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 320,
+      "paidImpr": 0,
+      "orgImpr": 320,
+      "views": 320,
+      "reach": 0,
+      "eng": 30,
+      "er": 9.38,
+      "spend": 0,
+      "watchTimeMin": 43.9,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://tiktok.com/@frontofficesports/video/7714832169193032973",
+      "postedAt": "2026-12-02T19:30:00"
+    },
+    {
+      "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp",
+      "platform": "YouTube Shorts",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 0,
+      "paidImpr": 0,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.youtube.com/shorts/aHspbIlCADk",
+      "postedAt": "2026-12-02T19:30:00"
+    },
+    {
+      "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp\u2060 \u2060 Presented by @statestreetim_us S",
+      "platform": "Instagram",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 3564,
+      "paidImpr": 0,
+      "orgImpr": 3564,
+      "views": 3564,
+      "reach": 2659,
+      "eng": 60,
+      "er": 1.68,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.instagram.com/p/Dgd8-yjpAvZ/",
+      "postedAt": "2026-12-02T19:33:00"
+    },
+    {
       "title": "Is Cheryl Reeve the greatest coach of all-time? Presented by State Street. #wnba #minnesotalynx #cherylreeve",
       "platform": "TikTok",
       "accountName": "Front Office Sports",
@@ -47499,75 +47613,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7514326721861447680",
       "postedAt": "2026-10-09T12:30:00"
-    },
-    {
-      "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp Presented by State Street Investmen",
-      "platform": "TikTok",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 320,
-      "paidImpr": 0,
-      "orgImpr": 320,
-      "views": 320,
-      "reach": 0,
-      "eng": 30,
-      "er": 9.38,
-      "spend": 0,
-      "watchTimeMin": 43.9,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://tiktok.com/@frontofficesports/video/7714832169193032973",
-      "postedAt": "2026-12-02T19:30:00"
-    },
-    {
-      "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 0,
-      "paidImpr": 0,
-      "orgImpr": 0,
-      "views": 0,
-      "reach": 0,
-      "eng": 0,
-      "er": 0.0,
-      "spend": 0,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/aHspbIlCADk",
-      "postedAt": "2026-12-02T19:30:00"
-    },
-    {
-      "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp\u2060 \u2060 Presented by @statestreetim_us S",
-      "platform": "Instagram",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 3564,
-      "paidImpr": 0,
-      "orgImpr": 3564,
-      "views": 3564,
-      "reach": 2659,
-      "eng": 60,
-      "er": 1.68,
-      "spend": 0,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.instagram.com/p/Dgd8-yjpAvZ/",
-      "postedAt": "2026-12-02T19:33:00"
     }
   ],
   "just_ingredients_2026": [
