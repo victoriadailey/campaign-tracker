@@ -1260,6 +1260,7 @@ def main() -> int:
                 Platform.YOUTUBE: "Other",
                 Platform.TIKTOK: "Other",
                 Platform.SNAPCHAT: "Other",
+                Platform.THREADS: "Threads",
             }
             for p in posts_by_campaign.get(c_id, []):
                 if p.platform == Platform.UNKNOWN:

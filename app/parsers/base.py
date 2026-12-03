@@ -87,6 +87,7 @@ class Platform(str, Enum):
     X = "x"
     LINKEDIN = "linkedin"
     SNAPCHAT = "snapchat"
+    THREADS = "threads"
     UNKNOWN = "unknown"
 
 

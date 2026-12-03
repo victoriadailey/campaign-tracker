@@ -626,6 +626,7 @@ def _display_platform(key: str) -> str:
         "x": "X",
         "linkedin": "LinkedIn",
         "snapchat": "Snapchat",
+        "threads": "Threads",
     }.get(key, key.title())
 
 

@@ -28,6 +28,7 @@ PLATFORM_LABEL_MAP: dict[str, Platform] = {
     "Twitter": Platform.X,
     "LinkedIn": Platform.LINKEDIN,
     "Snapchat": Platform.SNAPCHAT,
+    "Threads": Platform.THREADS,
     "Snapchat Profile": Platform.SNAPCHAT,  # MS export uses this label for the profile feed
 }
 
@@ -115,6 +116,12 @@ PLATFORM_METRIC_MAPS: dict[Platform, dict[str, str]] = {
         "impressions_total": "LinkedIn Impressions - Total",
         "engagements_total": "LinkedIn Total Engagements - Total",
         "er": "LinkedIn Engagement Rate - Total",
+    },
+    Platform.THREADS: {
+        # Threads reports Views (its delivery count, like X) and total engagements.
+        # Views double as impressions (see the fallback in the parser below).
+        "views_total": "Threads Views - Total",
+        "engagements_total": "Threads Total Engagements - Total",
     },
     Platform.SNAPCHAT: {
         # MS export uses "Snapchat Profile" prefix (not "Snapchat Publisher").
@@ -311,7 +318,7 @@ def _row_to_post(raw: dict[str, Any], platform: Platform) -> NormalizedPost:
     # Stories report Views/Reach; X "impressions" == Views). Use Views as the
     # delivered-impressions proxy when nothing else set a total, so these posts
     # don't read 0. (User-confirmed mapping for the Copilot campaign.)
-    if post.impressions_total is None and platform in (Platform.INSTAGRAM, Platform.X):
+    if post.impressions_total is None and platform in (Platform.INSTAGRAM, Platform.X, Platform.THREADS):
         post.impressions_total = post.views_total
 
     # Facebook dark ads: Measure leaves "Total Engagements - Total" blank and
