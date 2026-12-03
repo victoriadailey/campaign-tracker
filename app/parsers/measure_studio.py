@@ -339,6 +339,23 @@ def _row_to_post(raw: dict[str, Any], platform: Platform) -> NormalizedPost:
             post.link_clicks_paid = _lc
             post.clicks_paid = _lc
 
+    # Instagram dark ads: same pattern as Facebook. "Total Engagements - Total" is
+    # blank and the paid interactions come as separate Likes / Comments / Saves /
+    # Shares - Paid columns. Engagements = their sum.
+    if platform is Platform.INSTAGRAM and post.engagements_total is None:
+        parts = [
+            _to_int(raw.get(c)) for c in (
+                "Instagram Likes - Paid", "Instagram Comments - Paid",
+                "Instagram Saves - Paid", "Instagram Shares - Paid",
+            )
+        ]
+        if any(v is not None for v in parts):
+            eng = sum(v or 0 for v in parts)
+            post.engagements_paid = post.engagements_paid if post.engagements_paid is not None else eng
+            post.engagements_total = eng
+            if post.impressions_total:
+                post.er = eng / post.impressions_total * 100
+
     # YouTube: "Thumbnail Impressions - Total" is the organic impression count
     # (same convention as the YouTube Studio export). Delivered impressions =
     # paid impressions + organic thumbnail impressions.
