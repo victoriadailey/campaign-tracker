@@ -2409,6 +2409,8 @@ campaigns:
     # the true $674).
     yt_ads_pairings:
       "Cutdown 1": ElJ3YZmDqi0   # "How the NFL helped prepare Justin Tuck for a post-football life"
+      "Cutdown 2": GrIJfzbGp5s    # "...advises NFL players to build relationships when you're hot"
+      "Made for Social": x02RhKJvL8A   # "...biggest lessons going from the NFL to Wall Street"
     sources:
       youtube_paid:
         - state_farm_football_q4_yt_paid.csv
