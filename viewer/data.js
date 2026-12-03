@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-03T18:46:02Z";
+window.LAST_REFRESHED = "2026-12-03T18:49:51Z";
 
 
 
@@ -6667,23 +6667,23 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 4108194,
+      "delivered": 4121165,
       "goal": 4200000
     },
     "budget": {
-      "delivered": 14027.54,
+      "delivered": 14077.54,
       "goal": 12000.0
     },
     "color": "ft-10",
     "leadFormat": "Short-form Video",
     "topChannel": "YouTube",
-    "er": 3.13,
+    "er": 3.12,
     "cpm": 3.55,
     "episodes": 0,
     "posts": 17,
     "blurb": "4 unique videos breaking down news during the Formula 1 race season",
-    "views": 3342705,
-    "engagements": 128389,
+    "views": 3352923,
+    "engagements": 128556,
     "goalSplit": [],
     "benchmarkCategory": "Custom Multimedia Reporter-Led - Non-Franchise (Tentpole Event, Custom Series, etc.)",
     "lifecycle": "active",
@@ -6723,18 +6723,18 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 920140,
-        "eng": 1533,
-        "er": 0.17,
+        "impressions": 933111,
+        "eng": 1700,
+        "er": 0.18,
         "cpm": 3.43,
         "color": "#1d1d1f",
-        "delta": -81.9,
+        "delta": -80.2,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 29886,
-        "views": 612248
+        "views": 622466
       },
       {
         "name": "Instagram",
@@ -6851,7 +6851,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-02T14:53:42Z"
+    "lastUpdatedExports": "2026-12-03T18:49:12Z"
   },
   {
     "id": "zoom_fosexplains_mlb",
@@ -8719,8 +8719,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 33678883,
-    "eng": 685787,
+    "impressions": 33691854,
+    "eng": 685954,
     "er": 2.04,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -8730,7 +8730,7 @@ window.CHANNELS = [
       "cpm": 1.1
     },
     "organicImpressions": -1596,
-    "views": 2422778
+    "views": 2432996
   },
   {
     "name": "Facebook",
@@ -48432,19 +48432,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 222198,
-      "paidImpr": 213098,
+      "impr": 235169,
+      "paidImpr": 226069,
       "orgImpr": 9100,
-      "views": 163236,
+      "views": 173454,
       "reach": 0,
-      "eng": 389,
-      "er": 0.18,
-      "spend": 750.0,
+      "eng": 556,
+      "er": 0.24,
+      "spend": 800.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 3.52,
+      "cpm": 3.54,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2114069415495131304",
