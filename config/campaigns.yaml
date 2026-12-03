@@ -1856,8 +1856,9 @@ campaigns:
         n: "Series 2"
         title: "The Come Up"
         date: "2026"
-        # Olivia Miles posts count toward The Come Up.
-        match: ["The Come Up", "Come Up", "Olivia Miles"]
+        # Olivia Miles and Erica Wheeler posts count toward The Come Up (Wheeler's
+        # captions only carry the "#TheComeUp" hashtag, no space, so match it too).
+        match: ["The Come Up", "Come Up", "TheComeUp", "Olivia Miles", "Erica Wheeler", "Wheeler"]
         exclude: []
         impression_goal: 6_500_000
       - id: coach_of_the_year
