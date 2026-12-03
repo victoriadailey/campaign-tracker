@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-03T19:42:00Z";
+window.LAST_REFRESHED = "2026-12-03T19:54:27Z";
 
 
 
@@ -7265,7 +7265,7 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 1081797,
+      "delivered": 1084548,
       "goal": 14346300
     },
     "budget": {
@@ -7275,13 +7275,13 @@ window.CAMPAIGNS = [
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 2.69,
+    "er": 2.68,
     "cpm": 1.31,
     "episodes": 0,
-    "posts": 52,
+    "posts": 55,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
-    "views": 44861,
-    "engagements": 29049,
+    "views": 47612,
+    "engagements": 29059,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7349,6 +7349,22 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 3293,
         "views": 0
+      },
+      {
+        "name": "Threads",
+        "italic": "Threads",
+        "impressions": 2751,
+        "eng": 10,
+        "er": 0.36,
+        "cpm": 0.0,
+        "color": "#666666",
+        "delta": 0.0,
+        "bench": {
+          "er": 0.0,
+          "cpm": 0.0
+        },
+        "organicImpressions": 2751,
+        "views": 2751
       }
     ],
     "topPosts": [
@@ -7487,11 +7503,11 @@ window.CAMPAIGNS = [
         "group": "impressions",
         "card": null,
         "inTotal": true,
-        "posts": 1,
-        "lastUpdated": null,
-        "staleDays": null,
+        "posts": 4,
+        "lastUpdated": "2026-12-03",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 0,
+          "delivered": 2751,
           "goal": 500000
         }
       },
@@ -7652,7 +7668,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
-    "placements": 53,
+    "placements": 56,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-12-03T19:40:54Z"
@@ -49598,6 +49614,29 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": "2026-11-30T07:45:00"
     },
     {
+      "title": "\u2022 What does Aaron Rodgers do next? \u2022 CFB buyouts top $110M \u2022 NBC defends Goo Goo Dolls halftime cut  Get your daily brie",
+      "platform": "Threads",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 1911,
+      "paidImpr": 0,
+      "orgImpr": 1911,
+      "views": 1911,
+      "reach": 0,
+      "eng": 4,
+      "er": 0.21,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.threads.com/@frontofficesports/post/DgXoIBGka0f",
+      "postedAt": "2026-11-30T08:32:00"
+    },
+    {
       "title": "Florida State owes Mike Norvell $50 million.  That's nearly half of the $110 million-plus schools are on the hook for af",
       "platform": "X",
       "accountName": "Front Office Sports",
@@ -49687,6 +49726,29 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127757105188794819",
+      "postedAt": "2026-12-01T07:30:00"
+    },
+    {
+      "title": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House  Get your daily brief on the busin",
+      "platform": "Threads",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 575,
+      "paidImpr": 0,
+      "orgImpr": 575,
+      "views": 575,
+      "reach": 0,
+      "eng": 4,
+      "er": 0.7,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.threads.com/@frontofficesports/post/DgaF31dgMMI",
       "postedAt": "2026-12-01T07:30:00"
     },
     {
@@ -49828,6 +49890,29 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": "2026-12-02T07:30:00"
     },
     {
+      "title": "\u26be\ufe0f MLB locks out players \u26f3\ufe0f Tiger Woods eyes 2027 return \ud83c\udfc8 \u201cThe Bachelor\u201d waits on Commanders  Get your daily brief on t",
+      "platform": "Threads",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 265,
+      "paidImpr": 0,
+      "orgImpr": 265,
+      "views": 265,
+      "reach": 0,
+      "eng": 2,
+      "er": 0.75,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.threads.com/@frontofficesports/post/Dgcqnldjq18",
+      "postedAt": "2026-12-02T07:30:00"
+    },
+    {
       "title": "Baseball's last lockout lasted 99 days. This one could go a lot longer, with owners and players split over a salary cap.",
       "platform": "X",
       "accountName": "Front Office Sports",
@@ -49895,6 +49980,29 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534237913446830082",
       "postedAt": "2026-12-03T06:51:00"
+    },
+    {
+      "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
+      "platform": "Threads",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 0,
+      "paidImpr": 0,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.threads.com/@frontofficesports/post/DgfPY6zACcN",
+      "postedAt": "2026-12-03T07:30:00"
     },
     {
       "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
@@ -51141,7 +51249,6 @@ window.DATA_HEALTH = {
   "orphanFiles": [
     "daktronics_stadiumstatus_yt_paid.csv",
     "microsoft_copilot_delivery_log.csv",
-    "microsoft_copilot_x_ads.csv",
     "next_league_future_of_sports_meta_ads.csv",
     "portfolio_players_yt_paid.csv",
     "stifel_fostonight_yt_organic.csv"
@@ -52232,7 +52339,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 12.6,
     "lastModified": "2026-12-03",
     "exists": true,
-    "postsContributed": 16
+    "postsContributed": 20
   },
   {
     "campaignId": "microsoft_copilot",
