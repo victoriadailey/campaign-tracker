@@ -2140,6 +2140,7 @@ campaigns:
     budget_goal: 58_500
     color: ft-copilot  # Microsoft blue hero (pulled from the Copilot logo)
     lead_format: Presenting Partner
+    ms_exclude_dark_for: ["facebook"]   # Facebook dark ads come from the Meta Ads export (same ads) — don't double count
     blurb: "Microsoft Copilot — presenting partner of FOS Today (~23 weekday episodes, Nov 30–Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log."
     # Two groups shown as separate sections on the campaign page:
     #   impressions — any placement where Microsoft is mentioned / in the key art
@@ -2211,6 +2212,9 @@ campaigns:
     sources:
       x_ads:
         - microsoft_copilot_x_ads.csv
+      # (Measure also lists the Facebook placement of those same ads as dark
+      # posts, so they're dropped below via ms_exclude_dark_for to avoid
+      # double counting — the Meta export is the authoritative source.)
       # Threads promos run as Meta ads (campaign names "Copilot x FOST - <date> -
       # Threads"). Measure only sees the organic Threads post (views), so the Meta
       # export supplies the paid impressions / spend; both feed the Threads card.

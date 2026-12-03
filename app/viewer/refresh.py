@@ -336,8 +336,19 @@ def main() -> int:
                 if not result.ok:
                     parse_warnings.extend(f"[{c_id}] {path.name}: {e}" for e in result.errors)
                     continue
+                # `ms_exclude_dark_for: [facebook]` — drop Measure's dark (paid-only)
+                # rows on those platforms when an ad-platform export (e.g. Meta
+                # Ads) is the authoritative source for the same ads, so the same
+                # dark ad isn't counted twice.
+                _dark_ex = {str(k).lower() for k in (c.get("ms_exclude_dark_for") or [])}
+                _rows = result.rows
+                if _dark_ex:
+                    _rows = [p for p in _rows
+                             if not (p.boosting is Boosting.DARK
+                                     and p.source is Source.MEASURE_STUDIO
+                                     and p.platform.value in _dark_ex)]
                 # Every row in a per-campaign MS export belongs to that campaign.
-                posts_by_campaign[c_id].extend(result.rows)
+                posts_by_campaign[c_id].extend(_rows)
 
         for gads_file in c.get("sources", {}).get("google_ads_campaign", []) or []:
             path = exports_root / gads_file
