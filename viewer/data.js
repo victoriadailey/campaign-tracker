@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-03T19:21:50Z";
+window.LAST_REFRESHED = "2026-12-03T19:41:28Z";
 
 
 
@@ -50826,6 +50826,7 @@ window.DATA_HEALTH = {
   "orphanFiles": [
     "daktronics_stadiumstatus_yt_paid.csv",
     "microsoft_copilot_delivery_log.csv",
+    "microsoft_copilot_x_ads.csv",
     "next_league_future_of_sports_meta_ads.csv",
     "portfolio_players_yt_paid.csv",
     "stifel_fostonight_yt_organic.csv"
