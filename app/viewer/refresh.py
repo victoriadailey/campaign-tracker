@@ -1273,6 +1273,14 @@ def main() -> int:
                 Platform.SNAPCHAT: "Other",
                 Platform.THREADS: "Threads",
             }
+            # Per-campaign override: `channel_platform_map: {facebook: Threads}`
+            # routes a platform's posts to a different channel card (e.g. the
+            # Facebook placements of the Threads ads).
+            for _k, _v in (c.get("channel_platform_map") or {}).items():
+                try:
+                    _plat_to_channel[Platform(str(_k).lower())] = str(_v)
+                except ValueError:
+                    parse_warnings.append(f"[{c_id}] channel_platform_map: unknown platform {_k!r}")
             for p in posts_by_campaign.get(c_id, []):
                 if p.platform == Platform.UNKNOWN:
                     continue

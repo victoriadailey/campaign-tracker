@@ -2141,6 +2141,9 @@ campaigns:
     color: ft-copilot  # Microsoft blue hero (pulled from the Copilot logo)
     lead_format: Presenting Partner
     ms_exclude_dark_for: ["facebook"]   # Facebook dark ads come from the Meta Ads export (same ads) — don't double count
+    # The Facebook rows are the Facebook placements of the Threads ads (Meta Ads
+    # export), so credit them to the Threads goal card.
+    channel_platform_map: { facebook: Threads }
     blurb: "Microsoft Copilot — presenting partner of FOS Today (~23 weekday episodes, Nov 30–Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log."
     # Two groups shown as separate sections on the campaign page:
     #   impressions — any placement where Microsoft is mentioned / in the key art
