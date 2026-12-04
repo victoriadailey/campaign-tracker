@@ -2300,7 +2300,13 @@ campaigns:
     merge_posts:
       - ids: ["42949897", "43079137", "42949177"]
         title: "NYLI: FOS Explains full ep"
+    # The dark Facebook post (NIL Toolkit) runs as two Meta ads (reach + Video
+    # Views). Measure's row for it lags Meta's billing, so lift that post up to
+    # the Meta export's totals (never lowers a number).
+    meta_ads_top_up: "1632729282199989"
     sources:
+      meta_ads:
+        - nylim_fosexplains_meta_ads.csv
       x_ads:
         - nylim_fosexplains_x_ads.csv
       youtube_paid:
