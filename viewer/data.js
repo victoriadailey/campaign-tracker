@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-04T19:39:38Z";
+window.LAST_REFRESHED = "2026-12-04T19:59:20Z";
 
 
 
@@ -822,7 +822,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-01T17:19:08Z"
+    "lastUpdatedExports": "2026-12-04T19:58:37Z"
   },
   {
     "id": "spectrum",
@@ -51678,7 +51678,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "youtube_paid",
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "etrade_yt_paid.csv",
-    "fileSizeKb": 10.7,
+    "fileSizeKb": 10.8,
     "lastModified": "2026-12-04",
     "exists": true,
     "postsContributed": 20
