@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-04T21:53:46Z";
+window.LAST_REFRESHED = "2026-12-04T22:00:07Z";
 
 
 
@@ -7693,11 +7693,11 @@ window.CAMPAIGNS = [
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
-      "delivered": 4427304,
+      "delivered": 4444983,
       "goal": 4250000
     },
     "budget": {
-      "delivered": 7196.75,
+      "delivered": 7212.55,
       "goal": 6000.0
     },
     "color": "ft-10",
@@ -7709,7 +7709,7 @@ window.CAMPAIGNS = [
     "posts": 6,
     "blurb": "1x FOS Explains video posted in-feed and 1 cutdown posted dark",
     "views": 1172864,
-    "engagements": 61233,
+    "engagements": 61234,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -7717,12 +7717,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 2686547,
-        "eng": 4789,
+        "impressions": 2704226,
+        "eng": 4790,
         "er": 0.18,
-        "cpm": 0.78,
+        "cpm": 0.79,
         "color": "#E00922",
-        "delta": -64.3,
+        "delta": -64.6,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
@@ -7828,7 +7828,7 @@ window.CAMPAIGNS = [
       {
         "label": "FOS Explains Full Episode",
         "impressions": {
-          "delivered": 3181768,
+          "delivered": 3199447,
           "goal": 3250000
         }
       },
@@ -7843,7 +7843,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-04T15:29:08Z"
+    "lastUpdatedExports": "2026-12-04T21:59:42Z"
   },
   {
     "id": "nwsl_championship_brandx",
@@ -8789,8 +8789,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 143164377,
-    "eng": 3414302,
+    "impressions": 143182056,
+    "eng": 3414303,
     "er": 2.38,
     "cpm": 1.13,
     "color": "#E00922",
@@ -26946,26 +26946,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How NIL Deals Really Work",
       "date": "Nov 4",
       "total": {
-        "impr": 3181768,
+        "impr": 3199447,
         "views": 385459,
         "er": 0.16,
-        "eng": 52096,
-        "spend": 4514.41
+        "eng": 52097,
+        "spend": 4530.21
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 2686547,
-          "paidImpr": 2679821,
+          "impr": 2704226,
+          "paidImpr": 2697500,
           "orgImpr": 6726,
           "views": 24168,
-          "eng": 4789,
-          "paidEng": 4745,
+          "eng": 4790,
+          "paidEng": 4746,
           "orgEng": 44,
           "er": 0.18,
-          "cpm": 0.78,
-          "spend": 2103.08,
+          "cpm": 0.79,
+          "spend": 2118.88,
           "posts": 1
         },
         {
@@ -27020,13 +27020,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 2686547,
-          "paidImpr": 2679821,
+          "impr": 2704226,
+          "paidImpr": 2697500,
           "orgImpr": 6726,
           "views": 24168,
-          "eng": 4789,
+          "eng": 4790,
           "er": 0.18,
-          "spend": 2103.08,
+          "spend": 2118.88,
           "url": "https://youtu.be/QgXx6XEsDiE",
           "postedAt": "2026-11-04T15:01:00"
         },
@@ -50369,19 +50369,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 2686547,
-      "paidImpr": 2679821,
+      "impr": 2704226,
+      "paidImpr": 2697500,
       "orgImpr": 6726,
       "views": 24168,
       "reach": 0,
-      "eng": 4789,
+      "eng": 4790,
       "er": 0.18,
-      "spend": 2103.08,
+      "spend": 2118.88,
       "watchTimeMin": 97878.2,
       "clicks": null,
       "ctr": 0.6,
       "cpc": 1.75,
-      "cpm": 0.78,
+      "cpm": 0.79,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/QgXx6XEsDiE",
