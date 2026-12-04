@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-04T22:00:44Z";
+window.LAST_REFRESHED = "2026-12-04T22:04:51Z";
 
 
 
@@ -6656,26 +6656,26 @@ window.CAMPAIGNS = [
     "flight": "Oct 1 \u2014 Nov 30, 2026",
     "elapsedPct": 100.0,
     "daysLeft": 0,
-    "status": "Goal Missed",
-    "statusKind": "danger",
+    "status": "Goal Hit",
+    "statusKind": "on",
     "impressions": {
-      "delivered": 4188994,
+      "delivered": 4204650,
       "goal": 4200000
     },
     "budget": {
-      "delivered": 14277.27,
+      "delivered": 14372.4,
       "goal": 12000.0
     },
     "color": "ft-10",
     "leadFormat": "Short-form Video",
     "topChannel": "YouTube",
-    "er": 3.07,
-    "cpm": 3.54,
+    "er": 3.08,
+    "cpm": 3.55,
     "episodes": 0,
     "posts": 17,
     "blurb": "4 unique videos breaking down news during the Formula 1 race season",
     "views": 3421972,
-    "engagements": 128682,
+    "engagements": 129585,
     "goalSplit": [],
     "benchmarkCategory": "Custom Multimedia Reporter-Led - Non-Franchise (Tentpole Event, Custom Series, etc.)",
     "lifecycle": "active",
@@ -6683,10 +6683,10 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1584552,
-        "eng": 93725,
+        "impressions": 1600208,
+        "eng": 94628,
         "er": 5.91,
-        "cpm": 3.5,
+        "cpm": 3.53,
         "color": "#FF0033",
         "delta": -70.4,
         "bench": {
@@ -6843,7 +6843,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-04T19:07:58Z"
+    "lastUpdatedExports": "2026-12-04T22:04:25Z"
   },
   {
     "id": "zoom_fosexplains_mlb",
@@ -8789,8 +8789,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 143182056,
-    "eng": 3414303,
+    "impressions": 143197712,
+    "eng": 3415206,
     "er": 2.38,
     "cpm": 1.13,
     "color": "#E00922",
@@ -48887,19 +48887,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 365569,
-      "paidImpr": 360616,
+      "impr": 381225,
+      "paidImpr": 376272,
       "orgImpr": 4953,
       "views": 367413,
       "reach": 0,
-      "eng": 20883,
+      "eng": 21786,
       "er": 5.71,
-      "spend": 1425.53,
+      "spend": 1520.66,
       "watchTimeMin": 29185.0,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 3.95,
+      "cpm": 4.04,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/U9iMB78LhQg",
@@ -51821,6 +51821,10 @@ window.PULSE_STATE = {
     {
       "id": "prudential",
       "date": "2026-09-01"
+    },
+    {
+      "id": "pwc_formula1",
+      "date": "2026-12-04"
     },
     {
       "id": "rbc_tst",
