@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-04T20:01:17Z";
+window.LAST_REFRESHED = "2026-12-04T21:53:46Z";
 
 
 
@@ -7511,11 +7511,11 @@ window.CAMPAIGNS = [
         "group": "impressions",
         "card": null,
         "inTotal": true,
-        "posts": 7,
+        "posts": 10,
         "lastUpdated": "2026-12-03",
         "staleDays": 1,
         "impressions": {
-          "delivered": 16269,
+          "delivered": 127611,
           "goal": 500000
         }
       },
