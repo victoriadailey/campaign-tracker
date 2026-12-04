@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-04T19:30:17Z";
+window.LAST_REFRESHED = "2026-12-04T19:32:23Z";
 
 
 
@@ -8231,22 +8231,6 @@ window.CAMPAIGNS = [
         "views": 39709
       },
       {
-        "name": "X",
-        "italic": "X",
-        "impressions": 1208397,
-        "eng": 46538,
-        "er": 3.85,
-        "cpm": 1.33,
-        "color": "#1d1d1f",
-        "delta": 318.6,
-        "bench": {
-          "er": 0.92,
-          "cpm": 1.1
-        },
-        "organicImpressions": 31541,
-        "views": 1078532
-      },
-      {
         "name": "TikTok",
         "italic": "Tok",
         "impressions": 1560850,
@@ -8487,21 +8471,6 @@ window.CAMPAIGNS = [
         },
         "posts": 4,
         "postRows": [
-          {
-            "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
-            "platform": "X",
-            "accountName": "Front Office Sports",
-            "distKind": "organic+boosted",
-            "impr": 270066,
-            "paidImpr": 262258,
-            "orgImpr": 7808,
-            "views": 228474,
-            "eng": 4380,
-            "er": 1.62,
-            "spend": 757.93,
-            "url": "https://twitter.com/FOS/status/2126443453202481432",
-            "postedAt": "2026-11-27T16:30:00"
-          },
           {
             "title": "Justin Tuck shares his biggest lessons going from the NFL to Wall Street",
             "platform": "YouTube Shorts",
@@ -8868,18 +8837,18 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 35039374,
-    "eng": 736631,
-    "er": 2.1,
+    "impressions": 33830977,
+    "eng": 690093,
+    "er": 2.04,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 128.3,
+    "delta": 121.7,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 40699,
-    "views": 3008121
+    "organicImpressions": 9158,
+    "views": 1929589
   },
   {
     "name": "Facebook",
@@ -50747,29 +50716,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgQmHkwhf46/",
       "postedAt": "2026-11-27T15:03:00"
-    },
-    {
-      "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
-      "platform": "X",
-      "accountName": "Front Office Sports",
-      "distKind": "organic+boosted",
-      "impr": 270066,
-      "paidImpr": 262258,
-      "orgImpr": 7808,
-      "views": 228474,
-      "reach": 0,
-      "eng": 4380,
-      "er": 1.62,
-      "spend": 757.93,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": 2.89,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://twitter.com/FOS/status/2126443453202481432",
-      "postedAt": "2026-11-27T16:30:00"
     },
     {
       "title": "Justin Tuck shares his biggest lessons going from the NFL to Wall Street",
