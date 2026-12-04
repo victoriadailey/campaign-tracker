@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-04T18:43:49Z";
+window.LAST_REFRESHED = "2026-12-04T19:08:33Z";
 
 
 
@@ -6851,7 +6851,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-03T18:49:15Z"
+    "lastUpdatedExports": "2026-12-04T19:07:55Z"
   },
   {
     "id": "zoom_fosexplains_mlb",
