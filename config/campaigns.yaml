@@ -1866,7 +1866,11 @@ campaigns:
         date: "2026"
         # Olivia Miles and Erica Wheeler posts count toward The Come Up (Wheeler's
         # captions only carry the "#TheComeUp" hashtag, no space, so match it too).
-        match: ["The Come Up", "Come Up", "TheComeUp", "Olivia Miles", "Erica Wheeler", "Wheeler"]
+        # Chiney Ogwumike is also a Come Up subject, but her YouTube Short has no
+        # hashtag and "Ogwumike" alone belongs to Nneka (From Here to There), so
+        # match her by full name — the longer keyword wins.
+        match: ["The Come Up", "Come Up", "TheComeUp", "Olivia Miles", "Erica Wheeler", "Wheeler",
+                "Chiney Ogwumike", "Chiney"]
         exclude: []
         impression_goal: 6_500_000
       - id: coach_of_the_year
