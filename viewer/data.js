@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-07T09:01:11Z";
+window.LAST_REFRESHED = "2026-12-07T12:51:52Z";
 
 
 
@@ -7257,7 +7257,7 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2022658,
+      "delivered": 2027776,
       "goal": 14346300
     },
     "budget": {
@@ -7559,10 +7559,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": null,
-        "staleDays": null,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 0,
+          "delivered": 5118,
           "goal": 150000
         }
       },
