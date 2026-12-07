@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-07T14:46:18Z";
+window.LAST_REFRESHED = "2026-12-07T14:46:53Z";
 
 
 
@@ -7257,23 +7257,23 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2127513,
+      "delivered": 2227490,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 3405.5,
+      "delivered": 3683.93,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 2.15,
-    "cpm": 1.78,
+    "er": 2.16,
+    "cpm": 1.84,
     "episodes": 0,
-    "posts": 71,
+    "posts": 77,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
-    "views": 140909,
-    "engagements": 45741,
+    "views": 240419,
+    "engagements": 48048,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7281,42 +7281,42 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 1344015,
-        "eng": 35078,
+        "impressions": 1344434,
+        "eng": 35075,
         "er": 2.61,
         "cpm": 1.57,
         "color": "#1d1d1f",
-        "delta": 183.7,
+        "delta": 183.6,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 110893,
+        "organicImpressions": 111312,
         "views": 0
       },
       {
         "name": "Facebook",
         "italic": "book",
-        "impressions": 111342,
-        "eng": 10496,
-        "er": 9.43,
-        "cpm": 2.34,
+        "impressions": 199325,
+        "eng": 12779,
+        "er": 6.41,
+        "cpm": 2.55,
         "color": "#1877F2",
-        "delta": 516.1,
+        "delta": 319.0,
         "bench": {
           "er": 1.53,
           "cpm": 4.8
         },
         "organicImpressions": 0,
-        "views": 111342
+        "views": 199325
       },
       {
         "name": "Threads",
         "italic": "Threads",
-        "impressions": 17839,
-        "eng": 76,
-        "er": 0.43,
-        "cpm": 2.3,
+        "impressions": 29366,
+        "eng": 103,
+        "er": 0.35,
+        "cpm": 2.42,
         "color": "#666666",
         "delta": 0.0,
         "bench": {
@@ -7324,7 +7324,7 @@ window.CAMPAIGNS = [
           "cpm": 0.0
         },
         "organicImpressions": 4321,
-        "views": 17839
+        "views": 29366
       },
       {
         "name": "Instagram Stories",
@@ -7345,17 +7345,17 @@ window.CAMPAIGNS = [
       {
         "name": "LinkedIn",
         "italic": "LinkedIn",
-        "impressions": 5052,
+        "impressions": 5100,
         "eng": 91,
-        "er": 1.8,
+        "er": 1.78,
         "cpm": 0.0,
         "color": "#0A66C2",
-        "delta": -52.1,
+        "delta": -52.5,
         "bench": {
           "er": 3.76,
           "cpm": 0.0
         },
-        "organicImpressions": 5052,
+        "organicImpressions": 5100,
         "views": 0
       }
     ],
@@ -7367,9 +7367,9 @@ window.CAMPAIGNS = [
         "platform": "Facebook",
         "format": "Feed video",
         "quote": "Copilot x FOST - 12.1 - Threads",
-        "er": 15.34,
-        "eng": 8201,
-        "reach": 39604,
+        "er": 15.31,
+        "eng": 8214,
+        "reach": 39839,
         "organic": 0,
         "metric": "er",
         "insight": "",
@@ -7406,7 +7406,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2127832606410678275",
-        "postedAt": "2026-12-01T19:30:00"
+        "postedAt": "2026-12-01T12:30:00"
       },
       {
         "id": "2127398491618251090",
@@ -7417,12 +7417,12 @@ window.CAMPAIGNS = [
         "quote": "\u2022 What does Aaron Rodgers do next? \u2022 CFB buyouts top $110M \u2022 NBC defends Goo Goo Dolls halftime cut\u2026",
         "er": 3.34,
         "eng": 5916,
-        "reach": 177008,
+        "reach": 177068,
         "organic": 5,
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2127398491618251090",
-        "postedAt": "2026-11-30T14:45:00"
+        "postedAt": "2026-11-30T07:45:00"
       },
       {
         "id": "2127471239262605612",
@@ -7433,12 +7433,44 @@ window.CAMPAIGNS = [
         "quote": "Florida State owes Mike Norvell $50 million. That's nearly half of the $110 million-plus schools\u2026",
         "er": 3.24,
         "eng": 8876,
-        "reach": 273578,
+        "reach": 273772,
         "organic": 14,
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2127471239262605612",
-        "postedAt": "2026-11-30T19:34:00"
+        "postedAt": "2026-11-30T12:34:00"
+      },
+      {
+        "id": "Copilot x FOST - 12.3 - Threads (facebook)",
+        "rank": 6,
+        "partner": "Microsoft Copilot",
+        "platform": "Facebook",
+        "format": "Feed video",
+        "quote": "Copilot x FOST - 12.3 - Threads",
+        "er": 3.14,
+        "eng": 1111,
+        "reach": 26201,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": null,
+        "postedAt": null
+      },
+      {
+        "id": "Copilot x FOST - 12.4 - Threads (facebook)",
+        "rank": 7,
+        "partner": "Microsoft Copilot",
+        "platform": "Facebook",
+        "format": "Feed video",
+        "quote": "Copilot x FOST - 12.4 - Threads",
+        "er": 2.52,
+        "eng": 919,
+        "reach": 25574,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": null,
+        "postedAt": null
       }
     ],
     "topPostsOrganic": [],
@@ -7446,8 +7478,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WIN",
         "kind": "pos",
-        "headline": "Facebook at 9.4% ER \u2014 6.2\u00d7 the benchmark.",
-        "body": "111K impressions, 10K engagements at 9.4% ER vs. the 1.5% Facebook FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
+        "headline": "Facebook at 6.4% ER \u2014 4.2\u00d7 the benchmark.",
+        "body": "199K impressions, 13K engagements at 6.4% ER vs. the 1.5% Facebook FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
         "meta": "Microsoft Copilot \u00b7 Facebook"
       }
     ],
@@ -7460,11 +7492,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 11,
-        "lastUpdated": "2026-12-04",
-        "staleDays": 3,
+        "posts": 12,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 1344015,
+          "delivered": 1344434,
           "goal": 7200000
         }
       },
@@ -7506,7 +7538,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-03",
         "staleDays": 4,
         "impressions": {
-          "delivered": 5052,
+          "delivered": 5100,
           "goal": 1250000
         }
       },
@@ -7516,11 +7548,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 11,
-        "lastUpdated": "2026-12-04",
-        "staleDays": 3,
+        "posts": 16,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 129181,
+          "delivered": 228691,
           "goal": 500000
         }
       },
@@ -7693,10 +7725,10 @@ window.CAMPAIGNS = [
         }
       }
     ],
-    "placements": 71,
+    "placements": 77,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-07T14:45:44Z"
+    "lastUpdatedExports": "2026-12-07T14:45:47Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -8644,9 +8676,9 @@ window.TOP_POSTS = [
     "platform": "Facebook",
     "format": "Feed video",
     "quote": "Copilot x FOST - 12.1 - Threads",
-    "er": 15.34,
-    "eng": 8201,
-    "reach": 39604,
+    "er": 15.31,
+    "eng": 8214,
+    "reach": 39839,
     "organic": 0,
     "metric": "er",
     "insight": "",
@@ -8854,8 +8886,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 34366046,
-    "eng": 699797,
+    "impressions": 34366465,
+    "eng": 699794,
     "er": 2.04,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -8864,29 +8896,29 @@ window.CHANNELS = [
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 55076,
+    "organicImpressions": 55495,
     "views": 1932713
   },
   {
     "name": "Facebook",
     "italic": "book",
-    "impressions": 10299563,
-    "eng": 43856,
-    "er": 0.43,
+    "impressions": 10387546,
+    "eng": 46139,
+    "er": 0.44,
     "cpm": 3.71,
     "color": "#1877F2",
-    "delta": -71.9,
+    "delta": -71.2,
     "bench": {
       "er": 1.53,
       "cpm": 4.8
     },
     "organicImpressions": 5966,
-    "views": 5087873
+    "views": 5175856
   },
   {
     "name": "LinkedIn",
     "italic": "LinkedIn",
-    "impressions": 3358037,
+    "impressions": 3358085,
     "eng": 93361,
     "er": 2.78,
     "cpm": 8.66,
@@ -8896,7 +8928,7 @@ window.CHANNELS = [
       "er": 3.76,
       "cpm": 0.0
     },
-    "organicImpressions": 616919,
+    "organicImpressions": 616967,
     "views": 1812115
   },
   {
@@ -8999,8 +9031,8 @@ window.SIGNALS = [
   {
     "tag": "WIN",
     "kind": "pos",
-    "headline": "Facebook at 9.4% ER \u2014 6.2\u00d7 the benchmark.",
-    "body": "111K impressions, 10K engagements at 9.4% ER vs. the 1.5% Facebook FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
+    "headline": "Facebook at 6.4% ER \u2014 4.2\u00d7 the benchmark.",
+    "body": "199K impressions, 13K engagements at 6.4% ER vs. the 1.5% Facebook FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
     "meta": "Microsoft Copilot \u00b7 Facebook",
     "campaignId": "microsoft_copilot",
     "campaignPartner": "Microsoft Copilot"
@@ -49855,9 +49887,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 177008,
+      "impr": 177068,
       "paidImpr": 168502,
-      "orgImpr": 8506,
+      "orgImpr": 8566,
       "views": 0,
       "reach": 0,
       "eng": 5916,
@@ -49871,7 +49903,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127398491618251090",
-      "postedAt": "2026-11-30T14:45:00"
+      "postedAt": "2026-11-30T07:45:00"
     },
     {
       "title": "WITH @BAKERMACHADO",
@@ -49894,7 +49926,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-11-30T14:45:00"
+      "postedAt": "2026-11-30T07:45:00"
     },
     {
       "title": "\u2022 What does Aaron Rodgers do next? \u2022 CFB buyouts top $110M \u2022 NBC defends Goo Goo Dolls halftime cut  Get your daily brie",
@@ -49917,16 +49949,16 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgXoIBGka0f",
-      "postedAt": "2026-11-30T15:32:00"
+      "postedAt": "2026-11-30T08:32:00"
     },
     {
       "title": "Florida State owes Mike Norvell $50 million.  That's nearly half of the $110 million-plus schools are on the hook for af",
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 273578,
+      "impr": 273772,
       "paidImpr": 236271,
-      "orgImpr": 37307,
+      "orgImpr": 37501,
       "views": 0,
       "reach": 0,
       "eng": 8876,
@@ -49940,16 +49972,16 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127471239262605612",
-      "postedAt": "2026-11-30T19:34:00"
+      "postedAt": "2026-11-30T12:34:00"
     },
     {
       "title": "Listen now \ud83c\udf99\ufe0f",
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 9472,
+      "impr": 9493,
       "paidImpr": 0,
-      "orgImpr": 9472,
+      "orgImpr": 9493,
       "views": 0,
       "reach": 0,
       "eng": 4,
@@ -49963,20 +49995,20 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127471386369413360",
-      "postedAt": "2026-11-30T19:34:00"
+      "postedAt": "2026-11-30T12:34:00"
     },
     {
       "title": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House  Get your daily brief on the busin",
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 3443,
+      "impr": 3461,
       "paidImpr": 0,
-      "orgImpr": 3443,
+      "orgImpr": 3461,
       "views": 0,
       "reach": 0,
       "eng": 67,
-      "er": 1.95,
+      "er": 1.94,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -49986,7 +50018,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533518087581532160",
-      "postedAt": "2026-12-01T14:11:00"
+      "postedAt": "2026-12-01T07:11:00"
     },
     {
       "title": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House  Get your daily brief on the busin",
@@ -50009,7 +50041,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127757105188794819",
-      "postedAt": "2026-12-01T14:30:00"
+      "postedAt": "2026-12-01T07:30:00"
     },
     {
       "title": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House  Get your daily brief on the busin",
@@ -50032,7 +50064,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgaF31dgMMI",
-      "postedAt": "2026-12-01T14:30:00"
+      "postedAt": "2026-12-01T07:30:00"
     },
     {
       "title": "WITH @BAKERMACHADO",
@@ -50055,7 +50087,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-01T15:41:00"
+      "postedAt": "2026-12-01T08:41:00"
     },
     {
       "title": "Mark Cuban still owns 27% of the Mavericks.   Now he's reportedly exploring an investment in EuroLeague club Hapoel, jus",
@@ -50078,7 +50110,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127832606410678275",
-      "postedAt": "2026-12-01T19:30:00"
+      "postedAt": "2026-12-01T12:30:00"
     },
     {
       "title": "WITH @BAKERMACHADO",
@@ -50101,7 +50133,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-02T14:05:00"
+      "postedAt": "2026-12-02T07:05:00"
     },
     {
       "title": "\u26be\ufe0f MLB locks out players \u26f3\ufe0f Tiger Woods eyes 2027 return \ud83c\udfc8 \u201cThe Bachelor\u201d waits on Commanders  Get your daily brief on t",
@@ -50124,7 +50156,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128119494275146107",
-      "postedAt": "2026-12-02T14:30:00"
+      "postedAt": "2026-12-02T07:30:00"
     },
     {
       "title": "\u26be\ufe0f MLB locks out players \u26f3\ufe0f Tiger Woods eyes 2027 return \ud83c\udfc8 \u201cThe Bachelor\u201d waits on Commanders  Get your daily brief on t",
@@ -50147,7 +50179,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dgcqnldjq18",
-      "postedAt": "2026-12-02T14:30:00"
+      "postedAt": "2026-12-02T07:30:00"
     },
     {
       "title": "Baseball's last lockout lasted 99 days. This one could go a lot longer, with owners and players split over a salary cap.",
@@ -50170,20 +50202,20 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128194992342520084",
-      "postedAt": "2026-12-02T19:30:00"
+      "postedAt": "2026-12-02T12:30:00"
     },
     {
       "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 1609,
+      "impr": 1639,
       "paidImpr": 0,
-      "orgImpr": 1609,
+      "orgImpr": 1639,
       "views": 0,
       "reach": 0,
       "eng": 24,
-      "er": 1.49,
+      "er": 1.46,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -50193,7 +50225,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534237913446830082",
-      "postedAt": "2026-12-03T13:51:00"
+      "postedAt": "2026-12-03T06:51:00"
     },
     {
       "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
@@ -50216,7 +50248,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgfPY6zACcN",
-      "postedAt": "2026-12-03T14:30:00"
+      "postedAt": "2026-12-03T07:30:00"
     },
     {
       "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
@@ -50239,7 +50271,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128482132410724567",
-      "postedAt": "2026-12-03T14:31:00"
+      "postedAt": "2026-12-03T07:31:00"
     },
     {
       "title": "@BAKERMACHADO",
@@ -50262,7 +50294,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-03T15:51:00"
+      "postedAt": "2026-12-03T08:51:00"
     },
     {
       "title": "The SEC's vote on whether to expel LSU, set for today, is now pushed to Monday.   Commissioner Greg Sankey will try to r",
@@ -50285,16 +50317,16 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128557380824863136",
-      "postedAt": "2026-12-03T19:30:00"
+      "postedAt": "2026-12-03T12:30:00"
     },
     {
       "title": "\ud83d\udd1a What ended the LSU-SEC standoff? \ud83d\udcfa Troy Aikman exits ESPN \ud83c\udfc8 \u2018The Onion\u2019 Holiday Bowl  Get your daily brief on the busi",
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 6828,
+      "impr": 6867,
       "paidImpr": 0,
-      "orgImpr": 6828,
+      "orgImpr": 6867,
       "views": 0,
       "reach": 0,
       "eng": 13,
@@ -50308,7 +50340,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128844273202459097",
-      "postedAt": "2026-12-04T14:30:00"
+      "postedAt": "2026-12-04T07:30:00"
     },
     {
       "title": "\ud83d\udd1a What ended the LSU-SEC standoff? \ud83d\udcfa Troy Aikman exits ESPN \ud83c\udfc8 \u2018The Onion\u2019 Holiday Bowl  Get your daily brief on the busi",
@@ -50331,7 +50363,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dgh0MWLijWk",
-      "postedAt": "2026-12-04T14:30:00"
+      "postedAt": "2026-12-04T07:30:00"
     },
     {
       "title": "@BAKERMACHADO",
@@ -50354,19 +50386,19 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-04T16:08:00"
+      "postedAt": "2026-12-04T09:08:00"
     },
     {
       "title": "On Monday, LSU president Wade Rousse said he'd lost confidence in SEC commissioner Greg Sankey.  Three days later, the t",
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 217855,
+      "impr": 217960,
       "paidImpr": 211048,
-      "orgImpr": 6807,
+      "orgImpr": 6912,
       "views": 0,
       "reach": 0,
-      "eng": 4204,
+      "eng": 4201,
       "er": 1.93,
       "spend": 386.0,
       "watchTimeMin": null,
@@ -50377,26 +50409,72 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128919514100404539",
-      "postedAt": "2026-12-04T19:29:00"
+      "postedAt": "2026-12-04T12:29:00"
+    },
+    {
+      "title": "\ud83d\udcb0 Michigan\u2019s $24.7M goodbye \ud83c\udfc8 Big Ten blasts CFP committee \ud83c\udf7b Barstool bars shut down  Get your daily brief on the busine",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 0,
+      "paidImpr": 0,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": 1.83,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2129931180287905979",
+      "postedAt": "2026-12-07T07:29:00"
+    },
+    {
+      "title": "\ud83d\udcb0 Michigan\u2019s $24.7M goodbye \ud83c\udfc8 Big Ten blasts CFP committee \ud83c\udf7b Barstool bars shut down  Get your daily brief on the busine",
+      "platform": "Threads",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 0,
+      "paidImpr": 0,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.threads.com/@frontofficesports/post/DgpinRiEb3V",
+      "postedAt": "2026-12-07T07:30:00"
     },
     {
       "title": "Copilot x FOST - 12.1 - Threads",
       "platform": "Facebook",
       "accountName": null,
       "distKind": "paid",
-      "impr": 53465,
-      "paidImpr": 53465,
+      "impr": 53649,
+      "paidImpr": 53649,
       "orgImpr": 0,
-      "views": 53465,
-      "reach": 39604,
-      "eng": 8201,
-      "er": 15.34,
-      "spend": 102.46,
+      "views": 53649,
+      "reach": 39839,
+      "eng": 8214,
+      "er": 15.31,
+      "spend": 102.6,
       "watchTimeMin": null,
       "clicks": 651,
-      "ctr": 1.22,
+      "ctr": 1.21,
       "cpc": 0.16,
-      "cpm": 1.92,
+      "cpm": 1.91,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -50426,23 +50504,69 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": null
     },
     {
+      "title": "Copilot x FOST - 12.4 - Threads",
+      "platform": "Facebook",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 36476,
+      "paidImpr": 36476,
+      "orgImpr": 0,
+      "views": 36476,
+      "reach": 25574,
+      "eng": 919,
+      "er": 2.52,
+      "spend": 101.54,
+      "watchTimeMin": null,
+      "clicks": 118,
+      "ctr": 0.32,
+      "cpc": 0.86,
+      "cpm": 2.78,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null
+    },
+    {
       "title": "Copilot x FOST - 12.2 - Threads",
       "platform": "Facebook",
       "accountName": null,
       "distKind": "paid",
-      "impr": 20190,
-      "paidImpr": 20190,
+      "impr": 36091,
+      "paidImpr": 36091,
       "orgImpr": 0,
-      "views": 20190,
-      "reach": 15712,
-      "eng": 267,
-      "er": 1.32,
-      "spend": 56.3,
+      "views": 36091,
+      "reach": 26199,
+      "eng": 507,
+      "er": 1.4,
+      "spend": 101.64,
       "watchTimeMin": null,
-      "clicks": 57,
-      "ctr": 0.28,
-      "cpc": 0.99,
-      "cpm": 2.79,
+      "clicks": 95,
+      "ctr": 0.26,
+      "cpc": 1.07,
+      "cpm": 2.82,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null
+    },
+    {
+      "title": "Copilot x FOST - 12.3 - Threads",
+      "platform": "Facebook",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 35422,
+      "paidImpr": 35422,
+      "orgImpr": 0,
+      "views": 35422,
+      "reach": 26201,
+      "eng": 1111,
+      "er": 3.14,
+      "spend": 101.85,
+      "watchTimeMin": null,
+      "clicks": 136,
+      "ctr": 0.38,
+      "cpc": 0.75,
+      "cpm": 2.88,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -50453,10 +50577,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": null,
       "distKind": "paid",
-      "impr": 5474,
-      "paidImpr": 5474,
+      "impr": 5473,
+      "paidImpr": 5473,
       "orgImpr": 0,
-      "views": 5474,
+      "views": 5473,
       "reach": 4504,
       "eng": 29,
       "er": 0.53,
@@ -50466,6 +50590,75 @@ window.POSTS_BY_CAMPAIGN = {
       "ctr": 0.53,
       "cpc": 0.39,
       "cpm": 2.08,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null
+    },
+    {
+      "title": "Copilot x FOST - 12.2 - Threads",
+      "platform": "Threads",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 5014,
+      "paidImpr": 5014,
+      "orgImpr": 0,
+      "views": 5014,
+      "reach": 3645,
+      "eng": 17,
+      "er": 0.34,
+      "spend": 12.36,
+      "watchTimeMin": null,
+      "clicks": 17,
+      "ctr": 0.34,
+      "cpc": 0.73,
+      "cpm": 2.47,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null
+    },
+    {
+      "title": "Copilot x FOST - 12.3 - Threads",
+      "platform": "Threads",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 4865,
+      "paidImpr": 4865,
+      "orgImpr": 0,
+      "views": 4865,
+      "reach": 4165,
+      "eng": 12,
+      "er": 0.25,
+      "spend": 12.15,
+      "watchTimeMin": null,
+      "clicks": 12,
+      "ctr": 0.25,
+      "cpc": 1.01,
+      "cpm": 2.5,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null
+    },
+    {
+      "title": "Copilot x FOST - 12.4 - Threads",
+      "platform": "Threads",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 4852,
+      "paidImpr": 4852,
+      "orgImpr": 0,
+      "views": 4852,
+      "reach": 3613,
+      "eng": 11,
+      "er": 0.23,
+      "spend": 12.46,
+      "watchTimeMin": null,
+      "clicks": 11,
+      "ctr": 0.23,
+      "cpc": 1.13,
+      "cpm": 2.57,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -50489,29 +50682,6 @@ window.POSTS_BY_CAMPAIGN = {
       "ctr": 0.43,
       "cpc": 0.59,
       "cpm": 2.55,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
-      "postedAt": null
-    },
-    {
-      "title": "Copilot x FOST - 12.2 - Threads",
-      "platform": "Threads",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 3203,
-      "paidImpr": 3203,
-      "orgImpr": 0,
-      "views": 3203,
-      "reach": 2461,
-      "eng": 13,
-      "er": 0.41,
-      "spend": 7.41,
-      "watchTimeMin": null,
-      "clicks": 13,
-      "ctr": 0.41,
-      "cpc": 0.57,
-      "cpm": 2.31,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -52838,10 +53008,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "microsoft_copilot_ms.csv",
-    "fileSizeKb": 68.2,
+    "fileSizeKb": 16.6,
     "lastModified": "2026-12-07",
     "exists": true,
-    "postsContributed": 23
+    "postsContributed": 25
   },
   {
     "campaignId": "microsoft_copilot",
@@ -52860,10 +53030,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "meta_ads",
     "sourceLabel": "Meta Ads",
     "filename": "microsoft_copilot_meta_ads.csv",
-    "fileSizeKb": 2.6,
+    "fileSizeKb": 4.0,
     "lastModified": "2026-12-07",
     "exists": true,
-    "postsContributed": 6
+    "postsContributed": 10
   },
   {
     "campaignId": "nylim_fosexplains",
