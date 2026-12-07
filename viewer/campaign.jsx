@@ -291,7 +291,7 @@ function CampaignPage({ campaignId, onBack }) {
         // Both count only placements that have actually delivered, so seeded
         // scaffold rows read 0 until the campaign starts producing numbers.
         const totalEpisodes = _lis.filter(b => b.label === 'Megaphone Listens' && b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
-        const _social = new Set(['X','LinkedIn','IG Stories','Threads','Baker & Dan']);
+        const _social = new Set(['X','LinkedIn','IG Stories','Threads & Facebook','Threads','Baker & Dan']);
         const totalSocialPosts = _imp.filter(b => _social.has(b.label) && b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
         return (
           <div className="kpi-row" style={{gridTemplateColumns:'repeat(5, minmax(0, 1fr))'}}>
