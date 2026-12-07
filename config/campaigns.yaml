@@ -450,11 +450,19 @@ campaigns:
         exclude: []
       - id: ep21
         n: "Ep. 21"
-        title: "Megan Rapinoe"
-        date: "TBD"
-        # Booking tentative — keywords ready so posts land if/when it airs.
-        match: ["PP Episode 21 -", "PFP S3 Episode 21:", "Megan Rapinoe", "Rapinoe"]
+        title: "David Adelman"
+        date: "Dec 1"
+        # 76ers co-owner. Posts name him ("David Adelman", "@david_adelman");
+        # the long-form YouTube title ("Inside the Business Behind the 76ers
+        # and NJ Devils") doesn't, so match it by title. Not bare "76ers" —
+        # other episodes can mention the team.
+        match: ["PP Episode 21 -", "PFP S3 Episode 21:", "David Adelman", "Adelman",
+                "76ers co-owner", "Business Behind the 76ers"]
         exclude: []
+        # YouTube Short from the 12/2 "experience" cutdown — its title never
+        # names him, so pin by video id (posted 16:30 with the other 12/2 posts).
+        manual_posts:
+          - "zvlTJfZO-iQ"   # YT Short — "How sports teams are building entire experiences around games"
 
   - id: spectrum
     partner: Spectrum
