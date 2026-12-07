@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-07T20:30:03Z";
+window.LAST_REFRESHED = "2026-12-07T20:30:34Z";
 
 
 
@@ -26341,21 +26341,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 4.94,
           "spend": 2024.31,
           "posts": 2
-        },
-        {
-          "name": "YouTube Shorts",
-          "distKind": "organic+boosted",
-          "impr": 374391,
-          "paidImpr": 372276,
-          "orgImpr": 2115,
-          "views": 460898,
-          "eng": 23616,
-          "paidEng": 23254,
-          "orgEng": 362,
-          "er": 6.31,
-          "cpm": 4.44,
-          "spend": 1652.15,
-          "posts": 2
         }
       ],
       "posts": [
@@ -26403,21 +26388,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "spend": 1681.0,
           "url": "https://www.instagram.com/p/DefaCdFFKX_/",
           "postedAt": "2026-10-14T18:03:00"
-        },
-        {
-          "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp",
-          "platform": "YouTube Shorts",
-          "accountName": "Front Office Sports",
-          "distKind": "organic+boosted",
-          "impr": 161847,
-          "paidImpr": 161847,
-          "orgImpr": 0,
-          "views": 3125,
-          "eng": 6293,
-          "er": 3.89,
-          "spend": 624.43,
-          "url": "https://www.youtube.com/shorts/aHspbIlCADk",
-          "postedAt": "2026-12-02T19:30:00"
         },
         {
           "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp Presented by State Street Investmen",
@@ -26667,21 +26637,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "spend": 1607.61,
           "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
           "postedAt": "2026-10-09T13:30:00"
-        },
-        {
-          "title": "Is Cheryl Reeve the greatest to ever do it?",
-          "platform": "YouTube Shorts",
-          "accountName": "Front Office Sports",
-          "distKind": "organic+boosted",
-          "impr": 456646,
-          "paidImpr": 455671,
-          "orgImpr": 975,
-          "views": 660160,
-          "eng": 61824,
-          "er": 13.54,
-          "spend": 1607.61,
-          "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
-          "postedAt": "2026-10-09T12:30:00"
         },
         {
           "title": "Cheryl Reeve just won her fifth @StateStreetIM SPY WNBA Coach of the Year Award, the most by any coach in major American",
@@ -48210,7 +48165,7 @@ window.POSTS_BY_CAMPAIGN = {
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 3.84,
+      "cpm": 3.86,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/62QGHysIhDY",
@@ -48447,29 +48402,6 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": "2026-10-14T18:03:00"
     },
     {
-      "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic+boosted",
-      "impr": 161847,
-      "paidImpr": 161847,
-      "orgImpr": 0,
-      "views": 3125,
-      "reach": 0,
-      "eng": 6293,
-      "er": 3.89,
-      "spend": 624.43,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": 3.86,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/aHspbIlCADk",
-      "postedAt": "2026-12-02T19:30:00"
-    },
-    {
       "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp Presented by State Street Investmen",
       "platform": "TikTok",
       "accountName": "Front Office Sports",
@@ -48652,29 +48584,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
       "postedAt": "2026-10-09T13:30:00"
-    },
-    {
-      "title": "Is Cheryl Reeve the greatest to ever do it?",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic+boosted",
-      "impr": 456646,
-      "paidImpr": 455671,
-      "orgImpr": 975,
-      "views": 660160,
-      "reach": 0,
-      "eng": 61824,
-      "er": 13.54,
-      "spend": 1607.61,
-      "watchTimeMin": 63576.6,
-      "clicks": null,
-      "ctr": 0.01,
-      "cpc": 599.18,
-      "cpm": 3.53,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
-      "postedAt": "2026-10-09T12:30:00"
     },
     {
       "title": "Cheryl Reeve just won her fifth @StateStreetIM SPY WNBA Coach of the Year Award, the most by any coach in major American",
