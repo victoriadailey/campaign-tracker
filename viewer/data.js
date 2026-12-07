@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-07T17:06:36Z";
+window.LAST_REFRESHED = "2026-12-07T17:07:16Z";
 
 
 
@@ -7700,23 +7700,23 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 4598094,
+      "delivered": 4652316,
       "goal": 4250000
     },
     "budget": {
-      "delivered": 7433.85,
+      "delivered": 7471.1,
       "goal": 6000.0
     },
     "color": "ft-10",
     "leadFormat": "Social Video",
     "topChannel": "YouTube",
-    "er": 1.34,
-    "cpm": 1.62,
+    "er": 1.32,
+    "cpm": 1.61,
     "episodes": 2,
     "posts": 6,
     "blurb": "1x FOS Explains video posted in-feed and 1 cutdown posted dark",
     "views": 1210896,
-    "engagements": 61439,
+    "engagements": 61512,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -7724,12 +7724,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 2819665,
-        "eng": 4991,
+        "impressions": 2873887,
+        "eng": 5064,
         "er": 0.18,
         "cpm": 0.79,
         "color": "#E00922",
-        "delta": -64.6,
+        "delta": -64.8,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
@@ -7835,7 +7835,7 @@ window.CAMPAIGNS = [
       {
         "label": "FOS Explains Full Episode",
         "impressions": {
-          "delivered": 3352558,
+          "delivered": 3406780,
           "goal": 3250000
         }
       },
@@ -7850,7 +7850,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-07T17:06:06Z"
+    "lastUpdatedExports": "2026-12-07T17:06:08Z"
   },
   {
     "id": "nwsl_championship_brandx",
@@ -8796,8 +8796,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 143313151,
-    "eng": 3415407,
+    "impressions": 143367373,
+    "eng": 3415480,
     "er": 2.38,
     "cpm": 1.13,
     "color": "#E00922",
@@ -26953,26 +26953,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How NIL Deals Really Work",
       "date": "Nov 4",
       "total": {
-        "impr": 3352558,
+        "impr": 3406780,
         "views": 423491,
         "er": 0.16,
-        "eng": 52302,
-        "spend": 4751.51
+        "eng": 52375,
+        "spend": 4788.76
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 2819665,
-          "paidImpr": 2810643,
+          "impr": 2873887,
+          "paidImpr": 2864865,
           "orgImpr": 9022,
           "views": 24623,
-          "eng": 4991,
-          "paidEng": 4942,
+          "eng": 5064,
+          "paidEng": 5015,
           "orgEng": 49,
           "er": 0.18,
           "cpm": 0.79,
-          "spend": 2212.83,
+          "spend": 2250.08,
           "posts": 1
         },
         {
@@ -27027,13 +27027,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 2819665,
-          "paidImpr": 2810643,
+          "impr": 2873887,
+          "paidImpr": 2864865,
           "orgImpr": 9022,
           "views": 24623,
-          "eng": 4991,
+          "eng": 5064,
           "er": 0.18,
-          "spend": 2212.83,
+          "spend": 2250.08,
           "url": "https://youtu.be/QgXx6XEsDiE",
           "postedAt": "2026-11-04T14:01:00"
         },
@@ -50652,14 +50652,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 2819665,
-      "paidImpr": 2810643,
+      "impr": 2873887,
+      "paidImpr": 2864865,
       "orgImpr": 9022,
       "views": 24623,
       "reach": 0,
-      "eng": 4991,
+      "eng": 5064,
       "er": 0.18,
-      "spend": 2212.83,
+      "spend": 2250.08,
       "watchTimeMin": 98358.3,
       "clicks": null,
       "ctr": 0.6,
