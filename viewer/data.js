@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-07T08:43:55Z";
+window.LAST_REFRESHED = "2026-12-07T09:01:11Z";
 
 
 
@@ -7257,20 +7257,20 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 1412528,
+      "delivered": 2022658,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 1345.7,
+      "delivered": 2529.7,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 2.86,
-    "cpm": 1.07,
+    "er": 1.99,
+    "cpm": 1.4,
     "episodes": 0,
-    "posts": 64,
+    "posts": 71,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 140909,
     "engagements": 40328,
@@ -7458,6 +7458,7 @@ window.CAMPAIGNS = [
         "label": "X",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 11,
         "lastUpdated": "2026-12-04",
@@ -7471,6 +7472,7 @@ window.CAMPAIGNS = [
         "label": "AudienceLift",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
         "lastUpdated": null,
@@ -7484,12 +7486,13 @@ window.CAMPAIGNS = [
         "label": "Spotify/Reddit/Overcast (Paid)",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": null,
-        "staleDays": null,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 0,
+          "delivered": 550000,
           "goal": 2000000
         }
       },
@@ -7497,6 +7500,7 @@ window.CAMPAIGNS = [
         "label": "LinkedIn",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 2,
         "lastUpdated": "2026-12-03",
@@ -7510,6 +7514,7 @@ window.CAMPAIGNS = [
         "label": "Threads",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 11,
         "lastUpdated": "2026-12-04",
@@ -7523,6 +7528,7 @@ window.CAMPAIGNS = [
         "label": ".com display",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
         "lastUpdated": null,
@@ -7536,12 +7542,13 @@ window.CAMPAIGNS = [
         "label": "Baker & Dan",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
-        "posts": 2,
-        "lastUpdated": "2026-12-01",
-        "staleDays": 6,
+        "posts": 8,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 8855,
+          "delivered": 34691,
           "goal": 200000
         }
       },
@@ -7549,6 +7556,7 @@ window.CAMPAIGNS = [
         "label": ".com homepage",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
         "lastUpdated": null,
@@ -7562,6 +7570,7 @@ window.CAMPAIGNS = [
         "label": "IG Stories",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 5,
         "lastUpdated": "2026-12-04",
@@ -7575,12 +7584,13 @@ window.CAMPAIGNS = [
         "label": "Spotify Discovery Events",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-01",
-        "staleDays": 6,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 10030,
+          "delivered": 19562,
           "goal": 125000
         }
       },
@@ -7588,12 +7598,13 @@ window.CAMPAIGNS = [
         "label": "FOS App",
         "group": "impressions",
         "card": null,
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-01",
-        "staleDays": 6,
+        "lastUpdated": "2026-12-04",
+        "staleDays": 3,
         "impressions": {
-          "delivered": 611,
+          "delivered": 716,
           "goal": 30000
         }
       },
@@ -7601,6 +7612,7 @@ window.CAMPAIGNS = [
         "label": "AudienceLift Audio",
         "group": "listens",
         "card": "AudienceLift",
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
         "lastUpdated": null,
@@ -7614,12 +7626,13 @@ window.CAMPAIGNS = [
         "label": "Megaphone Listens",
         "group": "listens",
         "card": "Megaphone",
+        "kpi": null,
         "inTotal": true,
-        "posts": 2,
-        "lastUpdated": "2026-12-01",
-        "staleDays": 6,
+        "posts": 5,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 2780,
+          "delivered": 9868,
           "goal": 63000
         }
       },
@@ -7627,6 +7640,7 @@ window.CAMPAIGNS = [
         "label": "Paid Promo",
         "group": "listens",
         "card": "Megaphone",
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
         "lastUpdated": null,
@@ -7640,12 +7654,13 @@ window.CAMPAIGNS = [
         "label": "Organic App",
         "group": "listens",
         "card": "App",
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-01",
-        "staleDays": 6,
+        "lastUpdated": "2026-12-04",
+        "staleDays": 3,
         "impressions": {
-          "delivered": 13,
+          "delivered": 28,
           "goal": 600
         }
       },
@@ -7653,6 +7668,7 @@ window.CAMPAIGNS = [
         "label": "Back Catalog",
         "group": "listens",
         "card": "Megaphone",
+        "kpi": null,
         "inTotal": true,
         "posts": 1,
         "lastUpdated": null,
@@ -7666,17 +7682,18 @@ window.CAMPAIGNS = [
         "label": "In-Show Audio Ads",
         "group": "impressions",
         "card": null,
-        "inTotal": false,
+        "kpi": "audio",
+        "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-01",
-        "staleDays": 6,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 9052,
+          "delivered": 17554,
           "goal": 0
         }
       }
     ],
-    "placements": 65,
+    "placements": 71,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-12-07T08:43:17Z"
