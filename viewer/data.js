@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-07T14:49:49Z";
+window.LAST_REFRESHED = "2026-12-07T16:03:11Z";
 
 
 
@@ -7257,20 +7257,20 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2227490,
+      "delivered": 2282594,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 3683.93,
+      "delivered": 5683.93,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 2.16,
-    "cpm": 1.84,
+    "er": 2.1,
+    "cpm": 2.76,
     "episodes": 0,
-    "posts": 77,
+    "posts": 74,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 240419,
     "engagements": 48048,
@@ -7507,10 +7507,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": null,
-        "staleDays": null,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 0,
+          "delivered": 52918,
           "goal": 2400000
         }
       },
@@ -7543,7 +7543,7 @@ window.CAMPAIGNS = [
         }
       },
       {
-        "label": "Threads",
+        "label": "Threads & Facebook",
         "group": "impressions",
         "card": null,
         "kpi": null,
@@ -7553,21 +7553,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 228691,
-          "goal": 500000
-        }
-      },
-      {
-        "label": ".com display",
-        "group": "impressions",
-        "card": null,
-        "kpi": null,
-        "inTotal": true,
-        "posts": 1,
-        "lastUpdated": null,
-        "staleDays": null,
-        "impressions": {
-          "delivered": 0,
-          "goal": 200000
+          "goal": 750000
         }
       },
       {
@@ -7595,7 +7581,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 5118,
-          "goal": 150000
+          "goal": 50000
         }
       },
       {
@@ -7633,25 +7619,11 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-04",
-        "staleDays": 3,
+        "lastUpdated": "2026-12-07",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 716,
+          "delivered": 1209,
           "goal": 30000
-        }
-      },
-      {
-        "label": "AudienceLift Audio",
-        "group": "listens",
-        "card": "AudienceLift",
-        "kpi": null,
-        "inTotal": true,
-        "posts": 1,
-        "lastUpdated": null,
-        "staleDays": null,
-        "impressions": {
-          "delivered": 0,
-          "goal": 100000
         }
       },
       {
@@ -7660,11 +7632,11 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "kpi": null,
         "inTotal": true,
-        "posts": 5,
+        "posts": 6,
         "lastUpdated": "2026-12-07",
         "staleDays": 0,
         "impressions": {
-          "delivered": 9868,
+          "delivered": 11589,
           "goal": 63000
         }
       },
@@ -7680,20 +7652,6 @@ window.CAMPAIGNS = [
         "impressions": {
           "delivered": 0,
           "goal": 42000
-        }
-      },
-      {
-        "label": "Organic App",
-        "group": "listens",
-        "card": "App",
-        "kpi": null,
-        "inTotal": true,
-        "posts": 1,
-        "lastUpdated": "2026-12-04",
-        "staleDays": 3,
-        "impressions": {
-          "delivered": 28,
-          "goal": 600
         }
       },
       {
@@ -7725,7 +7683,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
-    "placements": 77,
+    "placements": 74,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-12-07T14:45:47Z"
