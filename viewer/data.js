@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-07T14:46:53Z";
+window.LAST_REFRESHED = "2026-12-07T14:49:49Z";
 
 
 
@@ -50428,7 +50428,7 @@ window.POSTS_BY_CAMPAIGN = {
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 1.83,
+      "cpm": null,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2129931180287905979",
