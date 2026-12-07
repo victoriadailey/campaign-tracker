@@ -2456,10 +2456,17 @@ campaigns:
           - "7713693351157009677"   # TikTok 11/29
           - "2126443453202481432"   # X 11/27
           - "x02RhKJvL8A"           # YouTube Short 11/27 ("…biggest lessons going from the NFL to Wall Street")
+          - "1664211292385121"      # Facebook 12/1 (boosted; same "biggest lessons" caption)
       - label: "Brandon Copeland — Made for Social Cut"
         impression_goal: 1_500_000
         # (post_ids components also get their own per-post table under the cards)
-        post_ids: []   # add the Copeland cut's native post ids once live in Measure
+        # "What's the one financial mistake young athletes make? Brandon Copeland
+        # weighs in." + its matching posts on the other platforms (12/6–12/7).
+        post_ids:
+          - "4046480168753899551"   # Instagram 12/6 (instagram.com/p/Dgn_EY5PSgf)
+          - "7715565602953268494"   # TikTok 12/6
+          - "gqfPZHbxwA8"           # YouTube Short 12/6
+          - "1671199151686335"      # Facebook 12/7
       - label: "Added Value — Kristyn Cook (Episode + Cutdown)"
         impression_goal: 3_000_000
         episode_ids: [cook_added]
