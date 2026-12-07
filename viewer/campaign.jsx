@@ -532,8 +532,12 @@ function CampaignPage({ campaignId, onBack }) {
         const imprItems = c.pacingComponents.filter(b => b.group !== 'listens' && b.kpi !== 'audio');
         const lisRaw = c.pacingComponents.filter(b => b.group === 'listens');
         const lisItems = rollup(lisRaw);
-        // Delivered-placement counts for the section headers.
-        const imprPosts = imprItems.filter(b => b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
+        // Delivered-placement counts for the section headers. Only genuine
+        // social posts count toward the "N posts" subtitle — aggregate rows
+        // (AudienceLift web player, paid audio bundle, .com homepage, Spotify
+        // discovery events, FOS App) are single lump-sum line-items, not posts.
+        const _socialChannels = new Set(['X','LinkedIn','IG Stories','Threads & Facebook','Threads','Baker & Dan']);
+        const imprPosts = imprItems.filter(b => _socialChannels.has(b.label) && b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
         const lisEps = lisRaw.filter(b => b.label === 'Megaphone Listens' && b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
         return (
           <>
