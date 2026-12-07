@@ -1267,6 +1267,7 @@ def main() -> int:
                 Platform.X: "X",
                 Platform.LINKEDIN: "LinkedIn",
                 Platform.INSTAGRAM: "IG Stories",
+                Platform.THREADS: "Threads",
                 Platform.FACEBOOK: "Other",
                 Platform.YOUTUBE: "Other",
                 Platform.TIKTOK: "Other",
@@ -1303,6 +1304,10 @@ def main() -> int:
                 # Catalog). The underlying buckets stay separate in the data so the
                 # campaign total and back-catalog tracking are unaffected.
                 "card": b.get("card"),
+                # Routes a bucket to a dedicated hero tile (e.g. "audio" = the
+                # In-Show Audio Ads tile) and keeps it out of the channel grid,
+                # while still counting toward the blended campaign total.
+                "kpi": b.get("kpi"),
                 # False → tracked but excluded from the campaign total (shown so
                 # the card can label itself "separate from goals" vs "counts toward total").
                 "in_total": b.get("in_total", True) is not False,

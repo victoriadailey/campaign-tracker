@@ -30,6 +30,7 @@ PLATFORM_LABEL_MAP: dict[str, Platform] = {
     "Snapchat": Platform.SNAPCHAT,
     "Threads": Platform.THREADS,
     "Snapchat Profile": Platform.SNAPCHAT,  # MS export uses this label for the profile feed
+    "Threads": Platform.THREADS,
 }
 
 PLATFORM_METRIC_MAPS: dict[Platform, dict[str, str]] = {
@@ -118,10 +119,11 @@ PLATFORM_METRIC_MAPS: dict[Platform, dict[str, str]] = {
         "er": "LinkedIn Engagement Rate - Total",
     },
     Platform.THREADS: {
-        # Threads reports Views (its delivery count, like X) and total engagements.
-        # Views double as impressions (see the fallback in the parser below).
+        # Threads exposes no impressions column — views ARE the delivered
+        # count (like X). The views→impressions fallback below maps it downstream.
         "views_total": "Threads Views - Total",
         "engagements_total": "Threads Total Engagements - Total",
+        "er": "Threads Engagement Rate - Total",
     },
     Platform.SNAPCHAT: {
         # MS export uses "Snapchat Profile" prefix (not "Snapchat Publisher").
@@ -314,11 +316,14 @@ def _row_to_post(raw: dict[str, Any], platform: Platform) -> NormalizedPost:
             and post.impressions_paid:
         post.impressions_total = post.impressions_paid + (post.views_organic or 0)
 
-    # IG Stories and X don't expose an impressions column in the export (IG
-    # Stories report Views/Reach; X "impressions" == Views). Use Views as the
-    # delivered-impressions proxy when nothing else set a total, so these posts
-    # don't read 0. (User-confirmed mapping for the Copilot campaign.)
-    if post.impressions_total is None and platform in (Platform.INSTAGRAM, Platform.X, Platform.THREADS):
+    # IG Stories, X, Threads and LinkedIn don't reliably expose an impressions
+    # column in the export (IG Stories report Views/Reach; X "impressions" ==
+    # Views; Threads reports Views only; LinkedIn impressions are often blank).
+    # Use Views as the delivered-impressions proxy when nothing else set a
+    # total, so these posts don't read 0. (User-confirmed mapping for Copilot.)
+    if post.impressions_total is None and platform in (
+        Platform.INSTAGRAM, Platform.X, Platform.THREADS, Platform.LINKEDIN
+    ):
         post.impressions_total = post.views_total
 
     # Facebook dark ads: Measure leaves "Total Engagements - Total" blank and

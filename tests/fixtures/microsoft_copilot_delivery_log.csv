@@ -1,9 +1,9 @@
 episode_id,episode_date,episode_title,channel,post_type,post_url,published_at,copilot_tagged,paid_boost,paid_spend_usd,impressions,engagements,link_clicks,listens_attributed,notes,updated_at
-ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Megaphone Listens,podcast,,,TRUE,,,,,,2559,Megaphone downloads+streams combined — cumulative (not final),2026-12-01
-ep-2026-12-01,2026-12-01,FOS Today — Tue Dec 1,Megaphone Listens,podcast,,,TRUE,,,,,,221,Megaphone downloads+streams combined — cumulative (not final),2026-12-01
-ep-2026-12-02,2026-12-02,FOS Today — Wed Dec 2,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
-ep-2026-12-03,2026-12-03,FOS Today — Thu Dec 3,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
-ep-2026-12-04,2026-12-04,FOS Today — Fri Dec 4,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
+ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Megaphone Listens,podcast,,,TRUE,,,,,,2610,Megaphone listens — cumulative (not final),2026-12-07
+ep-2026-12-01,2026-12-01,FOS Today — Tue Dec 1,Megaphone Listens,podcast,,,TRUE,,,,,,1960,Megaphone listens — cumulative (not final),2026-12-07
+ep-2026-12-02,2026-12-02,FOS Today — Wed Dec 2,Megaphone Listens,podcast,,,TRUE,,,,,,1928,Megaphone listens — cumulative (not final),2026-12-07
+ep-2026-12-03,2026-12-03,FOS Today — Thu Dec 3,Megaphone Listens,podcast,,,TRUE,,,,,,1852,Megaphone listens — cumulative (not final),2026-12-07
+ep-2026-12-04,2026-12-04,FOS Today — Fri Dec 4,Megaphone Listens,podcast,,,TRUE,,,,,,1518,Megaphone listens — cumulative (not final),2026-12-07
 ep-2026-12-07,2026-12-07,FOS Today — Mon Dec 7,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
 ep-2026-12-08,2026-12-08,FOS Today — Tue Dec 8,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
 ep-2026-12-09,2026-12-09,FOS Today — Wed Dec 9,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
@@ -24,14 +24,20 @@ ep-2026-12-30,2026-12-30,FOS Today — Wed Dec 30,Megaphone Listens,podcast,,,TR
 ep-2026-12-31,2026-12-31,FOS Today — Thu Dec 31,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
 (back catalog),,,Back Catalog,podcast,,,TRUE,,,,,,,"pre-window episodes w/ Copilot ad read — in-flight listens (tracked separately, no goal). = show-level window Downloads MINUS the new-episode rows above",
 (flight),,,AudienceLift,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows",
-(flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,,,,,,flight scaffold — paid spend to be pro-rated; enter impressions here or per-post,
+(flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,1184,550000,,,,"Overcast paid — ESTIMATED delivered (spend $1,184). Spotify/Reddit paid not yet launched.",2026-12-07
 (flight),,,.com display,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows",
-ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127447833498558927,2026-11-30T11:01,TRUE,,,4494,,,,Baker X post — Rodgers legacy clip; public Views at pull,2026-11-30
-ep-2026-12-01,2026-12-01,FOS Today — Tue Dec 1,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127766693258678406,2026-12-01T08:08,TRUE,,,4361,,,,Baker X post — MLB lockout; public Views at pull,2026-12-01
+ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127447833498558927,2026-11-30T18:01,TRUE,,,5424,,,,Baker X post — Rodgers legacy clip; public Views at pull,2026-12-07
+ep-2026-12-01,2026-12-01,FOS Today — Tue Dec 1,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127766693258678406,2026-12-01T15:08,TRUE,,,4719,,,,Baker X post — MLB lockout; public Views at pull,2026-12-07
+ep-2026-12-02,2026-12-02,FOS Today — Wed Dec 2,Baker & Dan,tweet,https://x.com/BakerMachado/status/2128131546464838130,2026-12-02T15:17,TRUE,,,4646,,,,Baker X post — MLB lockout day 1; public Views at pull,2026-12-07
+ep-2026-12-03,2026-12-03,FOS Today — Thu Dec 3,Baker & Dan,tweet,https://x.com/BakerMachado/status/2128502291174998419,2026-12-03T15:51,TRUE,,,7077,,,,Baker X post — MLB valuations; public Views at pull,2026-12-07
+ep-2026-12-04,2026-12-04,FOS Today — Fri Dec 4,Baker & Dan,tweet,https://x.com/BakerMachado/status/2128865270026363338,2026-12-04T15:53,TRUE,,,5639,,,,Baker X post — LSU/SEC; public Views at pull,2026-12-07
+(flight),,,Baker & Dan,linkedin,https://www.linkedin.com/feed/update/urn:li:activity:7534633386720616448,,TRUE,,,1197,,,,Baker LinkedIn post — client-reported impressions,2026-12-07
+(flight),,,Baker & Dan,linkedin,https://www.linkedin.com/feed/update/urn:li:activity:7533903062931890176,,TRUE,,,749,,,,Baker LinkedIn post — client-reported impressions,2026-12-07
+(flight),,,Baker & Dan,linkedin,https://www.linkedin.com/feed/update/urn:li:activity:7533173668114399232,,TRUE,,,5240,,,,Baker LinkedIn post — client-reported impressions,2026-12-07
 (flight),,,.com homepage,,,,TRUE,,,,,,,"flight scaffold — enter cumulative impressions here, or split into per-post rows",
-(flight),,,Spotify Discovery Events,,,,TRUE,,,10030,,,,Spotify discovery events — data from 2026-11-26,2026-12-01
-(flight),,,FOS App,,,,TRUE,,,611,,,,App integration (Now & Listen) — data from 2026-11-19 (live since 11-18),2026-12-01
+(flight),,,Spotify Discovery Events,,,,TRUE,,,19562,,,,Spotify discovery events — cumulative,2026-12-07
+(flight),,,FOS App,,,,TRUE,,,716,,,,App integration (Now & Listen) — data from 2026-11-19 (live since 11-18),2026-12-04
 (flight),,,AudienceLift Audio,,,,TRUE,,,,,,,"flight scaffold — enter cumulative listens in listens_attributed, or split into per-post rows",
 (flight),,,Paid Promo,,,,TRUE,,,,,,,"flight scaffold — enter cumulative listens in listens_attributed, or split into per-post rows",
-(flight),,,Organic App,,,,TRUE,,,,,,13,App listens (Now & Listen) — in-app plays,2026-12-01
-(flight),,,In-Show Audio Ads,,,,TRUE,,,9052,,,,Audio ads served within the show (DAI) — data from 2026-11-25. Tracked separately; no goal.,2026-12-01
+(flight),,,Organic App,,,,TRUE,,,,,,28,App listens (Now & Listen) — in-app plays (5+17+6),2026-12-04
+(flight),,,In-Show Audio Ads,,,,TRUE,,,17554,,,,Audio ads served within the show (DAI) — cumulative. Counts toward blended total; no own goal.,2026-12-07

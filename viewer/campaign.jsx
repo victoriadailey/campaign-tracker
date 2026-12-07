@@ -269,14 +269,23 @@ function CampaignPage({ campaignId, onBack }) {
         const _lisG = _lisS.reduce((s,b)=>s+(b.impressions.goal||0),0);
         const _lisD = _lisS.reduce((s,b)=>s+(b.impressions.delivered||0),0);
         const listensPct = _lisG ? (_lisD/_lisG*100) : 0;
-        // Audio impressions = in-show :30 Copilot ads (DAI). No goal, tracked
-        // separately from both the impressions and listens goals, so it gets its
-        // own hero tile instead of a channel card.
-        const _audio = _imp.filter(b => b.inTotal === false);
+        // The 14M goal is a blend of three delivery types that sum to the hero
+        // total: (1) visual/key-art impressions, (2) in-show :30 audio ads,
+        // (3) the in-episode Copilot mention (listens). Each gets its own tile.
+        const _audio = _imp.filter(b => b.kpi === 'audio');
         const audioImpr = _audio.reduce((s,b)=>s+(b.impressions.delivered||0),0);
         const _audioUpd = _audio.map(b => b.lastUpdated).filter(Boolean).sort();
         const audioLU = _audioUpd.length ? _audioUpd[_audioUpd.length - 1] : null;
         const audioSD = _audio.reduce((min,b)=> (b.lastUpdated && b.staleDays != null && (min==null || b.staleDays<min)) ? b.staleDays : min, null);
+        // Tile 1 = VISUAL impressions = the blended hero total minus the two
+        // audio tiles (audio ads + in-episode listens). Deriving it from the hero
+        // this way guarantees the three tiles always sum to the hero number, and
+        // folds in any visual/display delivery that has no dedicated pacing-goal
+        // row (e.g. Facebook feed video from the Meta Ads export).
+        const _visual = _imp.filter(b => b.kpi !== 'audio');
+        const visualImpr = (c.impressions.delivered||0) - audioImpr - totalListens;
+        const _visualG = _visual.reduce((s,b)=>s+(b.impressions.goal||0),0);
+        const visualPct = _visualG ? (visualImpr/_visualG*100) : 0;
         // Episodes = in-flight podcast episodes (the Megaphone Listens bucket).
         // Social posts = promo placements on social platforms.
         // Both count only placements that have actually delivered, so seeded
@@ -288,19 +297,19 @@ function CampaignPage({ campaignId, onBack }) {
           <div className="kpi-row" style={{gridTemplateColumns:'repeat(5, minmax(0, 1fr))'}}>
             <div className="kpi">
               <div className="kpi-lbl">Total Impressions</div>
-              <div className="kpi-val" style={_sz}>{fmt.numFull(c.impressions.delivered)}</div>
-              <div className="kpi-foot"><span className="muted">{impPct.toFixed(1)}% to goal</span></div>
+              <div className="kpi-val" style={_sz}>{fmt.numFull(visualImpr)}</div>
+              <div className="kpi-foot"><span className="muted">Copilot key art · {visualPct.toFixed(1)}% to goal</span></div>
             </div>
             <div className="kpi">
               <div className="kpi-lbl">Audio Impressions</div>
               <div className="kpi-val" style={_sz}>{fmt.numFull(audioImpr)}</div>
-              <div className="kpi-foot"><span className="muted">Copilot :30 ads · tracked separately</span></div>
+              <div className="kpi-foot"><span className="muted">Copilot :30 audio ads</span></div>
               {freshNote(audioLU, audioSD)}
             </div>
             <div className="kpi">
               <div className="kpi-lbl">Total Listens</div>
               <div className="kpi-val" style={_sz}>{fmt.numFull(totalListens)}</div>
-              <div className="kpi-foot"><span className="muted">{listensPct.toFixed(1)}% to goal</span></div>
+              <div className="kpi-foot"><span className="muted">Copilot in-episode mention · {listensPct.toFixed(1)}% to goal</span></div>
             </div>
             <div className="kpi">
               <div className="kpi-lbl">Episodes (During Flight)</div>
@@ -518,9 +527,9 @@ function CampaignPage({ campaignId, onBack }) {
             </div>
           );
         }
-        // In-Show Audio Ads (inTotal === false) is surfaced as its own hero tile
+        // In-Show Audio Ads (kpi === 'audio') is surfaced as its own hero tile
         // (Audio Impressions), so it's excluded from the per-channel grid here.
-        const imprItems = c.pacingComponents.filter(b => b.group !== 'listens' && b.inTotal !== false);
+        const imprItems = c.pacingComponents.filter(b => b.group !== 'listens' && b.kpi !== 'audio');
         const lisRaw = c.pacingComponents.filter(b => b.group === 'listens');
         const lisItems = rollup(lisRaw);
         // Delivered-placement counts for the section headers.
