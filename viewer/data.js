@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-07T16:06:26Z";
+window.LAST_REFRESHED = "2026-12-07T17:06:36Z";
 
 
 
@@ -7700,11 +7700,11 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 4589822,
+      "delivered": 4598094,
       "goal": 4250000
     },
     "budget": {
-      "delivered": 7407.89,
+      "delivered": 7433.85,
       "goal": 6000.0
     },
     "color": "ft-10",
@@ -7715,8 +7715,8 @@ window.CAMPAIGNS = [
     "episodes": 2,
     "posts": 6,
     "blurb": "1x FOS Explains video posted in-feed and 1 cutdown posted dark",
-    "views": 1203602,
-    "engagements": 61437,
+    "views": 1210896,
+    "engagements": 61439,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -7724,7 +7724,7 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 2819447,
+        "impressions": 2819665,
         "eng": 4991,
         "er": 0.18,
         "cpm": 0.79,
@@ -7734,8 +7734,8 @@ window.CAMPAIGNS = [
           "er": 0.5,
           "cpm": 0.55
         },
-        "organicImpressions": 8804,
-        "views": 24512
+        "organicImpressions": 9022,
+        "views": 24623
       },
       {
         "name": "YouTube Pre-roll",
@@ -7804,10 +7804,10 @@ window.CAMPAIGNS = [
       {
         "name": "Facebook",
         "italic": "book",
-        "impressions": 206402,
-        "eng": 42,
+        "impressions": 214456,
+        "eng": 44,
         "er": 0.02,
-        "cpm": 5.68,
+        "cpm": 5.59,
         "color": "#1877F2",
         "delta": -98.7,
         "bench": {
@@ -7815,7 +7815,7 @@ window.CAMPAIGNS = [
           "cpm": 4.8
         },
         "organicImpressions": 0,
-        "views": 206402
+        "views": 213585
       }
     ],
     "topPosts": [],
@@ -7835,7 +7835,7 @@ window.CAMPAIGNS = [
       {
         "label": "FOS Explains Full Episode",
         "impressions": {
-          "delivered": 3344286,
+          "delivered": 3352558,
           "goal": 3250000
         }
       },
@@ -7850,7 +7850,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-06T18:23:38Z"
+    "lastUpdatedExports": "2026-12-07T17:06:06Z"
   },
   {
     "id": "nwsl_championship_brandx",
@@ -8796,7 +8796,7 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 143312933,
+    "impressions": 143313151,
     "eng": 3415407,
     "er": 2.38,
     "cpm": 1.13,
@@ -8806,8 +8806,8 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 51837,
-    "views": 29393150
+    "organicImpressions": 52055,
+    "views": 29393261
   },
   {
     "name": "TikTok",
@@ -8860,8 +8860,8 @@ window.CHANNELS = [
   {
     "name": "Facebook",
     "italic": "book",
-    "impressions": 10387546,
-    "eng": 46139,
+    "impressions": 10395600,
+    "eng": 46141,
     "er": 0.44,
     "cpm": 3.71,
     "color": "#1877F2",
@@ -8871,7 +8871,7 @@ window.CHANNELS = [
       "cpm": 4.8
     },
     "organicImpressions": 5966,
-    "views": 5175856
+    "views": 5183039
   },
   {
     "name": "LinkedIn",
@@ -26953,20 +26953,20 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How NIL Deals Really Work",
       "date": "Nov 4",
       "total": {
-        "impr": 3344286,
-        "views": 416197,
+        "impr": 3352558,
+        "views": 423491,
         "er": 0.16,
-        "eng": 52300,
-        "spend": 4725.55
+        "eng": 52302,
+        "spend": 4751.51
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 2819447,
+          "impr": 2819665,
           "paidImpr": 2810643,
-          "orgImpr": 8804,
-          "views": 24512,
+          "orgImpr": 9022,
+          "views": 24623,
           "eng": 4991,
           "paidEng": 4942,
           "orgEng": 49,
@@ -26993,16 +26993,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Facebook",
           "distKind": "paid",
-          "impr": 206402,
-          "paidImpr": 206402,
+          "impr": 214456,
+          "paidImpr": 214456,
           "orgImpr": 0,
-          "views": 206402,
-          "eng": 42,
-          "paidEng": 42,
+          "views": 213585,
+          "eng": 44,
+          "paidEng": 44,
           "orgEng": 0,
           "er": 0.02,
-          "cpm": 5.68,
-          "spend": 1173.04,
+          "cpm": 5.59,
+          "spend": 1199.0,
           "posts": 1
         },
         {
@@ -27027,10 +27027,10 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 2819447,
+          "impr": 2819665,
           "paidImpr": 2810643,
-          "orgImpr": 8804,
-          "views": 24512,
+          "orgImpr": 9022,
+          "views": 24623,
           "eng": 4991,
           "er": 0.18,
           "spend": 2212.83,
@@ -27057,13 +27057,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "Facebook",
           "accountName": "Front Office Sports",
           "distKind": "paid",
-          "impr": 206402,
-          "paidImpr": 206402,
+          "impr": 214456,
+          "paidImpr": 214456,
           "orgImpr": 0,
-          "views": 206402,
-          "eng": 42,
+          "views": 213585,
+          "eng": 44,
           "er": 0.02,
-          "spend": 1173.04,
+          "spend": 1199.0,
           "url": "https://www.facebook.com/1632729282199989/",
           "postedAt": "2026-11-04T09:11:00"
         },
@@ -50652,18 +50652,18 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 2819447,
+      "impr": 2819665,
       "paidImpr": 2810643,
-      "orgImpr": 8804,
-      "views": 24512,
+      "orgImpr": 9022,
+      "views": 24623,
       "reach": 0,
       "eng": 4991,
       "er": 0.18,
       "spend": 2212.83,
-      "watchTimeMin": 98274.7,
+      "watchTimeMin": 98358.3,
       "clicks": null,
       "ctr": 0.6,
-      "cpc": 1.72,
+      "cpc": 1.73,
       "cpm": 0.79,
       "videoViews100Pct": null,
       "videoViews3s": null,
@@ -50698,19 +50698,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Facebook",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 206402,
-      "paidImpr": 206402,
+      "impr": 214456,
+      "paidImpr": 214456,
       "orgImpr": 0,
-      "views": 206402,
+      "views": 213585,
       "reach": 135297,
-      "eng": 42,
+      "eng": 44,
       "er": 0.02,
-      "spend": 1173.04,
+      "spend": 1199.0,
       "watchTimeMin": null,
       "clicks": 309,
-      "ctr": 0.39,
-      "cpc": 1.48,
-      "cpm": 5.68,
+      "ctr": 0.38,
+      "cpc": 1.49,
+      "cpm": 5.59,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1632729282199989/",
