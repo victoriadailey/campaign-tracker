@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-08T20:10:02Z";
+window.LAST_REFRESHED = "2026-12-08T20:22:38Z";
 
 
 
@@ -7324,23 +7324,23 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2353856,
+      "delivered": 2372174,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 5683.93,
+      "delivered": 5910.93,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
     "er": 2.04,
-    "cpm": 2.67,
+    "cpm": 2.75,
     "episodes": 0,
     "posts": 74,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 240419,
-    "engagements": 48048,
+    "engagements": 48359,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7394,6 +7394,22 @@ window.CAMPAIGNS = [
         "views": 29366
       },
       {
+        "name": "LinkedIn",
+        "italic": "LinkedIn",
+        "impressions": 23418,
+        "eng": 402,
+        "er": 1.72,
+        "cpm": 12.39,
+        "color": "#0A66C2",
+        "delta": -54.3,
+        "bench": {
+          "er": 3.76,
+          "cpm": 0.0
+        },
+        "organicImpressions": 5100,
+        "views": 0
+      },
+      {
         "name": "Instagram Stories",
         "italic": "Instagram Stories",
         "impressions": 11728,
@@ -7408,22 +7424,6 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 11728,
         "views": 11728
-      },
-      {
-        "name": "LinkedIn",
-        "italic": "LinkedIn",
-        "impressions": 5100,
-        "eng": 91,
-        "er": 1.78,
-        "cpm": 0.0,
-        "color": "#0A66C2",
-        "delta": -52.5,
-        "bench": {
-          "er": 3.76,
-          "cpm": 0.0
-        },
-        "organicImpressions": 5100,
-        "views": 0
       }
     ],
     "topPosts": [
@@ -7524,8 +7524,24 @@ window.CAMPAIGNS = [
         "postedAt": null
       },
       {
-        "id": "Copilot x FOST - 12.4 - Threads (facebook)",
+        "id": "urn:li:ugcPost:7533518087581532160",
         "rank": 7,
+        "partner": "Microsoft Copilot",
+        "platform": "LinkedIn",
+        "format": "Image post",
+        "quote": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House Get your\u2026",
+        "er": 2.69,
+        "eng": 314,
+        "reach": 11675,
+        "organic": 30,
+        "metric": "er",
+        "insight": "",
+        "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533518087581532160",
+        "postedAt": "2026-12-01T07:11:00"
+      },
+      {
+        "id": "Copilot x FOST - 12.4 - Threads (facebook)",
+        "rank": 8,
         "partner": "Microsoft Copilot",
         "platform": "Facebook",
         "format": "Feed video",
@@ -7552,8 +7568,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 64% of goal (9.1M of 14.3M) with 23 days left.",
-        "body": "At the current rate the campaign will fall ~5.2M impressions short of the 14.3M goal. Need to deliver 521K impr/day (1.8\u00d7 the current 294K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 64% of goal (9.2M of 14.3M) with 23 days left.",
+        "body": "At the current rate the campaign will fall ~5.2M impressions short of the 14.3M goal. Need to deliver 521K impr/day (1.8\u00d7 the current 297K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Microsoft Copilot \u00b7 Pacing"
       }
     ],
@@ -7612,7 +7628,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-03",
         "staleDays": 5,
         "impressions": {
-          "delivered": 5100,
+          "delivered": 23418,
           "goal": 500000
         }
       },
@@ -7760,7 +7776,7 @@ window.CAMPAIGNS = [
     "placements": 74,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-07T14:45:47Z"
+    "lastUpdatedExports": "2026-12-08T20:21:55Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -9028,12 +9044,12 @@ window.CHANNELS = [
   {
     "name": "LinkedIn",
     "italic": "LinkedIn",
-    "impressions": 3358087,
-    "eng": 93361,
-    "er": 2.78,
+    "impressions": 3376405,
+    "eng": 93672,
+    "er": 2.77,
     "cpm": 8.66,
     "color": "#0A66C2",
-    "delta": -26.1,
+    "delta": -26.3,
     "bench": {
       "er": 3.76,
       "cpm": 0.0
@@ -9123,8 +9139,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 64% of goal (9.1M of 14.3M) with 23 days left.",
-    "body": "At the current rate the campaign will fall ~5.2M impressions short of the 14.3M goal. Need to deliver 521K impr/day (1.8\u00d7 the current 294K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 64% of goal (9.2M of 14.3M) with 23 days left.",
+    "body": "At the current rate the campaign will fall ~5.2M impressions short of the 14.3M goal. Need to deliver 521K impr/day (1.8\u00d7 the current 297K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Microsoft Copilot \u00b7 Pacing",
     "campaignId": "microsoft_copilot",
     "campaignPartner": "Microsoft Copilot"
@@ -50636,20 +50652,20 @@ window.POSTS_BY_CAMPAIGN = {
       "title": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House  Get your daily brief on the busin",
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 3461,
-      "paidImpr": 0,
+      "distKind": "organic+boosted",
+      "impr": 11675,
+      "paidImpr": 8214,
       "orgImpr": 3461,
       "views": 0,
       "reach": 0,
-      "eng": 67,
-      "er": 1.94,
-      "spend": 0,
+      "eng": 314,
+      "er": 2.69,
+      "spend": 88.6,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": null,
+      "cpm": 10.79,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533518087581532160",
@@ -50843,20 +50859,20 @@ window.POSTS_BY_CAMPAIGN = {
       "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 1639,
-      "paidImpr": 0,
+      "distKind": "organic+boosted",
+      "impr": 11743,
+      "paidImpr": 10104,
       "orgImpr": 1639,
       "views": 0,
       "reach": 0,
-      "eng": 24,
-      "er": 1.46,
-      "spend": 0,
+      "eng": 88,
+      "er": 0.75,
+      "spend": 138.4,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": null,
+      "cpm": 13.7,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534237913446830082",
@@ -52662,6 +52678,10 @@ window.UPLOAD_TARGETS = {
     {
       "file": "microsoft_copilot_meta_ads.csv",
       "label": "Meta Ads"
+    },
+    {
+      "file": "microsoft_copilot_linkedin_ads.csv",
+      "label": "LinkedIn Ads"
     }
   ],
   "nylim_fosexplains": [
@@ -53853,6 +53873,17 @@ window.DATA_ARCHIVE = [
     "lastModified": "2026-12-08",
     "exists": true,
     "postsContributed": 10
+  },
+  {
+    "campaignId": "microsoft_copilot",
+    "partner": "Microsoft Copilot",
+    "sourceKind": "linkedin_ads",
+    "sourceLabel": "LinkedIn Ads",
+    "filename": "microsoft_copilot_linkedin_ads.csv",
+    "fileSizeKb": 5.0,
+    "lastModified": "2026-12-08",
+    "exists": true,
+    "postsContributed": 0
   },
   {
     "campaignId": "nylim_fosexplains",
