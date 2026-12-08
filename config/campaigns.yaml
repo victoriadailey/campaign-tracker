@@ -2167,11 +2167,16 @@ campaigns:
     # common aliases). "AudienceLift" is an impressions channel (web player);
     # its audio listens are folded into the Megaphone listens count.
     channel_targets:
-      - { group: impressions, label: "X",             impression_goal: 7_200_000 }
-      - { group: impressions, label: "AudienceLift",  impression_goal: 2_400_000 }
+      # Dec 8 reallocation: AudienceLift is the most efficient tactic (~133k impr
+      # per $1k vs. social), so its goal now combines Preferred Apps + Web Player
+      # (2.4M + 2.6M = 5M). The +2.6M is pulled back out of X / LinkedIn / Threads
+      # (performance-weighted — LinkedIn was delivering ~5k vs a 1.25M goal), so
+      # the contracted 14,346,300 total is unchanged.
+      - { group: impressions, label: "X",             impression_goal: 5_650_000 }
+      - { group: impressions, label: "AudienceLift",  impression_goal: 5_000_000 }  # Preferred Apps + Web Player
       - { group: impressions, label: "Spotify/Reddit/Overcast (Paid)", impression_goal: 2_000_000 }
-      - { group: impressions, label: "LinkedIn",      impression_goal: 1_250_000 }
-      - { group: impressions, label: "Threads & Facebook", impression_goal: 750_000 }
+      - { group: impressions, label: "LinkedIn",      impression_goal: 500_000 }
+      - { group: impressions, label: "Threads & Facebook", impression_goal: 450_000 }
       - { group: impressions, label: "Baker & Dan",   impression_goal: 200_000 }
       # .com homepage is a per-day placement (~2k/day, starting Fri Dec 4), not per-post.
       - { group: impressions, label: ".com homepage", impression_goal: 50_000 }
