@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-08T14:11:55Z";
+window.LAST_REFRESHED = "2026-12-08T14:21:19Z";
 
 
 
@@ -5746,23 +5746,23 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 23195352,
+      "delivered": 23332735,
       "goal": 35000000
     },
     "budget": {
-      "delivered": 33844.71,
+      "delivered": 34412.82,
       "goal": 44715.0
     },
     "color": "ft-2",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 1.34,
-    "cpm": 1.75,
+    "er": 1.38,
+    "cpm": 1.77,
     "episodes": 3,
     "posts": 25,
     "blurb": "State Street brand campaign \u2014 From Here to There (2 longform episodes + cutdowns), The Come Up (3 videos), and Coach of the Year (static + video).",
     "views": 12816876,
-    "engagements": 310821,
+    "engagements": 322164,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -5834,12 +5834,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1357904,
-        "eng": 115501,
-        "er": 8.51,
-        "cpm": 4.07,
+        "impressions": 1495287,
+        "eng": 126844,
+        "er": 8.48,
+        "cpm": 4.08,
         "color": "#FF0033",
-        "delta": -57.5,
+        "delta": -57.6,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -6059,8 +6059,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 82% of goal (28.6M of 35.0M) with 23 days left.",
-        "body": "At the current rate the campaign will fall ~6.4M impressions short of the 35.0M goal. Need to deliver 513K impr/day (2.2\u00d7 the current 237K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 82% of goal (28.8M of 35.0M) with 23 days left.",
+        "body": "At the current rate the campaign will fall ~6.2M impressions short of the 35.0M goal. Need to deliver 507K impr/day (2.1\u00d7 the current 238K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "State Street \u00b7 Pacing"
       }
     ],
@@ -6077,7 +6077,7 @@ window.CAMPAIGNS = [
       {
         "label": "The Come Up",
         "impressions": {
-          "delivered": 5156419,
+          "delivered": 5293802,
           "goal": 6500000
         }
       },
@@ -6092,7 +6092,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-07T20:28:50Z"
+    "lastUpdatedExports": "2026-12-08T14:20:42Z"
   },
   {
     "id": "just_ingredients_2026",
@@ -8948,12 +8948,12 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 143494544,
-    "eng": 3419164,
-    "er": 2.38,
+    "impressions": 143631927,
+    "eng": 3430507,
+    "er": 2.39,
     "cpm": 1.13,
     "color": "#E00922",
-    "delta": -88.1,
+    "delta": -88.0,
     "bench": {
       "er": 20.0,
       "cpm": 3.5
@@ -9132,8 +9132,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 82% of goal (28.6M of 35.0M) with 23 days left.",
-    "body": "At the current rate the campaign will fall ~6.4M impressions short of the 35.0M goal. Need to deliver 513K impr/day (2.2\u00d7 the current 237K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 82% of goal (28.8M of 35.0M) with 23 days left.",
+    "body": "At the current rate the campaign will fall ~6.2M impressions short of the 35.0M goal. Need to deliver 507K impr/day (2.1\u00d7 the current 238K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "State Street \u00b7 Pacing",
     "campaignId": "state_street",
     "campaignPartner": "State Street"
@@ -26291,11 +26291,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "The Come Up",
       "date": "2026",
       "total": {
-        "impr": 5156419,
+        "impr": 5293802,
         "views": 5271967,
-        "er": 1.54,
-        "eng": 79303,
-        "spend": 9589.9
+        "er": 1.71,
+        "eng": 90646,
+        "spend": 10158.01
       },
       "perChannel": [
         {
@@ -26331,16 +26331,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 575120,
-          "paidImpr": 571929,
+          "impr": 712503,
+          "paidImpr": 709312,
           "orgImpr": 3191,
           "views": 735742,
-          "eng": 40902,
-          "paidEng": 40439,
+          "eng": 52245,
+          "paidEng": 51782,
           "orgEng": 463,
-          "er": 7.11,
-          "cpm": 4.63,
-          "spend": 2646.9,
+          "er": 7.33,
+          "cpm": 4.53,
+          "spend": 3215.01,
           "posts": 3
         }
       ],
@@ -26365,13 +26365,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 212571,
-          "paidImpr": 210429,
+          "impr": 277316,
+          "paidImpr": 275174,
           "orgImpr": 2142,
           "views": 457775,
-          "eng": 17323,
-          "er": 8.15,
-          "spend": 1027.72,
+          "eng": 22669,
+          "er": 8.17,
+          "spend": 1299.01,
           "url": "https://www.youtube.com/shorts/sVQtENkIWko",
           "postedAt": "2026-10-14T14:00:00"
         },
@@ -26410,13 +26410,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 199813,
-          "paidImpr": 199358,
+          "impr": 272451,
+          "paidImpr": 271996,
           "orgImpr": 455,
           "views": 145043,
-          "eng": 16070,
-          "er": 8.04,
-          "spend": 996.59,
+          "eng": 22067,
+          "er": 8.1,
+          "spend": 1293.41,
           "url": "https://www.youtube.com/shorts/aHspbIlCADk",
           "postedAt": "2026-12-02T20:30:00"
         },
@@ -48353,19 +48353,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 212571,
-      "paidImpr": 210429,
+      "impr": 277316,
+      "paidImpr": 275174,
       "orgImpr": 2142,
       "views": 457775,
       "reach": 0,
-      "eng": 17323,
-      "er": 8.15,
-      "spend": 1027.72,
+      "eng": 22669,
+      "er": 8.17,
+      "spend": 1299.01,
       "watchTimeMin": 52922.0,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 4.88,
+      "cpm": 4.72,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/sVQtENkIWko",
@@ -48422,19 +48422,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 199813,
-      "paidImpr": 199358,
+      "impr": 272451,
+      "paidImpr": 271996,
       "orgImpr": 455,
       "views": 145043,
       "reach": 0,
-      "eng": 16070,
-      "er": 8.04,
-      "spend": 996.59,
+      "eng": 22067,
+      "er": 8.1,
+      "spend": 1293.41,
       "watchTimeMin": 11898.6,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 5.0,
+      "cpm": 4.76,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/aHspbIlCADk",
