@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-08T15:19:00Z";
+window.LAST_REFRESHED = "2026-12-08T15:31:11Z";
 
 
 
@@ -55086,6 +55086,7 @@ window.BENCHMARKS_DATA = {
     "campaigns": [
       {
         "campaign": "ADP x Future of Sports",
+        "campaignId": "adp",
         "client": "ADP",
         "category": "Brand Integration / Sponsored Content (Longform + Cutdowns)",
         "franchise": "Future of Sports",
@@ -55113,6 +55114,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "E*TRADE x Portfolio Players (Season 1)",
+        "campaignId": null,
         "client": "E*TRADE",
         "category": "Brand Integration / Sponsored Content (Longform + Cutdowns)",
         "franchise": "Portfolio Players",
@@ -55139,6 +55141,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "E*TRADE x Portfolio Players (Season 2)",
+        "campaignId": null,
         "client": "E*TRADE",
         "category": "Brand Integration / Sponsored Content (Longform + Cutdowns)",
         "franchise": "Portfolio Players",
@@ -55166,6 +55169,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "E*TRADE x Portfolio Players (Season 3)",
+        "campaignId": "etrade",
         "client": "E*TRADE",
         "category": "Brand Integration / Sponsored Content (Longform + Cutdowns)",
         "franchise": "Portfolio Players",
@@ -55185,6 +55189,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Next League x Future of Sports",
+        "campaignId": "next_league_future_of_sports",
         "client": "Next League",
         "category": "Brand Integration / Sponsored Content (Longform + Cutdowns)",
         "franchise": "Future of Sports",
@@ -55210,6 +55215,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Pepsi x Stadium Eats",
+        "campaignId": null,
         "client": "Pepsi",
         "category": "Brand Integration / Sponsored Content (Longform + Cutdowns)",
         "franchise": "Stadium Eats",
@@ -55237,6 +55243,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "3M x FOS Engineered",
+        "campaignId": null,
         "client": "3M",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "FOS Engineered",
@@ -55263,6 +55270,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Bet MGM FOS Explains - Winter Olympics",
+        "campaignId": null,
         "client": "BetMGM",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "FOS Explains",
@@ -55289,6 +55297,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "BetMGM x FIFA World Cup (FOS Explains)",
+        "campaignId": "betmgm",
         "client": "BetMGM",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "FOS Explains",
@@ -55315,6 +55324,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "FOS Explains x PGA Tour",
+        "campaignId": null,
         "client": "PGA Tour",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "FOS Explains",
@@ -55340,6 +55350,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Gainbridge x USL",
+        "campaignId": null,
         "client": "Gainbridge",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55366,6 +55377,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Nuveen x The Big Deal (Bobby Bonilla)",
+        "campaignId": null,
         "client": "Nuveen",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "The Big Deal",
@@ -55391,6 +55403,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Prudential x '94 to Now (Second Acts)",
+        "campaignId": "prudential",
         "client": "Prudential",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "Second Acts",
@@ -55416,6 +55429,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "State Farm the Family Assist",
+        "campaignId": "state_farm",
         "client": "State Farm",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55441,6 +55455,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "State Street x From Here to There",
+        "campaignId": "state_street",
         "client": "State Street",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55460,6 +55475,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Wilson x FOS Explains",
+        "campaignId": null,
         "client": "Wilson",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "FOS Explains",
@@ -55485,6 +55501,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "AG1 x The Breakfast Ball 2025",
+        "campaignId": null,
         "client": "AG1",
         "category": "Custom Social Video: FOS Tentpole Event",
         "franchise": "The Breakfast Ball",
@@ -55511,6 +55528,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Polestar x The Breakfast Ball 2025",
+        "campaignId": null,
         "client": "Polestar",
         "category": "Custom Social Video: FOS Tentpole Event",
         "franchise": "The Breakfast Ball",
@@ -55535,6 +55553,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Raising Cane's x The Breakfast Ball 2026",
+        "campaignId": null,
         "client": "Raising Cane's",
         "category": "Custom Social Video: FOS Tentpole Event",
         "franchise": "The Breakfast Ball",
@@ -55559,6 +55578,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Thomas's Bagels x The Breakfast Ball 2026",
+        "campaignId": null,
         "client": "Thomas'",
         "category": "Custom Social Video: FOS Tentpole Event",
         "franchise": "The Breakfast Ball",
@@ -55582,6 +55602,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Tommy John x The Breakfast Ball 2025",
+        "campaignId": null,
         "client": "Tommy John",
         "category": "Custom Social Video: FOS Tentpole Event",
         "franchise": "The Breakfast Ball",
@@ -55606,6 +55627,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "State Street x Future of Sports",
+        "campaignId": null,
         "client": "State Street",
         "category": "FOS Custom Event: Tastemaker or Future of Sports",
         "franchise": "Future of Sports",
@@ -55631,6 +55653,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Dealmaker x Asset Class 2025",
+        "campaignId": null,
         "client": "Dealmaker",
         "category": "FOS Event: Presenting Partner",
         "franchise": "Asset Class",
@@ -55655,6 +55678,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Elevate x Asset Class 2026",
+        "campaignId": null,
         "client": "Elevate",
         "category": "FOS Event: Presenting Partner",
         "franchise": "Asset Class",
@@ -55674,6 +55698,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Elevate x Tuned In 2025",
+        "campaignId": null,
         "client": "Elevate",
         "category": "FOS Event: Presenting Partner",
         "franchise": "Tuned In",
@@ -55699,6 +55724,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Elevate x Tuned In 2026",
+        "campaignId": null,
         "client": "Elevate",
         "category": "FOS Event: Presenting Partner",
         "franchise": "Tuned In",
@@ -55718,6 +55744,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "UBS x Huddle in the Hamptons 2026",
+        "campaignId": "ubs_huddleinthehamptons",
         "client": "UBS",
         "category": "FOS Event: Presenting Partner",
         "franchise": "Huddle in the Hamptons",
@@ -55743,6 +55770,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Invesco QQQ x 2025 Busines of Bowl Season",
+        "campaignId": null,
         "client": "Invesco QQQ",
         "category": "Social Coverage Partner",
         "franchise": "None (Alignment)",
@@ -55765,6 +55793,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "US Bank x 2026 NFL Draft",
+        "campaignId": null,
         "client": "U.S. Bank",
         "category": "Social Coverage Partner",
         "franchise": "None (Custom)",
@@ -55789,6 +55818,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Upper Deck x 2025 NHL Draft",
+        "campaignId": null,
         "client": "Upper Deck",
         "category": "Social Coverage Partner",
         "franchise": "None (Alignment)",
@@ -55815,6 +55845,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Morgan & Morgan x The Case Study (Carousel)",
+        "campaignId": "mm",
         "client": "Morgan & Morgan",
         "category": "Static: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55837,6 +55868,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Nuveen x Bobby Bonilla",
+        "campaignId": null,
         "client": "Nuveen",
         "category": "Static: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55860,6 +55892,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Thrivent",
+        "campaignId": "thrivent",
         "client": "Thrivent",
         "category": "Static: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55884,6 +55917,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Tissot x NBA",
+        "campaignId": null,
         "client": "Tissot",
         "category": "Static: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55905,6 +55939,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Pepsi x Stadium Eats Native Social Coverage",
+        "campaignId": null,
         "client": "Pepsi",
         "category": "Static: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "None (Custom)",
@@ -55927,6 +55962,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Toyota x Winter Olympics (The Come Up + Breaking Barriers)",
+        "campaignId": null,
         "client": "Toyota",
         "category": "Static: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "The Come Up / Breaking Barriers",
@@ -55950,6 +55986,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Accenture x NFL International Games",
+        "campaignId": null,
         "client": "Accenture",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55969,6 +56006,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Ally x NWSL & Fanatics Fest",
+        "campaignId": "ally_nwsl",
         "client": "Ally",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -55992,6 +56030,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Ally x Unrivaled",
+        "campaignId": null,
         "client": "Ally",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56018,6 +56057,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Champs Sports x Apparel Playmakers (Derryl)",
+        "campaignId": null,
         "client": "Champs Sports",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "Apparel Playmakers",
@@ -56040,6 +56080,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Comcast x PLAYERS 2026 (Lauren & Bailey)",
+        "campaignId": null,
         "client": "Comcast Business",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56064,6 +56105,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Dow x LPGA Impact Award",
+        "campaignId": "dow_lpga_impact_award",
         "client": "Dow",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56089,6 +56131,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "EHP x AVP Hamptons",
+        "campaignId": "ehp_avp",
         "client": "EHP",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56113,6 +56156,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Gainbridge x WNBA All-Star (Lindsay)",
+        "campaignId": null,
         "client": "Gainbridge",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56137,6 +56181,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Gatorade x Modern Origins",
+        "campaignId": null,
         "client": "Gatorade",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56160,6 +56205,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Heineken x FIFA World Cup",
+        "campaignId": "heineken",
         "client": "Heineken",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56183,6 +56229,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Morgan & Morgan x The Case Study",
+        "campaignId": "mm",
         "client": "Morgan & Morgan",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56207,6 +56254,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "PGA Tour x BMW Championship (Derryl)",
+        "campaignId": null,
         "client": "PGA Tour",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56229,6 +56277,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Professional Fighters League",
+        "campaignId": null,
         "client": "Professional Fighters League",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56254,6 +56303,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "RBC x The Soccer Tournament (TST)",
+        "campaignId": "rbc_tst",
         "client": "RBC",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56280,6 +56330,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Swag Golf x Ryder Cup",
+        "campaignId": null,
         "client": "Swag Golf",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56304,6 +56355,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Tissot x NBA (Derryl)",
+        "campaignId": null,
         "client": "Tissot",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56328,6 +56380,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "US Bank x 2026 Super Bowl (Lauren Withrow)",
+        "campaignId": null,
         "client": "U.S. Bank",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56353,6 +56406,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "US Bank x NFL Draft (Red Carpet w/ Baker)",
+        "campaignId": null,
         "client": "U.S. Bank",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56378,6 +56432,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "US Bank x PLL Championship",
+        "campaignId": null,
         "client": "U.S. Bank",
         "category": "Video: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56402,6 +56457,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "AT&T x Intuit Dome (Stadium Status)",
+        "campaignId": null,
         "client": "AT&T",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "Stadium Status",
@@ -56426,6 +56482,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "DIRECTV x Football (The Come Up)",
+        "campaignId": null,
         "client": "DIRECTV",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "The Come Up",
@@ -56449,6 +56506,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Daktronics x Stadium Status (Lindsay)",
+        "campaignId": null,
         "client": "Daktronics",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "Stadium Status",
@@ -56472,6 +56530,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Daktronics x University of Illinois (Stadium Status)",
+        "campaignId": "daktronics_stadiumstatus",
         "client": "Daktronics",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "Stadium Status",
@@ -56497,6 +56556,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Elevate Stadium Status",
+        "campaignId": null,
         "client": "Elevate",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "Stadium Status",
@@ -56522,6 +56582,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Gainbridge x Napheesa Collier (The Come Up)",
+        "campaignId": null,
         "client": "Gainbridge",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "The Come Up",
@@ -56545,6 +56606,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Kaiser Permanante x Stadium Status",
+        "campaignId": null,
         "client": "Kaiser Permanente",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "Stadium Status",
@@ -56570,6 +56632,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Tastytrade x March Madness (The Come Up)",
+        "campaignId": null,
         "client": "Tastytrade",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "The Come Up",
@@ -56594,6 +56657,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "US Bank x NFL Draft (The Come Up)",
+        "campaignId": null,
         "client": "U.S. Bank",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "The Come Up",
@@ -56619,6 +56683,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Whirlpool x PLL (Stadium Status)",
+        "campaignId": "whirlpool_pll_stadium_status",
         "client": "Whirlpool",
         "category": "Video: Social-First IP or Franchise (Organic or Boosted)",
         "franchise": "Stadium Status",
@@ -56643,6 +56708,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Huntington Bank x Golf, CFB, other",
+        "campaignId": "huntington_bank_2026",
         "client": "Huntington Bank",
         "category": "Video: Custom Social (Dark Only)",
         "franchise": "None (Custom)",
@@ -56662,6 +56728,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Zoom x FOS Explains MLB Technology",
+        "campaignId": "zoom_fosexplains_mlb",
         "client": "Zoom",
         "category": "Custom Branded Content (Longform + Cutdowns, Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56686,6 +56753,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Next League x Future of Sports",
+        "campaignId": "next_league_future_of_sports",
         "client": "Next League",
         "category": "Brand Integration / Sponsored Content (Longform), Dark Only",
         "franchise": "Future of Sports",
@@ -56707,6 +56775,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "3M x 3M Open",
+        "campaignId": "threem",
         "client": "3M",
         "category": "Custom Branded Content (Custom Creator led), Dark Only",
         "franchise": "None (Custom)",
@@ -56730,6 +56799,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "3M x 3M Open",
+        "campaignId": "threem",
         "client": "3M",
         "category": "Custom Branded Content (Static), Dark Only",
         "franchise": "None (Custom)",
@@ -56752,6 +56822,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "BetMGM x FIFA World Cup",
+        "campaignId": "betmgm",
         "client": "BetMGM",
         "category": "Custom Branded Content (Static), Dark Only",
         "franchise": "None (Custom)",
@@ -56774,6 +56845,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "BetMGM x FIFA World Cup (FOS Explains)",
+        "campaignId": "betmgm",
         "client": "BetMGM",
         "category": "Custom Branded Content (Longform, Dark Only)",
         "franchise": "FOS Explains",
@@ -56795,6 +56867,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Dow x LPGA Impact Award",
+        "campaignId": "dow_lpga_impact_award",
         "client": "Dow",
         "category": "Video: Custom Social (Dark Only)",
         "franchise": "None (Custom)",
@@ -56819,6 +56892,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Ally x NWSL & Fanatics Fest",
+        "campaignId": "ally_nwsl",
         "client": "Ally",
         "category": "Static: Custom Social (Organic + Boosted)",
         "franchise": "None (Custom)",
@@ -56841,6 +56915,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "EHP x AVP Hamptons",
+        "campaignId": "ehp_avp",
         "client": "EHP",
         "category": "Video: Custom Social (Dark Only)",
         "franchise": "None (Custom)",
@@ -56865,6 +56940,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Heineken x FIFA World Cup",
+        "campaignId": "heineken",
         "client": "Heineken",
         "category": "Video: Custom Social (Dark Only)",
         "franchise": "None (Custom)",
@@ -56888,6 +56964,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "RBC x The Soccer Tournament (TST)",
+        "campaignId": "rbc_tst",
         "client": "RBC",
         "category": "Video: Custom Social (Dark Only)",
         "franchise": "None (Custom)",
@@ -56909,6 +56986,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Microsoft x Premier League (FOS Explains)",
+        "campaignId": "microsoft",
         "client": "Microsoft",
         "category": "Custom Branded Content (Longform + Cutdowns, Dark Only)",
         "franchise": "FOS Explains",
@@ -56933,6 +57011,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "On Location x FIFA World Cup (FOS Explains)",
+        "campaignId": "onlocation",
         "client": "On Location",
         "category": "Custom Branded Content (Longform + Cutdowns, Dark Only)",
         "franchise": "FOS Explains",
@@ -56958,6 +57037,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Spectrum x NASCAR & FWC (Fueling Dreams)",
+        "campaignId": "spectrum",
         "client": "Spectrum",
         "category": "Custom Branded Content (Longform + Cutdowns, Dark Only)",
         "franchise": "None (Custom)",
@@ -56980,6 +57060,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Fanatics x Stadium Status",
+        "campaignId": null,
         "client": "Fanatics",
         "category": "Video: Custom Social (Dark Only)",
         "franchise": "Stadium Status",
@@ -57004,6 +57085,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "SportClips x MLB Minute + Off the Pitch",
+        "campaignId": "sportclips",
         "client": "Sport Clips",
         "category": "Video: Custom Social (Dark Only)",
         "franchise": "None (Custom)",
@@ -57028,6 +57110,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "US Bank x NFL Draft (Red Carpet w/ Baker)",
+        "campaignId": null,
         "client": "U.S. Bank",
         "category": "Video: Custom Social (Dark Only)",
         "franchise": "None (Custom)",
@@ -57051,6 +57134,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Prudential x '94 to Now (Second Acts)",
+        "campaignId": "prudential",
         "client": "Prudential",
         "category": "Custom Branded Content (Cutdowns, Dark Only)",
         "franchise": "Second Acts",
@@ -57075,6 +57159,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "State Farm the Family Assist",
+        "campaignId": "state_farm",
         "client": "State Farm",
         "category": "Custom Branded Content (Longform, Dark Only)",
         "franchise": "None (Custom)",
@@ -57096,6 +57181,7 @@ window.BENCHMARKS_DATA = {
       },
       {
         "campaign": "Zoom x FOS Explains MLB Technology",
+        "campaignId": "zoom_fosexplains_mlb",
         "client": "Zoom",
         "category": "Custom Branded Content (Longform + Cutdowns, Dark Only)",
         "franchise": "None (Custom)",
