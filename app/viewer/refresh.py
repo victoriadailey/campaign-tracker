@@ -2521,7 +2521,10 @@ def _merge_linkedin_ads_into_ms(posts: list[NormalizedPost]) -> list[NormalizedP
       1. Exact title / headline match (LI Ads "Ad Name" or "Ad Headline" ==
          MS post title). Most reliable — LinkedIn ad operators tend to mirror
          the headline of the post they're promoting.
-      2. Same-campaign 1:1 fallback — if a campaign has exactly one MS LI
+      2. Date token in the ad's own name ("Copilot x FOST - 12.1" → Dec 1)
+         matched to the MS LinkedIn post published that day. Used for boosted
+         organic posts where the ad set is named after the post's date.
+      3. Same-campaign 1:1 fallback — if a campaign has exactly one MS LI
          post and exactly one LI Ads row, pair them.
     """
     ms_li = [p for p in posts
@@ -2554,6 +2557,16 @@ def _merge_linkedin_ads_into_ms(posts: list[NormalizedPost]) -> list[NormalizedP
         # None / 0 — and that's the correct answer (no organic).
         ms_org_impr = ms_post.impressions_organic or 0
         ms_org_eng = ms_post.engagements_organic or 0
+        # A post Measure tags ORGANIC (a normal page post that is later boosted)
+        # reports its organic impressions / engagements in the plain totals —
+        # LinkedIn's post stats exclude sponsored delivery — so those totals ARE
+        # the organic side. Only true dark posts (paid render count copied into
+        # the totals) must skip this fallback.
+        if ms_post.boosting == Boosting.ORGANIC:
+            if not ms_org_impr:
+                ms_org_impr = ms_post.impressions_total or 0
+            if not ms_org_eng:
+                ms_org_eng = ms_post.engagements_total or 0
         if ad_paid > 0:
             ms_post.impressions_paid = ad_paid
             ms_post.impressions_organic = ms_org_impr or None
@@ -2586,7 +2599,36 @@ def _merge_linkedin_ads_into_ms(posts: list[NormalizedPost]) -> list[NormalizedP
                 drop.add(id(ad))
                 break
 
-    # Pass 2 — 1:1 fallback: exactly one MS LI post + one unmatched LI Ads
+    # Pass 2 — date token ("12.1", "12/3") in the ad's own Ad / Ad Set name
+    # → the MS LinkedIn post published that month/day. Campaign Name is
+    # skipped: an umbrella name like "… - 12.1 & 12.3" is ambiguous.
+    import re as _re_li
+    for ad in li_ads:
+        if id(ad) in drop:
+            continue
+        raw = ad.raw if isinstance(ad.raw, dict) else {}
+        names = [raw.get(k) for k in ("Ad Name", "Ad Headline", "Ad Set Name")]
+        names = [n for n in names if n] or [ad.post_title]
+        toks = {
+            (int(mo), int(dy))
+            for n in names
+            for mo, dy in _re_li.findall(r"(?<!\d)(\d{1,2})[./](\d{1,2})(?!\d)", str(n))
+            if 1 <= int(mo) <= 12 and 1 <= int(dy) <= 31
+        }
+        if len(toks) != 1:
+            continue
+        mo, dy = next(iter(toks))
+        for m in ms_li:
+            pa = getattr(m, "posted_at", None)
+            if id(m) in matched_ms or pa is None:
+                continue
+            if (pa.month, pa.day) == (mo, dy):
+                _fold(m, ad)
+                matched_ms.add(id(m))
+                drop.add(id(ad))
+                break
+
+    # Pass 3 — 1:1 fallback: exactly one MS LI post + one unmatched LI Ads
     unmatched_ads = [a for a in li_ads if id(a) not in drop]
     unmatched_ms = [m for m in ms_li if id(m) not in matched_ms]
     if len(unmatched_ads) == 1 and len(unmatched_ms) == 1:

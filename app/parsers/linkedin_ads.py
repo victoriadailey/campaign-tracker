@@ -4,6 +4,10 @@ LinkedIn Campaign Manager → "Ad Performance Report" CSV (UTF-16, tab-delimited
 First 4 lines are metadata (Report title, Report Start, Report End, Date
 Generated), line 5 is blank, line 6 is the column header row, line 7+ is data.
 
+Works with both LinkedIn report levels: the "Ad Performance Report" (one row
+per ad: Ad ID / Ad Name) and the "Ad Set Performance Report" (one row per ad
+set: Ad Set ID / Ad Set Name). Same preamble and metric columns in both.
+
 Used when we run dark posts as paid media on LinkedIn — Measure Studio can't
 see dark/Sponsored Updates, so spend/impressions/engagements live only in this
 export.
@@ -11,7 +15,8 @@ export.
 Required columns the parser reads:
 
     Campaign Name                — required.
-    Ad Name                      — used as post_title (more specific).
+    Ad Name / Ad Set Name        — used as post_title (more specific than the
+                                   campaign name; Ad Set reports have no Ad Name).
     Impressions                  — required. Total paid impressions.
     Total Spent                  — required. Total media spend (USD).
     Total Engagements            — required. LinkedIn's combined engagement count.
@@ -87,10 +92,11 @@ def parse(file: IO[bytes] | str | bytes) -> ParseResult:
         if not impressions and not spend:
             continue
 
-        # Title preference: Ad Name > Ad Headline > Campaign Name
+        # Title preference: Ad Name > Ad Headline > Ad Set Name > Campaign Name
         post_title = (
             (raw.get("Ad Name") or "").strip()
             or (raw.get("Ad Headline") or "").strip()
+            or (raw.get("Ad Set Name") or "").strip()
             or campaign_name
         )
 
@@ -114,7 +120,10 @@ def parse(file: IO[bytes] | str | bytes) -> ParseResult:
         rows.append(NormalizedPost(
             source=Source.LINKEDIN_ADS,
             platform=Platform.LINKEDIN,
-            post_id_native=str(raw.get("Ad ID") or raw.get("Campaign ID") or campaign_name),
+            post_id_native=str(
+                raw.get("Ad ID") or raw.get("Ad Set ID")
+                or raw.get("Campaign ID") or campaign_name
+            ),
             post_title=post_title,
             post_url=click_url,
             post_format=_detect_format(post_title + " " + campaign_name),

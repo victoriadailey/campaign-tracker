@@ -2265,6 +2265,12 @@ campaigns:
       # export supplies the paid impressions / spend; both feed the Threads card.
       meta_ads:
         - microsoft_copilot_meta_ads.csv
+      # LinkedIn Ads "Ad Set Performance Report" export (lifetime range, so each
+      # upload replaces the last). The ad sets are boosts of the organic LinkedIn
+      # posts — each ad set is named "Copilot x FOST - <M.D>" and is folded into
+      # the Measure LinkedIn post published that day (paid on top of organic).
+      linkedin_ads:
+        - microsoft_copilot_linkedin_ads.csv
       # Social promo posts (Copilot post group) from Measure Studio — bucketed
       # by platform into X / IG Stories / LinkedIn cards. Replaces those scaffold
       # rows in the delivery log (removed). Swap to measure_studio_group_ids once
