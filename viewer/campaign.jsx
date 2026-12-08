@@ -60,11 +60,11 @@ const CARD_TONES = {
 };
 function cardToneFor(color) { return CARD_TONES[color] || CARD_TONES['ft-ink']; }
 
-function CampaignPage({ campaignId, onBack }) {
+function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
   const c = CAMPAIGNS.find(x => x.id === campaignId) || CAMPAIGNS[0];
   // BrandX campaigns (paid-social performance) get a totally different page
   // treatment — different KPIs, different table columns, no episode rollup.
-  if (c.type === 'brandx') return <BrandXCampaignPage c={c} onBack={onBack}/>;
+  if (c.type === 'brandx') return <BrandXCampaignPage c={c} onBack={onBack} backLabel={backLabel}/>;
   // Flight-TBD campaigns: goals haven't been set yet, so impPct / budPct
   // would divide by zero. Guard against it so they render as "TBD" later
   // without breaking downstream math.
@@ -113,7 +113,7 @@ function CampaignPage({ campaignId, onBack }) {
     <>
       <PageHead
         overline={<>
-          <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> Overview</span>
+          <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> {backLabel}</span>
           <span style={{margin:'0 8px', opacity:0.4}}>/</span>
           <span>{c.partner}</span>
         </>}
@@ -1076,7 +1076,7 @@ function DeliveryCurve({ campaign }) {
 //   3. Per-post performance table — every paid asset, sortable columns
 // No episodes, no episode comparison, no organic-reach signals.
 
-function BrandXCampaignPage({ c, onBack }) {
+function BrandXCampaignPage({ c, onBack, backLabel = 'Overview' }) {
   const posts = (window.POSTS_BY_CAMPAIGN || {})[c.id] || [];
   const channels = c.channels || [];
 
@@ -1114,7 +1114,7 @@ function BrandXCampaignPage({ c, onBack }) {
     <>
       <PageHead
         overline={<>
-          <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> Overview</span>
+          <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> {backLabel}</span>
           <span style={{margin:'0 8px', opacity:0.4}}>/</span>
           <span>{c.partner}</span>
           <span style={{margin:'0 8px', opacity:0.4}}>·</span>

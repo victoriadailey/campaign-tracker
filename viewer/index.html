@@ -37,6 +37,17 @@ const TWEAK_DEFAULTS = {
 
 function App() {
   const [view, setView] = React.useState({ view: 'overview', id: null });
+
+  // Opening a campaign remembers the page it was opened from (Overview, Wrapped,
+  // Benchmarks, …) so the campaign's Back button returns there. Moving between
+  // campaigns keeps the original page rather than chaining campaign → campaign.
+  const originOf = (v) => (v.view === 'campaign' ? (v.from || { view: 'overview' }) : v);
+  const nav = (next) => setView(next.view === 'campaign' ? { ...next, from: originOf(view) } : next);
+  const openCampaign = (id) => nav({ view: 'campaign', id });
+  const BACK_LABELS = { overview: 'Overview', benchmarks: 'Benchmarks', wrapped: 'Wrapped', inputs: 'Add campaign data', archive: 'Data archive' };
+  const backTo = (view.from && view.from.view) || 'overview';
+  const goBack = () => setView(view.from || { view: 'overview' });
+  const backLabel = BACK_LABELS[backTo] || 'Overview';
   const [tweaks, setTweak] = useTweaks(TWEAK_DEFAULTS);
 
   window.__activeCampaignId = view.id;
@@ -62,7 +73,7 @@ function App() {
     <div className="app">
       <Sidebar
         active={view.view}
-        onNav={setView}
+        onNav={nav}
         campaigns={CAMPAIGNS}
       />
       <main className="main" data-screen-label={
@@ -74,19 +85,19 @@ function App() {
           : `06 Campaign — ${view.id}`
       }>
         {view.view === 'overview' ? (
-          <OverviewPage onOpenCampaign={(id) => setView({ view: 'campaign', id })}/>
+          <OverviewPage onOpenCampaign={openCampaign}/>
         ) : view.view === 'benchmarks' ? (
-          <BenchmarksPage onOpenCampaign={(id) => setView({ view: 'campaign', id })}/>
+          <BenchmarksPage onOpenCampaign={openCampaign}/>
         ) : view.view === 'inputs' ? (
           <InputsPage/>
         ) : view.view === 'archive' ? (
           <DataArchivePage/>
         ) : view.view === 'wrapped' ? (
-          <WrappedPage onOpenCampaign={(id) => setView({ view: 'campaign', id })}/>
+          <WrappedPage onOpenCampaign={openCampaign}/>
         ) : view.id === 'usbank' ? (
-          <UsBankPage campaignId={view.id} onBack={() => setView({ view: 'overview' })}/>
+          <UsBankPage campaignId={view.id} onBack={goBack} backLabel={backLabel}/>
         ) : (
-          <CampaignPage campaignId={view.id} onBack={() => setView({ view: 'overview' })}/>
+          <CampaignPage campaignId={view.id} onBack={goBack} backLabel={backLabel}/>
         )}
       </main>
 

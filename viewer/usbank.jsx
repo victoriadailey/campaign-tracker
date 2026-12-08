@@ -491,7 +491,7 @@ function ComponentSection({ comp }) {
 }
 
 // ── Main page ───────────────────────────────────────────────
-function UsBankPage({ campaignId, onBack }) {
+function UsBankPage({ campaignId, onBack, backLabel = 'Overview' }) {
   const c = CAMPAIGNS.find(x => x.id === 'usbank');
   const [activeComp, setActiveComp] = useStateUB(null);
 
@@ -506,7 +506,7 @@ function UsBankPage({ campaignId, onBack }) {
       <PageHead
         overline={onBack ? (
           <>
-            <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> Overview</span>
+            <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> {backLabel}</span>
             <span style={{margin:'0 8px', opacity:0.4}}>/</span>
             <span>{c.partner}</span>
           </>
