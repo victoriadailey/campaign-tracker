@@ -7,12 +7,12 @@ const { useState: useStateB } = React;
 // Source: config/social_benchmarks.csv
 // ============================================================
 
-function BenchmarksPage() {
+function BenchmarksPage({ onOpenCampaign }) {
   // The legacy static tables (Platform benchmarks 2025 + per-category detail
   // from social_benchmarks.csv, last updated 3/5/2025) have been retired — the
   // Live Benchmarks model below is the single source, with fresher data and the
   // per-category ER table as the canonical number to quote.
-  return <LiveBenchmarks/>;
+  return <LiveBenchmarks onOpenCampaign={onOpenCampaign}/>;
 }
 
 // ══════════════════════════════════════════════════════════
@@ -49,7 +49,7 @@ function FilterSelect({ label, value, options, onChange }) {
   );
 }
 
-function LiveBenchmarks() {
+function LiveBenchmarks({ onOpenCampaign }) {
   const live = (window.BENCHMARKS_DATA && window.BENCHMARKS_DATA.live) || null;
   const F = {
     category: useStateB('All'), content_type: useStateB('All'), distribution: useStateB('All'),
@@ -251,7 +251,19 @@ function LiveBenchmarks() {
                 return (
                   <tr key={i} style={{opacity: c.include ? 1 : 0.5}}>
                     <td style={{fontWeight:500, maxWidth:260, overflow:'hidden', textOverflow:'ellipsis', whiteSpace:'nowrap'}}>
-                      {c.campaign}{!c.include && <span style={{marginLeft:6, fontSize:9, fontFamily:'var(--mono)', color:'var(--ink-3)'}}>IN PROGRESS</span>}
+                      {(() => {
+                        // Link to the campaign's page when this benchmark row is
+                        // mapped to a dashboard campaign (`benchmark_names` in config).
+                        const target = c.campaignId && onOpenCampaign
+                          && (window.CAMPAIGNS || []).some(x => x.id === c.campaignId) ? c.campaignId : null;
+                        return target ? (
+                          <a href="#" title="Open this campaign"
+                             onClick={(ev) => { ev.preventDefault(); onOpenCampaign(target); }}
+                             style={{color:'inherit', textDecoration:'underline', textDecorationColor:'var(--line-2)', textUnderlineOffset:3}}>
+                            {c.campaign}<span style={{marginLeft:5, color:'var(--ink-3)', fontSize:11}}>↗</span>
+                          </a>
+                        ) : c.campaign;
+                      })()}{!c.include && <span style={{marginLeft:6, fontSize:9, fontFamily:'var(--mono)', color:'var(--ink-3)'}}>IN PROGRESS</span>}
                     </td>
                     <td className="num" style={{fontWeight:600, color}}>{pctOrDash(er)}{arrow}</td>
                     <td className="num" style={{color:'var(--ink-3)'}}>{pctOrDash(cb)}</td>

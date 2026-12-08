@@ -345,8 +345,14 @@ def _parse_platform_benchmarks(path: Path) -> list[dict]:
     return sets
 
 
-def compute_live_benchmarks(campaigns_csv: Path, platforms_csv: Path) -> dict[str, Any]:
-    """Build the filterable live-benchmark model emitted as BENCHMARKS_DATA.live."""
+def compute_live_benchmarks(campaigns_csv: Path, platforms_csv: Path,
+                            campaign_links: dict[str, str] | None = None) -> dict[str, Any]:
+    """Build the filterable live-benchmark model emitted as BENCHMARKS_DATA.live.
+
+    `campaign_links` maps a benchmark campaign name -> dashboard campaign id, so
+    the Benchmarks tab can link a row to that campaign's page.
+    """
+    campaign_links = campaign_links or {}
     campaigns: list[dict] = []
     if campaigns_csv.exists():
         for row in csv.DictReader(campaigns_csv.open()):
@@ -355,6 +361,7 @@ def compute_live_benchmarks(campaigns_csv: Path, platforms_csv: Path) -> dict[st
             platforms = {col: _pct(row.get(col, "")) for col in LIVE_PLATFORM_COLS}
             campaigns.append({
                 "campaign": (row.get("Campaign") or "").strip(),
+                "campaign_id": campaign_links.get((row.get("Campaign") or "").strip()),
                 "client": (row.get("Client") or "").strip(),
                 "category": (row.get("Benchmark Category") or "").strip(),
                 "franchise": (row.get("Franchise / IP") or "").strip(),

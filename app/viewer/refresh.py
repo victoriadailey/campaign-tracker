@@ -1628,7 +1628,15 @@ def main() -> int:
     if live_campaigns_csv.exists():
         try:
             from app.compute.benchmarks import compute_live_benchmarks
-            live = compute_live_benchmarks(live_campaigns_csv, live_platforms_csv)
+            # `benchmark_names` on a campaign (config/campaigns.yaml) links the
+            # matching Benchmarks-tab rows to that campaign's page.
+            _bm_links = {
+                str(n).strip(): c["id"]
+                for c in cfg["campaigns"]
+                for n in (c.get("benchmark_names") or [])
+            }
+            live = compute_live_benchmarks(live_campaigns_csv, live_platforms_csv,
+                                           campaign_links=_bm_links)
             if benchmarks_data is None:
                 benchmarks_data = {}
             benchmarks_data["live"] = live

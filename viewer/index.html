@@ -76,7 +76,7 @@ function App() {
         {view.view === 'overview' ? (
           <OverviewPage onOpenCampaign={(id) => setView({ view: 'campaign', id })}/>
         ) : view.view === 'benchmarks' ? (
-          <BenchmarksPage/>
+          <BenchmarksPage onOpenCampaign={(id) => setView({ view: 'campaign', id })}/>
         ) : view.view === 'inputs' ? (
           <InputsPage/>
         ) : view.view === 'archive' ? (

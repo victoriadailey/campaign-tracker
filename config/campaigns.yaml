@@ -39,6 +39,7 @@ campaigns:
     type: content
     benchmark_category: "Original Content"
     lifecycle: wrapped     # was: active — wrapped 2026-06-18
+    benchmark_names: ["ADP x Future of Sports"]   # Benchmarks tab: campaign names that link here
     # ADP's GAds + X Ads campaigns are named by episode number, not guest.
     # When the auto-matcher can't pair by guest + paid_impr, fall back to
     # pairing MS↔ads rows by sorted-impression rank within each subtype.
@@ -126,6 +127,7 @@ campaigns:
     type: content
     benchmark_category: "Original Content"
     lifecycle: active
+    benchmark_names: ["E*TRADE x Portfolio Players (Season 3)"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-01-01
     flight_end: 2026-12-31
     impression_goal: 41_700_000
@@ -471,6 +473,7 @@ campaigns:
     type: social    # social-only — no episode breakdown, posts shown directly
     benchmark_category: "Custom Social"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["Spectrum x NASCAR & FWC (Fueling Dreams)"]   # Benchmarks tab: campaign names that link here
     # YouTube on this campaign runs paid via Google Ads. Reduce MS YT to its
     # organic share so MS + Google Ads don't double-count the boosted impressions.
     ms_organic_only_for:
@@ -652,6 +655,7 @@ campaigns:
     type: social    # one campaign, two components compared side-by-side
     benchmark_category: "Social - IP/Franchise"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["Morgan & Morgan x The Case Study", "Morgan & Morgan x The Case Study (Carousel)"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-05-01      # spans both parts (original May + Redo Jun–Jul)
     flight_end: 2026-07-30
     impression_goal: 1_500_000    # campaign total — carried by the Redo component
@@ -709,6 +713,7 @@ campaigns:
     type: social    # two components compared side-by-side
     benchmark_category: "Custom Social"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["SportClips x MLB Minute + Off the Pitch"]   # Benchmarks tab: campaign names that link here
     # Headline flight + goals = the current Off the Pitch run (June). The
     # MLB Minute component is a wrapped earlier flight with its own goal,
     # excluded from the headline goal-delivered totals (added_value).
@@ -778,6 +783,7 @@ campaigns:
     type: content
     benchmark_category: "Original Content"
     lifecycle: wrapped     # was: active — wrapped 2026-06-18
+    benchmark_names: ["On Location x FIFA World Cup (FOS Explains)"]   # Benchmarks tab: campaign names that link here
     # YT merge: GAds row "On Location FOS Explains: Cutdown 3" doesn't pair
     # via guest-matching because its `_gads_guest` resolves to "" (after the
     # ":" the only remaining segment is "Cutdown 3", which strips to empty).
@@ -868,6 +874,7 @@ campaigns:
     type: social
     benchmark_category: "Original Content"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["Heineken x FIFA World Cup"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-05-18
     flight_end: 2026-07-31
     # Sum of both editorial pieces — primary goals live on each episode entry below.
@@ -971,6 +978,7 @@ campaigns:
     type: social
     benchmark_category: "Original Content"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["RBC x The Soccer Tournament (TST)"]   # Benchmarks tab: campaign names that link here
     # Every RBC GAds campaign is a YouTube Short, but exports keep dropping the
     # "(shorts)" suffix on some rows (Cabana, ChrisPaul in the 6/12 pull).
     # Match the prefix so classification never depends on the suffix.
@@ -1043,6 +1051,7 @@ campaigns:
     type: social    # placeholder — refine to content/brandx once scope is clearer
     benchmark_category: "Custom Social"
     lifecycle: wrapped     # was: active — wrapped 2026-06-18
+    benchmark_names: ["Thrivent"]   # Benchmarks tab: campaign names that link here
     # Net-new campaign — flight dates still pending client confirmation, but
     # goals are now set: 900K impressions / $1K spend. The `flight_tbd: true`
     # flag keeps the flight label rendering as "TBD" and suppresses elapsed-
@@ -1069,6 +1078,7 @@ campaigns:
     type: social
     benchmark_category: "Custom Social"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["BetMGM x FIFA World Cup", "BetMGM x FIFA World Cup (FOS Explains)"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-02-01
     flight_end: 2026-07-31
     # Two components: FOS Explains (full ep + cutdown, MS group 8077, 3.3M/$1.5K)
@@ -1133,6 +1143,7 @@ campaigns:
     type: content
     benchmark_category: "Branded Content"
     lifecycle: wrapped     # flight ended 2026-05-31 — final reporting
+    benchmark_names: ["State Farm the Family Assist"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-03-25
     flight_end: 2026-05-31
     impression_goal: 11_000_000
@@ -1159,6 +1170,7 @@ campaigns:
     type: content
     benchmark_category: "Original Content"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["Microsoft x Premier League (FOS Explains)"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-06-18
     flight_end: 2026-06-30
     # Two goal tiers: 2 longform FOS Explains videos (26M) + 4 cutdowns (4.5M).
@@ -1198,6 +1210,7 @@ campaigns:
     type: content
     benchmark_category: "Branded Content"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["Prudential x '94 to Now (Second Acts)"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-06-24
     flight_end: 2026-07-31
     impression_goal: 8_000_000
@@ -1273,6 +1286,7 @@ campaigns:
     type: social
     benchmark_category: Branded Content
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["Ally x NWSL & Fanatics Fest"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-07-01
     flight_end: 2026-09-30
     impression_goal: 4_500_000
@@ -1300,6 +1314,7 @@ campaigns:
     type: social
     benchmark_category: Branded Content
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["Dow x LPGA Impact Award"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-07-15
     flight_end: 2026-09-30
     impression_goal: 4500000
@@ -1327,6 +1342,7 @@ campaigns:
     type: social
     benchmark_category: Branded Content
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["EHP x AVP Hamptons"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-07-01
     flight_end: 2026-08-31
     impression_goal: 4000000
@@ -1364,6 +1380,7 @@ campaigns:
     type: social
     benchmark_category: Branded Content
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["3M x 3M Open"]   # Benchmarks tab: campaign names that link here
     # Google Ads names the YT buys by format ("(in-feed)", "(pre-roll)",
     # "(shorts)") not a title token MS shares, so pair GAds↔MS by sorted
     # impressions within each YT subtype — folds the paid spend + impressions
@@ -1505,6 +1522,7 @@ campaigns:
     type: social
     benchmark_category: "FOS Event - Custom Social"
     lifecycle: wrapped     # wrapped 2026-09-10
+    benchmark_names: ["UBS x Huddle in the Hamptons 2026"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-08-10
     flight_end: 2026-08-31
     impression_goal: 750000
@@ -1530,6 +1548,7 @@ campaigns:
     type: social
     benchmark_category: Branded Content
     lifecycle: active
+    benchmark_names: ["Huntington Bank x Golf, CFB, other"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-08-01
     flight_end: 2026-12-31
     impression_goal: 3850000
@@ -1619,6 +1638,7 @@ campaigns:
     type: social
     benchmark_category: Original Content
     lifecycle: wrapped     # wrapped via dashboard 2026-10-23
+    benchmark_names: ["Next League x Future of Sports"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-08-01
     flight_end: 2026-09-30
     impression_goal: 2500000
@@ -1672,6 +1692,7 @@ campaigns:
     type: social
     benchmark_category: "Creator-Led - Franchise"
     lifecycle: wrapped     # wrapped 2026-11-17 — final numbers (frozen_rows)
+    benchmark_names: ["Daktronics x University of Illinois (Stadium Status)"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-09-01
     flight_end: 2026-09-30
     impression_goal: 2500000
@@ -1766,6 +1787,7 @@ campaigns:
     type: content
     benchmark_category: Original Content
     lifecycle: wrapped     # wrapped via dashboard 2026-10-22
+    benchmark_names: ["Whirlpool x PLL (Stadium Status)"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-09-17
     flight_end: 2026-09-30
     impression_goal: 850000
@@ -1829,6 +1851,7 @@ campaigns:
     type: social
     benchmark_category: "Branded Content"
     lifecycle: active
+    benchmark_names: ["State Street x From Here to There"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-09-01
     flight_end: 2026-12-31
     # Sum of the three components.
@@ -2058,6 +2081,7 @@ campaigns:
     type: social
     benchmark_category: Original Content
     lifecycle: wrapped     # wrapped via dashboard 2026-12-01
+    benchmark_names: ["Zoom x FOS Explains MLB Technology"]   # Benchmarks tab: campaign names that link here
     flight_start: 2026-10-01
     flight_end: 2026-11-30
     impression_goal: 5000000
