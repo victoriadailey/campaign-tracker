@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-08T14:37:22Z";
+window.LAST_REFRESHED = "2026-12-08T15:12:10Z";
 
 
 
@@ -7109,7 +7109,7 @@ window.CAMPAIGNS = [
     "engagements": 332,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
-    "lifecycle": "active",
+    "lifecycle": "wrapped",
     "channels": [
       {
         "name": "Instagram",
