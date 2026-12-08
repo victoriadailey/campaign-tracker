@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-08T20:22:38Z";
+window.LAST_REFRESHED = "2026-12-08T20:27:15Z";
 
 
 
@@ -7324,7 +7324,7 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2372174,
+      "delivered": 2602955,
       "goal": 14346300
     },
     "budget": {
@@ -7334,13 +7334,13 @@ window.CAMPAIGNS = [
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 2.04,
-    "cpm": 2.75,
+    "er": 1.88,
+    "cpm": 2.52,
     "episodes": 0,
-    "posts": 74,
+    "posts": 79,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
-    "views": 240419,
-    "engagements": 48359,
+    "views": 246007,
+    "engagements": 48955,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7348,17 +7348,17 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 1344434,
-        "eng": 35075,
-        "er": 2.61,
-        "cpm": 1.57,
+        "impressions": 1569524,
+        "eng": 35669,
+        "er": 2.27,
+        "cpm": 1.34,
         "color": "#1d1d1f",
-        "delta": 183.6,
+        "delta": 147.0,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 111312,
+        "organicImpressions": 131976,
         "views": 0
       },
       {
@@ -7380,9 +7380,9 @@ window.CAMPAIGNS = [
       {
         "name": "Threads",
         "italic": "Threads",
-        "impressions": 29366,
-        "eng": 103,
-        "er": 0.35,
+        "impressions": 32745,
+        "eng": 104,
+        "er": 0.32,
         "cpm": 2.42,
         "color": "#666666",
         "delta": 0.0,
@@ -7390,29 +7390,29 @@ window.CAMPAIGNS = [
           "er": 0.0,
           "cpm": 0.0
         },
-        "organicImpressions": 4321,
-        "views": 29366
+        "organicImpressions": 7700,
+        "views": 32745
       },
       {
         "name": "LinkedIn",
         "italic": "LinkedIn",
-        "impressions": 23418,
-        "eng": 402,
-        "er": 1.72,
+        "impressions": 23521,
+        "eng": 403,
+        "er": 1.71,
         "cpm": 12.39,
         "color": "#0A66C2",
-        "delta": -54.3,
+        "delta": -54.4,
         "bench": {
           "er": 3.76,
           "cpm": 0.0
         },
-        "organicImpressions": 5100,
+        "organicImpressions": 5203,
         "views": 0
       },
       {
         "name": "Instagram Stories",
         "italic": "Instagram Stories",
-        "impressions": 11728,
+        "impressions": 13937,
         "eng": 0,
         "er": 0.0,
         "cpm": 0.0,
@@ -7422,8 +7422,8 @@ window.CAMPAIGNS = [
           "er": 3.31,
           "cpm": 5.1
         },
-        "organicImpressions": 11728,
-        "views": 11728
+        "organicImpressions": 13937,
+        "views": 13937
       }
     ],
     "topPosts": [
@@ -7468,7 +7468,7 @@ window.CAMPAIGNS = [
         "quote": "Mark Cuban still owns 27% of the Mavericks. Now he's reportedly exploring an investment in\u2026",
         "er": 3.41,
         "eng": 13917,
-        "reach": 407558,
+        "reach": 407638,
         "organic": 2,
         "metric": "er",
         "insight": "",
@@ -7531,8 +7531,8 @@ window.CAMPAIGNS = [
         "format": "Image post",
         "quote": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House Get your\u2026",
         "er": 2.69,
-        "eng": 314,
-        "reach": 11675,
+        "eng": 315,
+        "reach": 11728,
         "organic": 30,
         "metric": "er",
         "insight": "",
@@ -7568,8 +7568,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 64% of goal (9.2M of 14.3M) with 23 days left.",
-        "body": "At the current rate the campaign will fall ~5.2M impressions short of the 14.3M goal. Need to deliver 521K impr/day (1.8\u00d7 the current 297K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 70% of goal (10.1M of 14.3M) with 23 days left.",
+        "body": "At the current rate the campaign will fall ~4.3M impressions short of the 14.3M goal. Need to deliver 511K impr/day (1.6\u00d7 the current 325K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Microsoft Copilot \u00b7 Pacing"
       }
     ],
@@ -7582,11 +7582,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 12,
-        "lastUpdated": "2026-12-07",
-        "staleDays": 1,
+        "posts": 14,
+        "lastUpdated": "2026-12-08",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 1344434,
+          "delivered": 1569524,
           "goal": 5650000
         }
       },
@@ -7628,7 +7628,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-03",
         "staleDays": 5,
         "impressions": {
-          "delivered": 23418,
+          "delivered": 23521,
           "goal": 500000
         }
       },
@@ -7638,11 +7638,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 16,
-        "lastUpdated": "2026-12-07",
-        "staleDays": 1,
+        "posts": 17,
+        "lastUpdated": "2026-12-08",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 228691,
+          "delivered": 232070,
           "goal": 450000
         }
       },
@@ -7680,11 +7680,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 5,
-        "lastUpdated": "2026-12-04",
-        "staleDays": 4,
+        "posts": 7,
+        "lastUpdated": "2026-12-08",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 11728,
+          "delivered": 13937,
           "goal": 100000
         }
       },
@@ -7773,10 +7773,10 @@ window.CAMPAIGNS = [
         }
       }
     ],
-    "placements": 74,
+    "placements": 79,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-08T20:21:55Z"
+    "lastUpdatedExports": "2026-12-08T20:26:33Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -9012,17 +9012,17 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 34397194,
-    "eng": 700937,
-    "er": 2.04,
+    "impressions": 34622284,
+    "eng": 701531,
+    "er": 2.03,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 121.7,
+    "delta": 120.7,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 55503,
+    "organicImpressions": 76167,
     "views": 1960683
   },
   {
@@ -9044,8 +9044,8 @@ window.CHANNELS = [
   {
     "name": "LinkedIn",
     "italic": "LinkedIn",
-    "impressions": 3376405,
-    "eng": 93672,
+    "impressions": 3376508,
+    "eng": 93673,
     "er": 2.77,
     "cpm": 8.66,
     "color": "#0A66C2",
@@ -9054,7 +9054,7 @@ window.CHANNELS = [
       "er": 3.76,
       "cpm": 0.0
     },
-    "organicImpressions": 616969,
+    "organicImpressions": 617072,
     "views": 1808983
   },
   {
@@ -9139,8 +9139,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 64% of goal (9.2M of 14.3M) with 23 days left.",
-    "body": "At the current rate the campaign will fall ~5.2M impressions short of the 14.3M goal. Need to deliver 521K impr/day (1.8\u00d7 the current 297K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 70% of goal (10.1M of 14.3M) with 23 days left.",
+    "body": "At the current rate the campaign will fall ~4.3M impressions short of the 14.3M goal. Need to deliver 511K impr/day (1.6\u00d7 the current 325K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Microsoft Copilot \u00b7 Pacing",
     "campaignId": "microsoft_copilot",
     "campaignPartner": "Microsoft Copilot"
@@ -50653,12 +50653,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 11675,
+      "impr": 11728,
       "paidImpr": 8214,
-      "orgImpr": 3461,
+      "orgImpr": 3514,
       "views": 0,
       "reach": 0,
-      "eng": 314,
+      "eng": 315,
       "er": 2.69,
       "spend": 88.6,
       "watchTimeMin": null,
@@ -50676,9 +50676,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 7120,
+      "impr": 7177,
       "paidImpr": 0,
-      "orgImpr": 7120,
+      "orgImpr": 7177,
       "views": 0,
       "reach": 0,
       "eng": 12,
@@ -50745,9 +50745,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 407558,
+      "impr": 407638,
       "paidImpr": 399439,
-      "orgImpr": 8119,
+      "orgImpr": 8199,
       "views": 0,
       "reach": 0,
       "eng": 13917,
@@ -50814,10 +50814,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 331,
+      "impr": 334,
       "paidImpr": 0,
-      "orgImpr": 331,
-      "views": 331,
+      "orgImpr": 334,
+      "views": 334,
       "reach": 0,
       "eng": 2,
       "er": 0.6,
@@ -50860,9 +50860,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 11743,
+      "impr": 11793,
       "paidImpr": 10104,
-      "orgImpr": 1639,
+      "orgImpr": 1689,
       "views": 0,
       "reach": 0,
       "eng": 88,
@@ -50883,10 +50883,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 308,
+      "impr": 311,
       "paidImpr": 0,
-      "orgImpr": 308,
-      "views": 308,
+      "orgImpr": 311,
+      "views": 311,
       "reach": 0,
       "eng": 1,
       "er": 0.32,
@@ -50998,10 +50998,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 1182,
+      "impr": 1185,
       "paidImpr": 0,
-      "orgImpr": 1182,
-      "views": 1182,
+      "orgImpr": 1185,
+      "views": 1185,
       "reach": 0,
       "eng": 0,
       "er": 0.0,
@@ -51067,6 +51067,98 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
+      "impr": 11742,
+      "paidImpr": 0,
+      "orgImpr": 11742,
+      "views": 0,
+      "reach": 0,
+      "eng": 9,
+      "er": 0.08,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2129931180287905979",
+      "postedAt": "2026-12-07T07:29:00"
+    },
+    {
+      "title": "\ud83d\udcb0 Michigan\u2019s $24.7M goodbye \ud83c\udfc8 Big Ten blasts CFP committee \ud83c\udf7b Barstool bars shut down  Get your daily brief on the busine",
+      "platform": "Threads",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 3370,
+      "paidImpr": 0,
+      "orgImpr": 3370,
+      "views": 3370,
+      "reach": 0,
+      "eng": 1,
+      "er": 0.03,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.threads.com/@frontofficesports/post/DgpinRiEb3V",
+      "postedAt": "2026-12-07T07:30:00"
+    },
+    {
+      "title": "@BAKERMACHADO",
+      "platform": "Instagram Stories",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 2209,
+      "paidImpr": 0,
+      "orgImpr": 2209,
+      "views": 2209,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": "2026-12-07T08:50:00"
+    },
+    {
+      "title": "\"You gotta have thick skin in this position.\"  That was the CFP committee chair's take after defending national champion",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic+boosted",
+      "impr": 213211,
+      "paidImpr": 204431,
+      "orgImpr": 8785,
+      "views": 0,
+      "reach": 0,
+      "eng": 585,
+      "er": 0.27,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2130006932614418505",
+      "postedAt": "2026-12-07T12:30:00"
+    },
+    {
+      "title": "\ud83c\udfc8 Bill Belichick\u2019s NFL return? \u26bd\ufe0f Jeff Bezos buys into Liverpool \ud83c\udfc0 President Trump gets Knicks ring  Get your daily brie",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
       "impr": 0,
       "paidImpr": 0,
       "orgImpr": 0,
@@ -51082,11 +51174,11 @@ window.POSTS_BY_CAMPAIGN = {
       "cpm": null,
       "videoViews100Pct": null,
       "videoViews3s": null,
-      "url": "https://twitter.com/FOS/status/2129931180287905979",
-      "postedAt": "2026-12-07T07:29:00"
+      "url": "https://twitter.com/FOS/status/2130293568141168729",
+      "postedAt": "2026-12-08T07:29:00"
     },
     {
-      "title": "\ud83d\udcb0 Michigan\u2019s $24.7M goodbye \ud83c\udfc8 Big Ten blasts CFP committee \ud83c\udf7b Barstool bars shut down  Get your daily brief on the busine",
+      "title": "\ud83c\udfc8 Bill Belichick\u2019s NFL return? \u26bd\ufe0f Jeff Bezos buys into Liverpool \ud83c\udfc0 President Trump gets Knicks ring  Get your daily brie",
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
@@ -51105,8 +51197,31 @@ window.POSTS_BY_CAMPAIGN = {
       "cpm": null,
       "videoViews100Pct": null,
       "videoViews3s": null,
-      "url": "https://www.threads.com/@frontofficesports/post/DgpinRiEb3V",
-      "postedAt": "2026-12-07T07:30:00"
+      "url": "https://www.threads.com/@frontofficesports/post/DgsHX7aAhk6",
+      "postedAt": "2026-12-08T07:30:00"
+    },
+    {
+      "title": "@BAKERMACHADO",
+      "platform": "Instagram Stories",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 0,
+      "paidImpr": 0,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": "2026-12-08T08:47:00"
     },
     {
       "title": "Copilot x FOST - 12.1 - Threads",
@@ -53847,10 +53962,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "microsoft_copilot_ms.csv",
-    "fileSizeKb": 16.6,
+    "fileSizeKb": 20.2,
     "lastModified": "2026-12-08",
     "exists": true,
-    "postsContributed": 25
+    "postsContributed": 30
   },
   {
     "campaignId": "microsoft_copilot",
