@@ -2083,7 +2083,7 @@ campaigns:
     series_italic: BrandX
     type: brandx
     benchmark_category: Branded Content
-    lifecycle: active
+    lifecycle: wrapped     # was: active — wrapped 2026-12-08 (flight ended 11/30)
     flight_start: 2026-10-01
     flight_end: 2026-11-30
     impression_goal: 200000
