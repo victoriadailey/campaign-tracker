@@ -732,7 +732,7 @@ a { color: inherit; }
 
 
 
-window.LAST_REFRESHED = "2026-12-08T15:31:11Z";
+window.LAST_REFRESHED = "2026-12-08T15:36:40Z";
 
 
 
@@ -60938,11 +60938,11 @@ const CARD_TONES = {
 };
 function cardToneFor(color) { return CARD_TONES[color] || CARD_TONES['ft-ink']; }
 
-function CampaignPage({ campaignId, onBack }) {
+function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
   const c = CAMPAIGNS.find(x => x.id === campaignId) || CAMPAIGNS[0];
   // BrandX campaigns (paid-social performance) get a totally different page
   // treatment — different KPIs, different table columns, no episode rollup.
-  if (c.type === 'brandx') return <BrandXCampaignPage c={c} onBack={onBack}/>;
+  if (c.type === 'brandx') return <BrandXCampaignPage c={c} onBack={onBack} backLabel={backLabel}/>;
   // Flight-TBD campaigns: goals haven't been set yet, so impPct / budPct
   // would divide by zero. Guard against it so they render as "TBD" later
   // without breaking downstream math.
@@ -60991,7 +60991,7 @@ function CampaignPage({ campaignId, onBack }) {
     <>
       <PageHead
         overline={<>
-          <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> Overview</span>
+          <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> {backLabel}</span>
           <span style={{margin:'0 8px', opacity:0.4}}>/</span>
           <span>{c.partner}</span>
         </>}
@@ -61954,7 +61954,7 @@ function DeliveryCurve({ campaign }) {
 //   3. Per-post performance table — every paid asset, sortable columns
 // No episodes, no episode comparison, no organic-reach signals.
 
-function BrandXCampaignPage({ c, onBack }) {
+function BrandXCampaignPage({ c, onBack, backLabel = 'Overview' }) {
   const posts = (window.POSTS_BY_CAMPAIGN || {})[c.id] || [];
   const channels = c.channels || [];
 
@@ -61992,7 +61992,7 @@ function BrandXCampaignPage({ c, onBack }) {
     <>
       <PageHead
         overline={<>
-          <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> Overview</span>
+          <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> {backLabel}</span>
           <span style={{margin:'0 8px', opacity:0.4}}>/</span>
           <span>{c.partner}</span>
           <span style={{margin:'0 8px', opacity:0.4}}>·</span>
@@ -62905,7 +62905,7 @@ function ComponentSection({ comp }) {
 }
 
 // ── Main page ───────────────────────────────────────────────
-function UsBankPage({ campaignId, onBack }) {
+function UsBankPage({ campaignId, onBack, backLabel = 'Overview' }) {
   const c = CAMPAIGNS.find(x => x.id === 'usbank');
   const [activeComp, setActiveComp] = useStateUB(null);
 
@@ -62920,7 +62920,7 @@ function UsBankPage({ campaignId, onBack }) {
       <PageHead
         overline={onBack ? (
           <>
-            <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> Overview</span>
+            <span style={{cursor:'pointer'}} onClick={onBack}><Ic.back/> {backLabel}</span>
             <span style={{margin:'0 8px', opacity:0.4}}>/</span>
             <span>{c.partner}</span>
           </>
@@ -64911,6 +64911,17 @@ const TWEAK_DEFAULTS = {
 
 function App() {
   const [view, setView] = React.useState({ view: 'overview', id: null });
+
+  // Opening a campaign remembers the page it was opened from (Overview, Wrapped,
+  // Benchmarks, …) so the campaign's Back button returns there. Moving between
+  // campaigns keeps the original page rather than chaining campaign → campaign.
+  const originOf = (v) => (v.view === 'campaign' ? (v.from || { view: 'overview' }) : v);
+  const nav = (next) => setView(next.view === 'campaign' ? { ...next, from: originOf(view) } : next);
+  const openCampaign = (id) => nav({ view: 'campaign', id });
+  const BACK_LABELS = { overview: 'Overview', benchmarks: 'Benchmarks', wrapped: 'Wrapped', inputs: 'Add campaign data', archive: 'Data archive' };
+  const backTo = (view.from && view.from.view) || 'overview';
+  const goBack = () => setView(view.from || { view: 'overview' });
+  const backLabel = BACK_LABELS[backTo] || 'Overview';
   const [tweaks, setTweak] = useTweaks(TWEAK_DEFAULTS);
 
   window.__activeCampaignId = view.id;
@@ -64936,7 +64947,7 @@ function App() {
     <div className="app">
       <Sidebar
         active={view.view}
-        onNav={setView}
+        onNav={nav}
         campaigns={CAMPAIGNS}
       />
       <main className="main" data-screen-label={
@@ -64948,19 +64959,19 @@ function App() {
           : `06 Campaign — ${view.id}`
       }>
         {view.view === 'overview' ? (
-          <OverviewPage onOpenCampaign={(id) => setView({ view: 'campaign', id })}/>
+          <OverviewPage onOpenCampaign={openCampaign}/>
         ) : view.view === 'benchmarks' ? (
-          <BenchmarksPage onOpenCampaign={(id) => setView({ view: 'campaign', id })}/>
+          <BenchmarksPage onOpenCampaign={openCampaign}/>
         ) : view.view === 'inputs' ? (
           <InputsPage/>
         ) : view.view === 'archive' ? (
           <DataArchivePage/>
         ) : view.view === 'wrapped' ? (
-          <WrappedPage onOpenCampaign={(id) => setView({ view: 'campaign', id })}/>
+          <WrappedPage onOpenCampaign={openCampaign}/>
         ) : view.id === 'usbank' ? (
-          <UsBankPage campaignId={view.id} onBack={() => setView({ view: 'overview' })}/>
+          <UsBankPage campaignId={view.id} onBack={goBack} backLabel={backLabel}/>
         ) : (
-          <CampaignPage campaignId={view.id} onBack={() => setView({ view: 'overview' })}/>
+          <CampaignPage campaignId={view.id} onBack={goBack} backLabel={backLabel}/>
         )}
       </main>
 
