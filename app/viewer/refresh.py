@@ -1558,6 +1558,13 @@ def main() -> int:
         preroll_views_total = sum(
             r["views"] for r in rows if r.get("platform") == "YouTube Pre-roll"
         )
+        # Only when the in-feed side is at least as big as the pre-roll —
+        # otherwise Measure's count can't include those plays (see
+        # rollup._yt_preroll_views_to_subtract) and the row would floor to 0.
+        if preroll_views_total and sum(
+            (r.get("views") or 0) for r in rows if r.get("platform") == "YouTube In-feed"
+        ) < preroll_views_total:
+            preroll_views_total = 0
         if preroll_views_total:
             infeed_rows = sorted(
                 (r for r in rows if r.get("platform") == "YouTube In-feed"),

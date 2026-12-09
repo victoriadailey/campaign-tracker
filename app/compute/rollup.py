@@ -261,7 +261,7 @@ def rollup_campaign(
     # already includes pre-roll ad views (same underlying asset). Subtract
     # the GAds pre-roll views so the campaign total doesn't double-count.
     raw_total_views = sum(_pick_views(p) for p in posts)
-    yt_preroll_views = sum(_pick_views(p) for p in posts if _is_yt_preroll_post(p))
+    yt_preroll_views = _yt_preroll_views_to_subtract(posts)
     total_views = max(0, raw_total_views - yt_preroll_views)
     # Paid-only sources (Google Ads campaign, X Ads) set engagements_paid not _total;
     # include them so campaign-level engagement totals aren't under-counted.
@@ -419,6 +419,30 @@ def _is_full_episode_content(p: NormalizedPost) -> bool:
         return subtype in ("in-feed", "in-stream")
     # MS YT: long-form post_format = YOUTUBE_LONG
     return p.post_format is PostFormat.YOUTUBE_LONG
+
+
+def _yt_preroll_views_to_subtract(posts) -> int:
+    """Pre-roll views to take OFF the YouTube in-feed views so plays aren't
+    counted twice.
+
+    Measure's view count for a long-form video usually already includes the
+    plays served as pre-rolls, so the Google Ads pre-roll row's views are
+    subtracted from the in-feed row's. That only holds when the in-feed side is
+    at least as big as the pre-roll: if the pre-roll has MORE views than the
+    entire in-feed video (e.g. a fresh episode whose pre-roll has run but
+    Measure's total is still small), Measure cannot be counting them, and
+    subtracting would floor the in-feed row to 0. In that case subtract nothing.
+    """
+    preroll = sum(_pick_views(p) for p in posts if _is_yt_preroll_post(p))
+    if not preroll:
+        return 0
+    infeed = sum(
+        _pick_views(p) for p in posts
+        if p.platform is Platform.YOUTUBE
+        and not _is_yt_preroll_post(p)
+        and p.post_format is not PostFormat.REELS_SHORTS
+    )
+    return preroll if infeed >= preroll else 0
 
 
 def _is_yt_preroll_post(p: NormalizedPost) -> bool:

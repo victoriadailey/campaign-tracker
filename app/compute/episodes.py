@@ -175,7 +175,9 @@ def rollup_episode(
     if not posts:
         return None
 
-    from app.compute.rollup import _is_yt_preroll_post, _pick_views  # local import to avoid cycle
+    from app.compute.rollup import (  # local import to avoid cycle
+        _is_yt_preroll_post, _pick_views, _yt_preroll_views_to_subtract,
+    )
 
     total_impr = sum(_pick_impressions(p) or 0 for p in posts)
     # Universal video view count — on YT it's plays (much smaller than impressions),
@@ -184,7 +186,7 @@ def rollup_episode(
     # includes pre-roll ad views (same underlying asset). Subtract the
     # GAds pre-roll bucket so the episode total doesn't double-count.
     raw_total_views = sum(_pick_views(p) for p in posts)
-    yt_preroll_views = sum(_pick_views(p) for p in posts if _is_yt_preroll_post(p))
+    yt_preroll_views = _yt_preroll_views_to_subtract(posts)
     total_views = max(0, raw_total_views - yt_preroll_views)
     # Google Ads / X Ads sources only set engagements_paid (no engagements_total).
     # Fall back so paid-only sources still contribute to the engagement total.
@@ -302,8 +304,8 @@ def rollup_episode(
     # without overlap.
     infeed_ch = next((c for c in per_channel if c["name"] == "YouTube In-feed"), None)
     preroll_ch = next((c for c in per_channel if c["name"] == "YouTube Pre-roll"), None)
-    if infeed_ch and preroll_ch and preroll_ch["views"]:
-        infeed_ch["views"] = max(0, infeed_ch["views"] - preroll_ch["views"])
+    if infeed_ch and preroll_ch and yt_preroll_views:
+        infeed_ch["views"] = max(0, infeed_ch["views"] - yt_preroll_views)
 
     # Sort by impressions desc
     per_channel.sort(key=lambda c: c["impr"], reverse=True)
@@ -415,7 +417,7 @@ def rollup_episode(
     # episode-total levels, so all three aggregation grains tell the same
     # story:
     #     in-feed views (rendered) = MS total views – GAds pre-roll views
-    preroll_views_in_ep = sum(
+    preroll_views_in_ep = yt_preroll_views and sum(
         r["views"] for r in posts_rows if r["platform"] == "YouTube Pre-roll"
     )
     if preroll_views_in_ep:
