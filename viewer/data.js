@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T16:53:07Z";
+window.LAST_REFRESHED = "2026-12-09T16:55:08Z";
 
 
 
@@ -5762,7 +5762,7 @@ window.CAMPAIGNS = [
     },
     "budget": {
       "delivered": 39200.84,
-      "goal": 55000.0
+      "goal": 60000.0
     },
     "color": "ft-2",
     "leadFormat": "Longform Video",
