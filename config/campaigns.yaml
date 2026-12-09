@@ -2589,3 +2589,40 @@ campaigns:
         match: [Kristyn Cook]
         exclude: []
         impression_goal: 3_000_000
+
+  - id: microsoft_fos_engineered_26_27
+    partner: Microsoft
+    series: FOS Engineered
+    series_italic: Engineered
+    type: content
+    benchmark_category: Branded Content
+    lifecycle: active
+    flight_start: 2026-12-21
+    flight_end: 2027-06-30
+    impression_goal: 12000000
+    budget_goal: 180000
+    color: ft-11
+    lead_format: Longform Video
+    episodes:
+      - id: ep1
+        n: Ep 01
+        title: "FOS Engineered - Formula 1 (part 1)"
+        date: 12/10
+        match: [FOS Engineered, Formula 1]
+        exclude: []
+      - id: ep2
+        n: Ep 02
+        title: "FOS Engineered - NFL"
+        date: 12/24
+        match: [FOS Engineered, NFL]
+        exclude: []
+      - id: ep3
+        n: Ep 03
+        title: "FOS Engineered - Formula 1 (part 2)"
+        date: TBD
+        exclude: []
+      - id: ep4
+        n: Ep 04
+        title: "FOS Engineered - Premier League"
+        date: TBD
+        exclude: []
