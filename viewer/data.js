@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T20:31:32Z";
+window.LAST_REFRESHED = "2026-12-09T20:50:33Z";
 
 
 
@@ -7842,7 +7842,7 @@ window.CAMPAIGNS = [
     "engagements": 61512,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
-    "lifecycle": "active",
+    "lifecycle": "wrapped",
     "channels": [
       {
         "name": "YouTube In-feed",
@@ -7976,7 +7976,8 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-07T17:06:08Z"
+    "lastUpdatedExports": "2026-12-07T17:06:08Z",
+    "measureFrozenAsOf": "2026-12-09"
   },
   {
     "id": "nwsl_championship_brandx",
@@ -53663,6 +53664,12 @@ window.DATA_HEALTH = {
       "id": "zoom_fosexplains_mlb",
       "partner": "Zoom",
       "asOf": "2026-11-16",
+      "wrapped": true
+    },
+    {
+      "id": "nylim_fosexplains",
+      "partner": "New York Life Investment",
+      "asOf": "2026-12-09",
       "wrapped": true
     },
     {
