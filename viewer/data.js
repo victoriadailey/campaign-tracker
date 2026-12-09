@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T16:55:08Z";
+window.LAST_REFRESHED = "2026-12-09T17:42:25Z";
 
 
 
@@ -5161,7 +5161,7 @@ window.CAMPAIGNS = [
     "engagements": 462186,
     "goalSplit": [],
     "benchmarkCategory": "Custom Creator-Led - Non-Franchise",
-    "lifecycle": "active",
+    "lifecycle": "wrapped",
     "channels": [
       {
         "name": "YouTube Shorts",
@@ -5327,7 +5327,8 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-23T19:14:51Z"
+    "lastUpdatedExports": "2026-11-23T19:14:51Z",
+    "measureFrozenAsOf": "2026-12-09"
   },
   {
     "id": "daktronics_stadiumstatus",
@@ -53442,6 +53443,12 @@ window.DATA_HEALTH = {
       "id": "next_league_future_of_sports",
       "partner": "Next League",
       "asOf": "2026-11-16",
+      "wrapped": true
+    },
+    {
+      "id": "accenture_external_creator",
+      "partner": "Accenture",
+      "asOf": "2026-12-09",
       "wrapped": true
     },
     {
