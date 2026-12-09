@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T14:38:37Z";
+window.LAST_REFRESHED = "2026-12-09T14:46:52Z";
 
 
 
@@ -51249,29 +51249,6 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": null
     },
     {
-      "title": "Copilot x FOST - 12.8",
-      "platform": "X",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 318964,
-      "paidImpr": 318964,
-      "orgImpr": 0,
-      "views": 0,
-      "reach": 0,
-      "eng": 14627,
-      "er": 4.59,
-      "spend": 290.35,
-      "watchTimeMin": null,
-      "clicks": 770,
-      "ctr": 0.24,
-      "cpc": 0.38,
-      "cpm": 0.91,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://x.com/FOS/status/2130369320064630872",
-      "postedAt": null
-    },
-    {
       "title": "Copilot x FOST - 12.1 - Threads",
       "platform": "Facebook",
       "accountName": null,
@@ -54094,7 +54071,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 1.8,
     "lastModified": "2026-12-09",
     "exists": true,
-    "postsContributed": 1
+    "postsContributed": 0
   },
   {
     "campaignId": "microsoft_copilot",
