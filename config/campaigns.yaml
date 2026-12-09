@@ -2332,7 +2332,7 @@ campaigns:
     series_italic: Explains
     type: social
     benchmark_category: Original Content
-    lifecycle: active
+    lifecycle: wrapped     # wrapped via dashboard 2026-12-09
     flight_start: 2026-11-01
     flight_end: 2026-12-31
     impression_goal: 4250000
