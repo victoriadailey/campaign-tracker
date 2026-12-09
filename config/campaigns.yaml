@@ -2432,7 +2432,7 @@ campaigns:
     series_italic: Squash
     type: social
     benchmark_category: "Custom Creator-Led - Non-Franchise"
-    lifecycle: active
+    lifecycle: wrapped     # wrapped via dashboard 2026-12-09
     flight_start: 2026-11-01
     flight_end: 2026-11-30
     impression_goal: 6500000
