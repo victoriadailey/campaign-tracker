@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T19:33:27Z";
+window.LAST_REFRESHED = "2026-12-09T19:47:50Z";
 
 
 
@@ -8756,6 +8756,51 @@ window.CAMPAIGNS = [
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-12-09T18:12:58Z"
+  },
+  {
+    "id": "microsoft_fos_engineered_26_27",
+    "partner": "Microsoft",
+    "series": "FOS Engineered",
+    "seriesItalic": "Engineered",
+    "type": "content",
+    "flight": "Dec 21, 2026 \u2014 Jun 30, 2027",
+    "elapsedPct": 0.0,
+    "daysLeft": 203,
+    "status": "On Track",
+    "statusKind": "on",
+    "impressions": {
+      "delivered": 0,
+      "goal": 12000000
+    },
+    "budget": {
+      "delivered": 0,
+      "goal": 180000.0
+    },
+    "color": "ft-11",
+    "leadFormat": "Longform Video",
+    "topChannel": "Unknown",
+    "er": 0.0,
+    "cpm": 0.0,
+    "episodes": 0,
+    "posts": 0,
+    "blurb": "",
+    "views": 0,
+    "engagements": 0,
+    "goalSplit": [],
+    "benchmarkCategory": "Branded Content",
+    "lifecycle": "active",
+    "channels": [],
+    "topPosts": [],
+    "topPostsOrganic": [],
+    "callouts": [],
+    "brandxObjective": "",
+    "brandxSecondaryObjective": "",
+    "pacingComponents": [],
+    "reportPlacements": [],
+    "placements": 0,
+    "tagCompliancePct": null,
+    "lastUpdatedMs": "",
+    "lastUpdatedExports": ""
   }
 ];
 
@@ -28280,7 +28325,8 @@ window.EPISODES_BY_CAMPAIGN = {
       ],
       "impressionGoal": 12000000
     }
-  ]
+  ],
+  "microsoft_fos_engineered_26_27": []
 };
 
 window.POSTS_BY_CAMPAIGN = {
@@ -52866,7 +52912,8 @@ window.POSTS_BY_CAMPAIGN = {
       "url": "https://www.instagram.com/p/Dgs6n7MSLFD/",
       "postedAt": "2026-12-08T16:01:00"
     }
-  ]
+  ],
+  "microsoft_fos_engineered_26_27": []
 };
 
 window.UPLOAD_TARGETS = {
@@ -53320,7 +53367,8 @@ window.UPLOAD_TARGETS = {
       "file": "state_farm_football_q4_x_ads.csv",
       "label": "X Ads"
     }
-  ]
+  ],
+  "microsoft_fos_engineered_26_27": []
 };
 
 window.MS_GROUPS = [];
