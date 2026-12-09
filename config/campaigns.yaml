@@ -2494,7 +2494,8 @@ campaigns:
     # and a bare "Cutdown 2" key matched BOTH guests' campaigns (it folded Copeland's
     # Cutdown 2 onto Tuck's Made for Social Short and Copeland's in-feed onto Tuck's
     # long-form). Full-episode PRE-ROLL campaigns are deliberately not paired: they
-    # have no Measure twin and stay as their own paid-only rows.
+    # have no Measure twin and stay as their own paid-only rows (their views are
+    # shown separately; in-feed views only drop by them when Measure's total covers them).
     yt_ads_pairings:
       "Tuck (in-feed)": FrdiLz0Admo      # Full ep, in-feed -> organic + boosted row
       "Tuck Cutdown 1": ElJ3YZmDqi0   # "How the NFL helped prepare Justin Tuck for a post-football life"
