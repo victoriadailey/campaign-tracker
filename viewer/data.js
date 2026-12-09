@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T11:22:31Z";
+window.LAST_REFRESHED = "2026-12-09T14:38:05Z";
 
 
 
@@ -7324,23 +7324,23 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2778086,
+      "delivered": 3306428,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 6685.93,
+      "delivered": 7426.28,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 1.76,
-    "cpm": 2.69,
+    "er": 2.42,
+    "cpm": 2.47,
     "episodes": 0,
-    "posts": 61,
+    "posts": 62,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
-    "views": 246007,
-    "engagements": 48955,
+    "views": 246008,
+    "engagements": 80161,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7348,18 +7348,18 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 1569524,
-        "eng": 35669,
-        "er": 2.27,
-        "cpm": 1.34,
+        "impressions": 2097866,
+        "eng": 66875,
+        "er": 3.19,
+        "cpm": 1.36,
         "color": "#1d1d1f",
-        "delta": 147.0,
+        "delta": 246.5,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 131976,
-        "views": 0
+        "views": 1
       },
       {
         "name": "Facebook",
@@ -7568,8 +7568,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 67% of goal (9.6M of 14.3M) with 22 days left.",
-        "body": "At the current rate the campaign will fall ~4.8M impressions short of the 14.3M goal. Need to deliver 526K impr/day (1.7\u00d7 the current 309K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 79% of goal (11.4M of 14.3M) with 22 days left.",
+        "body": "At the current rate the campaign will fall ~2.9M impressions short of the 14.3M goal. Need to deliver 502K impr/day (1.4\u00d7 the current 368K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Microsoft Copilot \u00b7 Pacing"
       }
     ],
@@ -7582,11 +7582,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 14,
+        "posts": 15,
         "lastUpdated": "2026-12-08",
         "staleDays": 1,
         "impressions": {
-          "delivered": 1569524,
+          "delivered": 2097866,
           "goal": 5443860
         }
       },
@@ -7745,10 +7745,10 @@ window.CAMPAIGNS = [
         }
       }
     ],
-    "placements": 61,
+    "placements": 62,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-08T20:26:33Z"
+    "lastUpdatedExports": "2026-12-09T14:37:38Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -8984,18 +8984,18 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 34622284,
-    "eng": 701531,
-    "er": 2.03,
+    "impressions": 35150626,
+    "eng": 732737,
+    "er": 2.08,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 120.7,
+    "delta": 126.1,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
     "organicImpressions": 76167,
-    "views": 1960683
+    "views": 1960684
   },
   {
     "name": "Facebook",
@@ -9111,8 +9111,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 67% of goal (9.6M of 14.3M) with 22 days left.",
-    "body": "At the current rate the campaign will fall ~4.8M impressions short of the 14.3M goal. Need to deliver 526K impr/day (1.7\u00d7 the current 309K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 79% of goal (11.4M of 14.3M) with 22 days left.",
+    "body": "At the current rate the campaign will fall ~2.9M impressions short of the 14.3M goal. Need to deliver 502K impr/day (1.4\u00d7 the current 368K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Microsoft Copilot \u00b7 Pacing",
     "campaignId": "microsoft_copilot",
     "campaignPartner": "Microsoft Copilot"
@@ -51117,19 +51117,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 213211,
-      "paidImpr": 204431,
+      "impr": 422589,
+      "paidImpr": 413804,
       "orgImpr": 8785,
-      "views": 0,
+      "views": 1,
       "reach": 0,
-      "eng": 585,
-      "er": 0.27,
-      "spend": 0,
+      "eng": 17164,
+      "er": 4.06,
+      "spend": 450.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": null,
+      "cpm": 1.09,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130006932614418505",
@@ -51203,6 +51203,29 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": null,
       "postedAt": "2026-12-08T08:47:00"
+    },
+    {
+      "title": "Copilot x FOST - 12.8",
+      "platform": "X",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 318964,
+      "paidImpr": 318964,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 14627,
+      "er": 4.59,
+      "spend": 290.35,
+      "watchTimeMin": null,
+      "clicks": 770,
+      "ctr": 0.24,
+      "cpc": 0.38,
+      "cpm": 0.91,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://x.com/FOS/status/2130369320064630872",
+      "postedAt": null
     },
     {
       "title": "Copilot x FOST - 12.1 - Threads",
@@ -53955,10 +53978,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "microsoft_copilot_x_ads.csv",
-    "fileSizeKb": 1.4,
+    "fileSizeKb": 1.8,
     "lastModified": "2026-12-09",
     "exists": true,
-    "postsContributed": 0
+    "postsContributed": 1
   },
   {
     "campaignId": "microsoft_copilot",
