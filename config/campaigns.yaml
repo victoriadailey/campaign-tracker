@@ -2268,11 +2268,14 @@ campaigns:
       # Megaphone Custom report (per-episode downloads+streams) auto-fills the
       # "Megaphone Listens" channel — one row per in-window episode + a
       # "(back catalog)" aggregate for pre-window episodes still carrying the
-      # DAI read. Export it for the flight window from Megaphone (Analytics →
-      # Custom report), drop it in tests/fixtures/, and uncomment the line.
-      # It supersedes any "Megaphone Listens" rows in the delivery log.
-      # megaphone_custom_report:
-      #   - microsoft_copilot_custom_report.csv
+      # DAI read. Filtered to podcast_title + SAI opt-in (dai_only default).
+      # SUPERSEDES the hand-kept "Megaphone Listens"/"Back Catalog" rows, so
+      # those have been removed from the delivery log. To update: export the
+      # flight window from Megaphone (Analytics → Custom report, keep all
+      # columns), name it microsoft_copilot_custom_report.csv, and upload via
+      # the dashboard (routes on the _custom_report.csv suffix).
+      megaphone_custom_report:
+        - microsoft_copilot_custom_report.csv
 
   - id: nylim_fosexplains
     partner: New York Life Investment

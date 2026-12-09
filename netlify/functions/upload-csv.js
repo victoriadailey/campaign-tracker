@@ -32,6 +32,7 @@ function sourceKeyForFilename(name) {
   if (n.endsWith('_x_ads.csv')) return 'x_ads';
   if (n.endsWith('_tiktok_ads.csv')) return 'tiktok_ads';
   if (n.endsWith('_linkedin_ads.csv')) return 'linkedin_ads';
+  if (n.endsWith('_custom_report.csv')) return 'megaphone_custom_report';  // Megaphone per-episode listens export
   return null;
 }
 
