@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T15:43:27Z";
+window.LAST_REFRESHED = "2026-12-09T15:49:41Z";
 
 
 
@@ -2871,7 +2871,7 @@ window.CAMPAIGNS = [
     "episodes": 0,
     "posts": 18,
     "blurb": "Microsoft x FOS Explains \u2014 two longform FOS Explains videos on the business of global sports fandom plus four social cutdowns, dark/paid across YouTube, X, Meta & TikTok. Only FOS Explains #1 is live so far; #2 is approved and launching ~6/23, so delivery is still ramping toward the 30.5M goal.",
-    "views": 4426594,
+    "views": 4582573,
     "engagements": 299061,
     "goalSplit": [
       {
@@ -13515,7 +13515,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "Apr 15",
       "total": {
         "impr": 1773739,
-        "views": 429972,
+        "views": 450488,
         "er": 2.56,
         "eng": 71506,
         "spend": 3218.1
@@ -13527,7 +13527,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1154780,
           "paidImpr": 1143447,
           "orgImpr": 11333,
-          "views": 0,
+          "views": 3369,
           "eng": 3388,
           "paidEng": 3327,
           "orgEng": 61,
@@ -13651,7 +13651,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1154780,
           "paidImpr": 1143447,
           "orgImpr": 11333,
-          "views": 0,
+          "views": 3369,
           "eng": 3388,
           "er": 0.29,
           "spend": 598.42,
@@ -28008,7 +28008,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "",
       "total": {
         "impr": 2505697,
-        "views": 457533,
+        "views": 470633,
         "er": 0.99,
         "eng": 40757,
         "spend": 2954.25
@@ -28020,7 +28020,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1911497,
           "paidImpr": 1906811,
           "orgImpr": 4686,
-          "views": 0,
+          "views": 5896,
           "eng": 9605,
           "paidEng": 9593,
           "orgEng": 12,
@@ -28114,7 +28114,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1911497,
           "paidImpr": 1906811,
           "orgImpr": 4686,
-          "views": 0,
+          "views": 5896,
           "eng": 9605,
           "er": 0.5,
           "spend": 1505.49,
@@ -44047,7 +44047,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 13769607,
       "paidImpr": 13769607,
       "orgImpr": 0,
-      "views": 0,
+      "views": 26219,
       "reach": 0,
       "eng": 29417,
       "er": 0.21,
@@ -44070,7 +44070,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 10095116,
       "paidImpr": 10095116,
       "orgImpr": 0,
-      "views": 0,
+      "views": 30184,
       "reach": 0,
       "eng": 45352,
       "er": 0.45,
