@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T18:39:55Z";
+window.LAST_REFRESHED = "2026-12-09T19:33:27Z";
 
 
 
@@ -6138,7 +6138,7 @@ window.CAMPAIGNS = [
     "engagements": 174329,
     "goalSplit": [],
     "benchmarkCategory": "Multimedia Reporter-Led - Franchise",
-    "lifecycle": "active",
+    "lifecycle": "wrapped",
     "channels": [
       {
         "name": "TikTok",
@@ -6428,7 +6428,8 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-30T18:34:21Z"
+    "lastUpdatedExports": "2026-11-30T18:34:21Z",
+    "measureFrozenAsOf": "2026-12-09"
   },
   {
     "id": "jlab_thecomeup",
@@ -53455,6 +53456,12 @@ window.DATA_HEALTH = {
       "id": "whirlpool_pll_stadium_status",
       "partner": "Whirlpool",
       "asOf": "2026-11-16",
+      "wrapped": true
+    },
+    {
+      "id": "just_ingredients_2026",
+      "partner": "Just Ingredients",
+      "asOf": "2026-12-09",
       "wrapped": true
     },
     {
