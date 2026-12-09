@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T20:21:05Z";
+window.LAST_REFRESHED = "2026-12-09T20:26:02Z";
 
 
 
@@ -8823,7 +8823,7 @@ window.CAMPAIGNS = [
     "statusKind": "on",
     "impressions": {
       "delivered": 0,
-      "goal": 2242268
+      "goal": 4072165
     },
     "budget": {
       "delivered": 0,
@@ -8852,7 +8852,7 @@ window.CAMPAIGNS = [
     "brandxSecondaryObjective": "",
     "pacingComponents": [
       {
-        "label": "Ep 01 - Full Episode",
+        "label": "Ep 01 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
           "delivered": 0,
@@ -8868,7 +8868,15 @@ window.CAMPAIGNS = [
         }
       },
       {
-        "label": "Made for Social Post",
+        "label": "Ep 01 - Made for Social Video",
+        "metric": "impressions",
+        "impressions": {
+          "delivered": 0,
+          "goal": 1500000
+        }
+      },
+      {
+        "label": "Ep 01 - Added Value Post",
         "metric": "views",
         "impressions": {
           "delivered": 0,
@@ -8876,11 +8884,11 @@ window.CAMPAIGNS = [
         }
       },
       {
-        "label": "Added Value Post",
-        "metric": "impressions",
+        "label": "Ep 02 - Hero + 2 Cutdowns + Added Value",
+        "metric": "views",
         "impressions": {
           "delivered": 0,
-          "goal": 1500000
+          "goal": 1829897
         }
       }
     ],
