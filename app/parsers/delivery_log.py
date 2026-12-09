@@ -92,6 +92,7 @@ class DeliveryRow:
     paid_spend_usd: float
     impressions: int
     listens_attributed: int
+    engagements: int = 0
     post_url: str = ""
     post_type: str = ""
     updated_at: str = ""      # ISO date the metric was last entered/refreshed
@@ -155,6 +156,7 @@ def parse(file: IO[bytes] | str | bytes) -> DeliveryLogResult:
             paid_spend_usd=_float(r.get("paid_spend_usd")),
             impressions=_int(r.get("impressions")),
             listens_attributed=_int(r.get("listens_attributed")),
+            engagements=_int(r.get("engagements")),
             post_url=(r.get("post_url") or "").strip(),
             post_type=(r.get("post_type") or "").strip(),
             # When the number was last refreshed. Explicit `updated_at` wins;

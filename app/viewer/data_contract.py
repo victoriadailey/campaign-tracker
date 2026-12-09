@@ -80,6 +80,12 @@ class CampaignSummary:
     #   {label: str, impressions: {delivered: int, goal: int}}
     # Rendered as a dedicated "pacing by component" section on the campaign page.
     pacing_components: list = field(default_factory=list)
+    # Client-reporting rollup (presenting partners). Each entry groups one or
+    # more channels into an AM "placement" row for the Performance Summary table:
+    #   {placement, channels_label, metric, count, count_mode, impressions,
+    #    engagements (int|None), er (float|None)}
+    # Config-driven via the campaign's `report_placements:` block.
+    report_placements: list = field(default_factory=list)
     # Presenting-partner campaigns (delivery-log driven, e.g. Microsoft Copilot):
     #   placements          — count of tagged placements logged so far
     #   tag_compliance_pct  — % of logged placements with the partner tag applied

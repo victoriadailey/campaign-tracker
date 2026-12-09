@@ -2227,6 +2227,42 @@ campaigns:
       # Audio tile; given a 300k goal on Dec 8 so it scores as part of the plan
       # (its impressions still count toward the blended 14.3M total).
       - { group: impressions, label: "In-Show Audio Ads", impression_goal: 300_000, kpi: "audio" }
+    # Client-reporting rollup — the AM's "Performance Summary" table. Groups the
+    # channel_targets above into the 5 placement rows the client sees, so the
+    # report is read-ready each week straight off live data. `channels` are the
+    # channel_target labels that feed each row; `count_mode` picks the
+    # Posts/Episodes value (posts = sum of placements, episodes = flight episode
+    # count, dynamic = programmatic/always-on → "Dynamic"); `show_engagement`
+    # surfaces Engagements + ER (from Measure for social; from the delivery log's
+    # `engagements` column for the :30 ads). Viewer renders a Total row.
+    report_placements:
+      - placement: "Podcast Promotion"
+        channels_label: "X / Threads / Facebook / LinkedIn / IG Stories / Host Promo"
+        metric: "Impression"
+        count_mode: posts
+        show_engagement: true
+        channels: ["X", "Threads & Facebook", "LinkedIn", "IG Stories", "Baker & Dan"]
+      - placement: "Paid Podcast Promotion"
+        channels_label: "Spotify / Overcast / AudienceLift"
+        metric: "Impression"
+        count_mode: dynamic
+        channels: ["Spotify/Reddit/Overcast (Paid)", "AudienceLift"]
+      - placement: "Podcast Distribution"
+        channels_label: "Podcast Platforms / FOS Website"
+        metric: "Impression"
+        count_mode: episodes
+        channels: [".com homepage", "Spotify Discovery Events"]
+      - placement: ":30 Pre-Roll/Mid-Roll Ads"
+        channels_label: "Podcast Platforms"
+        metric: "Ad Impression"
+        count_mode: dynamic
+        show_engagement: true
+        channels: ["In-Show Audio Ads"]
+      - placement: "Intro & Outro Brand Mention"
+        channels_label: "Podcast Platforms"
+        metric: "Download/Stream"
+        count_mode: episodes
+        channels: ["Megaphone Listens"]
     # Megaphone API (podcast performance). The Bearer token lives in the
     # MEGAPHONE_API_TOKEN env var (.env locally + GitHub Actions secret), NEVER
     # in config. The IDs below are not secret. Once the token is set, the

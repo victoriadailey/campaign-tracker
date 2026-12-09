@@ -1232,12 +1232,14 @@ def main() -> int:
             episodes_by_campaign[c_id] = []
             dl = delivery_by_campaign.get(c_id)
             delivered_by_channel: dict[str, int] = {}
+            eng_by_channel: dict[str, int] = {}     # engagements per channel (for the report rollup)
             count_by_channel: dict[str, int] = {}   # placements (posts) / episodes per channel
             updated_by_channel: dict[str, str] = {}  # latest refresh date (ISO) per channel
             tagged = total = 0
             if dl is not None:
                 for r in dl.tagged_rows:
                     delivered_by_channel[r.channel] = delivered_by_channel.get(r.channel, 0) + r.delivered
+                    eng_by_channel[r.channel] = eng_by_channel.get(r.channel, 0) + int(getattr(r, "engagements", 0) or 0)
                     # Track the most recent refresh date among rows that actually
                     # carry data (a blank scaffold shouldn't count as "updated").
                     if (r.delivered or r.paid_spend_usd) and r.updated_at:
@@ -1289,6 +1291,7 @@ def main() -> int:
                 if ch not in _labels:
                     ch = "Other" if "Other" in _labels else ch
                 delivered_by_channel[ch] = delivered_by_channel.get(ch, 0) + int(p.impressions_total or 0)
+                eng_by_channel[ch] = eng_by_channel.get(ch, 0) + int(p.engagements_total or 0)
                 count_by_channel[ch] = count_by_channel.get(ch, 0) + 1
                 _pdate = str(getattr(p, "posted_at", "") or "")[:10]
                 if _pdate and _pdate > updated_by_channel.get(ch, ""):
@@ -1320,9 +1323,40 @@ def main() -> int:
                 "impressions": {"delivered": int(delivered_by_channel.get(b["label"], 0)),
                                 "goal": int(b.get("impression_goal", 0))},
             } for b in c["channel_targets"]]
+
+            # Client-reporting rollup: group channels into the AM's "placement"
+            # rows (config `report_placements`). Each row sums impressions +
+            # engagements over its channels; ER shows only where show_engagement
+            # is set (and engagement data exists), matching the AM's table.
+            report_rows = []
+            ep_count = int(count_by_channel.get("Megaphone Listens", 0))
+            for rp in (c.get("report_placements") or []):
+                chans = rp.get("channels") or []
+                impr = sum(int(delivered_by_channel.get(ch, 0)) for ch in chans)
+                eng = sum(int(eng_by_channel.get(ch, 0)) for ch in chans)
+                mode = rp.get("count_mode", "posts")
+                if mode == "episodes":
+                    cnt = ep_count
+                elif mode == "dynamic":
+                    cnt = None
+                else:
+                    cnt = sum(int(count_by_channel.get(ch, 0)) for ch in chans)
+                show_eng = bool(rp.get("show_engagement")) and eng > 0
+                report_rows.append({
+                    "placement": rp.get("placement", ""),
+                    "channels_label": rp.get("channels_label", ""),
+                    "metric": rp.get("metric", "Impression"),
+                    "count": cnt,
+                    "count_mode": mode,
+                    "impressions": int(impr),
+                    "engagements": int(eng) if show_eng else None,
+                    "er": round(eng / impr * 100, 2) if (show_eng and impr) else None,
+                })
+
             for summary in campaigns:
                 if summary.id == c_id:
                     summary.pacing_components = buckets
+                    summary.report_placements = report_rows
                     # Copilot-tag compliance: % of placements tagged (100% target).
                     summary.tag_compliance_pct = round(tagged / total * 100, 1) if total else None
                     summary.placements = tagged

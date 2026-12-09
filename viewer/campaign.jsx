@@ -541,6 +541,61 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
         const lisEps = lisRaw.filter(b => b.label === 'Megaphone Listens' && b.impressions.delivered > 0).reduce((s,b)=>s+(b.posts||0),0);
         return (
           <>
+            {(c.reportPlacements && c.reportPlacements.length > 0) && (() => {
+              const rp = c.reportPlacements;
+              const totImpr = rp.reduce((s, r) => s + (r.impressions || 0), 0);
+              const totEng = rp.reduce((s, r) => s + (r.engagements != null ? r.engagements : 0), 0);
+              const totDen = rp.reduce((s, r) => s + (r.engagements != null ? (r.impressions || 0) : 0), 0);
+              const totEr = totDen ? (totEng / totDen) * 100 : null;
+              const th = { textAlign: 'left', fontSize: 10, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--ink-3)', fontWeight: 600, padding: '0 12px 10px', borderBottom: '1px solid var(--line)' };
+              const thR = { ...th, textAlign: 'right' };
+              const td = { padding: '12px', borderBottom: '1px solid var(--line)', fontSize: 13, verticalAlign: 'top' };
+              const tdR = { ...td, textAlign: 'right', fontFamily: 'var(--serif)', fontSize: 16, fontWeight: 300, whiteSpace: 'nowrap' };
+              const na = <span style={{ color: 'var(--ink-3)', fontFamily: 'var(--sans, inherit)', fontSize: 12 }}>N/A</span>;
+              const cnt = (r) => r.countMode === 'dynamic'
+                ? <em style={{ color: 'var(--ink-3)', fontSize: 12 }}>Dynamic</em>
+                : (r.count != null ? fmt.numFull(r.count) : na);
+              return (
+                <div className="sec">
+                  <div className="sec-h"><div>
+                    <div className="sec-title">Performance <em>summary</em></div>
+                    <div className="sec-sub" style={{ marginTop: 6 }}>Client-reporting rollup by placement — read-ready each week straight off live data. <strong>{fmt.numFull(totImpr)}</strong> total impressions.</div>
+                  </div></div>
+                  <div className="card" style={{ padding: '18px 10px 8px', overflowX: 'auto' }}>
+                    <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: 720 }}>
+                      <thead><tr>
+                        <th style={th}>Placement</th>
+                        <th style={th}>Channel</th>
+                        <th style={th}>Metric</th>
+                        <th style={thR}>Posts / Episodes</th>
+                        <th style={thR}>Impressions</th>
+                        <th style={thR}>Engagements</th>
+                        <th style={thR}>ER</th>
+                      </tr></thead>
+                      <tbody>
+                        {rp.map((r, i) => (
+                          <tr key={i}>
+                            <td style={{ ...td, fontWeight: 600 }}>{r.placement}</td>
+                            <td style={{ ...td, color: 'var(--ink-2)', fontSize: 12 }}>{r.channelsLabel}</td>
+                            <td style={{ ...td, color: 'var(--ink-2)', fontSize: 12 }}>{r.metric}</td>
+                            <td style={{ ...td, textAlign: 'right' }}>{cnt(r)}</td>
+                            <td style={tdR}>{fmt.numFull(r.impressions)}</td>
+                            <td style={tdR}>{r.engagements != null ? fmt.numFull(r.engagements) : na}</td>
+                            <td style={tdR}>{r.er != null ? r.er.toFixed(2) + '%' : na}</td>
+                          </tr>
+                        ))}
+                        <tr style={{ background: 'var(--bg-soft)' }}>
+                          <td style={{ ...td, fontWeight: 700, borderBottom: 'none' }} colSpan={4}>Total</td>
+                          <td style={{ ...tdR, fontWeight: 600, borderBottom: 'none' }}>{fmt.numFull(totImpr)}</td>
+                          <td style={{ ...tdR, fontWeight: 600, borderBottom: 'none' }}>{totEng ? fmt.numFull(totEng) : na}</td>
+                          <td style={{ ...tdR, fontWeight: 600, borderBottom: 'none' }}>{totEr != null ? totEr.toFixed(2) + '%' : na}</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              );
+            })()}
             <div className="sec">
               <div className="sec-h"><div>
                 <div className="sec-title">Impressions <em>by channel</em></div>
