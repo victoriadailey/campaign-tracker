@@ -476,6 +476,7 @@ campaigns:
     benchmark_category: "Custom Social"
     lifecycle: wrapped     # wrapped 2026-09-10
     benchmark_names: ["Spectrum x NASCAR & FWC (Fueling Dreams)"]   # Benchmarks tab: campaign names that link here
+    # Benchmark category is "Video: Custom Social (Dark Only)" (no longform component) - set in config/benchmarks_campaigns.csv
     # YouTube on this campaign runs paid via Google Ads. Reduce MS YT to its
     # organic share so MS + Google Ads don't double-count the boosted impressions.
     ms_organic_only_for:
