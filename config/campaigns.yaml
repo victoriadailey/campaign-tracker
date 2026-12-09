@@ -2196,9 +2196,13 @@ campaigns:
       # Dec 8 reallocation: AudienceLift is the most efficient tactic (~133k impr
       # per $1k vs. social), so its goal now combines Preferred Apps + Web Player
       # (2.4M + 2.6M = 5M). The +2.6M is pulled back out of X / LinkedIn / Threads
-      # (performance-weighted — LinkedIn was delivering ~5k vs a 1.25M goal), so
-      # the contracted 14,346,300 total is unchanged.
-      - { group: impressions, label: "X",             impression_goal: 5_650_000 }
+      # (performance-weighted — LinkedIn was delivering ~5k vs a 1.25M goal).
+      # Same day: In-Show Audio Ads given a 300k goal and listens raised to
+      # 177,440; to keep the contracted 14,346,300 total unchanged, those
+      # additions (+372,440, less 136,300 of prior headroom) are absorbed by
+      # trimming X a further 236,140 (5,650,000 → 5,413,860). All channel goals
+      # now sum to exactly 14,346,300.
+      - { group: impressions, label: "X",             impression_goal: 5_413_860 }
       - { group: impressions, label: "AudienceLift",  impression_goal: 5_000_000 }  # Preferred Apps + Web Player
       - { group: impressions, label: "Spotify/Reddit/Overcast (Paid)", impression_goal: 2_000_000 }
       - { group: impressions, label: "LinkedIn",      impression_goal: 500_000 }
@@ -2210,22 +2214,21 @@ campaigns:
       - { group: impressions, label: "Spotify Discovery Events", impression_goal: 125_000 }
       - { group: impressions, label: "FOS App",       impression_goal: 30_000 }
       # The Listens section rolls up into ONE display card via `card`:
-      #   Megaphone = Megaphone Listens + Paid Promo + Back Catalog (goal 105k)
+      #   Megaphone = Megaphone Listens + Back Catalog (goal 177,440)
       # Megaphone's per-episode listens now INCLUDE the AudienceLift audio plays
-      # (the DAI report folds them in), so AudienceLift is no longer a separate
-      # listens card. App listens are tracked elsewhere (too small to move the
-      # needle) and have been dropped from this section.
-      - { group: listens, label: "Megaphone Listens",  impression_goal: 63_000,  card: "Megaphone" }
-      - { group: listens, label: "Paid Promo",         impression_goal: 42_000,  card: "Megaphone" }
+      # AND the paid :30-spot promo plays (the DAI report folds them all in), so
+      # neither is a separate listens bucket anymore. App listens are tracked
+      # elsewhere (too small to move the needle) and dropped from this section.
+      - { group: listens, label: "Megaphone Listens",  impression_goal: 177_440,  card: "Megaphone" }
       # Back-catalog listens (pre-flight episodes still carrying the DAI read).
       # Tracked separately with no contracted goal — it still counts toward the
       # overall 14.3M total, but is excluded from the Megaphone card's % to goal
       # (shown as a sub-line) so in-flight per-episode listens stay undistorted.
       - { group: listens, label: "Back Catalog",       impression_goal: 0,       card: "Megaphone" }
-      # Audio ads served *within* the show (DAI reads/spots). Tracked on its own
-      # card with no goal — deliberately separate from both the impressions and
-      # listens goals, so it never scores against either.
-      - { group: impressions, label: "In-Show Audio Ads", impression_goal: 0, kpi: "audio" }
+      # Audio ads served *within* the show (DAI reads/spots). Shown on its own
+      # Audio tile; given a 300k goal on Dec 8 so it scores as part of the plan
+      # (its impressions still count toward the blended 14.3M total).
+      - { group: impressions, label: "In-Show Audio Ads", impression_goal: 300_000, kpi: "audio" }
     # Megaphone API (podcast performance). The Bearer token lives in the
     # MEGAPHONE_API_TOKEN env var (.env locally + GitHub Actions secret), NEVER
     # in config. The IDs below are not secret. Once the token is set, the
