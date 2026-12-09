@@ -1,11 +1,11 @@
 episode_id,episode_date,episode_title,channel,post_type,post_url,published_at,copilot_tagged,paid_boost,paid_spend_usd,impressions,engagements,link_clicks,listens_attributed,notes,updated_at
-ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Megaphone Listens,podcast,,,TRUE,,,,,,2979,Megaphone listens — cumulative; includes AudienceLift (not final),2026-12-07
-ep-2026-12-01,2026-12-01,FOS Today — Tue Dec 1,Megaphone Listens,podcast,,,TRUE,,,,,,2802,Megaphone listens — cumulative; includes AudienceLift (not final),2026-12-07
-ep-2026-12-02,2026-12-02,FOS Today — Wed Dec 2,Megaphone Listens,podcast,,,TRUE,,,,,,1981,Megaphone listens — cumulative; includes AudienceLift (not final),2026-12-07
-ep-2026-12-03,2026-12-03,FOS Today — Thu Dec 3,Megaphone Listens,podcast,,,TRUE,,,,,,1940,Megaphone listens — cumulative; includes AudienceLift (not final),2026-12-07
-ep-2026-12-04,2026-12-04,FOS Today — Fri Dec 4,Megaphone Listens,podcast,,,TRUE,,,,,,1856,Megaphone listens — cumulative; includes AudienceLift (not final),2026-12-07
-ep-2026-12-07,2026-12-07,FOS Today — Mon Dec 7,Megaphone Listens,podcast,,,TRUE,,,,,,1522,Megaphone listens — cumulative; includes AudienceLift (not final),2026-12-07
-ep-2026-12-08,2026-12-08,FOS Today — Tue Dec 8,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
+ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Megaphone Listens,podcast,,,TRUE,,,,,,1863,Megaphone custom report — total delivery per episode (2026-11-30 to 2026-12-09),2026-12-09
+ep-2026-12-01,2026-12-01,FOS Today — Tue Dec 1,Megaphone Listens,podcast,,,TRUE,,,,,,1533,Megaphone custom report — total delivery per episode (2026-11-30 to 2026-12-09),2026-12-09
+ep-2026-12-02,2026-12-02,FOS Today — Wed Dec 2,Megaphone Listens,podcast,,,TRUE,,,,,,1970,Megaphone custom report — total delivery per episode (2026-11-30 to 2026-12-09),2026-12-09
+ep-2026-12-03,2026-12-03,FOS Today — Thu Dec 3,Megaphone Listens,podcast,,,TRUE,,,,,,2040,Megaphone custom report — total delivery per episode (2026-11-30 to 2026-12-09),2026-12-09
+ep-2026-12-04,2026-12-04,FOS Today — Fri Dec 4,Megaphone Listens,podcast,,,TRUE,,,,,,2909,Megaphone custom report — total delivery per episode (2026-11-30 to 2026-12-09),2026-12-09
+ep-2026-12-07,2026-12-07,FOS Today — Mon Dec 7,Megaphone Listens,podcast,,,TRUE,,,,,,13345,Megaphone custom report — total delivery per episode (2026-11-30 to 2026-12-09),2026-12-09
+ep-2026-12-08,2026-12-08,FOS Today — Tue Dec 8,Megaphone Listens,podcast,,,TRUE,,,,,,6379,Megaphone custom report — total delivery per episode (2026-11-30 to 2026-12-09),2026-12-09
 ep-2026-12-09,2026-12-09,FOS Today — Wed Dec 9,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
 ep-2026-12-10,2026-12-10,FOS Today — Thu Dec 10,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
 ep-2026-12-11,2026-12-11,FOS Today — Fri Dec 11,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
@@ -23,7 +23,8 @@ ep-2026-12-29,2026-12-29,FOS Today — Tue Dec 29,Megaphone Listens,podcast,,,TR
 ep-2026-12-30,2026-12-30,FOS Today — Wed Dec 30,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
 ep-2026-12-31,2026-12-31,FOS Today — Thu Dec 31,Megaphone Listens,podcast,,,TRUE,,,,,,,NEW in-window episode — listens during flight (incl. tail). paste listens_attributed,
 (back catalog),,,Back Catalog,podcast,,,TRUE,,,,,,,"pre-window episodes w/ Copilot ad read — in-flight listens (tracked separately, no goal). = show-level window Downloads MINUS the new-episode rows above",
-(flight),,,AudienceLift,,,,TRUE,TRUE,2000,119743,,,,"AudienceLift web player impressions (55,668 + 64,075) — launched Dec 7; each runs 1–3 days. Spend $2,000.",2026-12-07
+(flight),,,AudienceLift,,,,TRUE,TRUE,2000,119743,,,,"AudienceLift web player — WRAPPED $2,000 campaign, final 119,743 impr (55,668 + 64,075).",2026-12-09
+(flight),,,AudienceLift,,,,TRUE,TRUE,775,132466,,,,"AudienceLift web player — 3 active campaigns (Sports 48,410 / Business 35,836 / News 48,220 = 132,466 impr). $2,500 budget each = $7,500 committed; ~12/8/11% delivered ≈ $775 spent to date. Listens flow through Megaphone.",2026-12-09
 (flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,1184,550000,,,,"Overcast paid — ESTIMATED delivered (spend $1,184). Spotify/Reddit paid not yet launched.",2026-12-07
 ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127447833498558927,2026-11-30T18:01,TRUE,,,5424,,,,Baker X post — Rodgers legacy clip; public Views at pull,2026-12-07
 ep-2026-12-01,2026-12-01,FOS Today — Tue Dec 1,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127766693258678406,2026-12-01T15:08,TRUE,,,4719,,,,Baker X post — MLB lockout; public Views at pull,2026-12-07
@@ -33,7 +34,6 @@ ep-2026-12-04,2026-12-04,FOS Today — Fri Dec 4,Baker & Dan,tweet,https://x.com
 (flight),,,Baker & Dan,linkedin,https://www.linkedin.com/feed/update/urn:li:activity:7534633386720616448,,TRUE,,,1197,,,,Baker LinkedIn post — client-reported impressions,2026-12-07
 (flight),,,Baker & Dan,linkedin,https://www.linkedin.com/feed/update/urn:li:activity:7533903062931890176,,TRUE,,,749,,,,Baker LinkedIn post — client-reported impressions,2026-12-07
 (flight),,,Baker & Dan,linkedin,https://www.linkedin.com/feed/update/urn:li:activity:7533173668114399232,,TRUE,,,5240,,,,Baker LinkedIn post — client-reported impressions,2026-12-07
-(flight),,,.com homepage,,,,TRUE,,,5118,,,,FOS.com homepage placement — cumulative impressions,2026-12-07
-(flight),,,Spotify Discovery Events,,,,TRUE,,,19562,,,,Spotify discovery events — cumulative,2026-12-07
-(flight),,,FOS App,,,,TRUE,,,1209,,,,App integration (Now & Listen) — cumulative impressions (643 + 566); live since 11-18,2026-12-07
-(flight),,,In-Show Audio Ads,,,,TRUE,,,20500,,,,Audio ads served within the show (DAI) — cumulative. Counts toward blended total; no own goal.,2026-12-07
+(flight),,,.com homepage,,,,TRUE,,,10440,,,,FOS.com homepage placement — cumulative impressions,2026-12-09
+(flight),,,Spotify Discovery Events,,,,TRUE,,,21188,,,,Spotify discovery events — cumulative,2026-12-09
+(flight),,,In-Show Audio Ads,,,,TRUE,,,39231,,,,Audio ads served within the show (DAI) — cumulative. Counts toward blended total.,2026-12-09

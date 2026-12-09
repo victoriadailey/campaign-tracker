@@ -2170,8 +2170,6 @@ campaigns:
     type: presenting
     lifecycle: active
     # Official launch Mon Nov 30, 2026 (~23 weekday episodes through Dec 31).
-    # FOS App "Now & Listen" integration went live early on Wed Nov 18 — its
-    # impressions accrue toward the FOS App goal from the 18th.
     flight_start: 2026-11-30
     flight_end: 2026-12-31
     impression_goal: 14_346_300
@@ -2200,9 +2198,10 @@ campaigns:
       # Same day: In-Show Audio Ads given a 300k goal and listens raised to
       # 177,440; to keep the contracted 14,346,300 total unchanged, those
       # additions (+372,440, less 136,300 of prior headroom) are absorbed by
-      # trimming X a further 236,140 (5,650,000 → 5,413,860). All channel goals
-      # now sum to exactly 14,346,300.
-      - { group: impressions, label: "X",             impression_goal: 5_413_860 }
+      # trimming X (net: 5,650,000 → 5,443,860, after the FOS App line was dropped
+      # on Dec 9 and its 30k returned to X). All channel goals sum to exactly
+      # 14,346,300.
+      - { group: impressions, label: "X",             impression_goal: 5_443_860 }
       - { group: impressions, label: "AudienceLift",  impression_goal: 5_000_000 }  # Preferred Apps + Web Player
       - { group: impressions, label: "Spotify/Reddit/Overcast (Paid)", impression_goal: 2_000_000 }
       - { group: impressions, label: "LinkedIn",      impression_goal: 500_000 }
@@ -2212,7 +2211,6 @@ campaigns:
       - { group: impressions, label: ".com homepage", impression_goal: 50_000 }
       - { group: impressions, label: "IG Stories",    impression_goal: 100_000 }
       - { group: impressions, label: "Spotify Discovery Events", impression_goal: 125_000 }
-      - { group: impressions, label: "FOS App",       impression_goal: 30_000 }
       # The Listens section rolls up into ONE display card via `card`:
       #   Megaphone = Megaphone Listens + Back Catalog (goal 177,440)
       # Megaphone's per-episode listens now INCLUDE the AudienceLift audio plays
@@ -2242,21 +2240,6 @@ campaigns:
       organization_id: f926b7d4-f92f-11ec-99a7-2b87d2fee883
       podcast_slug: FOS5664832205
       podcast_title: Front Office Sports Today
-    # GA4 app-analytics feed for the "FOS App" channel (Now & Listen tabs).
-    # Property 543910325 (front-office-sports-app · GCP project fos-app-analytics).
-    # DORMANT until enabled: uncomment this block AND add a service-account key
-    # with GA4 Viewer on the property as the GA4_SA_JSON GitHub Actions secret
-    # (+ local .env). On refresh it sums Views of the screens below over the
-    # flight window and supersedes the hand-kept "FOS App" delivery-log row.
-    # TODO on first run: confirm `dimension` — these /t/ values may be
-    # `unifiedScreenName` (app screens) or `pagePath`; flip if no rows return.
-    # ga4:
-    #   property_id: "543910325"
-    #   channel: "FOS App"
-    #   dimension: unifiedScreenName
-    #   screens:
-    #     - /t/now/now
-    #     - /t/watch/listen
     sources:
       x_ads:
         - microsoft_copilot_x_ads.csv
