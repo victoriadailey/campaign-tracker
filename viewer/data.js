@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T19:54:10Z";
+window.LAST_REFRESHED = "2026-12-09T20:21:05Z";
 
 
 
@@ -401,6 +401,8 @@ window.CAMPAIGNS = [
     "posts": 435,
     "blurb": "Sports ownership & investing series. Mark Cuban (Ep. 9) just launched \u2014 Cuban + Donovan upcoming will round out the season.",
     "views": 14034546,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 1384254,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
@@ -1108,6 +1110,8 @@ window.CAMPAIGNS = [
     "posts": 2,
     "blurb": "Performance-focused paid social with E*TRADE. Awareness primary; clicks secondary.",
     "views": 4015704,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 5546,
     "goalSplit": [],
     "benchmarkCategory": "Paid Social - Performance",
@@ -2872,6 +2876,8 @@ window.CAMPAIGNS = [
     "posts": 18,
     "blurb": "Microsoft x FOS Explains \u2014 two longform FOS Explains videos on the business of global sports fandom plus four social cutdowns, dark/paid across YouTube, X, Meta & TikTok. Only FOS Explains #1 is live so far; #2 is approved and launching ~6/23, so delivery is still ramping toward the 30.5M goal.",
     "views": 4582573,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 299061,
     "goalSplit": [
       {
@@ -3261,6 +3267,8 @@ window.CAMPAIGNS = [
     "posts": 2,
     "blurb": "BetMGM performance-focused paid social (BrandX). Awareness primary; clicks secondary.",
     "views": 1090760,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 0,
     "goalSplit": [],
     "benchmarkCategory": "Paid Social - Performance",
@@ -3323,6 +3331,8 @@ window.CAMPAIGNS = [
     "posts": 10,
     "blurb": "AT&T performance-focused paid social (BrandX). Awareness primary; clicks secondary.",
     "views": 1687330,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 35975,
     "goalSplit": [],
     "benchmarkCategory": "Paid Social - Performance",
@@ -4222,6 +4232,8 @@ window.CAMPAIGNS = [
     "posts": 3,
     "blurb": "Apollo Global BrandX",
     "views": 1447224,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 0,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -4756,6 +4768,8 @@ window.CAMPAIGNS = [
     "posts": 16,
     "blurb": "Four paid-only social videos to create awareness for Huntington Bank's NIL banking platform launch. ",
     "views": 2071832,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 71423,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -4875,6 +4889,7 @@ window.CAMPAIGNS = [
     "pacingComponents": [
       {
         "label": "Preston Stout Interview",
+        "metric": "impressions",
         "impressions": {
           "delivered": 596048,
           "goal": 500000
@@ -4882,6 +4897,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Day in the Life",
+        "metric": "impressions",
         "impressions": {
           "delivered": 1530515,
           "goal": 1500000
@@ -4889,6 +4905,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "FOS News Video",
+        "metric": "impressions",
         "impressions": {
           "delivered": 1265492,
           "goal": 1000000
@@ -4896,6 +4913,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Correspondent-Led Social Video",
+        "metric": "impressions",
         "impressions": {
           "delivered": 0,
           "goal": 850000
@@ -5358,6 +5376,8 @@ window.CAMPAIGNS = [
     "posts": 5,
     "blurb": "One Stadium Status video about Illinois Football.",
     "views": 1743510,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 290078,
     "goalSplit": [],
     "benchmarkCategory": "Creator-Led - Franchise",
@@ -5650,6 +5670,8 @@ window.CAMPAIGNS = [
     "posts": 2,
     "blurb": "Orlando Health BrandX, split into 2 assets",
     "views": 301843,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 0,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -5712,6 +5734,8 @@ window.CAMPAIGNS = [
     "posts": 1,
     "blurb": "Next League BrandX",
     "views": 501264,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 0,
     "goalSplit": [],
     "benchmarkCategory": "Custom Social - Non-Franchise (Event Coverage, Custom Shoot, etc.)",
@@ -5774,6 +5798,8 @@ window.CAMPAIGNS = [
     "posts": 25,
     "blurb": "State Street brand campaign \u2014 From Here to There (2 longform episodes + cutdowns), The Come Up (3 videos), and Coach of the Year (static + video).",
     "views": 14476255,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 383771,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -6081,6 +6107,7 @@ window.CAMPAIGNS = [
     "pacingComponents": [
       {
         "label": "From Here to There",
+        "metric": "impressions",
         "impressions": {
           "delivered": 12397874,
           "goal": 23500000
@@ -6088,6 +6115,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "The Come Up",
+        "metric": "impressions",
         "impressions": {
           "delivered": 6949961,
           "goal": 6500000
@@ -6095,6 +6123,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Coach of the Year",
+        "metric": "impressions",
         "impressions": {
           "delivered": 5854981,
           "goal": 5000000
@@ -6757,6 +6786,8 @@ window.CAMPAIGNS = [
     "posts": 17,
     "blurb": "4 unique videos breaking down news during the Formula 1 race season",
     "views": 3439598,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 129652,
     "goalSplit": [],
     "benchmarkCategory": "Custom Multimedia Reporter-Led - Non-Franchise (Tentpole Event, Custom Series, etc.)",
@@ -7122,6 +7153,8 @@ window.CAMPAIGNS = [
     "posts": 1,
     "blurb": "Sportradar BrandX",
     "views": 214894,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 332,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -7184,6 +7217,8 @@ window.CAMPAIGNS = [
     "posts": 20,
     "blurb": "Stifel x FOS Tonight native social coverage",
     "views": 515538,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 450,
     "goalSplit": [],
     "benchmarkCategory": "Social Coverage Partner",
@@ -7358,6 +7393,8 @@ window.CAMPAIGNS = [
     "posts": 68,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 323236,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 67374,
     "goalSplit": [],
     "benchmarkCategory": "",
@@ -7800,6 +7837,8 @@ window.CAMPAIGNS = [
     "posts": 6,
     "blurb": "1x FOS Explains video posted in-feed and 1 cutdown posted dark",
     "views": 1210896,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 61512,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
@@ -7918,6 +7957,7 @@ window.CAMPAIGNS = [
     "pacingComponents": [
       {
         "label": "FOS Explains Full Episode",
+        "metric": "impressions",
         "impressions": {
           "delivered": 3406780,
           "goal": 3250000
@@ -7925,6 +7965,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "FOS Explains Cutdown",
+        "metric": "impressions",
         "impressions": {
           "delivered": 1245536,
           "goal": 1000000
@@ -7965,6 +8006,8 @@ window.CAMPAIGNS = [
     "posts": 1,
     "blurb": "NWSL Championship Promo BrandX",
     "views": 3767177,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 3877,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -8170,6 +8213,8 @@ window.CAMPAIGNS = [
     "posts": 3,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
     "views": 2022142,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 53035,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -8289,6 +8334,8 @@ window.CAMPAIGNS = [
     "posts": 30,
     "blurb": "",
     "views": 5111648,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 313028,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -8577,6 +8624,7 @@ window.CAMPAIGNS = [
     "pacingComponents": [
       {
         "label": "Justin Tuck \u2014 Full Ep + Cutdowns",
+        "metric": "impressions",
         "impressions": {
           "delivered": 12152549,
           "goal": 12000000
@@ -8584,6 +8632,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Brandon Copeland \u2014 Full Ep + Cutdowns",
+        "metric": "impressions",
         "impressions": {
           "delivered": 2607533,
           "goal": 12000000
@@ -8591,6 +8640,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Justin Tuck \u2014 Made for Social Cut",
+        "metric": "impressions",
         "impressions": {
           "delivered": 1565844,
           "goal": 1500000
@@ -8676,6 +8726,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Brandon Copeland \u2014 Made for Social Cut",
+        "metric": "impressions",
         "impressions": {
           "delivered": 8562,
           "goal": 1500000
@@ -8746,6 +8797,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Added Value \u2014 Kristyn Cook (Episode + Cutdown)",
+        "metric": "impressions",
         "impressions": {
           "delivered": 0,
           "goal": 3000000
@@ -8771,7 +8823,7 @@ window.CAMPAIGNS = [
     "statusKind": "on",
     "impressions": {
       "delivered": 0,
-      "goal": 12000000
+      "goal": 2242268
     },
     "budget": {
       "delivered": 0,
@@ -8786,6 +8838,8 @@ window.CAMPAIGNS = [
     "posts": 0,
     "blurb": "",
     "views": 0,
+    "goalMetric": "views",
+    "totalImpressions": 0,
     "engagements": 0,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -8796,7 +8850,40 @@ window.CAMPAIGNS = [
     "callouts": [],
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
-    "pacingComponents": [],
+    "pacingComponents": [
+      {
+        "label": "Ep 01 - Full Episode",
+        "metric": "views",
+        "impressions": {
+          "delivered": 0,
+          "goal": 1047268
+        }
+      },
+      {
+        "label": "Ep 01 - 2 Cutdowns",
+        "metric": "views",
+        "impressions": {
+          "delivered": 0,
+          "goal": 620000
+        }
+      },
+      {
+        "label": "Made for Social Post",
+        "metric": "views",
+        "impressions": {
+          "delivered": 0,
+          "goal": 575000
+        }
+      },
+      {
+        "label": "Added Value Post",
+        "metric": "impressions",
+        "impressions": {
+          "delivered": 0,
+          "goal": 1500000
+        }
+      }
+    ],
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
