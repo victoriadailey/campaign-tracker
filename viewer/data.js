@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T15:24:48Z";
+window.LAST_REFRESHED = "2026-12-09T15:26:42Z";
 
 
 
@@ -8267,26 +8267,26 @@ window.CAMPAIGNS = [
     "flight": "Nov 25 \u2014 Dec 31, 2026",
     "elapsedPct": 38.9,
     "daysLeft": 22,
-    "status": "On Track",
+    "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 13700263,
+      "delivered": 15777285,
       "goal": 30000000
     },
     "budget": {
-      "delivered": 17609.25,
+      "delivered": 20099.35,
       "goal": 40000.0
     },
     "color": "ft-1",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 1.96,
-    "cpm": 1.36,
+    "er": 1.94,
+    "cpm": 1.34,
     "episodes": 2,
-    "posts": 24,
+    "posts": 27,
     "blurb": "",
-    "views": 4626712,
-    "engagements": 269049,
+    "views": 4639333,
+    "engagements": 306784,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8294,34 +8294,34 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 8587868,
-        "eng": 75344,
-        "er": 0.88,
-        "cpm": 0.73,
+        "impressions": 10494069,
+        "eng": 84931,
+        "er": 0.81,
+        "cpm": 0.74,
         "color": "#E00922",
-        "delta": 75.5,
+        "delta": 61.9,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
         },
         "organicImpressions": 14487,
-        "views": 63929
+        "views": 56899
       },
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 56194,
-        "eng": 47924,
-        "er": 85.28,
-        "cpm": 14.22,
+        "impressions": 76612,
+        "eng": 64151,
+        "er": 83.73,
+        "cpm": 13.53,
         "color": "#B0061B",
-        "delta": 18.4,
+        "delta": 16.3,
         "bench": {
           "er": 72.0,
           "cpm": 14.0
         },
         "organicImpressions": 0,
-        "views": 39834
+        "views": 52920
       },
       {
         "name": "TikTok",
@@ -8342,18 +8342,18 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1450157,
-        "eng": 74172,
-        "er": 5.11,
-        "cpm": 3.42,
+        "impressions": 1600560,
+        "eng": 86093,
+        "er": 5.38,
+        "cpm": 3.57,
         "color": "#FF0033",
-        "delta": -74.4,
+        "delta": -73.1,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
         },
         "organicImpressions": 2632,
-        "views": 1089999
+        "views": 1096564
       },
       {
         "name": "X",
@@ -8545,21 +8545,21 @@ window.CAMPAIGNS = [
       {
         "label": "Justin Tuck \u2014 Full Ep + Cutdowns",
         "impressions": {
-          "delivered": 12149838,
+          "delivered": 12149200,
           "goal": 12000000
         }
       },
       {
         "label": "Brandon Copeland \u2014 Full Ep + Cutdowns",
         "impressions": {
-          "delivered": 13994,
+          "delivered": 2091794,
           "goal": 12000000
         }
       },
       {
         "label": "Justin Tuck \u2014 Made for Social Cut",
         "impressions": {
-          "delivered": 1530945,
+          "delivered": 1530805,
           "goal": 1500000
         },
         "posts": 5,
@@ -8569,13 +8569,13 @@ window.CAMPAIGNS = [
             "platform": "YouTube Shorts",
             "accountName": "Front Office Sports",
             "distKind": "organic+boosted",
-            "impr": 927410,
-            "paidImpr": 926494,
+            "impr": 927270,
+            "paidImpr": 926354,
             "orgImpr": 916,
             "views": 414794,
-            "eng": 41774,
-            "er": 4.5,
-            "spend": 2522.96,
+            "eng": 41596,
+            "er": 4.49,
+            "spend": 2522.58,
             "url": "https://www.youtube.com/shorts/x02RhKJvL8A",
             "postedAt": "2026-11-27T16:30:00"
           },
@@ -8723,7 +8723,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-07T19:13:49Z"
+    "lastUpdatedExports": "2026-12-09T15:26:13Z"
   }
 ];
 
@@ -8961,18 +8961,18 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 143735639,
-    "eng": 3435848,
-    "er": 2.39,
+    "impressions": 145812661,
+    "eng": 3473583,
+    "er": 2.38,
     "cpm": 1.13,
     "color": "#E00922",
-    "delta": -88.0,
+    "delta": -88.1,
     "bench": {
       "er": 20.0,
       "cpm": 3.5
     },
     "organicImpressions": 59074,
-    "views": 30519543
+    "views": 30532164
   },
   {
     "name": "TikTok",
@@ -27692,26 +27692,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How Justin Tuck Went From the New York Giants to Goldman Sachs",
       "date": "Nov 25",
       "total": {
-        "impr": 12149838,
+        "impr": 12149200,
         "views": 3651250,
         "er": 1.41,
-        "eng": 218471,
-        "spend": 13055.29
+        "eng": 218444,
+        "spend": 13054.52
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 8583928,
-          "paidImpr": 8573381,
+          "impr": 8583318,
+          "paidImpr": 8572771,
           "orgImpr": 10547,
-          "views": 63730,
-          "eng": 75339,
-          "paidEng": 75192,
+          "views": 63744,
+          "eng": 75333,
+          "paidEng": 75186,
           "orgEng": 147,
           "er": 0.88,
           "cpm": 0.73,
-          "spend": 6254.5,
+          "spend": 6254.09,
           "posts": 1
         },
         {
@@ -27747,16 +27747,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 522526,
-          "paidImpr": 521031,
+          "impr": 522507,
+          "paidImpr": 521012,
           "orgImpr": 1495,
           "views": 674202,
-          "eng": 32395,
-          "paidEng": 32109,
+          "eng": 32390,
+          "paidEng": 32104,
           "orgEng": 286,
           "er": 6.2,
           "cpm": 4.67,
-          "spend": 2431.0,
+          "spend": 2430.92,
           "posts": 2
         },
         {
@@ -27777,16 +27777,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 56194,
-          "paidImpr": 56194,
+          "impr": 56185,
+          "paidImpr": 56185,
           "orgImpr": 0,
-          "views": 39834,
-          "eng": 47924,
-          "paidEng": 47924,
+          "views": 39820,
+          "eng": 47908,
+          "paidEng": 47908,
           "orgEng": 0,
-          "er": 85.28,
+          "er": 85.27,
           "cpm": 14.22,
-          "spend": 799.11,
+          "spend": 798.83,
           "posts": 1
         }
       ],
@@ -27796,13 +27796,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports News",
           "distKind": "organic+boosted",
-          "impr": 8583928,
-          "paidImpr": 8573381,
+          "impr": 8583318,
+          "paidImpr": 8572771,
           "orgImpr": 10547,
-          "views": 63730,
-          "eng": 75339,
+          "views": 63744,
+          "eng": 75333,
           "er": 0.88,
-          "spend": 6254.5,
+          "spend": 6254.09,
           "url": "https://youtu.be/FrdiLz0Admo",
           "postedAt": "2026-11-25T09:53:00"
         },
@@ -27811,13 +27811,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 56194,
-          "paidImpr": 56194,
+          "impr": 56185,
+          "paidImpr": 56185,
           "orgImpr": 0,
-          "views": 39834,
-          "eng": 47924,
-          "er": 85.28,
-          "spend": 799.11,
+          "views": 39820,
+          "eng": 47908,
+          "er": 85.27,
+          "spend": 798.83,
           "url": null,
           "postedAt": null
         },
@@ -27856,13 +27856,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 271411,
-          "paidImpr": 270729,
+          "impr": 271404,
+          "paidImpr": 270722,
           "orgImpr": 682,
           "views": 361076,
           "eng": 15941,
           "er": 5.87,
-          "spend": 1202.78,
+          "spend": 1202.75,
           "url": "https://www.youtube.com/shorts/ElJ3YZmDqi0",
           "postedAt": "2026-11-25T15:30:00"
         },
@@ -27946,13 +27946,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 251115,
-          "paidImpr": 250302,
+          "impr": 251103,
+          "paidImpr": 250290,
           "orgImpr": 813,
           "views": 313126,
-          "eng": 16454,
+          "eng": 16449,
           "er": 6.55,
-          "spend": 1228.22,
+          "spend": 1228.17,
           "url": "https://www.youtube.com/shorts/GrIJfzbGp5s",
           "postedAt": "2026-11-27T16:30:00"
         }
@@ -27986,13 +27986,58 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Brandon Copeland",
       "date": "",
       "total": {
-        "impr": 13994,
-        "views": 11035,
-        "er": 0.92,
-        "eng": 129,
-        "spend": 0
+        "impr": 2091794,
+        "views": 23656,
+        "er": 1.05,
+        "eng": 38069,
+        "spend": 2491.25
       },
       "perChannel": [
+        {
+          "name": "YouTube In-feed",
+          "distKind": "organic+boosted",
+          "impr": 1910751,
+          "paidImpr": 1906811,
+          "orgImpr": 3940,
+          "views": 0,
+          "eng": 9598,
+          "paidEng": 9593,
+          "orgEng": 5,
+          "er": 0.5,
+          "cpm": 0.79,
+          "spend": 1505.49,
+          "posts": 2
+        },
+        {
+          "name": "YouTube Shorts",
+          "distKind": "organic+boosted",
+          "impr": 150783,
+          "paidImpr": 150562,
+          "orgImpr": 221,
+          "views": 7568,
+          "eng": 12107,
+          "paidEng": 12104,
+          "orgEng": 3,
+          "er": 8.03,
+          "cpm": 4.97,
+          "spend": 747.93,
+          "posts": 2
+        },
+        {
+          "name": "YouTube Pre-roll",
+          "distKind": "paid",
+          "impr": 20427,
+          "paidImpr": 20427,
+          "orgImpr": 0,
+          "views": 13100,
+          "eng": 16243,
+          "paidEng": 16243,
+          "orgEng": 0,
+          "er": 79.52,
+          "cpm": 11.64,
+          "spend": 237.83,
+          "posts": 1
+        },
         {
           "name": "Instagram",
           "distKind": "organic",
@@ -28004,21 +28049,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "paidEng": 0,
           "orgEng": 94,
           "er": 1.01,
-          "cpm": 0.0,
-          "spend": 0.0,
-          "posts": 1
-        },
-        {
-          "name": "YouTube In-feed",
-          "distKind": "organic",
-          "impr": 3940,
-          "paidImpr": 0,
-          "orgImpr": 3940,
-          "views": 199,
-          "eng": 5,
-          "paidEng": 0,
-          "orgEng": 5,
-          "er": 0.13,
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 1
@@ -28037,21 +28067,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 1
-        },
-        {
-          "name": "YouTube Shorts",
-          "distKind": "organic",
-          "impr": 221,
-          "paidImpr": 0,
-          "orgImpr": 221,
-          "views": 1003,
-          "eng": 3,
-          "paidEng": 0,
-          "orgEng": 3,
-          "er": 1.36,
-          "cpm": 0.0,
-          "spend": 0.0,
-          "posts": 1
         }
       ],
       "posts": [
@@ -28063,12 +28078,42 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 3940,
           "paidImpr": 0,
           "orgImpr": 3940,
-          "views": 199,
+          "views": 0,
           "eng": 5,
           "er": 0.13,
           "spend": 0,
           "url": "https://youtu.be/_9Zmeg2-UBA",
           "postedAt": "2026-12-04T16:00:00"
+        },
+        {
+          "title": "State Farm - Brandon Copeland Full Ep (in-feed)",
+          "platform": "YouTube In-feed",
+          "accountName": null,
+          "distKind": "paid",
+          "impr": 1906811,
+          "paidImpr": 1906811,
+          "orgImpr": 0,
+          "views": 0,
+          "eng": 9593,
+          "er": 0.5,
+          "spend": 1505.49,
+          "url": null,
+          "postedAt": null
+        },
+        {
+          "title": "State Farm - Brandon Copeland Full Ep (pre-roll)",
+          "platform": "YouTube Pre-roll",
+          "accountName": null,
+          "distKind": "paid",
+          "impr": 20427,
+          "paidImpr": 20427,
+          "orgImpr": 0,
+          "views": 13100,
+          "eng": 16243,
+          "er": 79.52,
+          "spend": 237.83,
+          "url": null,
+          "postedAt": null
         },
         {
           "title": "Brandon Copeland shares what matters when everyone knows how much you make. \u201cIt takes reps with your money. Providing mo",
@@ -28114,6 +28159,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "spend": 0,
           "url": "https://www.instagram.com/p/Dgi1iBAotLT/",
           "postedAt": "2026-12-04T17:03:00"
+        },
+        {
+          "title": "State Farm - Brandon Copeland Cutdown 2 (shorts)",
+          "platform": "YouTube Shorts",
+          "accountName": null,
+          "distKind": "paid",
+          "impr": 150562,
+          "paidImpr": 150562,
+          "orgImpr": 0,
+          "views": 6565,
+          "eng": 12104,
+          "er": 8.04,
+          "spend": 747.93,
+          "url": null,
+          "postedAt": null
         }
       ],
       "topPosts": [],
@@ -52026,14 +52086,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports News",
       "distKind": "organic+boosted",
-      "impr": 8583928,
-      "paidImpr": 8573381,
+      "impr": 1917358,
+      "paidImpr": 1906811,
       "orgImpr": 10547,
-      "views": 63730,
+      "views": 50644,
       "reach": 0,
-      "eng": 75339,
-      "er": 0.88,
-      "spend": 6254.5,
+      "eng": 84926,
+      "er": 4.43,
+      "spend": 7759.58,
       "watchTimeMin": 213590.5,
       "clicks": null,
       "ctr": 0.23,
@@ -52049,14 +52109,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 56194,
-      "paidImpr": 56194,
+      "impr": 56185,
+      "paidImpr": 56185,
       "orgImpr": 0,
-      "views": 39834,
+      "views": 39820,
       "reach": 0,
-      "eng": 47924,
-      "er": 85.28,
-      "spend": 799.11,
+      "eng": 47908,
+      "er": 85.27,
+      "spend": 798.83,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
@@ -52118,14 +52178,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 271411,
-      "paidImpr": 270729,
+      "impr": 271404,
+      "paidImpr": 270722,
       "orgImpr": 682,
       "views": 361076,
       "reach": 0,
       "eng": 15941,
       "er": 5.87,
-      "spend": 1202.78,
+      "spend": 1202.75,
       "watchTimeMin": 27980.0,
       "clicks": null,
       "ctr": 0.0,
@@ -52229,29 +52289,6 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": "2026-11-27T15:03:00"
     },
     {
-      "title": "Justin Tuck shares his biggest lessons going from the NFL to Wall Street",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic+boosted",
-      "impr": 927410,
-      "paidImpr": 926494,
-      "orgImpr": 916,
-      "views": 414794,
-      "reach": 0,
-      "eng": 41774,
-      "er": 4.5,
-      "spend": 2522.96,
-      "watchTimeMin": 38362.0,
-      "clicks": null,
-      "ctr": 1.15,
-      "cpc": 2.37,
-      "cpm": 2.72,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/x02RhKJvL8A",
-      "postedAt": "2026-11-27T16:30:00"
-    },
-    {
       "title": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild relationships when you\u2019re hot.\u201d",
       "platform": "TikTok",
       "accountName": "Front Office Sports",
@@ -52302,14 +52339,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 251115,
-      "paidImpr": 250302,
+      "impr": 251103,
+      "paidImpr": 250290,
       "orgImpr": 813,
       "views": 313126,
       "reach": 0,
-      "eng": 16454,
+      "eng": 16449,
       "er": 6.55,
-      "spend": 1228.22,
+      "spend": 1228.17,
       "watchTimeMin": 25494.3,
       "clicks": null,
       "ctr": 0.0,
@@ -52318,6 +52355,29 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GrIJfzbGp5s",
+      "postedAt": "2026-11-27T16:30:00"
+    },
+    {
+      "title": "Justin Tuck shares his biggest lessons going from the NFL to Wall Street",
+      "platform": "YouTube Shorts",
+      "accountName": "Front Office Sports",
+      "distKind": "organic+boosted",
+      "impr": 151478,
+      "paidImpr": 150562,
+      "orgImpr": 916,
+      "views": 414794,
+      "reach": 0,
+      "eng": 53700,
+      "er": 35.45,
+      "spend": 3270.51,
+      "watchTimeMin": 38362.0,
+      "clicks": null,
+      "ctr": 1.15,
+      "cpc": 2.37,
+      "cpm": 2.72,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.youtube.com/shorts/x02RhKJvL8A",
       "postedAt": "2026-11-27T16:30:00"
     },
     {
@@ -52411,6 +52471,29 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://youtu.be/_9Zmeg2-UBA",
       "postedAt": "2026-12-04T16:00:00"
+    },
+    {
+      "title": "State Farm - Brandon Copeland Full Ep (pre-roll)",
+      "platform": "YouTube Pre-roll",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 20427,
+      "paidImpr": 20427,
+      "orgImpr": 0,
+      "views": 13100,
+      "reach": 0,
+      "eng": 16243,
+      "er": 79.52,
+      "spend": 237.83,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": 11.64,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null
     },
     {
       "title": "Brandon Copeland shares what matters when everyone knows how much you make. \u201cIt takes reps with your money. Providing mo",
@@ -54295,10 +54378,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "youtube_paid",
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "state_farm_football_q4_yt_paid.csv",
-    "fileSizeKb": 0.7,
+    "fileSizeKb": 1.1,
     "lastModified": "2026-12-09",
     "exists": true,
-    "postsContributed": 1
+    "postsContributed": 4
   },
   {
     "campaignId": "state_farm_football_q4",
