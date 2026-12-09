@@ -148,6 +148,10 @@ class CampaignConfig:
     # impressions are still reported separately.
     goal_metric: str = "impressions"
     views_goal: int = 0
+    # Posts (by native id) left OUT of the headline goal-delivered totals, e.g. a
+    # post with its own impressions goal on a views-goal campaign (FOS Engineered's
+    # made-for-social video). Still shown in its component card + per-post table.
+    goal_exclude_post_ids: list[str] = field(default_factory=list)
     # Component-comparison campaigns can mark a component as "added value": its
     # impressions/spend still show in the component cards + per-post table, but
     # are EXCLUDED from the campaign's goal-delivered totals (so the headline
@@ -283,7 +287,10 @@ def rollup_campaign(
     # added-value keywords are configured.
     _av = [k.strip().lower() for k in (config.added_value_match or []) if k.strip()]
     _av_groups = {str(g) for g in (config.added_value_groups or [])}
+    _goal_excl = {str(x) for x in (config.goal_exclude_post_ids or [])}
     def _is_added_value(p) -> bool:
+        if _goal_excl and str(getattr(p, "post_id_native", "") or "") in _goal_excl:
+            return True
         # Group membership is the precise signal (Morgan & Morgan's Dan Morgan
         # group 7176). Keyword fallback for keyword-defined added-value parts.
         if _av_groups and getattr(p, "post_groups", None):

@@ -1050,6 +1050,7 @@ def main() -> int:
             pace_override=str(c.get("pace_override", "") or ""),
             goal_metric=str(c.get("goal_metric", "impressions") or "impressions"),
             views_goal=int(c.get("views_goal") or 0),
+            goal_exclude_post_ids=[str(x) for x in (c.get("goal_exclude_post_ids") or [])],
             # Match keywords of any component flagged `added_value: true` —
             # excluded from the campaign's goal-delivered totals (still shown
             # in the component cards + per-post table).

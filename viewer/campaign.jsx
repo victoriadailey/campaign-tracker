@@ -422,7 +422,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
               <div style={{fontSize:12, fontWeight:600, color:'var(--ink)', lineHeight:1.35, minHeight:34}}>{b.label}</div>
               <div style={{display:'flex', alignItems:'baseline', gap:8}}>
                 <span style={{fontFamily:'var(--serif)', fontSize:30, fontWeight:300, letterSpacing:'-0.01em'}}>{fmt.numFull(b.impressions.delivered)}</span>
-                <span style={{fontSize:12, color:'var(--ink-3)'}}>{noGoal ? (b.group === 'listens' ? 'listens' : b.metric === 'views' ? 'views' : 'impressions') : `of ${fmt.numFull(b.impressions.goal)}`}</span>
+                <span style={{fontSize:12, color:'var(--ink-3)'}}>{noGoal ? (b.group === 'listens' ? 'listens' : b.metric === 'views' ? 'views' : 'impressions') : `of ${fmt.numFull(b.impressions.goal)}${c.goalMetric === 'views' ? (b.metric === 'views' ? ' views' : ' impressions') : ''}`}</span>
               </div>
               {b.detailLine ? (
                 <div style={{fontSize:11, color:'var(--ink-3)', marginTop:-2}}>{b.detailLine}</div>

@@ -54,3 +54,12 @@ def test_impressions_goal_unchanged_by_default():
     assert s.impressions.delivered == 900_000
     assert s.impressions.goal == 2_000_000
     assert s.total_impressions is None
+
+
+def test_goal_exclude_post_ids_kept_out_of_headline_views():
+    posts = [_post("a", 900_000, 500_000), _post("MFS", 1_600_000, 1_000_000)]
+    cfg = _cfg(goal_metric="views", views_goal=1_000_000, goal_exclude_post_ids=["MFS"],
+               budget_includes_added_value=True)
+    s = rollup_campaign(cfg, posts, today=date(2026, 12, 16))
+    assert s.impressions.delivered == 500_000      # MFS's 1M views not in the headline
+    assert s.total_impressions == 2_500_000        # still counted in real impressions
