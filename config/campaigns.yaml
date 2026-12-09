@@ -1861,6 +1861,18 @@ campaigns:
     budget_goal: 44_715
     color: ft-2
     yt_paired_by_sort: true
+    # Pair-by-sort shifted the Shorts one video over (Olivia's Google Ads row landed on
+    # Cheryl Reeve's Short, Chiney's on Olivia's, etc.), so each Google Ads campaign is
+    # pinned to its own YouTube video. Reeve's Short has no Google Ads row in the export;
+    # it keeps Measure's own paid delivery/spend. Pre-roll is deliberately not paired
+    # (its own paid-only row).
+    yt_ads_pairings:
+      "Full Ep (in-feed)": UQQscvIOetc    # Nneka full episode
+      "Nneka Cutdown 1": 62QGHysIhDY      # 10/15 Short
+      "Nneka Cutdown 2": CYtFJH2i4fo      # 10/19 Short
+      "Olivia Miles": sVQtENkIWko         # The Come Up 10/14 Short
+      "Erica Wheeler": aHspbIlCADk        # The Come Up 12/2 Short
+      "Chiney Ogwumike": lJktEZl5DuQ      # The Come Up 12/3 Short
     # X: MS organic baseline + X Ads paid delivery/engagements added on top.
     x_use_ms_organic_split: true
     lead_format: Longform Video
