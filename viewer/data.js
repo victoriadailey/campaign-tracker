@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T08:41:58Z";
+window.LAST_REFRESHED = "2026-12-09T10:07:08Z";
 
 
 
@@ -7324,7 +7324,7 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2776850,
+      "delivered": 2775980,
       "goal": 14346300
     },
     "budget": {
@@ -7337,7 +7337,7 @@ window.CAMPAIGNS = [
     "er": 1.76,
     "cpm": 2.69,
     "episodes": 0,
-    "posts": 78,
+    "posts": 60,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 246007,
     "engagements": 48955,
@@ -7708,11 +7708,11 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "kpi": null,
         "inTotal": true,
-        "posts": 7,
-        "lastUpdated": "2026-12-09",
-        "staleDays": 0,
+        "posts": 6,
+        "lastUpdated": null,
+        "staleDays": null,
         "impressions": {
-          "delivered": 30039,
+          "delivered": 29169,
           "goal": 177440
         }
       },
@@ -7722,7 +7722,7 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "kpi": null,
         "inTotal": true,
-        "posts": 1,
+        "posts": 0,
         "lastUpdated": null,
         "staleDays": null,
         "impressions": {
@@ -7745,7 +7745,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
-    "placements": 78,
+    "placements": 60,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-12-08T20:26:33Z"
@@ -52851,6 +52851,7 @@ window.DATA_HEALTH = {
   "msErrors": [],
   "orphanFiles": [
     "daktronics_stadiumstatus_yt_paid.csv",
+    "microsoft_copilot_custom_report.csv",
     "microsoft_copilot_delivery_log.csv",
     "next_league_future_of_sports_meta_ads.csv",
     "portfolio_players_yt_paid.csv",
