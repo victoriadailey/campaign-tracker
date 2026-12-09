@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T15:12:42Z";
+window.LAST_REFRESHED = "2026-12-09T15:24:48Z";
 
 
 
@@ -819,6 +819,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -1135,6 +1136,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "impressions",
     "brandxSecondaryObjective": "clicks",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -3002,6 +3004,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -3286,6 +3289,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "impressions",
     "brandxSecondaryObjective": "clicks",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -3428,6 +3432,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "impressions",
     "brandxSecondaryObjective": "clicks",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -4245,6 +4250,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -4896,6 +4902,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -5316,6 +5323,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -5482,6 +5490,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -5668,6 +5677,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -5729,6 +5739,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -6089,6 +6100,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -6411,6 +6423,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -6907,6 +6920,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -7134,6 +7148,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -7307,6 +7322,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -7697,6 +7713,58 @@ window.CAMPAIGNS = [
         }
       }
     ],
+    "reportPlacements": [
+      {
+        "placement": "Podcast Promotion",
+        "channelsLabel": "X / Threads / Facebook / LinkedIn / IG Stories / Host Promo",
+        "metric": "Impression",
+        "count": 55,
+        "countMode": "posts",
+        "impressions": 2504326,
+        "engagements": 67374,
+        "er": 2.69
+      },
+      {
+        "placement": "Paid Podcast Promotion",
+        "channelsLabel": "Spotify / Overcast / AudienceLift",
+        "metric": "Impression",
+        "count": null,
+        "countMode": "dynamic",
+        "impressions": 802209,
+        "engagements": null,
+        "er": null
+      },
+      {
+        "placement": "Podcast Distribution",
+        "channelsLabel": "Podcast Platforms / FOS Website",
+        "metric": "Impression",
+        "count": 7,
+        "countMode": "episodes",
+        "impressions": 31628,
+        "engagements": null,
+        "er": null
+      },
+      {
+        "placement": ":30 Pre-Roll/Mid-Roll Ads",
+        "channelsLabel": "Podcast Platforms",
+        "metric": "Ad Impression",
+        "count": null,
+        "countMode": "dynamic",
+        "impressions": 39231,
+        "engagements": null,
+        "er": null
+      },
+      {
+        "placement": "Intro & Outro Brand Mention",
+        "channelsLabel": "Podcast Platforms",
+        "metric": "Download/Stream",
+        "count": 7,
+        "countMode": "episodes",
+        "impressions": 31275,
+        "engagements": null,
+        "er": null
+      }
+    ],
     "placements": 68,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
@@ -7861,6 +7929,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -7922,6 +7991,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "impressions",
     "brandxSecondaryObjective": "clicks",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -8063,6 +8133,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -8181,6 +8252,7 @@ window.CAMPAIGNS = [
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
     "pacingComponents": [],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
@@ -8647,6 +8719,7 @@ window.CAMPAIGNS = [
         }
       }
     ],
+    "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
