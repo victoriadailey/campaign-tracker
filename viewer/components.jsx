@@ -446,7 +446,7 @@ function WrappedCard({ c, onClick }) {
           <div style={{ fontFamily: 'var(--serif)', fontSize: 22, fontWeight: 300, color: 'var(--cream)' }}>
             {fmt.num(c.impressions.delivered)}
           </div>
-          <div style={{ fontSize: 9, color: 'rgba(252,247,219,0.55)', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 600 }}>Impressions</div>
+          <div style={{ fontSize: 9, color: 'rgba(252,247,219,0.55)', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 600 }}>{c.goalMetric === 'views' ? 'Views' : 'Impressions'}</div>
         </div>
       </div>
       <div style={{
@@ -505,7 +505,7 @@ function CampaignCard({ c, onClick, compact }) {
       <div className="cmp-pacing">
         <div className="pace-row">
           <div className="pace-meta">
-            <span className="pl">Impressions</span>
+            <span className="pl">{c.goalMetric === 'views' ? 'Views' : 'Impressions'}</span>
             <span className="pv">{fmt.num(c.impressions.delivered)} / {fmt.num(c.impressions.goal)}</span>
           </div>
           <PaceBar pct={impPct} onLight={!darkBg}/>

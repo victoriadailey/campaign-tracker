@@ -20,6 +20,9 @@ from app.compute.episodes import EpisodeDef, attribute_posts_to_episodes, rollup
 from app.compute.episodes import _pick_impressions
 from app.compute.rollup import (
     CampaignConfig,
+    _is_full_episode_content,
+    _pick_views,
+    _yt_preroll_views_to_subtract,
     aggregate_portfolio_signals,
     channel_rollups,
     compute_campaign_callouts,
@@ -1045,6 +1048,8 @@ def main() -> int:
             paid_only_post_ids=[str(x) for x in (c.get("paid_only_post_ids") or [])],
             flight_tbd=bool(c.get("flight_tbd", False)),
             pace_override=str(c.get("pace_override", "") or ""),
+            goal_metric=str(c.get("goal_metric", "impressions") or "impressions"),
+            views_goal=int(c.get("views_goal") or 0),
             # Match keywords of any component flagged `added_value: true` —
             # excluded from the campaign's goal-delivered totals (still shown
             # in the component cards + per-post table).
@@ -1189,13 +1194,38 @@ def main() -> int:
                 }
                 buckets = []
                 for b in pc_cfg:
-                    delivered = sum(delivered_by_ep.get(eid, 0) for eid in (b.get("episode_ids") or []))
                     _bp = {str(x) for x in (b.get("post_ids") or [])}
                     _direct = [p for p in posts if str(p.post_id_native) in _bp] if _bp else []
-                    delivered += sum(int(_pick_impressions(p) or 0) for p in _direct)
+                    _metric = str(b.get("metric") or "impressions").lower()
+                    _content = str(b.get("content") or "").lower()
+                    if _metric == "views" or _content:
+                        # Post-level component: its goal is in VIEWS and/or it takes
+                        # only the full-episode or only the cutdown posts of its
+                        # episode(s) (`content: full_episode | cutdowns`), so it
+                        # can't use the episode's whole-total number.
+                        _cposts = []
+                        for eid in (b.get("episode_ids") or []):
+                            for p in attributed.get(eid, []):
+                                if _content == "full_episode" and not _is_full_episode_content(p):
+                                    continue
+                                if _content == "cutdowns" and _is_full_episode_content(p):
+                                    continue
+                                _cposts.append(p)
+                        _cposts += [p for p in _direct if p not in _cposts]
+                        if _metric == "views":
+                            # Long-form views already include pre-roll ad views.
+                            delivered = max(0, sum(_pick_views(p) for p in _cposts)
+                                            - _yt_preroll_views_to_subtract(_cposts))
+                        else:
+                            delivered = sum(int(_pick_impressions(p) or 0) for p in _cposts)
+                    else:
+                        delivered = sum(delivered_by_ep.get(eid, 0) for eid in (b.get("episode_ids") or []))
+                        delivered += sum(int(_pick_impressions(p) or 0) for p in _direct)
+                    _goal = b.get("views_goal") if _metric == "views" else b.get("impression_goal")
                     _bucket = {
                         "label": b["label"],
-                        "impressions": {"delivered": int(delivered), "goal": int(b.get("impression_goal", 0))},
+                        "metric": _metric,
+                        "impressions": {"delivered": int(delivered), "goal": int(_goal or 0)},
                     }
                     if _direct:
                         _bucket["posts"] = len(_direct)
@@ -1220,7 +1250,10 @@ def main() -> int:
             if pc_cfg:
                 buckets = [{
                     "label": b["label"],
-                    "impressions": {"delivered": 0, "goal": int(b.get("impression_goal", 0))},
+                    "metric": str(b.get("metric") or "impressions").lower(),
+                    "impressions": {"delivered": 0, "goal": int(
+                        (b.get("views_goal") if str(b.get("metric") or "").lower() == "views"
+                         else b.get("impression_goal")) or 0)},
                 } for b in pc_cfg]
                 for summary in campaigns:
                     if summary.id == c_id:

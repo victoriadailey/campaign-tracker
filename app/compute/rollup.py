@@ -141,6 +141,13 @@ class CampaignConfig:
     # a campaign already pacing on/ahead (incl. Goal Hit) keeps its stronger
     # label, so this only ever upgrades, never downgrades.
     pace_override: str = ""
+    # What the headline goal is measured in. Default "impressions". Set
+    # `goal_metric: views` (with `views_goal`) for campaigns contracted on views
+    # (Microsoft FOS Engineered): the headline delivered/goal, pace status and
+    # callouts then track VIEWS (added-value posts excluded), while total
+    # impressions are still reported separately.
+    goal_metric: str = "impressions"
+    views_goal: int = 0
     # Component-comparison campaigns can mark a component as "added value": its
     # impressions/spend still show in the component cards + per-post table, but
     # are EXCLUDED from the campaign's goal-delivered totals (so the headline
@@ -294,6 +301,15 @@ def rollup_campaign(
         ])).lower()
         return any(k in text for k in _av)
     goal_impressions = sum(_pick_impressions(p) or 0 for p in posts if not _is_added_value(p))
+    # Views-denominated goal: headline delivery = goal-bearing VIEWS (added value
+    # excluded; YouTube pre-roll views already counted inside the long-form's
+    # views are subtracted so they aren't double-counted).
+    _views_goal_mode = (config.goal_metric or "impressions").lower() == "views"
+    goal_target = config.views_goal if _views_goal_mode else config.impression_goal
+    if _views_goal_mode:
+        _gposts = [p for p in posts if not _is_added_value(p)]
+        goal_impressions = max(0, sum(_pick_views(p) for p in _gposts)
+                               - _yt_preroll_views_to_subtract(_gposts))
     # Budget delivered normally excludes added-value spend, but when
     # `budget_includes_added_value` is set we count ALL spend against the
     # budget (we paid to boost the added-value posts) while keeping
@@ -322,14 +338,14 @@ def rollup_campaign(
     else:
         elapsed_pct = _elapsed_pct(config.flight_start, config.flight_end, today)
         days_left = max(0, (config.flight_end - today).days)
-        if not config.impression_goal:
+        if not goal_target:
             # No impression goal set — campaign tracked as added-value delivery
             # (e.g. the split-out Morgan & Morgan). Impressions still count in
             # totals/per-post; we just don't score it against a target or flag
             # it "Goal Missed".
             status_kind, status_label = "tbd", "Added Value"
         else:
-            impressions_pct = goal_impressions / config.impression_goal * 100
+            impressions_pct = goal_impressions / goal_target * 100
             status_kind, status_label = _status(elapsed_pct, impressions_pct)
             # Manual override: upgrade a behind/at-risk campaign to "On Pace"
             # (never downgrade one already pacing on/ahead).
@@ -375,7 +391,9 @@ def rollup_campaign(
         days_left=days_left,
         status=status_label,
         status_kind=status_kind,
-        impressions=Goal(delivered=goal_impressions, goal=config.impression_goal),
+        impressions=Goal(delivered=goal_impressions, goal=goal_target),
+        goal_metric="views" if _views_goal_mode else "impressions",
+        total_impressions=int(total_impressions) if _views_goal_mode else None,
         budget=Goal(delivered=round(goal_spend, 2), goal=config.budget_goal),
         color=config.color,
         lead_format=config.lead_format,
@@ -863,6 +881,7 @@ def compute_campaign_callouts(
     # `goal_milestone_fresh` gates this to the first few days after goal is
     # crossed (tracked across refreshes upstream). A goal hit weeks ago is no
     # longer a Pulse Check optimization — it's history — so we stop surfacing it.
+    _gm = "view" if getattr(summary, "goal_metric", "impressions") == "views" else "impression"
     if goal_milestone_fresh and summary.impressions.goal > 0 and summary.budget.goal > 0:
         _impr_pct = summary.impressions.delivered / summary.impressions.goal * 100
         _budget_left = summary.budget.goal - summary.budget.delivered
@@ -870,8 +889,8 @@ def compute_campaign_callouts(
         if _impr_pct >= 100 and _budget_left > 1_000 and _budget_left_pct >= 15:
             _over = _impr_pct - 100
             _over_phrase = (
-                f"{_impr_pct:.0f}% of the {_short(summary.impressions.goal)} impression goal"
-                if _over >= 1 else f"the {_short(summary.impressions.goal)} impression goal"
+                f"{_impr_pct:.0f}% of the {_short(summary.impressions.goal)} {_gm} goal"
+                if _over >= 1 else f"the {_short(summary.impressions.goal)} {_gm} goal"
             )
             callouts.append({
                 "tag": "WIN",
@@ -974,7 +993,7 @@ def compute_campaign_callouts(
         lift = forecast["pace_multiplier_needed"]
         if forecast["current_daily_rate"] > 0 and lift > 1:
             lift_phrase = (
-                f"Need to deliver {_short(forecast['required_daily_rate'])} impr/day "
+                f"Need to deliver {_short(forecast['required_daily_rate'])} {'views' if _gm == 'view' else 'impr'}/day "
                 f"({lift:.1f}× the current {_short(forecast['current_daily_rate'])}/day) "
                 f"to hit goal."
             )
@@ -989,7 +1008,7 @@ def compute_campaign_callouts(
                 f"with {summary.days_left} days left."
             ),
             "body": (
-                f"At the current rate the campaign will fall ~{_short(forecast['gap_to_goal'])} impressions "
+                f"At the current rate the campaign will fall ~{_short(forecast['gap_to_goal'])} {_gm}s "
                 f"short of the {_short(summary.impressions.goal)} goal. "
                 f"{lift_phrase} "
                 f"Optimize the highest-efficiency channels or extend the flight before launch slots disappear."
@@ -1009,7 +1028,7 @@ def compute_campaign_callouts(
         budget_remaining_pct = 100 - budget_pct
         impr_gap = max(0, summary.impressions.goal - summary.impressions.delivered)
         gap_phrase = (
-            f"only {_short(impr_gap)} impressions left to hit goal"
+            f"only {_short(impr_gap)} {_gm}s left to hit goal"
             if impr_gap > 0
             else f"already {impr_pct - 100:.0f}% past the goal"
         )

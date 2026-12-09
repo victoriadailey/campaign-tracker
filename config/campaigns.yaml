@@ -2599,10 +2599,40 @@ campaigns:
     lifecycle: active
     flight_start: 2026-12-21
     flight_end: 2027-06-30
-    impression_goal: 12000000
+    # Contracted on VIEWS, not impressions (except the added-value post, which is
+    # 1.5M impressions). The headline goal / pace status / callouts all track views:
+    # views_goal = the three views components below (1,047,268 + 620,000 + 575,000).
+    # The added-value post is tracked in its own card and stays OUT of the headline
+    # goal - once its post id is known, add it to `added_value_match` so its views
+    # don't count toward the headline.
+    goal_metric: views
+    views_goal: 2_242_268
+    impression_goal: 0   # was 12,000,000 (impressions); not used while goal_metric is views
     budget_goal: 180000
     color: ft-11
     lead_format: Longform Video
+    added_value_match: []
+    pacing_components:
+      - label: "Ep 01 - Full Episode"
+        metric: views
+        views_goal: 1_047_268
+        episode_ids: [ep1]
+        content: full_episode        # the long-form video (+ its in-feed / pre-roll ads)
+      - label: "Ep 01 - 2 Cutdowns"
+        metric: views
+        views_goal: 620_000
+        episode_ids: [ep1]
+        content: cutdowns            # everything in Ep 01 that isn't the full episode
+      # Made-for-social and added-value posts aren't episode posts: pin each card's
+      # posts by native id (`post_ids`) once they're published, same as State Farm.
+      - label: "Made for Social Post"
+        metric: views
+        views_goal: 575_000
+        post_ids: []
+      - label: "Added Value Post"
+        metric: impressions          # the one component with an IMPRESSIONS goal
+        impression_goal: 1_500_000
+        post_ids: []
     episodes:
       - id: ep1
         n: Ep 01

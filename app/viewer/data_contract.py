@@ -47,6 +47,12 @@ class CampaignSummary:
     # Equals impressions on IG/TikTok/Snapchat (autoplay video) but is meaningfully
     # smaller than impressions on YouTube (ad-renders vs video plays) and X.
     views: int = 0
+    # What the headline `impressions` Goal is measured in: "impressions"
+    # (default) or "views" (Microsoft FOS Engineered). For a views-goal campaign
+    # `impressions.delivered/goal` hold VIEWS, and the real total impressions
+    # are reported here instead.
+    goal_metric: str = "impressions"
+    total_impressions: int | None = None
     # Actual total engagements across every post (matches the sum of the
     # per-episode engagement totals). The header KPI uses this directly instead
     # of the old impressions×ER approximation, which under/over-counted because

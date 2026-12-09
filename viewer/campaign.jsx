@@ -181,7 +181,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
           <div style={{fontSize:13, lineHeight:1.5, opacity:0.88}}>{c.blurb}</div>
         </div>
         <div>
-          <div style={{fontSize:11, letterSpacing:'0.12em', textTransform:'uppercase', fontWeight:600, opacity:0.7, marginBottom:10}}>Impression delivery</div>
+          <div style={{fontSize:11, letterSpacing:'0.12em', textTransform:'uppercase', fontWeight:600, opacity:0.7, marginBottom:10}}>{c.goalMetric === 'views' ? 'View delivery' : 'Impression delivery'}</div>
           <div style={{display:'flex', alignItems:'baseline', gap:8, marginBottom:8}}>
             <span style={{fontFamily:'var(--serif)', fontSize:48, lineHeight:1, letterSpacing:'-0.02em', fontWeight:300}}>{fmt.num(c.impressions.delivered)}</span>
             <span style={{fontSize:14, opacity:0.7}}>{c.impressions.goal > 0 ? `of ${fmt.num(c.impressions.goal)}` : 'goal TBD'}</span>
@@ -232,7 +232,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
         <div style={{display:'flex', flexDirection:'column', gap:18, marginTop:8}}>
           {[
             { lbl: 'Time elapsed', pct: elapsedPct, sub: `${c.daysLeft} days remaining`, color: 'var(--ink-3)' },
-            { lbl: 'Impressions delivered', pct: impPct, sub: `${impPct.toFixed(0)}% of ${fmt.num(c.impressions.goal)} goal`, color: cardTone.bg === 'var(--liquorice)' ? 'var(--ink)' : cardTone.bg },
+            { lbl: c.goalMetric === 'views' ? 'Views delivered' : 'Impressions delivered', pct: impPct, sub: `${impPct.toFixed(0)}% of ${fmt.num(c.impressions.goal)} goal`, color: cardTone.bg === 'var(--liquorice)' ? 'var(--ink)' : cardTone.bg },
             { lbl: 'Budget spent', pct: budPct, sub: `${budPct.toFixed(0)}% of ${fmt.money(c.budget.goal)}`, color: 'var(--pear)' },
           ].map(row => (
             <div key={row.lbl} style={{display:'grid', gridTemplateColumns:'180px 1fr 220px', gap:16, alignItems:'center'}}>
@@ -325,12 +325,14 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
       <div className="kpi-row" style={{gridTemplateColumns:'repeat(5, minmax(0, 1fr))'}}>
         <div className="kpi">
           <div className="kpi-lbl">Total Impressions</div>
-          <div className="kpi-val" style={{fontSize:'clamp(22px, 2.1vw, 30px)', lineHeight:1.1}}>{fmt.numFull(c.impressions.delivered)}</div>
-          <div className="kpi-foot"><span className="muted">{impPct.toFixed(1)}% to goal</span></div>
+          {/* Views-goal campaigns carry VIEWS in c.impressions; real impressions are c.totalImpressions. */}
+          <div className="kpi-val" style={{fontSize:'clamp(22px, 2.1vw, 30px)', lineHeight:1.1}}>{fmt.numFull(c.goalMetric === 'views' ? (c.totalImpressions || 0) : c.impressions.delivered)}</div>
+          {c.goalMetric !== 'views' && <div className="kpi-foot"><span className="muted">{impPct.toFixed(1)}% to goal</span></div>}
         </div>
         <div className="kpi">
           <div className="kpi-lbl">Total Views</div>
           <div className="kpi-val" style={{fontSize:'clamp(22px, 2.1vw, 30px)', lineHeight:1.1}}>{fmt.numFull(c.views || 0)}</div>
+          {c.goalMetric === 'views' && <div className="kpi-foot"><span className="muted">{impPct.toFixed(1)}% to goal</span></div>}
         </div>
         <div className="kpi">
           <div className="kpi-lbl">Engagements</div>
@@ -420,7 +422,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
               <div style={{fontSize:12, fontWeight:600, color:'var(--ink)', lineHeight:1.35, minHeight:34}}>{b.label}</div>
               <div style={{display:'flex', alignItems:'baseline', gap:8}}>
                 <span style={{fontFamily:'var(--serif)', fontSize:30, fontWeight:300, letterSpacing:'-0.01em'}}>{fmt.numFull(b.impressions.delivered)}</span>
-                <span style={{fontSize:12, color:'var(--ink-3)'}}>{noGoal ? (b.group === 'listens' ? 'listens' : 'impressions') : `of ${fmt.numFull(b.impressions.goal)}`}</span>
+                <span style={{fontSize:12, color:'var(--ink-3)'}}>{noGoal ? (b.group === 'listens' ? 'listens' : b.metric === 'views' ? 'views' : 'impressions') : `of ${fmt.numFull(b.impressions.goal)}`}</span>
               </div>
               {b.detailLine ? (
                 <div style={{fontSize:11, color:'var(--ink-3)', marginTop:-2}}>{b.detailLine}</div>
@@ -430,7 +432,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
                 const avg = Math.round(b.impressions.delivered / b.posts);
                 return (
                   <div style={{fontSize:11, color:'var(--ink-3)', marginTop:-2}}>
-                    {cnt} · {fmt.num(avg)} avg {isListen ? 'listens/ep' : 'impr/post'}
+                    {cnt} · {fmt.num(avg)} avg {isListen ? 'listens/ep' : (b.metric === 'views' ? 'views/post' : 'impr/post')}
                   </div>
                 );
               })()}
@@ -521,7 +523,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
             <div className="sec">
               <div className="sec-h"><div>
                 <div className="sec-title">Pacing by <em>component</em></div>
-                <div className="sec-sub" style={{marginTop:6}}>Each component tracked against its own impression goal.</div>
+                <div className="sec-sub" style={{marginTop:6}}>Each component tracked against its own goal{c.pacingComponents.some(b => b.metric === 'views') ? ' (views, unless noted)' : ''}.</div>
               </div></div>
               {grid(c.pacingComponents)}
             </div>
