@@ -2489,10 +2489,19 @@ campaigns:
     # Google Ads campaign -> YouTube video ID. Without this the Cutdown 1 Short
     # got Measure's paid spend AND Google Ads' spend added together ($1,252 vs
     # the true $674).
+    # Keys must name the GUEST: Copeland's campaigns are named "State Farm - Brandon
+    # Copeland …" (dash, no colon), so the automatic guest matcher can't read them,
+    # and a bare "Cutdown 2" key matched BOTH guests' campaigns (it folded Copeland's
+    # Cutdown 2 onto Tuck's Made for Social Short and Copeland's in-feed onto Tuck's
+    # long-form). Full-episode PRE-ROLL campaigns are deliberately not paired: they
+    # have no Measure twin and stay as their own paid-only rows.
     yt_ads_pairings:
-      "Cutdown 1": ElJ3YZmDqi0   # "How the NFL helped prepare Justin Tuck for a post-football life"
-      "Cutdown 2": GrIJfzbGp5s    # "...advises NFL players to build relationships when you're hot"
-      "Made for Social": x02RhKJvL8A   # "...biggest lessons going from the NFL to Wall Street"
+      "Tuck (in-feed)": FrdiLz0Admo      # Full ep, in-feed -> organic + boosted row
+      "Tuck Cutdown 1": ElJ3YZmDqi0   # "How the NFL helped prepare Justin Tuck for a post-football life"
+      "Tuck Cutdown 2": GrIJfzbGp5s    # "...advises NFL players to build relationships when you're hot"
+      "Tuck Made for Social": x02RhKJvL8A   # "...biggest lessons going from the NFL to Wall Street"
+      "Copeland Full Ep (in-feed)": _9Zmeg2-UBA   # "Inside Brandon Copeland's Post-NFL Money Playbook"
+      "Copeland Cutdown 2": LLPBdubqPLA            # "Brandon Copeland shares what matters when everyone knows how…" (12/4 Short)
     sources:
       youtube_paid:
         - state_farm_football_q4_yt_paid.csv
