@@ -10,11 +10,11 @@ from app.parsers.base import Boosting, NormalizedPost
 from app.parsers.linkedin_ads import parse
 from app.viewer.refresh import _merge_linkedin_ads_into_ms
 
-FIXTURES = Path(__file__).parent.parent / "fixtures"
+SAMPLE = Path(__file__).parent / "samples" / "linkedin_ad_set_report_sample.csv"   # frozen 12/8 export (the live upload file changes)
 
 
 def test_ad_set_report_rows_are_distinct():
-    r = parse(str(FIXTURES / "microsoft_copilot_linkedin_ads.csv"))
+    r = parse(str(SAMPLE))
     assert r.ok, r.errors
     assert len(r.rows) == 2
     # Ad Set ID / Ad Set Name identify each row (not the shared campaign id/name).
@@ -36,7 +36,7 @@ def _ms_li(pid: str, day: int, imps: int) -> NormalizedPost:
 
 
 def test_ad_sets_fold_into_posts_by_date_token():
-    ads = parse(str(FIXTURES / "microsoft_copilot_linkedin_ads.csv")).rows
+    ads = parse(str(SAMPLE)).rows
     # Posts listed out of order on purpose: pairing is by date, not position.
     posts = [_ms_li("b", 3, 1_639), _ms_li("a", 1, 3_461)] + ads
     out = _merge_linkedin_ads_into_ms(posts)
