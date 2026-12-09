@@ -2603,11 +2603,14 @@ campaigns:
     # IMPRESSIONS goal). Headline goal / pace status / callouts all track views:
     #   Ep 1 = hero 1,047,268 + 2 cutdowns 620,000 + added value 575,000 = 2,242,268
     #   Ep 2 = hero + 2 cutdowns + added value                           = 1,829,897
+    #   Ep 3 = same structure + goals as Ep 1 (2,242,268)
+    #   Ep 4 = same structure + goals as Ep 2 (1,829,897)
+    #   Headline views goal = 2 x 2,242,268 + 2 x 1,829,897 = 8,144,330
     # The made-for-social video is tracked in its own card and kept OUT of the
     # headline views goal via `goal_exclude_post_ids` (add its post id there and
     # in its component's `post_ids` once it's published).
     goal_metric: views
-    views_goal: 4_072_165
+    views_goal: 8_144_330
     goal_exclude_post_ids: []
     budget_includes_added_value: true   # all spend (incl. the made-for-social boost) counts
     impression_goal: 0   # was 12,000,000 (impressions); not used while goal_metric is views
@@ -2643,6 +2646,31 @@ campaigns:
         views_goal: 1_829_897
         episode_ids: [ep2]
         post_ids: []
+      # Ep 3 models Ep 1 (hero / 2 cutdowns / made-for-social / added value).
+      - label: "Ep 03 - Hero Video (Full Episode)"
+        metric: views
+        views_goal: 1_047_268
+        episode_ids: [ep3]
+        content: full_episode
+      - label: "Ep 03 - 2 Cutdowns"
+        metric: views
+        views_goal: 620_000
+        episode_ids: [ep3]
+        content: cutdowns
+      - label: "Ep 03 - Made for Social Video"
+        metric: impressions
+        impression_goal: 1_500_000
+        post_ids: []
+      - label: "Ep 03 - Added Value Post"
+        metric: views
+        views_goal: 575_000
+        post_ids: []
+      # Ep 4 models Ep 2 (one combined card until the split is known).
+      - label: "Ep 04 - Hero + 2 Cutdowns + Added Value"
+        metric: views
+        views_goal: 1_829_897
+        episode_ids: [ep4]
+        post_ids: []
     episodes:
       - id: ep1
         n: Ep 01
@@ -2660,9 +2688,13 @@ campaigns:
         n: Ep 03
         title: "FOS Engineered - Formula 1 (part 2)"
         date: TBD
+        # No match keywords yet: Part 1 and Part 2 are both "Formula 1", so Ep 1's
+        # keywords would absorb Ep 3's posts. Add keywords (or manual_posts) that
+        # tell Part 2 apart once its title / guest is known.
         exclude: []
       - id: ep4
         n: Ep 04
         title: "FOS Engineered - Premier League"
         date: TBD
+        match: [FOS Engineered, Premier League]
         exclude: []
