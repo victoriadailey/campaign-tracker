@@ -1,8 +1,11 @@
 FOS Reporting
-"September 1, 2026 - December 7, 2026"
+"August 1, 2026 - December 9, 2026"
 Campaign,Currency code,Budget,Campaign status,Campaign type,TrueView avg. CPV,TrueView views,Avg. CPM,Impr.,Cost,Engagements
-State Farm - Justin Tuck Cutdown 2 (shorts),USD,0,Paused,Video,0.149,"8,268",4.91,"250,302",1228.22,"16,256"
-State Farm: Justin Tuck Cutdown 1 (Shorts),USD,0,Paused,Video,0.169,"7,138",4.44,"270,729",1202.78,"15,853"
-State Farm: Ahead of the Game Full Ep: Justin Tuck (in-feed),USD,0,Paused,Video,0.151,"41,550",0.73,"8,573,381",6254.50,"75,192"
-State Farm - Justin Tuck Made for Social (shorts),USD,0,Ended,Video,0.099,"25,551",2.72,"926,494",2522.96,"41,563"
-State Farm: Ahead of the Game Full Ep: Justin Tuck (pre-roll),USD,0,Paused,Video,0.020,"39,834",14.22,"56,194",799.11,"47,924"
+State Farm - Justin Tuck Made for Social (shorts),USD,0,Ended,Video,0.099,"25,538",2.72,"926,354",2522.58,"41,385"
+State Farm: Justin Tuck Cutdown 1 (Shorts),USD,0,Paused,Video,0.168,"7,138",4.44,"270,722",1202.75,"15,853"
+State Farm: Ahead of the Game Full Ep: Justin Tuck (in-feed),USD,0,Paused,Video,0.151,"41,546",0.73,"8,572,771",6254.09,"75,186"
+State Farm: Ahead of the Game Full Ep: Justin Tuck (pre-roll),USD,0,Paused,Video,0.020,"39,820",14.22,"56,185",798.83,"47,908"
+State Farm - Justin Tuck Cutdown 2 (shorts),USD,0,Paused,Video,0.149,"8,265",4.91,"250,290",1228.17,"16,251"
+State Farm - Brandon Copeland Full Ep (in-feed),USD,0,Eligible,Video,0.249,"6,056",0.79,"1,906,811",1505.49,"9,593"
+State Farm - Brandon Copeland Cutdown 2 (shorts),USD,0,Eligible,Video,0.114,"6,565",4.97,"150,562",747.93,"12,104"
+State Farm - Brandon Copeland Full Ep (pre-roll),USD,0,Eligible,Video,0.018,"13,100",11.64,"20,427",237.83,"16,243"
