@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-09T19:47:50Z";
+window.LAST_REFRESHED = "2026-12-09T19:54:10Z";
 
 
 
@@ -8030,7 +8030,7 @@ window.CAMPAIGNS = [
     "engagements": 85246,
     "goalSplit": [],
     "benchmarkCategory": "Custom Creator-Led - Non-Franchise",
-    "lifecycle": "active",
+    "lifecycle": "wrapped",
     "channels": [
       {
         "name": "YouTube Shorts",
@@ -8139,7 +8139,8 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-03T19:21:11Z"
+    "lastUpdatedExports": "2026-12-03T19:21:11Z",
+    "measureFrozenAsOf": "2026-12-09"
   },
   {
     "id": "spectrum_fueling_dreams",
@@ -53527,6 +53528,12 @@ window.DATA_HEALTH = {
       "id": "zoom_fosexplains_mlb",
       "partner": "Zoom",
       "asOf": "2026-11-16",
+      "wrapped": true
+    },
+    {
+      "id": "comcast_us_squash",
+      "partner": "Comcast",
+      "asOf": "2026-12-09",
       "wrapped": true
     }
   ]
