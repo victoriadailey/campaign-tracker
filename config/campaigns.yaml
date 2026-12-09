@@ -1858,7 +1858,7 @@ campaigns:
     flight_end: 2026-12-31
     # Sum of the three components.
     impression_goal: 35_000_000
-    budget_goal: 44_715
+    budget_goal: 55_000   # was 44_715 (raised 2026-12-09)
     color: ft-2
     yt_paired_by_sort: true
     # Pair-by-sort shifted the Shorts one video over (Olivia's Google Ads row landed on
