@@ -196,22 +196,35 @@
       "campaignId": "microsoft_fos_engineered_26_27",
       "episodeId": "ep2",
       "title": "FOS Engineered — NFL",
-      "format": null,
+      "format": "Video",
       "note": "",
       "createdAt": "2026-12-10T12:00:00.000Z",
       "instances": [
         {
           "id": "i_seed7",
-          "platform": null,
-          "date": "2026-12-21",
+          "platform": "YouTube",
+          "date": "2026-12-24",
           "time": null,
           "status": "tentative",
-          "distribution": null,
+          "distribution": "paid",
           "actualDate": null,
           "postUrl": null,
           "note": "",
           "originalDate": "2026-12-21",
-          "history": [],
+          "history": [
+            {
+              "at": "2026-12-10T17:51:38.907Z",
+              "kind": "date",
+              "fromDate": "2026-12-21",
+              "toDate": "2026-12-24",
+              "fromTime": null,
+              "toTime": null,
+              "fromStatus": "tentative",
+              "toStatus": "tentative",
+              "reason": null,
+              "note": null
+            }
+          ],
           "createdAt": "2026-12-10T12:00:00.000Z"
         }
       ]
