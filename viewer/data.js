@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-10T17:57:03Z";
+window.LAST_REFRESHED = "2026-12-10T18:46:29Z";
 
 
 
@@ -385,25 +385,25 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 46865656,
+      "delivered": 48253105,
       "goal": 41700000
     },
     "budget": {
-      "delivered": 72964.4,
+      "delivered": 75440.91,
       "goal": 70000.0
     },
     "color": "ft-3",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 2.95,
+    "er": 2.96,
     "cpm": 1.9,
     "episodes": 22,
-    "posts": 435,
+    "posts": 442,
     "blurb": "Sports ownership & investing series. Mark Cuban (Ep. 9) just launched \u2014 Cuban + Donovan upcoming will round out the season.",
-    "views": 14034546,
+    "views": 13806388,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 1384254,
+    "engagements": 1427524,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -411,18 +411,18 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 26867716,
-        "eng": 117083,
-        "er": 0.44,
-        "cpm": 0.61,
+        "impressions": 27659422,
+        "eng": 145999,
+        "er": 0.53,
+        "cpm": 0.62,
         "color": "#E00922",
-        "delta": -12.8,
+        "delta": 5.6,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
         },
-        "organicImpressions": 2044523,
-        "views": 560372
+        "organicImpressions": 2047622,
+        "views": 586951
       },
       {
         "name": "YouTube Pre-roll",
@@ -443,82 +443,82 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 8042613,
-        "eng": 192829,
-        "er": 2.4,
-        "cpm": 5.47,
+        "impressions": 8303231,
+        "eng": 203086,
+        "er": 2.45,
+        "cpm": 5.46,
         "color": "#E4405F",
-        "delta": -27.6,
+        "delta": -26.1,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
-        "organicImpressions": 1982898,
-        "views": 7949270
+        "organicImpressions": 1997147,
+        "views": 8203146
       },
       {
         "name": "X",
         "italic": "X",
-        "impressions": 5687152,
-        "eng": 27429,
-        "er": 0.48,
-        "cpm": 1.56,
+        "impressions": 5919970,
+        "eng": 28862,
+        "er": 0.49,
+        "cpm": 1.49,
         "color": "#1d1d1f",
-        "delta": -47.6,
+        "delta": -47.0,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 1818715,
-        "views": 440642
+        "organicImpressions": 1857172,
+        "views": 441513
       },
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 2763717,
-        "eng": 338229,
-        "er": 12.24,
-        "cpm": 3.01,
+        "impressions": 2854602,
+        "eng": 340701,
+        "er": 11.94,
+        "cpm": 2.99,
         "color": "#FF0033",
-        "delta": -38.8,
+        "delta": -40.3,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
         },
-        "organicImpressions": 228144,
-        "views": 2424420
+        "organicImpressions": 230551,
+        "views": 2472636
       },
       {
         "name": "LinkedIn",
         "italic": "LinkedIn",
-        "impressions": 1598378,
-        "eng": 50078,
-        "er": 3.13,
+        "impressions": 1609142,
+        "eng": 50227,
+        "er": 3.12,
         "cpm": 0.0,
         "color": "#0A66C2",
-        "delta": -16.7,
+        "delta": -17.0,
         "bench": {
           "er": 3.76,
           "cpm": 0.0
         },
-        "organicImpressions": 1598378,
-        "views": 1203331
+        "organicImpressions": 1609142,
+        "views": 644973
       },
       {
         "name": "TikTok",
         "italic": "Tok",
-        "impressions": 838885,
-        "eng": 35002,
+        "impressions": 839543,
+        "eng": 35045,
         "er": 4.17,
         "cpm": 0.0,
         "color": "#000000",
-        "delta": 105.5,
+        "delta": 105.6,
         "bench": {
           "er": 2.03,
           "cpm": 2.4
         },
-        "organicImpressions": 838885,
-        "views": 838885
+        "organicImpressions": 839543,
+        "views": 839543
       },
       {
         "name": "Facebook",
@@ -526,7 +526,7 @@ window.CAMPAIGNS = [
         "impressions": 135369,
         "eng": 785,
         "er": 0.58,
-        "cpm": 3.51,
+        "cpm": 3.5,
         "color": "#1877F2",
         "delta": -62.1,
         "bench": {
@@ -579,12 +579,12 @@ window.CAMPAIGNS = [
         "quote": "\u201cI think the NBA is sort of the obvious answer.\u201d\u2060 \u2060 Blake Griffin explains why NBA ownership would\u2026",
         "er": 12.34,
         "eng": 11461,
-        "reach": 92893,
+        "reach": 92894,
         "organic": 17,
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DfDkESMD2nc/",
-        "postedAt": "2026-10-28T19:03:00"
+        "postedAt": "2026-10-28T18:03:00"
       },
       {
         "id": "3957272193785158435",
@@ -600,7 +600,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DbrDhf-GFsj/",
-        "postedAt": "2026-08-05T17:03:00"
+        "postedAt": "2026-08-05T16:03:00"
       },
       {
         "id": "4032603410611740354",
@@ -611,12 +611,12 @@ window.CAMPAIGNS = [
         "quote": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and just how\u2026",
         "er": 8.59,
         "eng": 11100,
-        "reach": 129266,
+        "reach": 129276,
         "organic": 7,
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/Df2r2-xip7C/",
-        "postedAt": "2026-11-17T14:33:00"
+        "postedAt": "2026-11-17T13:33:00"
       },
       {
         "id": "4033479161960749469",
@@ -626,13 +626,13 @@ window.CAMPAIGNS = [
         "format": "Reels/Shorts",
         "quote": "\u201cThe opportunity came [to own] the Bills. I was like yes, this is perfect.\u201d\u2060 \u2060 Tracy McGrady shares\u2026",
         "er": 7.24,
-        "eng": 9501,
-        "reach": 131222,
+        "eng": 9505,
+        "reach": 131291,
         "organic": 14,
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/Df5y-1xnFmd/",
-        "postedAt": "2026-11-18T19:33:00"
+        "postedAt": "2026-11-18T18:33:00"
       },
       {
         "id": "3997851164956002592",
@@ -648,7 +648,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/Dd7OHP4FYkg/",
-        "postedAt": "2026-09-30T16:46:00"
+        "postedAt": "2026-09-30T15:46:00"
       },
       {
         "id": "7636507618525154573",
@@ -658,13 +658,13 @@ window.CAMPAIGNS = [
         "format": "Reels/Shorts",
         "quote": "Exclusive: Mark Cuban says he paid for Indiana to sign Fernando Mendoza. Cuban revealed to FOS that\u2026",
         "er": 6.68,
-        "eng": 8667,
-        "reach": 129835,
+        "eng": 8680,
+        "reach": 129936,
         "organic": 100,
         "metric": "er",
         "insight": "",
         "url": "https://tiktok.com/@frontofficesports/video/7636507618525154573",
-        "postedAt": "2026-05-05T16:30:00"
+        "postedAt": "2026-05-05T15:30:00"
       },
       {
         "id": "3987727704740771134",
@@ -674,13 +674,13 @@ window.CAMPAIGNS = [
         "format": "Reels/Shorts",
         "quote": "Drew Weatherford is a big believer in youth sports streaming.\u2060 \u2060 The former FSU quarterback and\u2026",
         "er": 6.01,
-        "eng": 4478,
-        "reach": 74568,
+        "eng": 4479,
+        "reach": 74577,
         "organic": 25,
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DdXQTg2DrU-/",
-        "postedAt": "2026-09-16T17:33:00"
+        "postedAt": "2026-09-16T16:33:00"
       },
       {
         "id": "7701810996633128206",
@@ -691,12 +691,12 @@ window.CAMPAIGNS = [
         "quote": "\u201cI think the NBA is sort of the obvious answer.\u201d Blake Griffin explains why NBA ownership would be\u2026",
         "er": 5.94,
         "eng": 106,
-        "reach": 1784,
+        "reach": 1786,
         "organic": 100,
         "metric": "er",
         "insight": "",
         "url": "https://tiktok.com/@frontofficesports/video/7701810996633128206",
-        "postedAt": "2026-10-28T16:00:00"
+        "postedAt": "2026-10-28T15:00:00"
       },
       {
         "id": "4680625025490140",
@@ -712,7 +712,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.facebook.com/4680625025490140/",
-        "postedAt": "2026-08-06T09:35:00"
+        "postedAt": "2026-08-06T08:35:00"
       },
       {
         "id": "7670647518274866445",
@@ -728,7 +728,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://tiktok.com/@frontofficesports/video/7670647518274866445",
-        "postedAt": "2026-08-05T16:30:00"
+        "postedAt": "2026-08-05T15:30:00"
       }
     ],
     "topPostsOrganic": [
@@ -809,8 +809,8 @@ window.CAMPAIGNS = [
         "platform": "TikTok",
         "format": "Reels/Shorts",
         "quote": "Exclusive: Mark Cuban says he paid for Indiana to sign Fernando Mendoza. Cuban revealed to FOS that\u2026",
-        "organicReach": 129835,
-        "totalReach": 129835,
+        "organicReach": 129936,
+        "totalReach": 129936,
         "organicPct": 100.0,
         "er": 6.68,
         "insight": "",
@@ -825,7 +825,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-04T19:58:40Z"
+    "lastUpdatedExports": "2026-12-10T18:45:56Z"
   },
   {
     "id": "spectrum",
@@ -9246,8 +9246,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 146579432,
-    "eng": 3527409,
+    "impressions": 147462023,
+    "eng": 3558797,
     "er": 2.41,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9256,14 +9256,14 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 60976,
-    "views": 30796438
+    "organicImpressions": 66482,
+    "views": 30871233
   },
   {
     "name": "TikTok",
     "italic": "Tok",
-    "impressions": 47965461,
-    "eng": 81352,
+    "impressions": 47966119,
+    "eng": 81395,
     "er": 0.17,
     "cpm": 1.97,
     "color": "#000000",
@@ -9272,40 +9272,40 @@ window.CHANNELS = [
       "er": 2.03,
       "cpm": 2.4
     },
-    "organicImpressions": 2110087,
-    "views": 47369452
+    "organicImpressions": 2110745,
+    "views": 47370110
   },
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 44125200,
-    "eng": 814739,
-    "er": 1.85,
+    "impressions": 44385818,
+    "eng": 824996,
+    "er": 1.86,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -44.1,
+    "delta": -43.8,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
-    "organicImpressions": 411389,
-    "views": 40593626
+    "organicImpressions": 425638,
+    "views": 40847502
   },
   {
     "name": "X",
     "italic": "X",
-    "impressions": 35472706,
-    "eng": 740889,
-    "er": 2.09,
+    "impressions": 35705524,
+    "eng": 742322,
+    "er": 2.08,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 127.2,
+    "delta": 126.1,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 134898,
-    "views": 1962337
+    "organicImpressions": 173355,
+    "views": 1963208
   },
   {
     "name": "Facebook",
@@ -9326,8 +9326,8 @@ window.CHANNELS = [
   {
     "name": "LinkedIn",
     "italic": "LinkedIn",
-    "impressions": 3376624,
-    "eng": 93680,
+    "impressions": 3387388,
+    "eng": 93829,
     "er": 2.77,
     "cpm": 8.66,
     "color": "#0A66C2",
@@ -9336,8 +9336,8 @@ window.CHANNELS = [
       "er": 3.76,
       "cpm": 0.0
     },
-    "organicImpressions": 617187,
-    "views": 1808983
+    "organicImpressions": 627951,
+    "views": 1250625
   },
   {
     "name": "Snapchat",
@@ -11472,7 +11472,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.63,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7420570894995005441",
-          "postedAt": "2026-01-23T15:59:00"
+          "postedAt": "2026-01-23T14:59:00"
         },
         {
           "title": "The conversations with those who are reshaping the business of sports happen here.   Season 3 of Portfolio Players prese",
@@ -11487,7 +11487,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.11,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2014810648002040166",
-          "postedAt": "2026-01-23T16:21:00"
+          "postedAt": "2026-01-23T15:21:00"
         },
         {
           "title": "Who are the minds shaping the business of sports? Athletes, team owners, and investors go deep with us on Portfolio Play",
@@ -11502,7 +11502,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.22,
           "spend": 0,
           "url": "https://www.instagram.com/p/DT3mIgPEcdQ/",
-          "postedAt": "2026-01-23T16:43:00"
+          "postedAt": "2026-01-23T15:43:00"
         },
         {
           "title": "Who are the athletes, team owners, and investors shaping the business of sports?",
@@ -11517,7 +11517,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.52,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/LWtCVt9KnqY",
-          "postedAt": "2026-01-23T16:45:00"
+          "postedAt": "2026-01-23T15:45:00"
         }
       ],
       "topPosts": [
@@ -11546,9 +11546,9 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "Feb 3",
       "total": {
         "impr": 2259458,
-        "views": 898521,
+        "views": 898806,
         "er": 2.4,
-        "eng": 82905,
+        "eng": 82908,
         "spend": 3366.67
       },
       "perChannel": [
@@ -11558,10 +11558,10 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1058041,
           "paidImpr": 1029710,
           "orgImpr": 28331,
-          "views": 22321,
-          "eng": 3612,
+          "views": 22511,
+          "eng": 3615,
           "paidEng": 3413,
-          "orgEng": 199,
+          "orgEng": 202,
           "er": 0.34,
           "cpm": 0.54,
           "spend": 551.16,
@@ -11603,7 +11603,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 267417,
           "paidImpr": 256231,
           "orgImpr": 11186,
-          "views": 265256,
+          "views": 265351,
           "eng": 40470,
           "paidEng": 40191,
           "orgEng": 279,
@@ -11667,12 +11667,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1058041,
           "paidImpr": 1029710,
           "orgImpr": 28331,
-          "views": 22321,
-          "eng": 3612,
+          "views": 22511,
+          "eng": 3615,
           "er": 0.34,
           "spend": 551.16,
           "url": "https://youtu.be/yzCZ18JnQ2A",
-          "postedAt": "2026-01-27T10:01:00"
+          "postedAt": "2026-01-27T09:01:00"
         },
         {
           "title": "Portfolio Players S3 Ep1: Mike Repole (pre-roll)",
@@ -11702,7 +11702,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.27,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2016202571447157107",
-          "postedAt": "2026-01-27T12:32:00"
+          "postedAt": "2026-01-27T11:32:00"
         },
         {
           "title": "Billionaire Built Brands With Kobe, Tom Brady & The Rock Shares His Secrets #sportsbusiness",
@@ -11717,7 +11717,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.41,
           "spend": 199.15,
           "url": "https://www.youtube.com/shorts/JlshM0PB5VI",
-          "postedAt": "2026-01-27T12:41:00"
+          "postedAt": "2026-01-27T11:41:00"
         },
         {
           "title": "Beverage billionaire, sports entrepreneur, and owner of NOBULL, Mike Repole joins Daniel Roberts for a wide-ranging conv",
@@ -11732,7 +11732,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.71,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7422026339685236736",
-          "postedAt": "2026-01-27T16:23:00"
+          "postedAt": "2026-01-27T15:23:00"
         },
         {
           "title": "Meet Mike Repole - the sports entrepreneur responsible for building billion-dollar brands like Vitamin Water, BodyArmor ",
@@ -11747,7 +11747,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.0,
           "spend": 0,
           "url": "https://www.instagram.com/p/DUB6GDPjC7W/",
-          "postedAt": "2026-01-27T16:51:00"
+          "postedAt": "2026-01-27T15:51:00"
         },
         {
           "title": "What's the 2nd Biggest Sport in the US?",
@@ -11762,7 +11762,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 9.29,
           "spend": 198.83,
           "url": "https://www.youtube.com/shorts/nkqbJEzlLB4",
-          "postedAt": "2026-01-28T16:10:00"
+          "postedAt": "2026-01-28T15:10:00"
         },
         {
           "title": "What's the number two sport in the United States?   If you said college football, you might be onto something.    United",
@@ -11777,7 +11777,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.28,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7422391055095963648",
-          "postedAt": "2026-01-28T16:32:00"
+          "postedAt": "2026-01-28T15:32:00"
         },
         {
           "title": "Tom Brady's business partner and billionaire entrepreneur @repolestable firmly believes that college football only trail",
@@ -11792,7 +11792,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.48,
           "spend": 100.0,
           "url": "https://twitter.com/FOS/status/2016629140447797250",
-          "postedAt": "2026-01-28T16:47:00"
+          "postedAt": "2026-01-28T15:47:00"
         },
         {
           "title": "College football stands as a powerhouse in the U.S. sports landscape, second only to the NFL, according to billionaire s",
@@ -11807,7 +11807,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.44,
           "spend": 781.0,
           "url": "https://www.instagram.com/p/DUEsIX2Dr4h/",
-          "postedAt": "2026-01-28T18:45:00"
+          "postedAt": "2026-01-28T17:45:00"
         },
         {
           "title": "\u201c[Tom Brady] ran a faster 40 (yard dash) at 45 years old than he did at the combine\u201d   NOBULL\u2019s Mike Repole explains how",
@@ -11822,7 +11822,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.7,
           "spend": 0,
           "url": "https://www.instagram.com/p/DUHRfuBClok/",
-          "postedAt": "2026-01-29T18:54:00"
+          "postedAt": "2026-01-29T17:54:00"
         },
         {
           "title": "\u201c[Tom Brady] ran a faster 40 (yard dash) at 45 years old than he did at the combine.\u201d   NOBULL\u2019s Mike Repole explains ho",
@@ -11837,7 +11837,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://twitter.com/FOS_News_/status/2017024966185865251",
-          "postedAt": "2026-01-29T19:00:00"
+          "postedAt": "2026-01-29T18:00:00"
         },
         {
           "title": "How much has Mike Repole given in NIL money to St. John\u2019s?   \u201cMore than Mark Cuban gives to Indiana,\u201d he says.   Repole ",
@@ -11852,7 +11852,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.16,
           "spend": 90.0,
           "url": "https://twitter.com/FOS/status/2018791605864370299",
-          "postedAt": "2026-02-03T16:00:00"
+          "postedAt": "2026-02-03T15:00:00"
         },
         {
           "title": "How much has Mike Repole given in NIL money to St. John\u2019s?   \u201cMore than Mark Cuban gives to Indiana,\u201d he says.   Repole ",
@@ -11867,7 +11867,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.42,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7424506289344593920",
-          "postedAt": "2026-02-03T16:30:00"
+          "postedAt": "2026-02-03T15:30:00"
         },
         {
           "title": "How much has Mike Repole given in NIL money to St. John\u2019s?",
@@ -11877,12 +11877,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 74713,
           "paidImpr": 70370,
           "orgImpr": 4343,
-          "views": 71763,
+          "views": 71858,
           "eng": 26553,
           "er": 35.54,
           "spend": 200.12,
           "url": "https://www.youtube.com/shorts/vqYe6pmoc14",
-          "postedAt": "2026-02-03T17:29:00"
+          "postedAt": "2026-02-03T16:29:00"
         },
         {
           "title": "How much has Mike Repole given in NIL money to St. John\u2019s?  \u201cMore than Mark Cuban gives to Indiana,\u201d he says.  Repole gi",
@@ -11897,7 +11897,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.78,
           "spend": 748.0,
           "url": "https://www.instagram.com/p/DUWomrrCbKM/",
-          "postedAt": "2026-02-04T18:00:00"
+          "postedAt": "2026-02-04T17:00:00"
         },
         {
           "title": "\u201cMore than Mark Cuban gives to Indiana\u2026 it\u2019s millions.\u201d  Vitaminwater cofounder Mike Repole spoke on Portfolio Players a",
@@ -11912,7 +11912,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.29,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2037675354572079447",
-          "postedAt": "2026-03-27T19:37:00"
+          "postedAt": "2026-03-27T18:37:00"
         },
         {
           "title": "Full episode of Portfolio Players with Mike Repole including: - How BodyArmor scaled to an $8B valuation - Why he merged",
@@ -11927,7 +11927,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.07,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2037675616330199473",
-          "postedAt": "2026-03-27T19:38:00"
+          "postedAt": "2026-03-27T18:38:00"
         },
         {
           "title": "Mike Repole wanted to buy a horse when he became successful. Now, he's had a horse in the Kentucky Derby 12 times.  @Rep",
@@ -11942,7 +11942,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.2,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2050615518701223952",
-          "postedAt": "2026-05-02T12:36:00"
+          "postedAt": "2026-05-02T11:36:00"
         },
         {
           "title": "@RepoleStable Watch Mike Repole's full interview on Portfolio Players here \u2b07\ufe0f",
@@ -11957,7 +11957,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.05,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2050615818161963321",
-          "postedAt": "2026-05-02T12:38:00"
+          "postedAt": "2026-05-02T11:38:00"
         },
         {
           "title": "Billionaire Sports Investor Mike Repole Wants to Buy the Jets #nfl",
@@ -11972,7 +11972,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.78,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/U11yD_Kdthw",
-          "postedAt": "2026-05-15T11:50:00"
+          "postedAt": "2026-05-15T10:50:00"
         },
         {
           "title": "Mike Repole says he would help New York Jets owner Woody Johnson out for free. Hear the full story on the latest episode",
@@ -11987,7 +11987,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.62,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7640183004303740173",
-          "postedAt": "2026-05-15T15:00:00"
+          "postedAt": "2026-05-15T14:00:00"
         },
         {
           "title": "Mike Repole says he would help New York Jets owner Woody Johnson out for free. \u2060 \u2060 Hear the full story on the latest epi",
@@ -12002,7 +12002,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.26,
           "spend": 0,
           "url": "https://www.instagram.com/p/DYYEmN_mWl2/",
-          "postedAt": "2026-05-15T18:33:00"
+          "postedAt": "2026-05-15T17:33:00"
         },
         {
           "title": "Women's Volleyball is THE Next Big Sports Investment #lovb",
@@ -12017,7 +12017,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.15,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/xW3fz52xFVg",
-          "postedAt": "2026-05-21T09:04:00"
+          "postedAt": "2026-05-21T08:04:00"
         },
         {
           "title": "BodyArmor cofounder Mike Repole tells FOS that the sport that he'd invest in right now is women's volleyball.\u2060 \u2060 Repole ",
@@ -12032,7 +12032,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.22,
           "spend": 0,
           "url": "https://www.instagram.com/p/DYskF-oCO_2/",
-          "postedAt": "2026-05-23T17:33:00"
+          "postedAt": "2026-05-23T16:33:00"
         }
       ],
       "topPosts": [
@@ -12190,7 +12190,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.34,
           "spend": 597.52,
           "url": "https://youtu.be/nuuTkGxpkqk",
-          "postedAt": "2026-02-10T10:01:00"
+          "postedAt": "2026-02-10T09:01:00"
         },
         {
           "title": "Portfolio Players S3 Ep2: Jon Patricof (pre-roll)",
@@ -12220,7 +12220,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.34,
           "spend": 0,
           "url": "https://www.instagram.com/p/DUlz6l0DbCw/",
-          "postedAt": "2026-02-10T15:30:00"
+          "postedAt": "2026-02-10T14:30:00"
         },
         {
           "title": "Athletes Unlimited co-founder &amp; CEO Jon Patricof joined @readDanwrite on Portfolio Players to discuss: \u2022 why he buil",
@@ -12235,7 +12235,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.34,
           "spend": 75.0,
           "url": "https://twitter.com/FOS/status/2021325755158827063",
-          "postedAt": "2026-02-10T15:49:00"
+          "postedAt": "2026-02-10T14:49:00"
         },
         {
           "title": "Is @AUProSports the future of sports league models?",
@@ -12250,7 +12250,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 20.44,
           "spend": 179.29,
           "url": "https://www.youtube.com/shorts/0xlBGzSHQuM",
-          "postedAt": "2026-02-10T15:54:00"
+          "postedAt": "2026-02-10T14:54:00"
         },
         {
           "title": "@readDanwrite @AUProSports Full episode here:",
@@ -12265,7 +12265,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.11,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2021341778604065173",
-          "postedAt": "2026-02-10T16:53:00"
+          "postedAt": "2026-02-10T15:53:00"
         },
         {
           "title": "Athletes Unlimited CEO Jon Patricof joins FOS editor-in-chief Daniel Roberts on the latest episode of Portfolio Players ",
@@ -12280,7 +12280,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.55,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7427112326522236929",
-          "postedAt": "2026-02-10T17:13:00"
+          "postedAt": "2026-02-10T16:13:00"
         },
         {
           "title": "\u201cIf interest in women\u2019s pro basketball doesn\u2019t grow then we\u2019re just going to continue to be a small fish in a big pond.\u201d",
@@ -12295,7 +12295,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.31,
           "spend": 72.26,
           "url": "https://twitter.com/FOS/status/2021696283220627926",
-          "postedAt": "2026-02-11T16:22:00"
+          "postedAt": "2026-02-11T15:22:00"
         },
         {
           "title": "Why @AUProSports needs the WNBA to SUCCEED as well! #womenssports",
@@ -12310,7 +12310,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 33.84,
           "spend": 199.78,
           "url": "https://www.youtube.com/shorts/6tFANIBWyuc",
-          "postedAt": "2026-02-11T16:25:00"
+          "postedAt": "2026-02-11T15:25:00"
         },
         {
           "title": "Athletes Unlimited CEO Jon Patricof joins Portfolio Players",
@@ -12325,7 +12325,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.28,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7427465822115205120",
-          "postedAt": "2026-02-11T16:37:00"
+          "postedAt": "2026-02-11T15:37:00"
         },
         {
           "title": "\u201cIf interest in women\u2019s pro basketball doesn\u2019t grow then we\u2019re just going to continue to be a small fish in a big pond.\u201d",
@@ -12340,7 +12340,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.23,
           "spend": 747.0,
           "url": "https://www.instagram.com/p/DUos72TDf9D/",
-          "postedAt": "2026-02-11T18:26:00"
+          "postedAt": "2026-02-11T17:26:00"
         },
         {
           "title": "\u201cIf interest in women\u2019s pro basketball doesn\u2019t grow then we\u2019re just going to continue to be a small fish in a big pond.\u201d",
@@ -12355,7 +12355,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.34,
           "spend": 0,
           "url": "https://www.facebook.com/1388446179961635/",
-          "postedAt": "2026-02-11T18:26:00"
+          "postedAt": "2026-02-11T17:26:00"
         },
         {
           "title": "\u201cIt\u2019s hard to understand historically what it\u2019s like to be a women\u2019s softball fan.\u201d   Co-founder and CEO of @auprosports",
@@ -12370,7 +12370,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.52,
           "spend": 747.0,
           "url": "https://www.instagram.com/p/DU6lia1lzxg/",
-          "postedAt": "2026-02-18T17:07:00"
+          "postedAt": "2026-02-18T16:07:00"
         },
         {
           "title": "\u201cIt\u2019s hard to understand historically what it\u2019s like to be a women\u2019s softball fan.\u201d   Co-founder & CEO of Athletes Unlim",
@@ -12385,7 +12385,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.47,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7430010278588657664",
-          "postedAt": "2026-02-18T17:08:00"
+          "postedAt": "2026-02-18T16:08:00"
         },
         {
           "title": "How @theAUSLofficial is Changing Pro Softball",
@@ -12400,7 +12400,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 25.14,
           "spend": 179.75,
           "url": "https://www.youtube.com/shorts/LOXUkygFBrU",
-          "postedAt": "2026-02-18T18:19:00"
+          "postedAt": "2026-02-18T17:19:00"
         },
         {
           "title": "From @newyorkcityfc to @AUsports, Jon Patricof the CEO &amp; Co-founder of Athletes Unlimited discusses the evolving mod",
@@ -12415,7 +12415,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.21,
           "spend": 100.01,
           "url": "https://twitter.com/FOS/status/2024265914258948319",
-          "postedAt": "2026-02-18T18:32:00"
+          "postedAt": "2026-02-18T17:32:00"
         },
         {
           "title": "",
@@ -12430,7 +12430,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.07,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2024266065409098028",
-          "postedAt": "2026-02-18T18:33:00"
+          "postedAt": "2026-02-18T17:33:00"
         }
       ],
       "topPosts": [
@@ -12588,7 +12588,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.49,
           "spend": 598.02,
           "url": "https://youtu.be/sq0xjYZix24",
-          "postedAt": "2026-02-24T10:01:00"
+          "postedAt": "2026-02-24T09:01:00"
         },
         {
           "title": "Portfolio Players S3 Ep3: Leslie Osborne (pre-roll)",
@@ -12618,7 +12618,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.55,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/_ZV9Bbtigco",
-          "postedAt": "2026-02-24T15:37:00"
+          "postedAt": "2026-02-24T14:37:00"
         },
         {
           "title": "From founding @wearebayfc to investing in @LOVB San Francisco, Leslie Osborne explains how athletes are shaping the futu",
@@ -12633,7 +12633,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.06,
           "spend": 0,
           "url": "https://www.instagram.com/p/DVKL-fCFRpl/",
-          "postedAt": "2026-02-24T18:32:00"
+          "postedAt": "2026-02-24T17:32:00"
         },
         {
           "title": "Bay FC cofounder and former #USWNT star Leslie Osborne Lewis joins Daniel Roberts on the latest episode of Portfolio Pla",
@@ -12648,7 +12648,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.55,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7432374634353954816",
-          "postedAt": "2026-02-25T10:00:00"
+          "postedAt": "2026-02-25T09:00:00"
         },
         {
           "title": "Cofounder of @wearebayfc and USWNT alum @leslieosborne12 on women\u2019s sports ownership:  NWSL expansion boom Athletes as i",
@@ -12663,7 +12663,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.31,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2026725130429186291",
-          "postedAt": "2026-02-25T13:25:00"
+          "postedAt": "2026-02-25T12:25:00"
         },
         {
           "title": "@wearebayfc @LeslieOsborne12",
@@ -12678,7 +12678,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.13,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2026725252152352819",
-          "postedAt": "2026-02-25T13:25:00"
+          "postedAt": "2026-02-25T12:25:00"
         },
         {
           "title": "Who is the FEMALE Messi? #nwsl",
@@ -12693,7 +12693,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 43.38,
           "spend": 179.76,
           "url": "https://www.youtube.com/shorts/fc6JZzuQrf4",
-          "postedAt": "2026-02-25T16:46:00"
+          "postedAt": "2026-02-25T15:46:00"
         },
         {
           "title": "Is there a women\u2019s soccer player who has #Messi level appeal? Perhaps not. But according to Bay FC cofounder Leslie Osbo",
@@ -12708,7 +12708,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.73,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7432542466571993088",
-          "postedAt": "2026-02-25T16:52:00"
+          "postedAt": "2026-02-25T15:52:00"
         },
         {
           "title": "\u201cIf we would have lost her it would have set us back.\u201d  BayFC founder @LeslieOsborne12 discusses how the NWSL had to do ",
@@ -12723,7 +12723,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.74,
           "spend": 74.41,
           "url": "https://twitter.com/FOS/status/2026779162187329718",
-          "postedAt": "2026-02-25T16:59:00"
+          "postedAt": "2026-02-25T15:59:00"
         },
         {
           "title": "",
@@ -12738,7 +12738,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2026779233784136168",
-          "postedAt": "2026-02-25T16:59:00"
+          "postedAt": "2026-02-25T15:59:00"
         },
         {
           "title": "Is there a female Messi? Perhaps not. But according to @wearebayfc cofounder @leslieosborne12, USWNT and NWSL\u2019s Trinity ",
@@ -12753,7 +12753,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.92,
           "spend": 748.0,
           "url": "https://www.instagram.com/p/DVMmmM3gb35/",
-          "postedAt": "2026-02-25T17:04:00"
+          "postedAt": "2026-02-25T16:04:00"
         },
         {
           "title": "Is there a female Messi? Perhaps not. But according to @wearebayfc cofounder @leslieosborne12, USWNT and NWSL\u2019s Trinity ",
@@ -12768,7 +12768,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.28,
           "spend": 0,
           "url": "https://www.facebook.com/1400898702049716/",
-          "postedAt": "2026-02-25T17:04:00"
+          "postedAt": "2026-02-25T16:04:00"
         },
         {
           "title": "NWSL Owner says \u201cAthletes are an asset class\"",
@@ -12783,7 +12783,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 18.31,
           "spend": 199.88,
           "url": "https://www.youtube.com/shorts/GKQyJWUgHGY",
-          "postedAt": "2026-03-04T17:00:00"
+          "postedAt": "2026-03-04T16:00:00"
         },
         {
           "title": "Are female athletes the most undervalued asset class in sports?  @wearebayfc founder @LeslieOsborne12 makes the case on ",
@@ -12798,7 +12798,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.37,
           "spend": 116.69,
           "url": "https://twitter.com/FOS/status/2029315952056386022",
-          "postedAt": "2026-03-04T17:00:00"
+          "postedAt": "2026-03-04T16:00:00"
         },
         {
           "title": "For years, athletes built value for leagues, sponsors, and media companies. But they weren\u2019t always in the ownership roo",
@@ -12813,7 +12813,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.92,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7435074324270579712",
-          "postedAt": "2026-03-04T17:00:00"
+          "postedAt": "2026-03-04T16:00:00"
         },
         {
           "title": "Athletes aren\u2019t just talent. \u201cThey\u2019re an asset class.\u201d  \u201cTime. Experience. Success. Brand. Image. Likeness.\u201d  That\u2019s how",
@@ -12828,7 +12828,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.89,
           "spend": 797.0,
           "url": "https://www.instagram.com/p/DVen7xvCbF_/",
-          "postedAt": "2026-03-04T17:30:00"
+          "postedAt": "2026-03-04T16:30:00"
         },
         {
           "title": "Athletes aren\u2019t just talent. \u201cThey\u2019re an asset class.\u201d  \u201cTime. Experience. Success. Brand. Image. Likeness.\u201d  That\u2019s how",
@@ -12843,7 +12843,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.29,
           "spend": 0,
           "url": "https://www.facebook.com/1406954188110834/",
-          "postedAt": "2026-03-04T17:30:00"
+          "postedAt": "2026-03-04T16:30:00"
         },
         {
           "title": "Bay FC cofounder Leslie Osborne says her club learned a lot from Angel City's ownership debacle and \"massive cap table.\"",
@@ -12858,7 +12858,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.22,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2029678842479341595",
-          "postedAt": "2026-03-05T17:02:00"
+          "postedAt": "2026-03-05T16:02:00"
         }
       ],
       "topPosts": [
@@ -12890,9 +12890,9 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "Mar 31",
       "total": {
         "impr": 1834194,
-        "views": 514971,
+        "views": 515069,
         "er": 2.53,
-        "eng": 70504,
+        "eng": 70505,
         "spend": 3216.51
       },
       "perChannel": [
@@ -12902,10 +12902,10 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1164970,
           "paidImpr": 1145974,
           "orgImpr": 18996,
-          "views": 17565,
-          "eng": 5996,
+          "views": 17663,
+          "eng": 5997,
           "paidEng": 5903,
-          "orgEng": 93,
+          "orgEng": 94,
           "er": 0.51,
           "cpm": 0.52,
           "spend": 599.53,
@@ -13011,12 +13011,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1164970,
           "paidImpr": 1145974,
           "orgImpr": 18996,
-          "views": 17565,
-          "eng": 5996,
+          "views": 17663,
+          "eng": 5997,
           "er": 0.51,
           "spend": 599.53,
           "url": "https://youtu.be/uvSKUmYa6Kg",
-          "postedAt": "2026-03-10T10:07:00"
+          "postedAt": "2026-03-10T09:07:00"
         },
         {
           "title": "Portfolio Players S3 Ep4: Paul Rabil (pre-roll)",
@@ -13046,7 +13046,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.64,
           "spend": 0,
           "url": "https://www.instagram.com/p/DVt9faZgfQ8/",
-          "postedAt": "2026-03-10T16:58:00"
+          "postedAt": "2026-03-10T15:58:00"
         },
         {
           "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Professional Lacrosse League.  PLL President and",
@@ -13061,7 +13061,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://www.facebook.com/1411696884303231/",
-          "postedAt": "2026-03-10T16:58:00"
+          "postedAt": "2026-03-10T15:58:00"
         },
         {
           "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Professional Lacrosse League.  PLL President and",
@@ -13076,7 +13076,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.43,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2031478954268254612",
-          "postedAt": "2026-03-10T17:15:00"
+          "postedAt": "2026-03-10T16:15:00"
         },
         {
           "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Premier Lacrosse League.  Premier Lacrosse Leagu",
@@ -13091,7 +13091,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.95,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7437244763872862208",
-          "postedAt": "2026-03-10T17:15:00"
+          "postedAt": "2026-03-10T16:15:00"
         },
         {
           "title": "PLL Founder 50x returns in sports, AI, and the future of PLL",
@@ -13106,7 +13106,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.41,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/CYFnoA2na4A",
-          "postedAt": "2026-03-10T17:15:00"
+          "postedAt": "2026-03-10T16:15:00"
         },
         {
           "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Premier Lacrosse League.  PLL President and Cofo",
@@ -13121,7 +13121,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.19,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2031750744458809546",
-          "postedAt": "2026-03-11T11:15:00"
+          "postedAt": "2026-03-11T10:15:00"
         },
         {
           "title": "Sports ownership has returned 50-100x over the last 35 years. The stock market? 15x over the same period.  Cofounder and",
@@ -13136,7 +13136,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.42,
           "spend": 799.0,
           "url": "https://www.instagram.com/p/DVwgb5wiQz6/",
-          "postedAt": "2026-03-11T16:32:00"
+          "postedAt": "2026-03-11T15:32:00"
         },
         {
           "title": "Sports ownership has returned 50-100x over the last 35 years. The stock market? 15x over the same period.  Cofounder and",
@@ -13151,7 +13151,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.32,
           "spend": 0,
           "url": "https://www.facebook.com/1412490960890490/",
-          "postedAt": "2026-03-11T16:32:00"
+          "postedAt": "2026-03-11T15:32:00"
         },
         {
           "title": "Sports ownership has returned 50-100x over the last 35 years. The stock market? 15x over the same period.   PLL cofounde",
@@ -13166,7 +13166,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.26,
           "spend": 95.96,
           "url": "https://twitter.com/FOS/status/2031837566417113541",
-          "postedAt": "2026-03-11T17:00:00"
+          "postedAt": "2026-03-11T16:00:00"
         },
         {
           "title": "50x returns in 35 years: Why Capital Is Flooding Into Sports Ownership",
@@ -13181,7 +13181,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 43.54,
           "spend": 179.8,
           "url": "https://www.youtube.com/shorts/kis1Vi_DN6M",
-          "postedAt": "2026-03-11T17:00:00"
+          "postedAt": "2026-03-11T16:00:00"
         },
         {
           "title": "Jerry Jones bought the Dallas Cowboys for $140 million in 1989.  The franchise is now worth $11 billion.  That's not an ",
@@ -13196,7 +13196,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.6,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7437592120284299264",
-          "postedAt": "2026-03-11T17:00:00"
+          "postedAt": "2026-03-11T16:00:00"
         },
         {
           "title": "What if AI replaced referees\u2026 and got every call right? PLL president and cofounder @paulrabil argues that might actuall",
@@ -13211,7 +13211,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.56,
           "spend": 798.0,
           "url": "https://www.instagram.com/p/DWCjk0qARin/",
-          "postedAt": "2026-03-18T16:56:00"
+          "postedAt": "2026-03-18T15:56:00"
         },
         {
           "title": "What if AI replaced referees\u2026 and got every call right? PLL president and cofounder @paulrabil argues that might actuall",
@@ -13226,7 +13226,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://www.facebook.com/1418674683605451/",
-          "postedAt": "2026-03-18T16:56:00"
+          "postedAt": "2026-03-18T15:56:00"
         },
         {
           "title": "What if AI replaced referees and got every call right?   @PremierLacrosse president @paulrabil argues that perfect offic",
@@ -13241,7 +13241,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.0,
           "spend": 66.07,
           "url": "https://twitter.com/FOS/status/2034378056400355565",
-          "postedAt": "2026-03-18T17:15:00"
+          "postedAt": "2026-03-18T16:15:00"
         },
         {
           "title": "Is perfect officiating via AI actually bad for sports? Premier Lacrosse League cofounder and President Paul Rabil thinks",
@@ -13256,7 +13256,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.55,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7440145784714518530",
-          "postedAt": "2026-03-18T17:23:00"
+          "postedAt": "2026-03-18T16:23:00"
         },
         {
           "title": "Would AI officiating ruin sports?",
@@ -13271,7 +13271,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 31.4,
           "spend": 179.44,
           "url": "https://www.youtube.com/shorts/hNnQ5SozcU0",
-          "postedAt": "2026-03-18T18:30:00"
+          "postedAt": "2026-03-18T17:30:00"
         }
       ],
       "topPosts": [
@@ -13429,7 +13429,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.55,
           "spend": 698.8,
           "url": "https://youtu.be/R4E1tKfoJy4",
-          "postedAt": "2026-03-24T10:00:00"
+          "postedAt": "2026-03-24T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep5: Assia Grazioli-Venier (pre-roll)",
@@ -13459,7 +13459,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.84,
           "spend": 0,
           "url": "https://www.instagram.com/p/DWR9vNkgRXJ/",
-          "postedAt": "2026-03-24T16:32:00"
+          "postedAt": "2026-03-24T15:32:00"
         },
         {
           "title": "\u201cThere is so much capital that wants to come into sports right now... it is going to burst.\u201d   Assia Grazioli-Venier of ",
@@ -13474,7 +13474,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.47,
           "spend": 0,
           "url": "https://www.facebook.com/1424085823064337/",
-          "postedAt": "2026-03-24T16:32:00"
+          "postedAt": "2026-03-24T15:32:00"
         },
         {
           "title": "\"There is so much capital that wants to come into sports right now... it is going to burst.\"   Assia Grazioli-Venier of ",
@@ -13489,7 +13489,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.14,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7442307804297752576",
-          "postedAt": "2026-03-24T16:34:00"
+          "postedAt": "2026-03-24T15:34:00"
         },
         {
           "title": "\"There is so much capital that wants to come into sports right now... it is going to burst.\"   @assiagrazioli of Muse Ca",
@@ -13504,7 +13504,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.28,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2036548613371748719",
-          "postedAt": "2026-03-24T17:00:00"
+          "postedAt": "2026-03-24T16:00:00"
         },
         {
           "title": "Full episode of Portfolio Players with Assia Grazioli-Venier:",
@@ -13519,7 +13519,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2036549190570967052",
-          "postedAt": "2026-03-24T17:02:00"
+          "postedAt": "2026-03-24T16:02:00"
         },
         {
           "title": "The sports investment bubble is about to burst",
@@ -13534,7 +13534,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.57,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/F9xLnkXdxKc",
-          "postedAt": "2026-03-24T17:30:00"
+          "postedAt": "2026-03-24T16:30:00"
         },
         {
           "title": "\u201cOne of the things that has grown the attention and interest in soccer in this country is actually women\u2019s soccer.\u201d  NWS",
@@ -13549,7 +13549,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.84,
           "spend": 798.0,
           "url": "https://www.instagram.com/p/DWUihYhgXqm/",
-          "postedAt": "2026-03-25T16:32:00"
+          "postedAt": "2026-03-25T15:32:00"
         },
         {
           "title": "\u201cOne of the things that has grown the attention and interest in soccer in this country is actually women\u2019s soccer.\u201d  NWS",
@@ -13564,7 +13564,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.33,
           "spend": 0,
           "url": "https://www.facebook.com/1425008446305408/",
-          "postedAt": "2026-03-25T16:32:00"
+          "postedAt": "2026-03-25T15:32:00"
         },
         {
           "title": "\"One of the things that has grown the attention and interest in soccer in this country is actually women\u2019s soccer.\"  Ass",
@@ -13579,7 +13579,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.69,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7442670613099565056",
-          "postedAt": "2026-03-25T16:36:00"
+          "postedAt": "2026-03-25T15:36:00"
         },
         {
           "title": "How Women\u2019s Soccer Is Driving the Sport\u2019s Growth in the U.S.",
@@ -13594,7 +13594,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 28.83,
           "spend": 149.88,
           "url": "https://www.youtube.com/shorts/ChE2w-u4gC0",
-          "postedAt": "2026-03-25T16:43:00"
+          "postedAt": "2026-03-25T15:43:00"
         },
         {
           "title": "\"No judgment for the MLS, but it just hasn\u2019t been able to compete with European soccer.\"  @NWSL investor @assiagrazioli ",
@@ -13609,7 +13609,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.11,
           "spend": 99.02,
           "url": "https://twitter.com/FOS/status/2036911003083170204",
-          "postedAt": "2026-03-25T17:00:00"
+          "postedAt": "2026-03-25T16:00:00"
         },
         {
           "title": "Full conversation with Assia Grazioli-Venier including:  - Why the sports investment bubble will burst - Her Juventus bo",
@@ -13624,7 +13624,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.03,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2036913553022607857",
-          "postedAt": "2026-03-25T17:10:00"
+          "postedAt": "2026-03-25T16:10:00"
         },
         {
           "title": "Full conversation with Assia Grazioli-Venier including:  - Why the sports investment bubble will burst  - Her Juventus b",
@@ -13639,7 +13639,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2037903086207795245",
-          "postedAt": "2026-03-28T10:42:00"
+          "postedAt": "2026-03-28T09:42:00"
         },
         {
           "title": "The \"experience prerequisite\" in sports ownership has long been a barrier to entry \u2013 especially for women.   \"If you use",
@@ -13654,7 +13654,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.62,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7445220283348799489",
-          "postedAt": "2026-04-01T17:27:00"
+          "postedAt": "2026-04-01T16:27:00"
         },
         {
           "title": "From $5M to $200M: How Michele Kang Changed Women's Soccer Valuations Forever",
@@ -13669,7 +13669,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 35.36,
           "spend": 179.69,
           "url": "https://www.youtube.com/shorts/U2JW_UdMUZ0",
-          "postedAt": "2026-04-01T17:37:00"
+          "postedAt": "2026-04-01T16:37:00"
         },
         {
           "title": "\"If you use that narrative, then there's no woman that's ever going to own a sports team.\"  NWSL investor @assiagrazioli",
@@ -13684,7 +13684,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.29,
           "spend": 22.98,
           "url": "https://twitter.com/FOS/status/2039459036244942917",
-          "postedAt": "2026-04-01T17:45:00"
+          "postedAt": "2026-04-01T16:45:00"
         },
         {
           "title": "Full conversation with Assia Grazioli-Venier including: - Why the sports investment bubble will burst - Celebrity invest",
@@ -13699,7 +13699,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.03,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2039459651511591056",
-          "postedAt": "2026-04-01T17:47:00"
+          "postedAt": "2026-04-01T16:47:00"
         },
         {
           "title": "\u201cIf you use that narrative, then there\u2019s no woman that\u2019s ever going to own a sports team. How do you go from 0 to 1?\u201d   ",
@@ -13714,7 +13714,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.14,
           "spend": 698.0,
           "url": "https://www.instagram.com/p/DWmuQBWJu73/",
-          "postedAt": "2026-04-01T18:00:00"
+          "postedAt": "2026-04-01T17:00:00"
         },
         {
           "title": "\u201cIf you use that narrative, then there\u2019s no woman that\u2019s ever going to own a sports team. How do you go from 0 to 1?\u201d   ",
@@ -13729,7 +13729,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.97,
           "spend": 0,
           "url": "https://www.facebook.com/1431094149030171/",
-          "postedAt": "2026-04-01T18:00:00"
+          "postedAt": "2026-04-01T17:00:00"
         }
       ],
       "topPosts": [
@@ -13902,7 +13902,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.29,
           "spend": 598.42,
           "url": "https://youtu.be/dSVJU1eYBmI",
-          "postedAt": "2026-04-07T10:00:00"
+          "postedAt": "2026-04-07T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep 6: Allyson Felix (pre-roll) - REDO",
@@ -13932,7 +13932,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.82,
           "spend": 0,
           "url": "https://www.instagram.com/p/DW2AwFaAXG6/",
-          "postedAt": "2026-04-07T16:34:00"
+          "postedAt": "2026-04-07T15:34:00"
         },
         {
           "title": "\u201cAthletes are owning their voice more\u2026 They do have influence and they\u2019re doing something with that.\u201d  11-time Olympic m",
@@ -13947,7 +13947,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.91,
           "spend": 0,
           "url": "https://www.facebook.com/1436091945197058/",
-          "postedAt": "2026-04-07T16:34:00"
+          "postedAt": "2026-04-07T15:34:00"
         },
         {
           "title": "\u201cAthletes are owning their voice more\u2026 They do have influence and they\u2019re doing something with that.\u201d  11-time Olympic m",
@@ -13962,7 +13962,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.24,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7447381866015412224",
-          "postedAt": "2026-04-07T16:37:00"
+          "postedAt": "2026-04-07T15:37:00"
         },
         {
           "title": "Allyson Felix: The world is noticing women's sports",
@@ -13977,7 +13977,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.48,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/dCc__WnE-II",
-          "postedAt": "2026-04-07T16:41:00"
+          "postedAt": "2026-04-07T15:41:00"
         },
         {
           "title": "Full episode of Portfolio Players with Allyson Felix:",
@@ -13992,7 +13992,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2041622255667470416",
-          "postedAt": "2026-04-07T17:00:00"
+          "postedAt": "2026-04-07T16:00:00"
         },
         {
           "title": "\u201cAthletes are owning their voice more\u2026 They do have influence and they\u2019re doing something with that.\u201d  11-time Olympic m",
@@ -14007,7 +14007,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.23,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2041622050297516271",
-          "postedAt": "2026-04-07T17:00:00"
+          "postedAt": "2026-04-07T16:00:00"
         },
         {
           "title": "",
@@ -14022,7 +14022,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": null,
-          "postedAt": "2026-04-08T11:24:00"
+          "postedAt": "2026-04-08T10:24:00"
         },
         {
           "title": "\u201cWe\u2019ve been shouting from the rooftops a long time\u2026 and it does feel like the world is taking notice.\u201d  11-time Olympic ",
@@ -14037,7 +14037,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.2,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7447686208534704128",
-          "postedAt": "2026-04-08T12:46:00"
+          "postedAt": "2026-04-08T11:46:00"
         },
         {
           "title": "\u201cWe\u2019ve been shouting from the rooftops a long time\u2026 and it does feel like the world is taking notice.\u201d  11-time Olympic ",
@@ -14052,7 +14052,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.23,
           "spend": 44.78,
           "url": "https://twitter.com/FOS/status/2041927804443324872",
-          "postedAt": "2026-04-08T13:15:00"
+          "postedAt": "2026-04-08T12:15:00"
         },
         {
           "title": "Gold medalist Allyson Felix: Investors are noticing the power of women\u2019s sports",
@@ -14067,7 +14067,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 29.47,
           "spend": 179.71,
           "url": "https://www.youtube.com/shorts/9PsLY6IPPTM",
-          "postedAt": "2026-04-08T13:15:00"
+          "postedAt": "2026-04-08T12:15:00"
         },
         {
           "title": "Full conversation with Allyson Felix including:  - What the LA28 Olympics will mean for the city - Why she left Nike and",
@@ -14082,7 +14082,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2041929003536089147",
-          "postedAt": "2026-04-08T13:19:00"
+          "postedAt": "2026-04-08T12:19:00"
         },
         {
           "title": "\u201cWe\u2019ve been shouting from the rooftops a long time\u2026 and it does feel like the world is taking notice.\u201d  11-time Olympic ",
@@ -14097,7 +14097,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.18,
           "spend": 798.0,
           "url": "https://www.instagram.com/p/DW4Q6qFJtnD/",
-          "postedAt": "2026-04-08T13:30:00"
+          "postedAt": "2026-04-08T12:30:00"
         },
         {
           "title": "\u201cWe\u2019ve been shouting from the rooftops a long time\u2026 and it does feel like the world is taking notice.\u201d  11-time Olympic ",
@@ -14112,7 +14112,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://www.facebook.com/1436805605125692/",
-          "postedAt": "2026-04-08T13:30:00"
+          "postedAt": "2026-04-08T12:30:00"
         },
         {
           "title": "\u201cJust bet on myself\u2026 Go after some of the big dreams.\u201d  11-time Olympic medalist @allysonfelix shares the best advice sh",
@@ -14127,7 +14127,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.12,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2044453525787197911",
-          "postedAt": "2026-04-15T12:31:00"
+          "postedAt": "2026-04-15T11:31:00"
         },
         {
           "title": "\u201cJust bet on myself\u2026 Go after some of the big dreams.\u201d  11-time Olympic medalist Allyson Felix shares the best advice sh",
@@ -14142,7 +14142,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.72,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450219668214206464",
-          "postedAt": "2026-04-15T12:33:00"
+          "postedAt": "2026-04-15T11:33:00"
         },
         {
           "title": "Full conversation with Allyson Felix including:  - What the LA28 Olympics will mean for the city  - Why she left Nike an",
@@ -14157,7 +14157,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2044454350672564493",
-          "postedAt": "2026-04-15T12:34:00"
+          "postedAt": "2026-04-15T11:34:00"
         },
         {
           "title": "\u201cJust bet on myself\u2026 Go after some of the big dreams.\u201d  11-time Olympic medalist Allyson Felix shares the best advice sh",
@@ -14172,7 +14172,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.06,
           "spend": 849.0,
           "url": "https://www.instagram.com/p/DXKZo6yjqZZ/",
-          "postedAt": "2026-04-15T14:33:00"
+          "postedAt": "2026-04-15T13:33:00"
         },
         {
           "title": "\u201cJust bet on myself\u2026 Go after some of the big dreams.\u201d  11-time Olympic medalist Allyson Felix shares the best advice sh",
@@ -14187,7 +14187,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://www.facebook.com/1442561921216727/",
-          "postedAt": "2026-04-15T14:33:00"
+          "postedAt": "2026-04-15T13:33:00"
         },
         {
           "title": "11-time Olympian Allyson Felix shares the best advice she's received",
@@ -14202,7 +14202,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 18.49,
           "spend": 249.29,
           "url": "https://www.youtube.com/shorts/3JR0TKNIsZY",
-          "postedAt": "2026-04-16T09:36:00"
+          "postedAt": "2026-04-16T08:36:00"
         },
         {
           "title": "Allyson Felix told FOS her Nike exit over maternity policies didn\u2019t benefit her, but helped athletes that came after her",
@@ -14217,7 +14217,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.34,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2047401931924988063",
-          "postedAt": "2026-04-23T15:47:00"
+          "postedAt": "2026-04-23T14:47:00"
         },
         {
           "title": "Allyson Felix spoke with FOS last month about the positive impact the 2028 Olympics will have on her hometown of LA.   N",
@@ -14232,7 +14232,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.23,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2048851621145137365",
-          "postedAt": "2026-04-27T15:47:00"
+          "postedAt": "2026-04-27T14:47:00"
         }
       ],
       "topPosts": [
@@ -14409,7 +14409,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.18,
           "spend": 599.49,
           "url": "https://youtu.be/EBH-MSJld_0",
-          "postedAt": "2026-04-21T10:00:00"
+          "postedAt": "2026-04-21T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep7: Brandon Marshall (pre-roll)",
@@ -14439,7 +14439,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.11,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2045126168861405628",
-          "postedAt": "2026-04-17T09:04:00"
+          "postedAt": "2026-04-17T08:04:00"
         },
         {
           "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player's advo",
@@ -14454,7 +14454,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.93,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452450029144899584",
-          "postedAt": "2026-04-21T16:16:00"
+          "postedAt": "2026-04-21T15:16:00"
         },
         {
           "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player\u2019s advo",
@@ -14469,7 +14469,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.07,
           "spend": 0,
           "url": "https://www.instagram.com/p/DXaHAitgeT3/",
-          "postedAt": "2026-04-21T17:01:00"
+          "postedAt": "2026-04-21T16:01:00"
         },
         {
           "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player\u2019s advo",
@@ -14484,7 +14484,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.9,
           "spend": 0,
           "url": "https://www.facebook.com/1447721270700792/",
-          "postedAt": "2026-04-21T17:01:00"
+          "postedAt": "2026-04-21T16:01:00"
         },
         {
           "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player's advo",
@@ -14499,7 +14499,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.07,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2046703018649739659",
-          "postedAt": "2026-04-21T17:30:00"
+          "postedAt": "2026-04-21T16:30:00"
         },
         {
           "title": "How Brandon Marshall became the first active player to do TV full-time",
@@ -14514,7 +14514,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.24,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/4xSOJ7gVso8",
-          "postedAt": "2026-04-21T17:30:00"
+          "postedAt": "2026-04-21T16:30:00"
         },
         {
           "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player\u2019s advo",
@@ -14529,7 +14529,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://www.facebook.com/1447753270697592/",
-          "postedAt": "2026-04-21T18:00:00"
+          "postedAt": "2026-04-21T17:00:00"
         },
         {
           "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d  Former National Football League \\(NF",
@@ -14544,7 +14544,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.22,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452816630910382080",
-          "postedAt": "2026-04-22T16:32:00"
+          "postedAt": "2026-04-22T15:32:00"
         },
         {
           "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d   Former NFL All-Pro wide receiver Br",
@@ -14559,7 +14559,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.01,
           "spend": 799.0,
           "url": "https://www.instagram.com/p/DXco1a_gQSQ/",
-          "postedAt": "2026-04-22T16:34:00"
+          "postedAt": "2026-04-22T15:34:00"
         },
         {
           "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d   Former NFL All-Pro wide receiver Br",
@@ -14574,7 +14574,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://www.facebook.com/1448549103951342/",
-          "postedAt": "2026-04-22T16:34:00"
+          "postedAt": "2026-04-22T15:34:00"
         },
         {
           "title": "Brandon Marshall: Athletes should start media career while playing",
@@ -14589,7 +14589,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 42.78,
           "spend": 179.81,
           "url": "https://www.youtube.com/shorts/M1HzM0ri4Ds",
-          "postedAt": "2026-04-22T16:38:00"
+          "postedAt": "2026-04-22T15:38:00"
         },
         {
           "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d  Former @NFL All-Pro wide receiver Br",
@@ -14604,7 +14604,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.26,
           "spend": 100.0,
           "url": "https://twitter.com/FOS/status/2047056447112986902",
-          "postedAt": "2026-04-22T16:54:00"
+          "postedAt": "2026-04-22T15:54:00"
         },
         {
           "title": "Full episode with Brandon Marshall including:  - How athlete-owned media is competing with traditional TV - The challeng",
@@ -14619,7 +14619,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.05,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2047056448576733533",
-          "postedAt": "2026-04-22T16:54:00"
+          "postedAt": "2026-04-22T15:54:00"
         },
         {
           "title": "Full episode with Brandon Marshall including:  - How athlete-owned media is competing with traditional TV  - The challen",
@@ -14634,7 +14634,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.07,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2049190863448768610",
-          "postedAt": "2026-04-28T14:15:00"
+          "postedAt": "2026-04-28T13:15:00"
         },
         {
           "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d  Former All-P",
@@ -14649,7 +14649,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.34,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455324891420975106",
-          "postedAt": "2026-04-29T14:39:00"
+          "postedAt": "2026-04-29T13:39:00"
         },
         {
           "title": "Why pro athletes should not join TV networks",
@@ -14664,7 +14664,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 6.04,
           "spend": 179.47,
           "url": "https://www.youtube.com/shorts/Li18hQ8Pt9c",
-          "postedAt": "2026-04-29T14:43:00"
+          "postedAt": "2026-04-29T13:43:00"
         },
         {
           "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d  Former All-P",
@@ -14679,7 +14679,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.22,
           "spend": 96.34,
           "url": "https://twitter.com/FOS/status/2049569125958066285",
-          "postedAt": "2026-04-29T15:18:00"
+          "postedAt": "2026-04-29T14:18:00"
         },
         {
           "title": "Full episode with Brandon Marshall including: - How athlete-owned media is competing with traditional TV - The challenge",
@@ -14694,7 +14694,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2049569127740621093",
-          "postedAt": "2026-04-29T15:18:00"
+          "postedAt": "2026-04-29T14:18:00"
         },
         {
           "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d  Former All-P",
@@ -14709,7 +14709,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.38,
           "spend": 798.0,
           "url": "https://www.instagram.com/p/DXujlLzPhne/",
-          "postedAt": "2026-04-29T15:33:00"
+          "postedAt": "2026-04-29T14:33:00"
         },
         {
           "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d  Former All-P",
@@ -14724,7 +14724,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://www.facebook.com/1454713083334944/",
-          "postedAt": "2026-04-29T15:33:00"
+          "postedAt": "2026-04-29T14:33:00"
         },
         {
           "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d Former All-Pr",
@@ -14739,7 +14739,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.08,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7634276064478514463",
-          "postedAt": "2026-04-29T16:10:00"
+          "postedAt": "2026-04-29T15:10:00"
         },
         {
           "title": "Brandon Marshall walked away from sports talk TV\u2014the six-time Pro Bowl receiver said the pressure landed him in therapy.",
@@ -14754,7 +14754,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.22,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2049972060856955270",
-          "postedAt": "2026-04-30T18:00:00"
+          "postedAt": "2026-04-30T17:00:00"
         },
         {
           "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d Former NFL All-Pro wide receiver Bran",
@@ -14769,7 +14769,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.41,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7636503981337955615",
-          "postedAt": "2026-05-06T11:00:00"
+          "postedAt": "2026-05-06T10:00:00"
         },
         {
           "title": "Former all-pro wide receiver Brandon Marshall reacts to NFL salary increases since his retirement in 2019.  \u201c$30 million",
@@ -14784,7 +14784,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.95,
           "spend": 0,
           "url": "https://www.instagram.com/p/DY0MQKch-HH/",
-          "postedAt": "2026-05-26T16:36:00"
+          "postedAt": "2026-05-26T15:36:00"
         },
         {
           "title": "In 2013, Brandon Marshall was the highest paid receiver in the NFL, earning $9.1M per year.  Today, the highest paid rec",
@@ -14799,7 +14799,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.13,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2059390368714834274",
-          "postedAt": "2026-05-26T17:45:00"
+          "postedAt": "2026-05-26T16:45:00"
         }
       ],
       "topPosts": [
@@ -14835,7 +14835,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "May 5",
       "total": {
         "impr": 2759891,
-        "views": 692838,
+        "views": 692540,
         "er": 1.18,
         "eng": 66062,
         "spend": 4174.14
@@ -14907,7 +14907,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 78386,
           "paidImpr": 0,
           "orgImpr": 78386,
-          "views": 27693,
+          "views": 27395,
           "eng": 2431,
           "paidEng": 0,
           "orgEng": 2431,
@@ -14976,7 +14976,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.71,
           "spend": 796.61,
           "url": "https://youtu.be/l6Gwk_euC6k",
-          "postedAt": "2026-05-05T10:01:00"
+          "postedAt": "2026-05-05T09:01:00"
         },
         {
           "title": "Portfolio Players S3 Ep8: Dave Checketts (pre-roll)",
@@ -15006,7 +15006,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.17,
           "spend": 0,
           "url": "https://www.instagram.com/p/DX95pk0hnoM/",
-          "postedAt": "2026-05-05T14:35:00"
+          "postedAt": "2026-05-05T13:35:00"
         },
         {
           "title": "David Checketts breaks down ownership strategy, league economics, and more.",
@@ -15021,7 +15021,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.73,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/hOjxEJl9wFE",
-          "postedAt": "2026-05-05T14:39:00"
+          "postedAt": "2026-05-05T13:39:00"
         },
         {
           "title": "Dave Checketts has spent decades building and investing in sports franchises. His biggest takeaway? Scarcity is what dri",
@@ -15036,7 +15036,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.52,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7636479903872978207",
-          "postedAt": "2026-05-05T14:42:00"
+          "postedAt": "2026-05-05T13:42:00"
         },
         {
           "title": "Dave Checketts has spent decades building and investing in sports franchises. His biggest takeaway? Scarcity is what dri",
@@ -15051,7 +15051,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.12,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7457525245717999616",
-          "postedAt": "2026-05-05T16:23:00"
+          "postedAt": "2026-05-05T15:23:00"
         },
         {
           "title": "Dave Checketts has spent decades building and investing in sports franchises. His biggest takeaway? Scarcity drives valu",
@@ -15066,7 +15066,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.17,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2051760481820369245",
-          "postedAt": "2026-05-05T16:26:00"
+          "postedAt": "2026-05-05T15:26:00"
         },
         {
           "title": "Full episode with Dave Checketts:",
@@ -15081,7 +15081,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2051760609515954595",
-          "postedAt": "2026-05-05T16:27:00"
+          "postedAt": "2026-05-05T15:27:00"
         },
         {
           "title": "Are sports leagues getting too cozy with sportsbooks?   Former Knicks president Dave Checketts tells FOS his concerns ab",
@@ -15096,7 +15096,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.23,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2052048240715989408",
-          "postedAt": "2026-05-06T11:30:00"
+          "postedAt": "2026-05-06T10:30:00"
         },
         {
           "title": "\u201c[NIL money] will take any person\u2014the best person\u2014and it will lessen their motivation.\u201d  Former Knicks president Dave Ch",
@@ -15111,7 +15111,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.19,
           "spend": 200.0,
           "url": "https://twitter.com/FOS/status/2052093377298997683",
-          "postedAt": "2026-05-06T14:29:00"
+          "postedAt": "2026-05-06T13:29:00"
         },
         {
           "title": "\u201c\\[NIL money\\] typically will take any person\u2014the best person\u2014and it will lessen their motivation.\u201d  Former New York Kni",
@@ -15126,7 +15126,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.93,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7457859375047602177",
-          "postedAt": "2026-05-06T14:31:00"
+          "postedAt": "2026-05-06T13:31:00"
         },
         {
           "title": "\u201c[NIL money] typically will take any person\u2014the best person\u2014and it will lessen their motivation.\u201d  Former Knicks preside",
@@ -15141,7 +15141,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.49,
           "spend": 897.0,
           "url": "https://www.instagram.com/p/DYAeKdNB-kB/",
-          "postedAt": "2026-05-06T14:33:00"
+          "postedAt": "2026-05-06T13:33:00"
         },
         {
           "title": "Full episode with Dave Checketts including: - The influx of gambling in pro sports: good or bad? - The time MSG didn't s",
@@ -15156,7 +15156,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.03,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2052094995629257023",
-          "postedAt": "2026-05-06T14:35:00"
+          "postedAt": "2026-05-06T13:35:00"
         },
         {
           "title": "\u201c[NIL money] typically will take any person\u2014the best person\u2014and it will lessen their motivation.\u201d Former Knicks presiden",
@@ -15171,7 +15171,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.26,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7636849849014422814",
-          "postedAt": "2026-05-06T14:38:00"
+          "postedAt": "2026-05-06T13:38:00"
         },
         {
           "title": "Former Knicks president on NIL: We\u2019re setting them up for disaster",
@@ -15186,7 +15186,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 7.46,
           "spend": 249.47,
           "url": "https://www.youtube.com/shorts/HsUZk3-VWJs",
-          "postedAt": "2026-05-06T14:39:00"
+          "postedAt": "2026-05-06T13:39:00"
         },
         {
           "title": "\u201cThere\u2019s only one New York Knicks.\u201d  Long-time sports executive Dave Checketts explains why the Knicks will always retai",
@@ -15196,12 +15196,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 23751,
           "paidImpr": 0,
           "orgImpr": 23751,
-          "views": 7888,
+          "views": 7590,
           "eng": 513,
           "er": 2.16,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459268915508973568",
-          "postedAt": "2026-05-10T14:30:00"
+          "postedAt": "2026-05-10T13:30:00"
         },
         {
           "title": "\u201cThere\u2019s only one New York Knicks.\u201d Long-time sports executive Dave Checketts explains why the #Knicks will always retai",
@@ -15216,7 +15216,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.24,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7638302792347700493",
-          "postedAt": "2026-05-10T14:30:00"
+          "postedAt": "2026-05-10T13:30:00"
         },
         {
           "title": "Long-time sports executive Dave Checketts explains why the #Knicks will always retain their value.",
@@ -15231,7 +15231,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.65,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/HQN_W60ZuPg",
-          "postedAt": "2026-05-10T14:30:00"
+          "postedAt": "2026-05-10T13:30:00"
         },
         {
           "title": "\u201cThere\u2019s only one New York Knicks.\u201d  Long-time sports executive Dave Checketts explains why the Knicks will always retai",
@@ -15246,7 +15246,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.41,
           "spend": 0,
           "url": "https://www.facebook.com/1464378962368356/",
-          "postedAt": "2026-05-10T14:31:00"
+          "postedAt": "2026-05-10T13:31:00"
         },
         {
           "title": "\u201cThere\u2019s only one New York Knicks.\u201d  Long-time sports executive Dave Checketts explains why the Knicks will always retai",
@@ -15261,7 +15261,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.54,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2053546864507822262",
-          "postedAt": "2026-05-10T14:45:00"
+          "postedAt": "2026-05-10T13:45:00"
         },
         {
           "title": "\u201cThere\u2019s only one New York Knicks.\u201d \u2060 \u2060 Long-time sports executive Dave Checketts explains why the Knicks will always re",
@@ -15276,7 +15276,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.24,
           "spend": 0,
           "url": "https://www.instagram.com/p/DYK0mv_DMou/",
-          "postedAt": "2026-05-10T15:03:00"
+          "postedAt": "2026-05-10T14:03:00"
         },
         {
           "title": "\"That's a different kind of investment with a lot of risk... I don't like losing money.\"  Former Knicks president Dave C",
@@ -15291,7 +15291,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.24,
           "spend": 190.0,
           "url": "https://twitter.com/FOS/status/2054660453456859459",
-          "postedAt": "2026-05-13T16:30:00"
+          "postedAt": "2026-05-13T15:30:00"
         },
         {
           "title": "Why investing in established leagues is safer than startups",
@@ -15306,7 +15306,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.7,
           "spend": 247.36,
           "url": "https://www.youtube.com/shorts/duWUsltNJPk",
-          "postedAt": "2026-05-13T16:30:00"
+          "postedAt": "2026-05-13T15:30:00"
         },
         {
           "title": "\"That's a different kind of investment with a lot of risk... I don't like losing money.\"  Former Knicks president Dave C",
@@ -15321,7 +15321,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.31,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460341387914358784",
-          "postedAt": "2026-05-13T16:30:00"
+          "postedAt": "2026-05-13T15:30:00"
         },
         {
           "title": "\"That's a different kind of investment with a lot of risk... I don't like losing money.\" Former Knicks president Dave Ch",
@@ -15336,7 +15336,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.4,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7639388031488757006",
-          "postedAt": "2026-05-13T16:30:00"
+          "postedAt": "2026-05-13T15:30:00"
         },
         {
           "title": "Full Portfolio Players episode with Dave Checketts:",
@@ -15351,7 +15351,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2054660762317070406",
-          "postedAt": "2026-05-13T16:31:00"
+          "postedAt": "2026-05-13T15:31:00"
         },
         {
           "title": "\"That's a different kind of investment with a lot of risk... I don't like losing money.\"\u2060 \u2060 Former Knicks president Dave",
@@ -15366,7 +15366,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.0,
           "spend": 899.0,
           "url": "https://www.instagram.com/p/DYTB6aQn79o/",
-          "postedAt": "2026-05-13T19:33:00"
+          "postedAt": "2026-05-13T18:33:00"
         },
         {
           "title": "Full Portfolio Players episode with Dave Checketts:",
@@ -15381,7 +15381,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.03,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2056095083166863540",
-          "postedAt": "2026-05-17T15:30:00"
+          "postedAt": "2026-05-17T14:30:00"
         }
       ],
       "topPosts": [
@@ -15416,10 +15416,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Mark Cuban Explains The Business of Owning an NBA Team",
       "date": "May 20",
       "total": {
-        "impr": 7289107,
-        "views": 3014679,
+        "impr": 7293046,
+        "views": 2924553,
         "er": 1.67,
-        "eng": 167298,
+        "eng": 167377,
         "spend": 5630.31
       },
       "perChannel": [
@@ -15429,7 +15429,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 3340171,
           "paidImpr": 2048419,
           "orgImpr": 1291752,
-          "views": 172720,
+          "views": 172811,
           "eng": 11486,
           "paidEng": 9767,
           "orgEng": 1719,
@@ -15471,13 +15471,13 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 700085,
+          "impr": 700186,
           "paidImpr": 0,
-          "orgImpr": 700085,
-          "views": 700085,
-          "eng": 30383,
+          "orgImpr": 700186,
+          "views": 700186,
+          "eng": 30396,
           "paidEng": 0,
-          "orgEng": 30383,
+          "orgEng": 30396,
           "er": 4.34,
           "cpm": 0.0,
           "spend": 0.0,
@@ -15486,14 +15486,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "LinkedIn",
           "distKind": "organic",
-          "impr": 555998,
+          "impr": 559836,
           "paidImpr": 0,
-          "orgImpr": 555998,
-          "views": 337407,
-          "eng": 18112,
+          "orgImpr": 559836,
+          "views": 247089,
+          "eng": 18178,
           "paidEng": 0,
-          "orgEng": 18112,
-          "er": 3.26,
+          "orgEng": 18178,
+          "er": 3.25,
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 6
@@ -15583,12 +15583,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 3340171,
           "paidImpr": 2048419,
           "orgImpr": 1291752,
-          "views": 172720,
+          "views": 172811,
           "eng": 11486,
           "er": 0.34,
           "spend": 1297.75,
           "url": "https://youtu.be/LurMedA3mdw",
-          "postedAt": "2026-05-19T10:00:00"
+          "postedAt": "2026-05-19T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep9: Mark Cuban (pre-roll)",
@@ -15618,7 +15618,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.5,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2050241423551701249",
-          "postedAt": "2026-05-01T11:50:00"
+          "postedAt": "2026-05-01T10:50:00"
         },
         {
           "title": "Full interview with Mark Cuban on Portfolio Players presented by @etrade coming soon.",
@@ -15633,7 +15633,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2050241424868729023",
-          "postedAt": "2026-05-01T11:50:00"
+          "postedAt": "2026-05-01T10:50:00"
         },
         {
           "title": "Mark Cuban says he was approached by people unhappy with new Mavs ownership about possibly buying the team back, and he ",
@@ -15648,7 +15648,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.91,
           "spend": 0,
           "url": "https://www.instagram.com/p/DXzcAgBjr4m/",
-          "postedAt": "2026-05-01T13:02:00"
+          "postedAt": "2026-05-01T12:02:00"
         },
         {
           "title": "Mark Cuban says he was approached by people unhappy with new Mavs ownership about possibly buying the team back, and he ",
@@ -15663,7 +15663,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.14,
           "spend": 0,
           "url": "https://www.facebook.com/1456412083165044/",
-          "postedAt": "2026-05-01T13:02:00"
+          "postedAt": "2026-05-01T12:02:00"
         },
         {
           "title": "Mark Cuban says he was approached by people unhappy with new Mavs ownership about possibly buying the team back, and he ",
@@ -15678,7 +15678,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.43,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7456039146864803840",
-          "postedAt": "2026-05-01T13:57:00"
+          "postedAt": "2026-05-01T12:57:00"
         },
         {
           "title": "\"I'll put up the money and we can go get Fernando [Mendoza].\"  Mark Cuban tells FOS that he provided the NIL money which",
@@ -15693,7 +15693,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.5,
           "spend": 96.74,
           "url": "https://twitter.com/FOS/status/2051730095446847926",
-          "postedAt": "2026-05-05T14:25:00"
+          "postedAt": "2026-05-05T13:25:00"
         },
         {
           "title": "Full interview with Mark Cuban on Portfolio Players presented by @etrade coming soon.",
@@ -15708,7 +15708,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.18,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2051730096700956895",
-          "postedAt": "2026-05-05T14:25:00"
+          "postedAt": "2026-05-05T13:25:00"
         },
         {
           "title": "Exclusive: Mark Cuban says he paid for Indiana to sign Fernando Mendoza.  Cuban revealed to FOS that once Indiana AD Sco",
@@ -15723,22 +15723,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.19,
           "spend": 0,
           "url": "https://www.instagram.com/p/DX-EczLgTx4/",
-          "postedAt": "2026-05-05T16:08:00"
+          "postedAt": "2026-05-05T15:08:00"
         },
         {
           "title": "Exclusive: Mark Cuban says he paid for Indiana to sign Fernando Mendoza. Cuban revealed to FOS that once Indiana AD Scot",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 129835,
+          "impr": 129936,
           "paidImpr": 0,
-          "orgImpr": 129835,
-          "views": 129835,
-          "eng": 8667,
+          "orgImpr": 129936,
+          "views": 129936,
+          "eng": 8680,
           "er": 6.68,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7636507618525154573",
-          "postedAt": "2026-05-05T16:30:00"
+          "postedAt": "2026-05-05T15:30:00"
         },
         {
           "title": "Snapchat Spotlight \u2014 Cuban (5/5)",
@@ -15783,7 +15783,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.29,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2054306944026911003",
-          "postedAt": "2026-05-12T17:05:00"
+          "postedAt": "2026-05-12T16:05:00"
         },
         {
           "title": "More from Portfolio Players with Cuban here:",
@@ -15798,7 +15798,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.07,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2054307057881239724",
-          "postedAt": "2026-05-12T17:05:00"
+          "postedAt": "2026-05-12T16:05:00"
         },
         {
           "title": "Full episode of Portfolio Players presented by @etrade coming next week.",
@@ -15813,7 +15813,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2054307306662138269",
-          "postedAt": "2026-05-12T17:06:00"
+          "postedAt": "2026-05-12T16:06:00"
         },
         {
           "title": "Would Mark Cuban consider buying a different NBA team?\u2060 \u2060 \u201cI would... I wouldn't want a cold-weather team. If it was a w",
@@ -15828,22 +15828,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.04,
           "spend": 349.0,
           "url": "https://www.instagram.com/p/DYQZvUyCYSR/",
-          "postedAt": "2026-05-12T19:03:00"
+          "postedAt": "2026-05-12T18:03:00"
         },
         {
           "title": "Would Mark Cuban consider buying a different NBA team?  \u201cI would... I wouldn't want a cold-weather team. If it was a war",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 187737,
+          "impr": 191575,
           "paidImpr": 0,
-          "orgImpr": 187737,
-          "views": 175433,
-          "eng": 3933,
+          "orgImpr": 191575,
+          "views": 86696,
+          "eng": 3999,
           "er": 2.09,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460128243074117632",
-          "postedAt": "2026-05-13T07:30:00"
+          "postedAt": "2026-05-13T06:30:00"
         },
         {
           "title": "Mark Cuban says the business of sports is changing fast.  The former Mavericks owner joined Portfolio Players presented ",
@@ -15858,7 +15858,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.27,
           "spend": 100.0,
           "url": "https://twitter.com/FOS/status/2056799927808790803",
-          "postedAt": "2026-05-19T14:11:00"
+          "postedAt": "2026-05-19T13:11:00"
         },
         {
           "title": "Full episode:",
@@ -15873,7 +15873,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.06,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2056800031588389047",
-          "postedAt": "2026-05-19T14:11:00"
+          "postedAt": "2026-05-19T13:11:00"
         },
         {
           "title": "Mark Cuban believes the future of sports will look very different from the past.  The former Mavericks owner joined Port",
@@ -15888,7 +15888,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.93,
           "spend": 0,
           "url": "https://www.instagram.com/p/DYiC0iyvb7H/",
-          "postedAt": "2026-05-19T15:27:00"
+          "postedAt": "2026-05-19T14:27:00"
         },
         {
           "title": "Mark Cuban believes the business of sports is changing faster than ever.  The former Mavericks owner joined Portfolio Pl",
@@ -15903,7 +15903,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.46,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462568335470231554",
-          "postedAt": "2026-05-19T15:30:00"
+          "postedAt": "2026-05-19T14:30:00"
         },
         {
           "title": "",
@@ -15918,7 +15918,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": null,
-          "postedAt": "2026-05-19T16:09:00"
+          "postedAt": "2026-05-19T15:09:00"
         },
         {
           "title": "Mark Cuban believes the future of sports will look very different from the past. The former Mavericks owner joined Portf",
@@ -15933,7 +15933,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.87,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7641668744560790814",
-          "postedAt": "2026-05-19T17:00:00"
+          "postedAt": "2026-05-19T16:00:00"
         },
         {
           "title": "Mark Cuban tells all: Mavs sale, NIL, NBA expansion, sports betting & more",
@@ -15948,7 +15948,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.12,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/g3MOd3wPsdY",
-          "postedAt": "2026-05-19T17:00:00"
+          "postedAt": "2026-05-19T16:00:00"
         },
         {
           "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d  Mark Cuban breaks down why NIL is great",
@@ -15963,7 +15963,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.95,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462947888315314178",
-          "postedAt": "2026-05-20T15:30:00"
+          "postedAt": "2026-05-20T14:30:00"
         },
         {
           "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d\u2028\u2028Mark Cuban breaks down his thoughts on ",
@@ -15978,7 +15978,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.8,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7642060320298585375",
-          "postedAt": "2026-05-20T15:37:00"
+          "postedAt": "2026-05-20T14:37:00"
         },
         {
           "title": "Mark Cuban says NIL is great for professional sports",
@@ -15993,7 +15993,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.56,
           "spend": 299.67,
           "url": "https://www.youtube.com/shorts/WTPBx-oZ2ns",
-          "postedAt": "2026-05-20T15:38:00"
+          "postedAt": "2026-05-20T14:38:00"
         },
         {
           "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d  Mark Cuban breaks down his thoughts on ",
@@ -16008,7 +16008,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.38,
           "spend": 0,
           "url": "https://twitter.com/FOS_News_/status/2057200942202663356",
-          "postedAt": "2026-05-20T16:45:00"
+          "postedAt": "2026-05-20T15:45:00"
         },
         {
           "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d\u2028\u2028Mark Cuban breaks down his thoughts on ",
@@ -16023,7 +16023,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.36,
           "spend": 897.0,
           "url": "https://www.instagram.com/p/DYk1xxxJfKq/",
-          "postedAt": "2026-05-20T17:30:00"
+          "postedAt": "2026-05-20T16:30:00"
         },
         {
           "title": "",
@@ -16038,7 +16038,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": null,
-          "postedAt": "2026-05-20T19:08:00"
+          "postedAt": "2026-05-20T18:08:00"
         },
         {
           "title": "Snapchat Spotlight \u2014 Cuban (5/21)",
@@ -16068,7 +16068,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.08,
           "spend": 0,
           "url": "https://www.instagram.com/p/DYnHRy6hDaG/",
-          "postedAt": "2026-05-21T14:44:00"
+          "postedAt": "2026-05-21T13:44:00"
         },
         {
           "title": "Full podcast with Mark Cuban including:  - Why the NBA should cut games to 40 minutes  - Selling the Mavs: the real stor",
@@ -16083,7 +16083,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2057533890911170927",
-          "postedAt": "2026-05-21T14:48:00"
+          "postedAt": "2026-05-21T13:48:00"
         },
         {
           "title": "Mark Cuban builds his dream NBA franchise   He joins us on the new episode of Portfolio Players presented by @etrade.",
@@ -16098,7 +16098,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.17,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2057533889187381507",
-          "postedAt": "2026-05-21T14:48:00"
+          "postedAt": "2026-05-21T13:48:00"
         },
         {
           "title": "Mark Cuban builds his dream NBA franchise  He joins us on the new episode of Portfolio Players presented by E*TRADE from",
@@ -16113,7 +16113,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.35,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7642420066906066207",
-          "postedAt": "2026-05-21T14:53:00"
+          "postedAt": "2026-05-21T13:53:00"
         },
         {
           "title": "Mark Cuban builds his dream NBA franchise",
@@ -16128,7 +16128,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.6,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/PZRyBJUtmDk",
-          "postedAt": "2026-05-21T14:53:00"
+          "postedAt": "2026-05-21T13:53:00"
         },
         {
           "title": "",
@@ -16143,7 +16143,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": null,
-          "postedAt": "2026-05-21T15:14:00"
+          "postedAt": "2026-05-21T14:14:00"
         },
         {
           "title": "Mark Cuban builds his dream NBA franchise   He joins us on the new episode of Portfolio Players presented by E\\*TRADE fr",
@@ -16158,7 +16158,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.51,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463299940665188352",
-          "postedAt": "2026-05-21T15:30:00"
+          "postedAt": "2026-05-21T14:30:00"
         },
         {
           "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d  Mark Cuban breaks down his thoughts on ",
@@ -16173,7 +16173,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.21,
           "spend": 197.79,
           "url": "https://twitter.com/FOS/status/2057921944134078669",
-          "postedAt": "2026-05-22T16:30:00"
+          "postedAt": "2026-05-22T15:30:00"
         },
         {
           "title": "\u201cIf the NBA went from 48 minutes to 40 minutes, it would change it 180 degrees for the better.\u201d\u2028\u2028Mark Cuban shares his t",
@@ -16188,7 +16188,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.5,
           "spend": 897.0,
           "url": "https://www.instagram.com/p/DY2iutDpPZS/",
-          "postedAt": "2026-05-27T14:31:00"
+          "postedAt": "2026-05-27T13:31:00"
         },
         {
           "title": "\u201cIf the NBA went from 48 minutes to 40 minutes, it would change it 180 degrees for the better.\u201d\u2028\u2028Mark Cuban shares his t",
@@ -16203,7 +16203,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.08,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7644641312267914509",
-          "postedAt": "2026-05-27T14:33:00"
+          "postedAt": "2026-05-27T13:33:00"
         },
         {
           "title": "Mark Cuban makes the case for cutting NBA game time from 48 minutes to 40",
@@ -16218,7 +16218,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 9.8,
           "spend": 298.51,
           "url": "https://www.youtube.com/shorts/EZazBmhkTh0",
-          "postedAt": "2026-05-27T14:39:00"
+          "postedAt": "2026-05-27T13:39:00"
         },
         {
           "title": "\u201cIf the NBA went from 48 minutes to 40 minutes, it would change it 180 degrees for the better.\u201d  Mark Cuban shares his t",
@@ -16233,7 +16233,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.49,
           "spend": 200.0,
           "url": "https://twitter.com/FOS/status/2059707458352804252",
-          "postedAt": "2026-05-27T14:45:00"
+          "postedAt": "2026-05-27T13:45:00"
         },
         {
           "title": "Full conversation with @mcuban including:  - How he helped bring Fernando Mendoza to Indiana and his approach to NIL - W",
@@ -16248,7 +16248,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2059708478050931104",
-          "postedAt": "2026-05-27T14:49:00"
+          "postedAt": "2026-05-27T13:49:00"
         },
         {
           "title": "\u201cIf the NBA went from 48 minutes to 40 minutes, it would change it 180 degrees for the better.\u201d  Mark Cuban shares his t",
@@ -16258,12 +16258,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 168358,
           "paidImpr": 0,
           "orgImpr": 168358,
-          "views": 80341,
+          "views": 78760,
           "eng": 6109,
           "er": 3.63,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7465470960217960449",
-          "postedAt": "2026-05-27T15:30:00"
+          "postedAt": "2026-05-27T14:30:00"
         }
       ],
       "topPosts": [
@@ -16271,7 +16271,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "quote": "Exclusive: Mark Cuban says he paid for Indiana to sign Fernando Mendoza. Cuban revealed to",
           "platform": "TikTok",
           "er": 6.68,
-          "reach": 129835,
+          "reach": 129936,
           "url": "https://tiktok.com/@frontofficesports/video/7636507618525154573"
         },
         {
@@ -16298,10 +16298,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Landon Donovan on Soccer in America",
       "date": "Jun 5",
       "total": {
-        "impr": 2890893,
-        "views": 812401,
+        "impr": 2890995,
+        "views": 812600,
         "er": 1.11,
-        "eng": 61412,
+        "eng": 61420,
         "spend": 4027.94
       },
       "perChannel": [
@@ -16356,11 +16356,11 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 263766,
           "paidImpr": 179277,
           "orgImpr": 84489,
-          "views": 200693,
-          "eng": 9612,
+          "views": 200790,
+          "eng": 9615,
           "paidEng": 8826,
-          "orgEng": 786,
-          "er": 3.64,
+          "orgEng": 789,
+          "er": 3.65,
           "cpm": 2.5,
           "spend": 448.06,
           "posts": 4
@@ -16383,13 +16383,13 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 73641,
+          "impr": 73743,
           "paidImpr": 0,
-          "orgImpr": 73641,
-          "views": 73641,
-          "eng": 2306,
+          "orgImpr": 73743,
+          "views": 73743,
+          "eng": 2311,
           "paidEng": 0,
-          "orgEng": 2306,
+          "orgEng": 2311,
           "er": 3.13,
           "cpm": 0.0,
           "spend": 0.0,
@@ -16425,7 +16425,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.66,
           "spend": 736.69,
           "url": "https://youtu.be/j7XTfP-icus",
-          "postedAt": "2026-06-02T10:00:00"
+          "postedAt": "2026-06-02T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep10: Landon Donovan (pre-roll)",
@@ -16455,7 +16455,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.32,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2037159181262750016",
-          "postedAt": "2026-03-26T09:26:00"
+          "postedAt": "2026-03-26T08:26:00"
         },
         {
           "title": "Landon Donovan is one of the greatest players in MLS history\u2014but where would he put his money today? The NWSL.  The form",
@@ -16470,7 +16470,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.39,
           "spend": 0,
           "url": "https://www.instagram.com/p/DZFxwb1hs46/",
-          "postedAt": "2026-06-02T12:30:00"
+          "postedAt": "2026-06-02T11:30:00"
         },
         {
           "title": "Landon Donovan is one of the greatest players in MLS history\u2014but where would he put his money today? The NWSL.  The form",
@@ -16485,7 +16485,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.27,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2061847811784859912",
-          "postedAt": "2026-06-02T12:30:00"
+          "postedAt": "2026-06-02T11:30:00"
         },
         {
           "title": "Landon Donovan shares thoughts on World Cup, MLS, NWSL, and more",
@@ -16500,7 +16500,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.56,
           "spend": 0,
           "url": "https://www.youtube.com/shorts/ATlwBvT6OP0",
-          "postedAt": "2026-06-02T12:30:00"
+          "postedAt": "2026-06-02T11:30:00"
         },
         {
           "title": "Landon Donovan is one of the greatest players in MLS history\u2014but where would he put his money today? The NWSL. The forme",
@@ -16515,7 +16515,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.0,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7646830566779768094",
-          "postedAt": "2026-06-02T12:30:00"
+          "postedAt": "2026-06-02T11:30:00"
         },
         {
           "title": "Full episode of Portfolio Players with Landon Donovan:",
@@ -16530,7 +16530,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.03,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2061848719260094891",
-          "postedAt": "2026-06-02T12:33:00"
+          "postedAt": "2026-06-02T11:33:00"
         },
         {
           "title": "Landon Donovan is one of the greatest players in Major League Soccer history\u2014but where would he put his money today? The",
@@ -16545,7 +16545,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.9,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7467601236276514817",
-          "postedAt": "2026-06-02T14:30:00"
+          "postedAt": "2026-06-02T13:30:00"
         },
         {
           "title": "\u201cThe best investment you can make probably anywhere in sports right now is the NWSL.\u201d  Former USMNT captain Landon Donov",
@@ -16560,7 +16560,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.24,
           "spend": 150.0,
           "url": "https://twitter.com/FOS/status/2062251723125608506",
-          "postedAt": "2026-06-03T15:15:00"
+          "postedAt": "2026-06-03T14:15:00"
         },
         {
           "title": "\u201cThe best investment you can make probably anywhere in sports right now is the NWSL.\u201d  Former USMNT captain Landon Donov",
@@ -16575,7 +16575,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.05,
           "spend": 749.0,
           "url": "https://www.instagram.com/p/DZIrF86phJx/",
-          "postedAt": "2026-06-03T15:30:00"
+          "postedAt": "2026-06-03T14:30:00"
         },
         {
           "title": "Landon Donovan: NWSL is the best investment you can make in sports",
@@ -16590,7 +16590,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.24,
           "spend": 149.28,
           "url": "https://www.youtube.com/shorts/JDLtPQagBRc",
-          "postedAt": "2026-06-03T16:30:00"
+          "postedAt": "2026-06-03T15:30:00"
         },
         {
           "title": "\u201cThe best investment you can make probably anywhere in sports right now is the National Women's Soccer League \\(NWSL\\).\u201d",
@@ -16605,22 +16605,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.68,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7468011566404157442",
-          "postedAt": "2026-06-03T16:30:00"
+          "postedAt": "2026-06-03T15:30:00"
         },
         {
           "title": "\u201cThe best investment you can make probably anywhere in sports right now is the NWSL.\u201d Former USMNT captain Landon Donova",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 24006,
+          "impr": 24108,
           "paidImpr": 0,
-          "orgImpr": 24006,
-          "views": 24006,
-          "eng": 655,
-          "er": 2.73,
+          "orgImpr": 24108,
+          "views": 24108,
+          "eng": 660,
+          "er": 2.74,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7647245586583932190",
-          "postedAt": "2026-06-03T16:30:00"
+          "postedAt": "2026-06-03T15:30:00"
         },
         {
           "title": "\u201cIt\u2019s really smart for [ownership groups] to have either former players or agents or people who really understand the sp",
@@ -16635,7 +16635,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.33,
           "spend": 749.0,
           "url": "https://www.instagram.com/p/DZbIN5jJe58/",
-          "postedAt": "2026-06-10T19:30:00"
+          "postedAt": "2026-06-10T18:30:00"
         },
         {
           "title": "\u201cIt\u2019s really smart for \\[ownership groups\\] to have either former players or agents or people who really understand the ",
@@ -16650,7 +16650,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.01,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470619853557530624",
-          "postedAt": "2026-06-10T19:36:00"
+          "postedAt": "2026-06-10T18:36:00"
         },
         {
           "title": "\u201cIt\u2019s really smart for [ownership groups] to have either former players or agents or people who really understand the sp",
@@ -16665,7 +16665,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.2,
           "spend": 200.0,
           "url": "https://twitter.com/FOS/status/2064854767822569764",
-          "postedAt": "2026-06-10T19:38:00"
+          "postedAt": "2026-06-10T18:38:00"
         },
         {
           "title": "Full episode of Portfolio Players with Landon Donovan:",
@@ -16680,7 +16680,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2064854894524178930",
-          "postedAt": "2026-06-10T19:39:00"
+          "postedAt": "2026-06-10T18:39:00"
         },
         {
           "title": "Landon Donovan explains what sports ownership groups are missing",
@@ -16695,7 +16695,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.81,
           "spend": 149.56,
           "url": "https://www.youtube.com/shorts/iy5DuxneGJE",
-          "postedAt": "2026-06-10T20:00:00"
+          "postedAt": "2026-06-10T19:00:00"
         },
         {
           "title": "\u201cIt\u2019s really smart for [ownership groups] to have either former players or agents or people who really understand the sp",
@@ -16710,7 +16710,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.28,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7649906738702896414",
-          "postedAt": "2026-06-10T20:00:00"
+          "postedAt": "2026-06-10T19:00:00"
         },
         {
           "title": "\u201cYou\u2019re not competing just against sports in our country\u2014you\u2019re also competing with soccer around the world.\u201d  Former US",
@@ -16725,7 +16725,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.03,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7476335918124040192",
-          "postedAt": "2026-06-26T14:30:00"
+          "postedAt": "2026-06-26T13:30:00"
         },
         {
           "title": "Landon Donovan explains how MLS can become a world-class league",
@@ -16735,12 +16735,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 123659,
           "paidImpr": 48470,
           "orgImpr": 75189,
-          "views": 96913,
-          "eng": 3404,
-          "er": 2.75,
+          "views": 97010,
+          "eng": 3407,
+          "er": 2.76,
           "spend": 149.22,
           "url": "https://www.youtube.com/shorts/8HWyGVJDKN4",
-          "postedAt": "2026-06-26T15:30:00"
+          "postedAt": "2026-06-26T14:30:00"
         },
         {
           "title": "\u201cYou\u2019re not competing just against sports in our country\u2014you\u2019re also competing with soccer around the world.\u201d \u00a0 Former U",
@@ -16755,7 +16755,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.39,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7655788584183598349",
-          "postedAt": "2026-06-26T15:30:00"
+          "postedAt": "2026-06-26T14:30:00"
         },
         {
           "title": "\u201cYou\u2019re not competing just against sports in our country\u2014you\u2019re also competing with soccer around the world.\u201d\u2060 \u2060 Former ",
@@ -16770,7 +16770,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.49,
           "spend": 399.0,
           "url": "https://www.instagram.com/p/DaD5Y9iir2C/",
-          "postedAt": "2026-06-26T15:33:00"
+          "postedAt": "2026-06-26T14:33:00"
         },
         {
           "title": "\u201cYou\u2019re not competing just against sports in our country\u2014you\u2019re also competing with soccer around the world.\u201d  Former US",
@@ -16785,7 +16785,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.44,
           "spend": 98.45,
           "url": "https://twitter.com/FOS/status/2070593983877718189",
-          "postedAt": "2026-06-26T15:44:00"
+          "postedAt": "2026-06-26T14:44:00"
         }
       ],
       "topPosts": [
@@ -16807,7 +16807,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "callouts": [
         {
           "kind": "pos",
-          "text": "TikTok leading with 3.1% ER on 73.6K impr."
+          "text": "TikTok leading with 3.1% ER on 73.7K impr."
         },
         {
           "kind": "pos",
@@ -16821,7 +16821,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "Jun 16",
       "total": {
         "impr": 2118419,
-        "views": 503150,
+        "views": 503007,
         "er": 1.15,
         "eng": 55943,
         "spend": 3538.74
@@ -16893,7 +16893,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 67499,
           "paidImpr": 0,
           "orgImpr": 67499,
-          "views": 27376,
+          "views": 27233,
           "eng": 2042,
           "paidEng": 0,
           "orgEng": 2042,
@@ -16947,7 +16947,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.56,
           "spend": 799.29,
           "url": "https://youtu.be/e1XMuNPB57s",
-          "postedAt": "2026-06-16T10:00:00"
+          "postedAt": "2026-06-16T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep11: Midge Purce (pre-roll)",
@@ -16977,7 +16977,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.25,
           "spend": 119.6,
           "url": "https://twitter.com/FOS/status/2066993939307979221",
-          "postedAt": "2026-06-16T17:18:00"
+          "postedAt": "2026-06-16T16:18:00"
         },
         {
           "title": "@etrade Full episode with Midge Purce including:  \u27a1\ufe0f The business of women's soccer \u27a1\ufe0f Player advocacy \u27a1\ufe0f The future of ",
@@ -16992,7 +16992,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2066994673206341659",
-          "postedAt": "2026-06-16T17:21:00"
+          "postedAt": "2026-06-16T16:21:00"
         },
         {
           "title": "\u201cI was envious... I actually wish that in my sport, we were more unified in saying, 'we\u2019re not going to do this. We don\u2019",
@@ -17007,7 +17007,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.32,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7472761999580463104",
-          "postedAt": "2026-06-16T17:28:00"
+          "postedAt": "2026-06-16T16:28:00"
         },
         {
           "title": "NWSL star Midge Purce says she was \u201cenvious\u201d of WNBA CBA deal",
@@ -17022,7 +17022,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.57,
           "spend": 99.96,
           "url": "https://www.youtube.com/shorts/rzxjU-VvxCc",
-          "postedAt": "2026-06-16T17:33:00"
+          "postedAt": "2026-06-16T16:33:00"
         },
         {
           "title": "\u201cI was envious... I actually wish that in my sport, we were more unified in saying, 'we\u2019re not going to do this. We don\u2019",
@@ -17037,7 +17037,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.77,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7652124139129425166",
-          "postedAt": "2026-06-16T18:30:00"
+          "postedAt": "2026-06-16T17:30:00"
         },
         {
           "title": "\u201cI was envious... I actually wish that in my sport, we were more unified in saying, 'we\u2019re not going to do this. We don\u2019",
@@ -17052,7 +17052,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.82,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/DZqeDMvEUIe/",
-          "postedAt": "2026-06-16T18:33:00"
+          "postedAt": "2026-06-16T17:33:00"
         },
         {
           "title": "\"To give publications like ESPN [and others] the authority to decide who's worth being paid in a league they don't cover",
@@ -17067,7 +17067,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.27,
           "spend": 124.35,
           "url": "https://twitter.com/FOS/status/2067328928864190716",
-          "postedAt": "2026-06-17T15:30:00"
+          "postedAt": "2026-06-17T14:30:00"
         },
         {
           "title": "\"To give publications like ESPN [and others] the authority to decide who's worth being paid in a league they don't cover",
@@ -17082,7 +17082,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.86,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/DZsuPnem-OQ/",
-          "postedAt": "2026-06-17T15:33:00"
+          "postedAt": "2026-06-17T14:33:00"
         },
         {
           "title": "Full episode of Portfolio Players with Midge Purce:",
@@ -17097,7 +17097,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2067330534900932677",
-          "postedAt": "2026-06-17T15:36:00"
+          "postedAt": "2026-06-17T14:36:00"
         },
         {
           "title": "NWSL star Midge Purce doesn\u2019t think media should decide player pay",
@@ -17112,7 +17112,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.95,
           "spend": 100.0,
           "url": "https://www.youtube.com/shorts/WbIN8qEHs5c",
-          "postedAt": "2026-06-17T16:30:00"
+          "postedAt": "2026-06-17T15:30:00"
         },
         {
           "title": "\"To give publications like ESPN \\[and others\\] the authority to decide who's worth being paid in a league they don't cov",
@@ -17127,7 +17127,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.35,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7473079538042826752",
-          "postedAt": "2026-06-17T16:30:00"
+          "postedAt": "2026-06-17T15:30:00"
         },
         {
           "title": "NWSL star Midge Purce shares thoughts on the NWSL\u2019s rival league\u2014the USL",
@@ -17142,7 +17142,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.35,
           "spend": 99.99,
           "url": "https://www.youtube.com/shorts/PsW0M2Ww0_4",
-          "postedAt": "2026-06-24T13:00:00"
+          "postedAt": "2026-06-24T12:00:00"
         },
         {
           "title": "\u201cI hate that the attention is split, but I love that so many players are getting an opportunity to play.\u201d NWSL star Midg",
@@ -17157,7 +17157,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.09,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7654663156911869214",
-          "postedAt": "2026-06-24T13:00:00"
+          "postedAt": "2026-06-24T12:00:00"
         },
         {
           "title": "\u201cI hate that the attention is split, but I love that so many players are getting an opportunity to play.\u201d  NWSL star Mid",
@@ -17172,7 +17172,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.95,
           "spend": 399.0,
           "url": "https://www.instagram.com/p/DZ-oiDahxni/",
-          "postedAt": "2026-06-24T14:29:00"
+          "postedAt": "2026-06-24T13:29:00"
         },
         {
           "title": "\u201cI hate that the attention is split, but I love that so many players are getting an opportunity to play.\u201d  National Wome",
@@ -17182,12 +17182,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 20823,
           "paidImpr": 0,
           "orgImpr": 20823,
-          "views": 7713,
+          "views": 7570,
           "eng": 482,
           "er": 2.31,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7475258225211158528",
-          "postedAt": "2026-06-24T14:30:00"
+          "postedAt": "2026-06-24T13:30:00"
         },
         {
           "title": "\u201cI hate that the attention is split, but I love that so many players are getting an opportunity to play.\u201d  NWSL star Mid",
@@ -17202,7 +17202,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.3,
           "spend": 99.54,
           "url": "https://twitter.com/FOS/status/2069865642954539163",
-          "postedAt": "2026-06-24T15:30:00"
+          "postedAt": "2026-06-24T14:30:00"
         },
         {
           "title": "Full episode of Portfolio Players with Midge Purce:",
@@ -17217,7 +17217,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.01,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2069866556419371042",
-          "postedAt": "2026-06-24T15:33:00"
+          "postedAt": "2026-06-24T14:33:00"
         },
         {
           "title": "Gotham FC star Midge Purce told FOS in May that the NWSL doesn't \"have the facilities to support us playing in a cold ma",
@@ -17232,7 +17232,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.33,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2074581835045085437",
-          "postedAt": "2026-07-07T15:50:00"
+          "postedAt": "2026-07-07T14:50:00"
         },
         {
           "title": "Full episode of Portfolio Players with Midge Purce:",
@@ -17247,7 +17247,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2074582029304205499",
-          "postedAt": "2026-07-07T15:51:00"
+          "postedAt": "2026-07-07T14:51:00"
         }
       ],
       "topPosts": [
@@ -17405,7 +17405,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.67,
           "spend": 797.82,
           "url": "https://youtu.be/4JKxqi7gCaM",
-          "postedAt": "2026-06-30T10:00:00"
+          "postedAt": "2026-06-30T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep12: Josh Childress (pre-roll)",
@@ -17435,7 +17435,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.31,
           "spend": 122.34,
           "url": "https://twitter.com/FOS/status/2072039970689167439",
-          "postedAt": "2026-06-30T15:30:00"
+          "postedAt": "2026-06-30T14:30:00"
         },
         {
           "title": "Full conversation with Josh Childress including: - Stanford's move to the ACC - Investing in the Portland Thorns - Priva",
@@ -17450,7 +17450,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.06,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2072046958282244274",
-          "postedAt": "2026-06-30T15:57:00"
+          "postedAt": "2026-06-30T14:57:00"
         },
         {
           "title": "\"The biggest thing for these student athletes but also... the biggest concern, \\[is\\] making sure they are coming into t",
@@ -17465,7 +17465,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.49,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7477820291599986689",
-          "postedAt": "2026-06-30T16:28:00"
+          "postedAt": "2026-06-30T15:28:00"
         },
         {
           "title": "\u201cThe biggest thing for these student athletes but also... the biggest concern, [is] making sure they are coming into thi",
@@ -17480,7 +17480,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.52,
           "spend": 549.0,
           "url": "https://www.instagram.com/p/DaOXklDhxD8/",
-          "postedAt": "2026-06-30T17:07:00"
+          "postedAt": "2026-06-30T16:07:00"
         },
         {
           "title": "\"The biggest thing for these student athletes but also... the biggest concern, [is] making sure they are coming into thi",
@@ -17495,7 +17495,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.72,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7657300426361998622",
-          "postedAt": "2026-06-30T17:16:00"
+          "postedAt": "2026-06-30T16:16:00"
         },
         {
           "title": "Former NBA star Josh Childress on NIL\u2019s impact on college athletes",
@@ -17510,7 +17510,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.09,
           "spend": 99.9,
           "url": "https://www.youtube.com/shorts/atVuEQWOHqY",
-          "postedAt": "2026-06-30T17:17:00"
+          "postedAt": "2026-06-30T16:17:00"
         },
         {
           "title": "\"Sports over the last 5-7 years has become an institutionally investable asset class.\"  Former National Basketball Assoc",
@@ -17525,7 +17525,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.87,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7478182309989404674",
-          "postedAt": "2026-07-01T16:26:00"
+          "postedAt": "2026-07-01T15:26:00"
         },
         {
           "title": "\"Sports over the last 5-7 years has become an institutionally investable asset class.\"  Former NBA player Josh Childress",
@@ -17540,7 +17540,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.37,
           "spend": 124.08,
           "url": "https://twitter.com/FOS/status/2072420558407417912",
-          "postedAt": "2026-07-01T16:42:00"
+          "postedAt": "2026-07-01T15:42:00"
         },
         {
           "title": "Full conversation with Josh Childress including: - Stanford's move to the ACC - NIL's impact on college and pro athletes",
@@ -17555,7 +17555,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2072420726510862747",
-          "postedAt": "2026-07-01T16:42:00"
+          "postedAt": "2026-07-01T15:42:00"
         },
         {
           "title": "Sports over the last 5-7 years has become an institutionally investable asset class.\" Former NBA player Josh Childress e",
@@ -17570,7 +17570,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.07,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7657680237903334687",
-          "postedAt": "2026-07-01T17:50:00"
+          "postedAt": "2026-07-01T16:50:00"
         },
         {
           "title": "\u201cSports over the last 5-7 years has become an institutionally investable asset class.\u201d  Former NBA player Josh Childress",
@@ -17585,7 +17585,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.75,
           "spend": 499.0,
           "url": "https://www.instagram.com/p/DaRCP0gh0qG/",
-          "postedAt": "2026-07-01T17:58:00"
+          "postedAt": "2026-07-01T16:58:00"
         },
         {
           "title": "Josh Childress on Sports as an Asset Class",
@@ -17600,7 +17600,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.48,
           "spend": 99.94,
           "url": "https://www.youtube.com/shorts/8I6K7nEpSRo",
-          "postedAt": "2026-07-02T09:24:00"
+          "postedAt": "2026-07-02T08:24:00"
         },
         {
           "title": "\u201cYou\u2019re starting to see a shift in where marketing dollars are going.\u201d  Former NBA player Josh Childress tells FOS why b",
@@ -17615,7 +17615,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.43,
           "spend": 75.0,
           "url": "https://twitter.com/FOS/status/2074954174073380890",
-          "postedAt": "2026-07-08T16:30:00"
+          "postedAt": "2026-07-08T15:30:00"
         },
         {
           "title": "Women\u2019s sports is such a popular investment",
@@ -17630,7 +17630,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.04,
           "spend": 99.87,
           "url": "https://www.youtube.com/shorts/Wi1aEEMUWIY",
-          "postedAt": "2026-07-08T16:30:00"
+          "postedAt": "2026-07-08T15:30:00"
         },
         {
           "title": "\u201cYou\u2019re starting to see a shift in where marketing dollars are going.\u201d  Former National Basketball Association \\(NBA\\) p",
@@ -17645,7 +17645,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.35,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480697518184398848",
-          "postedAt": "2026-07-08T16:30:00"
+          "postedAt": "2026-07-08T15:30:00"
         },
         {
           "title": "\u201cYou\u2019re starting to see a shift in where marketing dollars are going.\u201d Former NBA player Josh Childress tells FOS why br",
@@ -17660,7 +17660,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.03,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7660257075921947917",
-          "postedAt": "2026-07-08T16:30:00"
+          "postedAt": "2026-07-08T15:30:00"
         },
         {
           "title": "\u201cYou\u2019re starting to see a shift in where marketing dollars are going.\u201d\u2060 \u2060 Former NBA player Josh Childress tells FOS why",
@@ -17675,7 +17675,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.69,
           "spend": 399.0,
           "url": "https://www.instagram.com/p/Dai5y0SDfJ3/",
-          "postedAt": "2026-07-08T16:33:00"
+          "postedAt": "2026-07-08T15:33:00"
         },
         {
           "title": "Full episode with Josh Childress:",
@@ -17690,7 +17690,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2074956244553547782",
-          "postedAt": "2026-07-08T16:38:00"
+          "postedAt": "2026-07-08T15:38:00"
         }
       ],
       "topPosts": [
@@ -17725,8 +17725,8 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Arturo Lomeli",
       "date": "Jul 14",
       "total": {
-        "impr": 2056936,
-        "views": 422852,
+        "impr": 2056948,
+        "views": 422864,
         "er": 0.73,
         "eng": 37463,
         "spend": 3240.43
@@ -17825,14 +17825,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 2398,
+          "impr": 2410,
           "paidImpr": 0,
-          "orgImpr": 2398,
-          "views": 2398,
+          "orgImpr": 2410,
+          "views": 2410,
           "eng": 51,
           "paidEng": 0,
           "orgEng": 51,
-          "er": 2.13,
+          "er": 2.12,
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 3
@@ -17852,7 +17852,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.36,
           "spend": 797.91,
           "url": "https://youtu.be/RVcA3zXKzPM",
-          "postedAt": "2026-07-14T10:00:00"
+          "postedAt": "2026-07-14T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep13: Arturo Lomeli (pre-roll)",
@@ -17882,7 +17882,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.96,
           "spend": 98.6,
           "url": "https://twitter.com/FOS/status/2077389940850127196",
-          "postedAt": "2026-07-15T09:48:00"
+          "postedAt": "2026-07-15T08:48:00"
         },
         {
           "title": "Full episode of Portfolio Players with Arturo Lomeli:",
@@ -17897,7 +17897,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.01,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2077390164263895198",
-          "postedAt": "2026-07-15T09:49:00"
+          "postedAt": "2026-07-15T08:49:00"
         },
         {
           "title": "Why investors want to own sports teams",
@@ -17912,7 +17912,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.34,
           "spend": 99.86,
           "url": "https://www.youtube.com/shorts/lOVaRLEZu_w",
-          "postedAt": "2026-07-15T09:52:00"
+          "postedAt": "2026-07-15T08:52:00"
         },
         {
           "title": "\u201cInvestors are looking for the equity in the long term, not the cash flow.\u201d Clase Azul founder Arturo Lomel\u00ed tells FOS w",
@@ -17927,7 +17927,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.39,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7662752105391738142",
-          "postedAt": "2026-07-15T09:52:00"
+          "postedAt": "2026-07-15T08:52:00"
         },
         {
           "title": "\u201cInvestors are looking for the equity in the long term, not the cash flow.\u201d  Clase Azul M\u00e9xico founder Arturo Lomel\u00ed tel",
@@ -17942,7 +17942,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.13,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483171447834710017",
-          "postedAt": "2026-07-15T10:51:00"
+          "postedAt": "2026-07-15T09:51:00"
         },
         {
           "title": "\u201cWe\u2019ve been losing money for 10 years\u2026 We do it because we feel responsible to give back.\u201d  Clase Azul founder Arturo Lo",
@@ -17957,7 +17957,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.7,
           "spend": 124.77,
           "url": "https://twitter.com/FOS/status/2077838176018727005",
-          "postedAt": "2026-07-16T15:30:00"
+          "postedAt": "2026-07-16T14:30:00"
         },
         {
           "title": "\u201cWe\u2019ve been losing money for 10 years\u2026 We do it because we feel responsible to give back.\u201d  Clase Azul founder Arturo Lo",
@@ -17972,7 +17972,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.34,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483601298429358080",
-          "postedAt": "2026-07-16T16:00:00"
+          "postedAt": "2026-07-16T15:00:00"
         },
         {
           "title": "Full episode of Portfolio Players with Arturo Lomel\u00ed:",
@@ -17987,7 +17987,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2077845810868371903",
-          "postedAt": "2026-07-16T16:00:00"
+          "postedAt": "2026-07-16T15:00:00"
         },
         {
           "title": "\u201cWe\u2019ve been losing money for 10 years\u2026 We do it because we feel responsible to give back.\u201d\u2060 \u2060 Clase Azul founder Arturo ",
@@ -18002,7 +18002,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.05,
           "spend": 499.0,
           "url": "https://www.instagram.com/p/Da3nIIxlmf4/",
-          "postedAt": "2026-07-16T17:33:00"
+          "postedAt": "2026-07-16T16:33:00"
         },
         {
           "title": "Clase Azul tequila founder explains why he owns soccer teams",
@@ -18017,22 +18017,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.15,
           "spend": 99.84,
           "url": "https://www.youtube.com/shorts/usOvZFmvF5E",
-          "postedAt": "2026-07-16T18:00:00"
+          "postedAt": "2026-07-16T17:00:00"
         },
         {
           "title": "\u201cWe\u2019ve been losing money for 10 years\u2026 We do it because we feel responsible to give back.\u201d Clase Azul founder Arturo Lom",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 1088,
+          "impr": 1100,
           "paidImpr": 0,
-          "orgImpr": 1088,
-          "views": 1088,
+          "orgImpr": 1100,
+          "views": 1100,
           "eng": 22,
-          "er": 2.02,
+          "er": 2.0,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7663217215004495135",
-          "postedAt": "2026-07-16T18:00:00"
+          "postedAt": "2026-07-16T17:00:00"
         },
         {
           "title": "\u201cInvestors are looking for the equity in the long term, not the cash flow.\u201d  Clase Azul founder Arturo Lomel\u00ed tells FOS ",
@@ -18047,7 +18047,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.17,
           "spend": 499.0,
           "url": "https://www.instagram.com/p/Da038CmhtKK/",
-          "postedAt": "2026-07-18T18:30:00"
+          "postedAt": "2026-07-18T17:30:00"
         },
         {
           "title": "\u201cWe\u2019re never going to sell\u2026 We like to create where there is nothing, bring our magic, and make it work.\u201d  Clase Azul fo",
@@ -18062,7 +18062,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.27,
           "spend": 74.34,
           "url": "https://twitter.com/FOS/status/2080019564679614867",
-          "postedAt": "2026-07-22T15:58:00"
+          "postedAt": "2026-07-22T14:58:00"
         },
         {
           "title": "Full conversation with Clase Azul founder Arturo Lomeli: - Owning 2 soccer clubs... and losing money  - How drinking les",
@@ -18077,7 +18077,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2080019654295126180",
-          "postedAt": "2026-07-22T15:58:00"
+          "postedAt": "2026-07-22T14:58:00"
         },
         {
           "title": "\u201cWe\u2019re never going to sell\u2026 We like to create where there is nothing, bring our magic, and make it work.\u201d  Clase Azul M\u00e9",
@@ -18092,7 +18092,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.53,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485785389476225024",
-          "postedAt": "2026-07-22T16:30:00"
+          "postedAt": "2026-07-22T15:30:00"
         },
         {
           "title": "\u201cWe\u2019re never going to sell\u2026 We like to create where there is nothing, bring our magic, and make it work.\u201d\u2060 \u2060 Clase Azul ",
@@ -18107,7 +18107,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.43,
           "spend": 349.0,
           "url": "https://www.instagram.com/p/DbG89Q8AEPO/",
-          "postedAt": "2026-07-22T16:33:00"
+          "postedAt": "2026-07-22T15:33:00"
         },
         {
           "title": "\u201cWe\u2019re never going to sell\u2026 We like to create where there is nothing, bring our magic, and make it work.\u201d \u00a0 Clase Azul f",
@@ -18122,7 +18122,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.09,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7665483201086786830",
-          "postedAt": "2026-07-22T18:30:00"
+          "postedAt": "2026-07-22T17:30:00"
         },
         {
           "title": "Clase Azul's founder on why they'll never sell",
@@ -18137,7 +18137,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.54,
           "spend": 99.44,
           "url": "https://www.youtube.com/shorts/WYy-U4T9h_E",
-          "postedAt": "2026-07-22T19:30:00"
+          "postedAt": "2026-07-22T18:30:00"
         }
       ],
       "topPosts": [
@@ -18172,11 +18172,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Marques Colston",
       "date": "Jul 28",
       "total": {
-        "impr": 2051229,
-        "views": 436065,
+        "impr": 2051234,
+        "views": 436070,
         "er": 1.04,
         "eng": 57000,
-        "spend": 3589.06
+        "spend": 3588.16
       },
       "perChannel": [
         {
@@ -18280,21 +18280,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "paidEng": 711,
           "orgEng": 0,
           "er": 5.91,
-          "cpm": 14.7,
-          "spend": 176.9,
+          "cpm": 14.63,
+          "spend": 176.0,
           "posts": 1
         },
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 3774,
+          "impr": 3779,
           "paidImpr": 0,
-          "orgImpr": 3774,
-          "views": 3774,
+          "orgImpr": 3779,
+          "views": 3779,
           "eng": 129,
           "paidEng": 0,
           "orgEng": 129,
-          "er": 3.42,
+          "er": 3.41,
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 3
@@ -18314,7 +18314,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.44,
           "spend": 798.52,
           "url": "https://youtu.be/IXPGyVQO8H0",
-          "postedAt": "2026-07-28T14:13:00"
+          "postedAt": "2026-07-28T13:13:00"
         },
         {
           "title": "Portfolio Players S3 Ep14: Marques Colston (pre-roll)",
@@ -18344,7 +18344,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.32,
           "spend": 100.0,
           "url": "https://twitter.com/FOS/status/2082193745852698955",
-          "postedAt": "2026-07-28T15:57:00"
+          "postedAt": "2026-07-28T14:57:00"
         },
         {
           "title": "Full episode of Portfolio Players with Marques Colston:  - Why equity doesn't pay the bills - Investing in an English so",
@@ -18359,7 +18359,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.01,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2082194286599078367",
-          "postedAt": "2026-07-28T15:59:00"
+          "postedAt": "2026-07-28T14:59:00"
         },
         {
           "title": "Marques Colston on the impact of NIL on college athletes",
@@ -18374,7 +18374,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.23,
           "spend": 100.01,
           "url": "https://www.youtube.com/shorts/lom3atKQJyo",
-          "postedAt": "2026-07-28T16:30:00"
+          "postedAt": "2026-07-28T15:30:00"
         },
         {
           "title": "\u201cIf I would\u2019ve had access to \\[NIL\\], I may not have been as hungry as I was.\u201d  Former National Football League \\(NFL\\) ",
@@ -18389,7 +18389,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.54,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7487968931329171456",
-          "postedAt": "2026-07-28T16:35:00"
+          "postedAt": "2026-07-28T15:35:00"
         },
         {
           "title": "\u201cIf I would\u2019ve had access to [NIL], I may not have been as hungry as I was.\u201d  Former NFL wide receiver Marques Colston d",
@@ -18404,7 +18404,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.4,
           "spend": 471.0,
           "url": "https://www.instagram.com/p/DbWaaKbhX4e/",
-          "postedAt": "2026-07-28T16:37:00"
+          "postedAt": "2026-07-28T15:37:00"
         },
         {
           "title": "How Marques Colston helps athletes find investment opportunities",
@@ -18419,22 +18419,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.91,
           "spend": 99.96,
           "url": "https://www.youtube.com/shorts/2HvF227vuqc",
-          "postedAt": "2026-07-29T12:11:00"
+          "postedAt": "2026-07-29T11:11:00"
         },
         {
           "title": "\u201cEquity is not paying the bills.\u201d Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest in",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 483,
+          "impr": 488,
           "paidImpr": 0,
-          "orgImpr": 483,
-          "views": 483,
+          "orgImpr": 488,
+          "views": 488,
           "eng": 13,
-          "er": 2.69,
+          "er": 2.66,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7667983163087441183",
-          "postedAt": "2026-07-29T12:11:00"
+          "postedAt": "2026-07-29T11:11:00"
         },
         {
           "title": "\u201cEquity is not paying the bills.\u201d  Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest i",
@@ -18449,7 +18449,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.28,
           "spend": 0,
           "url": "https://twitter.com/FOSTonight/status/2082507694787977234",
-          "postedAt": "2026-07-29T12:45:00"
+          "postedAt": "2026-07-29T11:45:00"
         },
         {
           "title": "\u201cEquity is not paying the bills.\u201d\u2060 \u2060 Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest",
@@ -18464,7 +18464,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.62,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/DbYwxQLE6F-/",
-          "postedAt": "2026-07-29T14:33:00"
+          "postedAt": "2026-07-29T13:33:00"
         },
         {
           "title": "\u201cEquity is not paying the bills.\u201d  Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest i",
@@ -18479,7 +18479,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.85,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7488267229667631104",
-          "postedAt": "2026-07-29T16:30:00"
+          "postedAt": "2026-07-29T15:30:00"
         },
         {
           "title": "\u201cEquity is not paying the bills.\u201d  Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest i",
@@ -18494,7 +18494,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.23,
           "spend": 99.93,
           "url": "https://twitter.com/FOS/status/2084376258108944495",
-          "postedAt": "2026-08-03T16:30:00"
+          "postedAt": "2026-08-03T15:30:00"
         },
         {
           "title": "\u201cIf I would\u2019ve had access to [NIL], I may not have been as hungry as I was.\u201d Former NFL wide receiver Marques Colston di",
@@ -18509,7 +18509,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.6,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7669906121053719821",
-          "postedAt": "2026-08-03T16:33:00"
+          "postedAt": "2026-08-03T15:33:00"
         },
         {
           "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in [venture capital deals].\u201d  Former NFL wi",
@@ -18524,7 +18524,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.14,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2085101033051533572",
-          "postedAt": "2026-08-05T16:30:00"
+          "postedAt": "2026-08-05T15:30:00"
         },
         {
           "title": "The relationships between athletes and VC firms",
@@ -18539,7 +18539,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.92,
           "spend": 99.99,
           "url": "https://www.youtube.com/shorts/Y9JBz4QL51Y",
-          "postedAt": "2026-08-05T16:30:00"
+          "postedAt": "2026-08-05T15:30:00"
         },
         {
           "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in \\[venture capital deals\\].\u201d  Former Nati",
@@ -18554,7 +18554,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.13,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7490850987524435968",
-          "postedAt": "2026-08-05T16:30:00"
+          "postedAt": "2026-08-05T15:30:00"
         },
         {
           "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in [venture capital deals].\u201d \u00a0 Former NFL w",
@@ -18569,7 +18569,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.58,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7670647518274866445",
-          "postedAt": "2026-08-05T16:30:00"
+          "postedAt": "2026-08-05T15:30:00"
         },
         {
           "title": "Full conversation with Marques Colston: - Soccer fandom vs. NFL fandom - Is there unlimited demand for football? - Why m",
@@ -18584,7 +18584,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2085101317911986286",
-          "postedAt": "2026-08-05T16:31:00"
+          "postedAt": "2026-08-05T15:31:00"
         },
         {
           "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in [venture capital deals].\u201d\u2060 \u2060 Former NFL ",
@@ -18599,7 +18599,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 8.99,
           "spend": 421.0,
           "url": "https://www.instagram.com/p/DbrDhf-GFsj/",
-          "postedAt": "2026-08-05T17:03:00"
+          "postedAt": "2026-08-05T16:03:00"
         },
         {
           "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in [venture capital deals].\u201d\u2060 \u2060 Former NFL ",
@@ -18612,9 +18612,9 @@ window.EPISODES_BY_CAMPAIGN = {
           "views": 12032,
           "eng": 711,
           "er": 5.91,
-          "spend": 176.9,
+          "spend": 176.0,
           "url": "https://www.facebook.com/4680625025490140/",
-          "postedAt": "2026-08-06T09:35:00"
+          "postedAt": "2026-08-06T08:35:00"
         }
       ],
       "topPosts": [
@@ -18650,10 +18650,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "Aug 2026",
       "total": {
         "impr": 1688796,
-        "views": 595837,
+        "views": 595765,
         "er": 1.76,
         "eng": 63843,
-        "spend": 3766.99
+        "spend": 3766.82
       },
       "perChannel": [
         {
@@ -18707,7 +18707,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 116077,
           "paidImpr": 0,
           "orgImpr": 116077,
-          "views": 55158,
+          "views": 55085,
           "eng": 3229,
           "paidEng": 0,
           "orgEng": 3229,
@@ -18728,7 +18728,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "orgEng": 0,
           "er": 0.03,
           "cpm": 2.33,
-          "spend": 265.17,
+          "spend": 265.0,
           "posts": 1
         },
         {
@@ -18737,7 +18737,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 102225,
           "paidImpr": 98889,
           "orgImpr": 3336,
-          "views": 101570,
+          "views": 101571,
           "eng": 7699,
           "paidEng": 7596,
           "orgEng": 103,
@@ -18791,7 +18791,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.34,
           "spend": 797.72,
           "url": "https://youtu.be/F-4_BOOmYjU",
-          "postedAt": "2026-08-25T10:00:00"
+          "postedAt": "2026-08-25T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep15: Kerri Walsh Jennings (pre-roll)",
@@ -18821,7 +18821,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.92,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2092622775097622858",
-          "postedAt": "2026-08-26T10:38:00"
+          "postedAt": "2026-08-26T09:38:00"
         },
         {
           "title": "Full conversation with Kerri Walsh Jennings:  \u2022 Bringing beach volleyball to a new audience \u2022 Why college sports are at ",
@@ -18836,7 +18836,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.07,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2092622930064671169",
-          "postedAt": "2026-08-26T10:39:00"
+          "postedAt": "2026-08-26T09:39:00"
         },
         {
           "title": "Kerri Walsh Jennings says the Olympics are \u201climiting\u201d",
@@ -18851,7 +18851,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 7.83,
           "spend": 99.99,
           "url": "https://www.youtube.com/shorts/c_sg-5e0JWQ",
-          "postedAt": "2026-08-26T14:19:00"
+          "postedAt": "2026-08-26T13:19:00"
         },
         {
           "title": "\u201cYou\u2019re literally only relevant one of those 4 years.\u201d 3-time Olympic beach volleyball gold medalist Kerri Walsh Jenning",
@@ -18866,7 +18866,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.56,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7678409299374230815",
-          "postedAt": "2026-08-26T14:29:00"
+          "postedAt": "2026-08-26T13:29:00"
         },
         {
           "title": "\u201cYou\u2019re literally only relevant one of those four years.\u201d  3-time Olympic beach volleyball gold medalist Kerri Walsh Jen",
@@ -18876,12 +18876,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 54556,
           "paidImpr": 0,
           "orgImpr": 54556,
-          "views": 26489,
+          "views": 26444,
           "eng": 1878,
           "er": 3.44,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498389105878155264",
-          "postedAt": "2026-08-26T14:30:00"
+          "postedAt": "2026-08-26T13:30:00"
         },
         {
           "title": "\u201cYou\u2019re literally only relevant one of those 4 years.\u201d\u2060 \u2060 3-time Olympic beach volleyball gold medalist Kerri Walsh Jenn",
@@ -18896,7 +18896,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.59,
           "spend": 598.0,
           "url": "https://www.instagram.com/p/DchEvfuFY3F/",
-          "postedAt": "2026-08-26T16:33:00"
+          "postedAt": "2026-08-26T15:33:00"
         },
         {
           "title": "\u201cThey\u2019re 30+ years old, sleeping on couches just trying to get around the country to play this game, and it\u2019s really har",
@@ -18911,7 +18911,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.82,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7678766465503317261",
-          "postedAt": "2026-08-27T13:35:00"
+          "postedAt": "2026-08-27T12:35:00"
         },
         {
           "title": "\u201cThey\u2019re 30+ years old, sleeping on couches just trying to get around the country to play this game and it\u2019s really hard",
@@ -18926,7 +18926,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.42,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2093051778174464487",
-          "postedAt": "2026-08-27T15:03:00"
+          "postedAt": "2026-08-27T14:03:00"
         },
         {
           "title": "Full episode of Portfolio Players with @kerrileewalsh:",
@@ -18941,7 +18941,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2093066238926684619",
-          "postedAt": "2026-08-27T16:00:00"
+          "postedAt": "2026-08-27T15:00:00"
         },
         {
           "title": "\u201cThey\u2019re 30+ years old, sleeping on couches just trying to get around the country to play this game, and it\u2019s really har",
@@ -18956,7 +18956,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.35,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498793273092669441",
-          "postedAt": "2026-08-27T16:30:00"
+          "postedAt": "2026-08-27T15:30:00"
         },
         {
           "title": "\u201cThey\u2019re 30+ years old, sleeping on couches just trying to get around the country to play this game, and it\u2019s really har",
@@ -18971,7 +18971,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.34,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/Dcjpi2XAdtN/",
-          "postedAt": "2026-08-27T16:33:00"
+          "postedAt": "2026-08-27T15:33:00"
         },
         {
           "title": "Kerri Walsh Jennings on how beach volleyball can grow as a sport",
@@ -18986,7 +18986,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 6.56,
           "spend": 99.88,
           "url": "https://www.youtube.com/shorts/vJJ24AZ1iIU",
-          "postedAt": "2026-08-27T18:00:00"
+          "postedAt": "2026-08-27T17:00:00"
         },
         {
           "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d  3-time Olympic gold medalist Kerri Walsh Jennings speaks on ",
@@ -18996,12 +18996,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 49417,
           "paidImpr": 0,
           "orgImpr": 49417,
-          "views": 23847,
+          "views": 23819,
           "eng": 1066,
           "er": 2.16,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500998951442227201",
-          "postedAt": "2026-09-02T15:32:00"
+          "postedAt": "2026-09-02T14:32:00"
         },
         {
           "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d  3-time Olympic gold medalist @kerrileewalsh speaks on why ma",
@@ -19016,7 +19016,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.36,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2095233559455809749",
-          "postedAt": "2026-09-02T15:33:00"
+          "postedAt": "2026-09-02T14:33:00"
         },
         {
           "title": "@kerrileewalsh @etrade Full episode with Kerri Walsh Jennings including:  - The state of Olympic volleyball - Why early ",
@@ -19031,7 +19031,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.0,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2095234771538293121",
-          "postedAt": "2026-09-02T15:37:00"
+          "postedAt": "2026-09-02T14:37:00"
         },
         {
           "title": "Why college sports are at risk of being cut",
@@ -19041,12 +19041,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 35728,
           "paidImpr": 34857,
           "orgImpr": 871,
-          "views": 35877,
+          "views": 35878,
           "eng": 2925,
           "er": 8.19,
           "spend": 99.75,
           "url": "https://www.youtube.com/shorts/vYxt25swhhI",
-          "postedAt": "2026-09-02T15:43:00"
+          "postedAt": "2026-09-02T14:43:00"
         },
         {
           "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d 3-time Olympic gold medalist Kerri Walsh Jennings speaks on w",
@@ -19061,7 +19061,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.12,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7681026245643078942",
-          "postedAt": "2026-09-02T15:45:00"
+          "postedAt": "2026-09-02T14:45:00"
         },
         {
           "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d\u2060 \u2060 3-time Olympic gold medalist Kerri Walsh Jennings speaks o",
@@ -19076,7 +19076,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.92,
           "spend": 334.0,
           "url": "https://www.instagram.com/p/Dc11aw_jxWT/",
-          "postedAt": "2026-09-03T18:03:00"
+          "postedAt": "2026-09-03T17:03:00"
         },
         {
           "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d\u2060 \u2060 3-time Olympic gold medalist Kerri Walsh Jennings speaks o",
@@ -19089,9 +19089,9 @@ window.EPISODES_BY_CAMPAIGN = {
           "views": 113977,
           "eng": 29,
           "er": 0.03,
-          "spend": 265.17,
+          "spend": 265.0,
           "url": "https://www.facebook.com/1801605754351309/",
-          "postedAt": "2026-09-08T10:01:00"
+          "postedAt": "2026-09-08T09:01:00"
         },
         {
           "title": "\"We are positioned so well to be in the pole position because our structure is sound, the franchises are independent, an",
@@ -19106,7 +19106,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.24,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2102463823667925201",
-          "postedAt": "2026-09-22T14:23:00"
+          "postedAt": "2026-09-22T13:23:00"
         }
       ],
       "topPosts": [
@@ -19141,10 +19141,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Drew Weatherford",
       "date": "Sep 2026",
       "total": {
-        "impr": 2017016,
-        "views": 540631,
+        "impr": 2017025,
+        "views": 540608,
         "er": 0.82,
-        "eng": 48687,
+        "eng": 48688,
         "spend": 3763.3
       },
       "perChannel": [
@@ -19154,7 +19154,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1355148,
           "paidImpr": 1318291,
           "orgImpr": 36857,
-          "views": 20532,
+          "views": 20552,
           "eng": 3361,
           "paidEng": 3266,
           "orgEng": 95,
@@ -19166,13 +19166,13 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 398437,
+          "impr": 398447,
           "paidImpr": 357516,
-          "orgImpr": 40921,
-          "views": 392570,
-          "eng": 7473,
+          "orgImpr": 40931,
+          "views": 392580,
+          "eng": 7474,
           "paidEng": 0,
-          "orgEng": 1301,
+          "orgEng": 1302,
           "er": 1.88,
           "cpm": 5.1,
           "spend": 1823.0,
@@ -19199,7 +19199,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 86538,
           "paidImpr": 84001,
           "orgImpr": 2537,
-          "views": 85007,
+          "views": 85009,
           "eng": 4148,
           "paidEng": 4106,
           "orgEng": 42,
@@ -19226,10 +19226,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "LinkedIn",
           "distKind": "organic",
-          "impr": 29530,
+          "impr": 29529,
           "paidImpr": 0,
-          "orgImpr": 29530,
-          "views": 10110,
+          "orgImpr": 29529,
+          "views": 10055,
           "eng": 713,
           "paidEng": 0,
           "orgEng": 713,
@@ -19263,12 +19263,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1355148,
           "paidImpr": 1318291,
           "orgImpr": 36857,
-          "views": 20532,
+          "views": 20552,
           "eng": 3361,
           "er": 0.25,
           "spend": 797.98,
           "url": "https://youtu.be/CceP_Z7pKEw",
-          "postedAt": "2026-09-08T10:00:00"
+          "postedAt": "2026-09-08T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep16: Drew Weatherford (pre-roll)",
@@ -19298,7 +19298,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.43,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2097361822927995178",
-          "postedAt": "2026-09-08T12:30:00"
+          "postedAt": "2026-09-08T11:30:00"
         },
         {
           "title": "Drew Weatherford on where private capital is headed in sports",
@@ -19308,12 +19308,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 27893,
           "paidImpr": 27077,
           "orgImpr": 816,
-          "views": 27375,
+          "views": 27377,
           "eng": 1263,
           "er": 4.53,
           "spend": 99.94,
           "url": "https://www.youtube.com/shorts/ahvPhHf9SnQ",
-          "postedAt": "2026-09-08T12:30:00"
+          "postedAt": "2026-09-08T11:30:00"
         },
         {
           "title": "\"The global sports market is massive and under penetrated from a private capital standpoint.\"  Drew Weatherford, former ",
@@ -19323,12 +19323,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 10607,
           "paidImpr": 0,
           "orgImpr": 10607,
-          "views": 3513,
+          "views": 3493,
           "eng": 313,
           "er": 2.95,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503119102698233856",
-          "postedAt": "2026-09-08T12:30:00"
+          "postedAt": "2026-09-08T11:30:00"
         },
         {
           "title": "Drew Weatherford, former FSU QB and founding partner at Weatherford Capital, shares his take on where private capital is",
@@ -19343,22 +19343,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 3.2,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7683205933631032606",
-          "postedAt": "2026-09-08T12:43:00"
+          "postedAt": "2026-09-08T11:43:00"
         },
         {
           "title": "\"The global sports market is massive and under penetrated from a private capital standpoint.\"\u2060 \u2060 Drew Weatherford, forme",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 167003,
+          "impr": 167004,
           "paidImpr": 150480,
-          "orgImpr": 16523,
-          "views": 163541,
+          "orgImpr": 16524,
+          "views": 163542,
           "eng": 1992,
           "er": 1.19,
           "spend": 598.0,
           "url": "https://www.instagram.com/p/DdCp9EMionL/",
-          "postedAt": "2026-09-08T17:33:00"
+          "postedAt": "2026-09-08T16:33:00"
         },
         {
           "title": "The Men\u2019s World Cup, Olympics, and Women's World Cup in 2031 are all positive tailwinds for U.S. soccer. Drew Weatherfor",
@@ -19373,7 +19373,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.36,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7683579064992451871",
-          "postedAt": "2026-09-09T12:51:00"
+          "postedAt": "2026-09-09T11:51:00"
         },
         {
           "title": "The Men\u2019s World Cup, Olympics, and Women's World Cup in 2031 are all positive tailwinds for U.S. soccer.  Drew Weatherfo",
@@ -19388,7 +19388,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.35,
           "spend": 99.49,
           "url": "https://twitter.com/FOS/status/2097731761040175385",
-          "postedAt": "2026-09-09T13:00:00"
+          "postedAt": "2026-09-09T12:00:00"
         },
         {
           "title": "Drew Weatherford on what US soccer leagues and teams need to unlock",
@@ -19403,7 +19403,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.79,
           "spend": 99.62,
           "url": "https://www.youtube.com/shorts/K8lZ7FyNMqU",
-          "postedAt": "2026-09-09T14:30:00"
+          "postedAt": "2026-09-09T13:30:00"
         },
         {
           "title": "The Men\u2019s FIFA World Cup 2026\u2122 - Canada, Mexico and the United States, Olympics, and FIFA Women's World Cup\u2122 in 2031 are",
@@ -19413,12 +19413,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 8298,
           "paidImpr": 0,
           "orgImpr": 8298,
-          "views": 2609,
+          "views": 2594,
           "eng": 120,
           "er": 1.45,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503484588363665408",
-          "postedAt": "2026-09-09T14:30:00"
+          "postedAt": "2026-09-09T13:30:00"
         },
         {
           "title": "The Men\u2019s World Cup, Olympics, and Women's World Cup in 2031 are all positive tailwinds for U.S. soccer.\u2060 \u2060 Drew Weather",
@@ -19433,7 +19433,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.64,
           "spend": 626.0,
           "url": "https://www.instagram.com/p/DdHe87ACA8z/",
-          "postedAt": "2026-09-10T14:33:00"
+          "postedAt": "2026-09-10T13:33:00"
         },
         {
           "title": "Drew Weatherford is a big believer in youth sports streaming.  The former FSU QB and founding partner at Weatherford Cap",
@@ -19448,22 +19448,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.45,
           "spend": 124.14,
           "url": "https://twitter.com/FOS/status/2100321323826528539",
-          "postedAt": "2026-09-16T16:30:00"
+          "postedAt": "2026-09-16T15:30:00"
         },
         {
           "title": "Drew Weatherford is a big believer in youth sports streaming.  The former Florida State University quarterback and found",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 10625,
+          "impr": 10624,
           "paidImpr": 0,
-          "orgImpr": 10625,
-          "views": 3988,
+          "orgImpr": 10624,
+          "views": 3968,
           "eng": 280,
           "er": 2.64,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506040149395365890",
-          "postedAt": "2026-09-16T16:30:00"
+          "postedAt": "2026-09-16T15:30:00"
         },
         {
           "title": "Drew Weatherford is a big believer in youth sports streaming",
@@ -19478,7 +19478,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.06,
           "spend": 99.77,
           "url": "https://www.youtube.com/shorts/oAeMm-FGaa8",
-          "postedAt": "2026-09-16T17:30:00"
+          "postedAt": "2026-09-16T16:30:00"
         },
         {
           "title": "Drew Weatherford is a big believer in youth sports streaming.\u2028\u2028The former FSU quarterback and founding partner at Weathe",
@@ -19493,22 +19493,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.07,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7686186199052045599",
-          "postedAt": "2026-09-16T17:30:00"
+          "postedAt": "2026-09-16T16:30:00"
         },
         {
           "title": "Drew Weatherford is a big believer in youth sports streaming.\u2060 \u2060 The former FSU quarterback and founding partner at Weat",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 74188,
+          "impr": 74197,
           "paidImpr": 55789,
-          "orgImpr": 18399,
-          "views": 74568,
-          "eng": 4478,
+          "orgImpr": 18408,
+          "views": 74577,
+          "eng": 4479,
           "er": 6.04,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/DdXQTg2DrU-/",
-          "postedAt": "2026-09-16T17:33:00"
+          "postedAt": "2026-09-16T16:33:00"
         }
       ],
       "topPosts": [
@@ -19516,14 +19516,14 @@ window.EPISODES_BY_CAMPAIGN = {
           "quote": "Drew Weatherford is a big believer in youth sports streaming.\u2060 \u2060 The former FSU quarterbac",
           "platform": "Instagram",
           "er": 6.01,
-          "reach": 74568,
+          "reach": 74577,
           "url": "https://www.instagram.com/p/DdXQTg2DrU-/"
         },
         {
           "quote": "\"The global sports market is massive and under penetrated from a private capital standpoin",
           "platform": "LinkedIn",
           "er": 2.95,
-          "reach": 3513,
+          "reach": 3493,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503119102698233856"
         }
       ],
@@ -19543,8 +19543,8 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Ryan Smith",
       "date": "TBD",
       "total": {
-        "impr": 1968201,
-        "views": 476269,
+        "impr": 1968256,
+        "views": 475960,
         "er": 1.08,
         "eng": 51098,
         "spend": 3733.31
@@ -19556,7 +19556,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1363201,
           "paidImpr": 1245305,
           "orgImpr": 117896,
-          "views": 30413,
+          "views": 30454,
           "eng": 3900,
           "paidEng": 3630,
           "orgEng": 270,
@@ -19568,10 +19568,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 326442,
+          "impr": 326445,
           "paidImpr": 266271,
-          "orgImpr": 60171,
-          "views": 324712,
+          "orgImpr": 60174,
+          "views": 324715,
           "eng": 10711,
           "paidEng": 0,
           "orgEng": 1930,
@@ -19601,7 +19601,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 86076,
           "paidImpr": 78653,
           "orgImpr": 7423,
-          "views": 82375,
+          "views": 82379,
           "eng": 4975,
           "paidEng": 4874,
           "orgEng": 101,
@@ -19628,10 +19628,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "LinkedIn",
           "distKind": "organic",
-          "impr": 26388,
+          "impr": 26421,
           "paidImpr": 0,
-          "orgImpr": 26388,
-          "views": 8950,
+          "orgImpr": 26421,
+          "views": 8574,
           "eng": 506,
           "paidEng": 0,
           "orgEng": 506,
@@ -19643,14 +19643,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 3104,
+          "impr": 3123,
           "paidImpr": 0,
-          "orgImpr": 3104,
-          "views": 3104,
+          "orgImpr": 3123,
+          "views": 3123,
           "eng": 67,
           "paidEng": 0,
           "orgEng": 67,
-          "er": 2.16,
+          "er": 2.15,
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 3
@@ -19665,12 +19665,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1363201,
           "paidImpr": 1245305,
           "orgImpr": 117896,
-          "views": 30413,
+          "views": 30454,
           "eng": 3900,
           "er": 0.29,
           "spend": 797.5,
           "url": "https://youtu.be/3adoVU_UAEs",
-          "postedAt": "2026-09-22T10:00:00"
+          "postedAt": "2026-09-22T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep17: Ryan Smith (pre-roll)",
@@ -19692,15 +19692,15 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 1589,
+          "impr": 1607,
           "paidImpr": 0,
-          "orgImpr": 1589,
-          "views": 1589,
+          "orgImpr": 1607,
+          "views": 1607,
           "eng": 29,
-          "er": 1.83,
+          "er": 1.8,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7688395751696682253",
-          "postedAt": "2026-09-22T12:22:00"
+          "postedAt": "2026-09-22T11:22:00"
         },
         {
           "title": "\u201cThis is my childhood team that I grew up cheering for\u2026 It\u2019s not for sale.\u201d  Jazz owner @RyanQualtrics tells FOS about h",
@@ -19715,22 +19715,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.96,
           "spend": 97.7,
           "url": "https://twitter.com/FOS/status/2102435253906497559",
-          "postedAt": "2026-09-22T12:30:00"
+          "postedAt": "2026-09-22T11:30:00"
         },
         {
           "title": "\u201cThis is my childhood team that I grew up cheering for\u2026 It\u2019s not for sale.\u201d  Utah Jazz owner Ryan Smith tells FOS about ",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 11559,
+          "impr": 11590,
           "paidImpr": 0,
-          "orgImpr": 11559,
-          "views": 4396,
+          "orgImpr": 11590,
+          "views": 4060,
           "eng": 190,
           "er": 1.64,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508193098477240321",
-          "postedAt": "2026-09-22T12:30:00"
+          "postedAt": "2026-09-22T11:30:00"
         },
         {
           "title": "Why NBA valuations aren\u2019t the only thing that matter for owners",
@@ -19745,7 +19745,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 6.06,
           "spend": 100.21,
           "url": "https://www.youtube.com/shorts/ya7r5eTcyVQ",
-          "postedAt": "2026-09-22T14:16:00"
+          "postedAt": "2026-09-22T13:16:00"
         },
         {
           "title": "\u201cThis is my childhood team that I grew up cheering for\u2026 It\u2019s not for sale.\u201d\u2060 \u2060 Jazz owner Ryan Smith tells FOS about his",
@@ -19760,7 +19760,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.58,
           "spend": 596.0,
           "url": "https://www.instagram.com/p/DdmmNOtjA4x/",
-          "postedAt": "2026-09-22T16:33:00"
+          "postedAt": "2026-09-22T15:33:00"
         },
         {
           "title": "\u201cIt required different timing than I thought.\u201d  Jazz owner @RyanQualtrics tells FOS that he almost bought the Timberwolv",
@@ -19775,7 +19775,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.6,
           "spend": 121.7,
           "url": "https://twitter.com/FOS/status/2102865592688480557",
-          "postedAt": "2026-09-23T17:00:00"
+          "postedAt": "2026-09-23T16:00:00"
         },
         {
           "title": "Why the Jazz owner almost bought the Timberwolves",
@@ -19785,12 +19785,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 29151,
           "paidImpr": 25112,
           "orgImpr": 4039,
-          "views": 26738,
+          "views": 26741,
           "eng": 1950,
           "er": 6.69,
           "spend": 100.0,
           "url": "https://www.youtube.com/shorts/hVNo0i4Tbk4",
-          "postedAt": "2026-09-23T17:08:00"
+          "postedAt": "2026-09-23T16:08:00"
         },
         {
           "title": "\u201cIt required different timing than I thought.\u201d  Utah Jazz owner Ryan Smith tells FOS that he almost bought the Minnesota",
@@ -19800,12 +19800,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 10267,
           "paidImpr": 0,
           "orgImpr": 10267,
-          "views": 3314,
+          "views": 3285,
           "eng": 260,
           "er": 2.53,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508628468633538560",
-          "postedAt": "2026-09-23T18:30:00"
+          "postedAt": "2026-09-23T17:30:00"
         },
         {
           "title": "\u201cIt required different timing than I thought.\u201d Jazz owner Ryan Smith tells FOS that he almost bought the Timberwolves, b",
@@ -19820,22 +19820,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.19,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7688841263205911839",
-          "postedAt": "2026-09-23T19:00:00"
+          "postedAt": "2026-09-23T18:00:00"
         },
         {
           "title": "\u201cIt required different timing than I thought.\u201d\u2060 \u2060 Jazz owner Ryan Smith tells FOS that he almost bought the Timberwolves",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 135314,
+          "impr": 135317,
           "paidImpr": 109368,
-          "orgImpr": 25946,
-          "views": 133695,
+          "orgImpr": 25949,
+          "views": 133698,
           "eng": 4114,
           "er": 3.04,
           "spend": 597.0,
           "url": "https://www.instagram.com/p/Ddr6HWHCX9g/",
-          "postedAt": "2026-09-24T18:03:00"
+          "postedAt": "2026-09-24T17:03:00"
         },
         {
           "title": "\u201cWhat can we do with sports to build the state of Utah?\u201d\u2060 \u2060 Jazz owner Ryan Smith tells FOS about the ability you have w",
@@ -19850,7 +19850,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 6.99,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/Dd7OHP4FYkg/",
-          "postedAt": "2026-09-30T16:46:00"
+          "postedAt": "2026-09-30T15:46:00"
         },
         {
           "title": "\u201cWhat can we do with sports to build the state of Utah?\u201d  Jazz owner Ryan Smith tells FOS about the ability you have wit",
@@ -19865,7 +19865,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.34,
           "spend": 124.5,
           "url": "https://twitter.com/FOS/status/2105399786555969702",
-          "postedAt": "2026-09-30T16:50:00"
+          "postedAt": "2026-09-30T15:50:00"
         },
         {
           "title": "How the Jazz are revitalizing Utah",
@@ -19875,42 +19875,42 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 29893,
           "paidImpr": 27462,
           "orgImpr": 2431,
-          "views": 28671,
+          "views": 28672,
           "eng": 1388,
           "er": 4.64,
           "spend": 99.87,
           "url": "https://www.youtube.com/shorts/Xtiv6e_5hfA",
-          "postedAt": "2026-09-30T17:00:00"
+          "postedAt": "2026-09-30T16:00:00"
         },
         {
           "title": "\u201cWhat can we do with sports to build the state of Utah?\u201d Jazz owner Ryan Smith tells FOS about the ability you have with",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 830,
+          "impr": 831,
           "paidImpr": 0,
-          "orgImpr": 830,
-          "views": 830,
+          "orgImpr": 831,
+          "views": 831,
           "eng": 23,
           "er": 2.77,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7691430981110091038",
-          "postedAt": "2026-09-30T17:10:00"
+          "postedAt": "2026-09-30T16:10:00"
         },
         {
           "title": "\u201cWhat can we do with sports to build the state of Utah?\u201d  Utah Jazz owner Ryan Smith tells FOS about the ability you hav",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 4562,
+          "impr": 4564,
           "paidImpr": 0,
-          "orgImpr": 4562,
-          "views": 1240,
+          "orgImpr": 4564,
+          "views": 1229,
           "eng": 56,
           "er": 1.23,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7511163880371417088",
-          "postedAt": "2026-09-30T18:30:00"
+          "postedAt": "2026-09-30T17:30:00"
         }
       ],
       "topPosts": [
@@ -19925,7 +19925,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "quote": "\u201cIt required different timing than I thought.\u201d\u2060 \u2060 Jazz owner Ryan Smith tells FOS that he ",
           "platform": "Instagram",
           "er": 3.08,
-          "reach": 133695,
+          "reach": 133698,
           "url": "https://www.instagram.com/p/Ddr6HWHCX9g/"
         }
       ],
@@ -19945,9 +19945,9 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Blake Griffin",
       "date": "Oct 2026",
       "total": {
-        "impr": 2143382,
-        "views": 771699,
-        "er": 1.62,
+        "impr": 2144544,
+        "views": 593604,
+        "er": 1.61,
         "eng": 64380,
         "spend": 4049.33
       },
@@ -19955,10 +19955,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 1304159,
+          "impr": 1305060,
           "paidImpr": 1289841,
-          "orgImpr": 14318,
-          "views": 21375,
+          "orgImpr": 15219,
+          "views": 21420,
           "eng": 6572,
           "paidEng": 6532,
           "orgEng": 40,
@@ -19970,10 +19970,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 394670,
+          "impr": 394673,
           "paidImpr": 364727,
-          "orgImpr": 29943,
-          "views": 389741,
+          "orgImpr": 29946,
+          "views": 389744,
           "eng": 16751,
           "paidEng": 0,
           "orgEng": 432,
@@ -20000,14 +20000,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 132623,
+          "impr": 132876,
           "paidImpr": 127991,
-          "orgImpr": 4632,
-          "views": 129388,
+          "orgImpr": 4885,
+          "views": 129392,
           "eng": 8930,
           "paidEng": 8848,
           "orgEng": 82,
-          "er": 6.73,
+          "er": 6.72,
           "cpm": 3.85,
           "spend": 493.38,
           "posts": 3
@@ -20015,10 +20015,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "LinkedIn",
           "distKind": "organic",
-          "impr": 58497,
+          "impr": 58498,
           "paidImpr": 0,
-          "orgImpr": 58497,
-          "views": 201327,
+          "orgImpr": 58498,
+          "views": 23176,
           "eng": 1164,
           "paidEng": 0,
           "orgEng": 1164,
@@ -20045,10 +20045,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 3293,
+          "impr": 3297,
           "paidImpr": 0,
-          "orgImpr": 3293,
-          "views": 3293,
+          "orgImpr": 3297,
+          "views": 3297,
           "eng": 169,
           "paidEng": 0,
           "orgEng": 169,
@@ -20064,15 +20064,15 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 1304159,
+          "impr": 1305060,
           "paidImpr": 1289841,
-          "orgImpr": 14318,
-          "views": 21375,
+          "orgImpr": 15219,
+          "views": 21420,
           "eng": 6572,
           "er": 0.5,
           "spend": 797.08,
           "url": "https://youtu.be/jeFmhcOtRzo",
-          "postedAt": "2026-10-20T15:00:00"
+          "postedAt": "2026-10-20T14:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep18: Blake Griffin (pre-roll)",
@@ -20102,52 +20102,52 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.21,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2112642511302783167",
-          "postedAt": "2026-10-20T16:30:00"
+          "postedAt": "2026-10-20T15:30:00"
         },
         {
           "title": "\u201cI think it's incredible that athletes are getting paid. I think that's the right move.\u201d  Former National Basketball Ass",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 38603,
+          "impr": 38602,
           "paidImpr": 0,
-          "orgImpr": 38603,
-          "views": 123256,
+          "orgImpr": 38602,
+          "views": 16219,
           "eng": 808,
           "er": 2.09,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518401003914678272",
-          "postedAt": "2026-10-20T16:30:00"
+          "postedAt": "2026-10-20T15:30:00"
         },
         {
           "title": "Blake Griffin on NIL and College Sports",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 27117,
+          "impr": 27162,
           "paidImpr": 25074,
-          "orgImpr": 2043,
-          "views": 26104,
+          "orgImpr": 2088,
+          "views": 26106,
           "eng": 1899,
-          "er": 7.0,
+          "er": 6.99,
           "spend": 99.89,
           "url": "https://www.youtube.com/shorts/GTdq6MgvvL4",
-          "postedAt": "2026-10-20T16:30:00"
+          "postedAt": "2026-10-20T15:30:00"
         },
         {
           "title": "\u201cI think it's incredible that athletes are getting paid. I think that's the right move.\u201d Blake Griffin shares his perspe",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 1006,
+          "impr": 1007,
           "paidImpr": 0,
-          "orgImpr": 1006,
-          "views": 1006,
+          "orgImpr": 1007,
+          "views": 1007,
           "eng": 53,
-          "er": 5.27,
+          "er": 5.26,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7698849938096016654",
-          "postedAt": "2026-10-20T16:30:00"
+          "postedAt": "2026-10-20T15:30:00"
         },
         {
           "title": "Full episode of Portfolio Players with Blake Griffin:",
@@ -20162,22 +20162,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.05,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2112643972724400487",
-          "postedAt": "2026-10-20T16:35:00"
+          "postedAt": "2026-10-20T15:35:00"
         },
         {
           "title": "\u201cI think it's incredible that athletes are getting paid. I think that's the right move.\u201d\u2060 \u2060 Blake Griffin shares his per",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 185581,
+          "impr": 185583,
           "paidImpr": 177734,
-          "orgImpr": 7847,
-          "views": 183000,
+          "orgImpr": 7849,
+          "views": 183002,
           "eng": 3030,
           "er": 1.63,
           "spend": 749.0,
           "url": "https://www.instagram.com/p/DevBEFREf_Y/",
-          "postedAt": "2026-10-20T19:33:00"
+          "postedAt": "2026-10-20T18:33:00"
         },
         {
           "title": "\u201cWhat\u2019s so fun about being in the investing world is just seeing the things that come across our desk and seeing what\u2019s ",
@@ -20192,22 +20192,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.95,
           "spend": 553.0,
           "url": "https://www.instagram.com/p/DexDh3llHo-/",
-          "postedAt": "2026-10-21T14:33:00"
+          "postedAt": "2026-10-21T13:33:00"
         },
         {
           "title": "How Blake Griffin Got Into Investing",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 81043,
+          "impr": 81051,
           "paidImpr": 80140,
-          "orgImpr": 903,
+          "orgImpr": 911,
           "views": 80141,
           "eng": 5511,
           "er": 6.8,
           "spend": 293.78,
           "url": "https://www.youtube.com/shorts/gEnNlT_DxoA",
-          "postedAt": "2026-10-21T16:30:00"
+          "postedAt": "2026-10-21T15:30:00"
         },
         {
           "title": "\u201cWhat\u2019s so fun about being in the investing world is just seeing the things that come across our desk and seeing what\u2019s ",
@@ -20222,37 +20222,37 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.12,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2113004898543419667",
-          "postedAt": "2026-10-21T16:30:00"
+          "postedAt": "2026-10-21T15:30:00"
         },
         {
           "title": "\u201cWhat\u2019s so fun about being in the investing world is just seeing the things that come across our desk and seeing what\u2019s ",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 5494,
+          "impr": 5495,
           "paidImpr": 0,
-          "orgImpr": 5494,
-          "views": 7646,
+          "orgImpr": 5495,
+          "views": 1436,
           "eng": 49,
           "er": 0.89,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518724332781576192",
-          "postedAt": "2026-10-21T16:30:00"
+          "postedAt": "2026-10-21T15:30:00"
         },
         {
           "title": "\u201cWhat\u2019s so fun about being in the investing world is just seeing the things that come across our desk and seeing what\u2019s ",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 503,
+          "impr": 504,
           "paidImpr": 0,
-          "orgImpr": 503,
-          "views": 503,
+          "orgImpr": 504,
+          "views": 504,
           "eng": 10,
-          "er": 1.99,
+          "er": 1.98,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7699176537957960974",
-          "postedAt": "2026-10-21T16:30:00"
+          "postedAt": "2026-10-21T15:30:00"
         },
         {
           "title": "Full conversation with Blake Griffin:  - Year 2 with Amazon's NBA crew - NIL chaos in college sports - Golf, pickleball,",
@@ -20267,7 +20267,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.05,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2113008739091415228",
-          "postedAt": "2026-10-21T16:45:00"
+          "postedAt": "2026-10-21T15:45:00"
         },
         {
           "title": "\u201cI think the NBA is sort of the obvious answer.\u201d  @blakegriffin23 explains why NBA ownership would be a natural fit and ",
@@ -20282,67 +20282,67 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.25,
           "spend": 111.92,
           "url": "https://twitter.com/FOS/status/2115534070222328255",
-          "postedAt": "2026-10-28T16:00:00"
+          "postedAt": "2026-10-28T15:00:00"
         },
         {
           "title": "\u201cI think the NBA is sort of the obvious answer.\u201d \u00a0 Blake Griffin explains why NBA ownership would be a natural fit and h",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 1784,
+          "impr": 1786,
           "paidImpr": 0,
-          "orgImpr": 1784,
-          "views": 1784,
+          "orgImpr": 1786,
+          "views": 1786,
           "eng": 106,
           "er": 5.94,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7701810996633128206",
-          "postedAt": "2026-10-28T16:00:00"
+          "postedAt": "2026-10-28T15:00:00"
         },
         {
           "title": "Why Blake Griffin Wants to Own an NBA Team",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 24463,
+          "impr": 24663,
           "paidImpr": 22777,
-          "orgImpr": 1686,
-          "views": 23143,
+          "orgImpr": 1886,
+          "views": 23145,
           "eng": 1520,
-          "er": 6.21,
+          "er": 6.16,
           "spend": 99.71,
           "url": "https://www.youtube.com/shorts/evpDnlTLq-w",
-          "postedAt": "2026-10-28T16:30:00"
+          "postedAt": "2026-10-28T15:30:00"
         },
         {
           "title": "\u201cI think the NBA is sort of the obvious answer.\u201d  Blake Griffin discusses the appeal of National Basketball Association ",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 14400,
+          "impr": 14401,
           "paidImpr": 0,
-          "orgImpr": 14400,
-          "views": 70425,
+          "orgImpr": 14401,
+          "views": 5521,
           "eng": 307,
           "er": 2.13,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521295458787545088",
-          "postedAt": "2026-10-28T16:30:00"
+          "postedAt": "2026-10-28T15:30:00"
         },
         {
           "title": "\u201cI think the NBA is sort of the obvious answer.\u201d\u2060 \u2060 Blake Griffin explains why NBA ownership would be a natural fit and ",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 93443,
+          "impr": 93444,
           "paidImpr": 77225,
-          "orgImpr": 16218,
-          "views": 92893,
+          "orgImpr": 16219,
+          "views": 92894,
           "eng": 11461,
           "er": 12.27,
           "spend": 598.0,
           "url": "https://www.instagram.com/p/DfDkESMD2nc/",
-          "postedAt": "2026-10-28T19:03:00"
+          "postedAt": "2026-10-28T18:03:00"
         }
       ],
       "topPosts": [
@@ -20350,14 +20350,14 @@ window.EPISODES_BY_CAMPAIGN = {
           "quote": "\u201cI think the NBA is sort of the obvious answer.\u201d\u2060 \u2060 Blake Griffin explains why NBA ownersh",
           "platform": "Instagram",
           "er": 12.34,
-          "reach": 92893,
+          "reach": 92894,
           "url": "https://www.instagram.com/p/DfDkESMD2nc/"
         },
         {
           "quote": "\u201cI think the NBA is sort of the obvious answer.\u201d \u00a0 Blake Griffin explains why NBA ownershi",
           "platform": "TikTok",
           "er": 5.94,
-          "reach": 1784,
+          "reach": 1786,
           "url": "https://tiktok.com/@frontofficesports/video/7701810996633128206"
         }
       ],
@@ -20377,23 +20377,23 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Jeremy Bloom",
       "date": "Nov 3",
       "total": {
-        "impr": 1791667,
-        "views": 588993,
+        "impr": 1792144,
+        "views": 487002,
         "er": 1.12,
-        "eng": 57678,
+        "eng": 57679,
         "spend": 3666.5
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 1099836,
+          "impr": 1100173,
           "paidImpr": 1094152,
-          "orgImpr": 5684,
-          "views": 16000,
-          "eng": 3018,
+          "orgImpr": 6021,
+          "views": 16013,
+          "eng": 3019,
           "paidEng": 2984,
-          "orgEng": 34,
+          "orgEng": 35,
           "er": 0.27,
           "cpm": 0.73,
           "spend": 798.13,
@@ -20402,10 +20402,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 385094,
+          "impr": 385098,
           "paidImpr": 358616,
-          "orgImpr": 26478,
-          "views": 379714,
+          "orgImpr": 26482,
+          "views": 379718,
           "eng": 13725,
           "paidEng": 0,
           "orgEng": 619,
@@ -20417,10 +20417,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "X",
           "distKind": "organic+boosted",
-          "impr": 174812,
+          "impr": 174843,
           "paidImpr": 137719,
-          "orgImpr": 37093,
-          "views": 4299,
+          "orgImpr": 37124,
+          "views": 4312,
           "eng": 297,
           "paidEng": 259,
           "orgEng": 39,
@@ -20432,14 +20432,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 64831,
+          "impr": 64902,
           "paidImpr": 63235,
-          "orgImpr": 1596,
-          "views": 48815,
+          "orgImpr": 1667,
+          "views": 48733,
           "eng": 2119,
           "paidEng": 2085,
           "orgEng": 34,
-          "er": 3.27,
+          "er": 3.26,
           "cpm": 3.16,
           "spend": 199.96,
           "posts": 3
@@ -20462,10 +20462,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "LinkedIn",
           "distKind": "organic",
-          "impr": 18917,
+          "impr": 18945,
           "paidImpr": 0,
-          "orgImpr": 18917,
-          "views": 108090,
+          "orgImpr": 18945,
+          "views": 6145,
           "eng": 378,
           "paidEng": 0,
           "orgEng": 378,
@@ -20477,14 +20477,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 1564,
+          "impr": 1570,
           "paidImpr": 0,
-          "orgImpr": 1564,
-          "views": 1564,
+          "orgImpr": 1570,
+          "views": 1570,
           "eng": 47,
           "paidEng": 0,
           "orgEng": 47,
-          "er": 3.01,
+          "er": 2.99,
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 2
@@ -20496,15 +20496,15 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 1099836,
+          "impr": 1100173,
           "paidImpr": 1094152,
-          "orgImpr": 5684,
-          "views": 16000,
-          "eng": 3018,
+          "orgImpr": 6021,
+          "views": 16013,
+          "eng": 3019,
           "er": 0.27,
           "spend": 798.13,
           "url": "https://youtu.be/5ui3ZgEZczg",
-          "postedAt": "2026-11-03T10:00:00"
+          "postedAt": "2026-11-03T09:00:00"
         },
         {
           "title": "Portfolio Players S3 Ep19: Jeremy Bloom (pre-roll)",
@@ -20526,30 +20526,30 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 1205,
+          "impr": 1207,
           "paidImpr": 0,
-          "orgImpr": 1205,
-          "views": 1205,
+          "orgImpr": 1207,
+          "views": 1207,
           "eng": 22,
-          "er": 1.83,
+          "er": 1.82,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7704058224474918175",
-          "postedAt": "2026-11-03T16:20:00"
+          "postedAt": "2026-11-03T15:20:00"
         },
         {
           "title": "\u201cThe X Games has always been counterculture, and that's part of the beauty of this.\u201d  X Games CEO Jeremy Bloom explains ",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 6384,
+          "impr": 6386,
           "paidImpr": 0,
-          "orgImpr": 6384,
-          "views": 33506,
+          "orgImpr": 6386,
+          "views": 1928,
           "eng": 72,
           "er": 1.13,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523495901143912448",
-          "postedAt": "2026-11-03T16:27:00"
+          "postedAt": "2026-11-03T15:27:00"
         },
         {
           "title": "\u201cThe X Games has always been counterculture, and that's part of the beauty of this.\u201d  X Games CEO @JeremyBloom11 explain",
@@ -20564,22 +20564,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.15,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2117731042731680181",
-          "postedAt": "2026-11-03T16:30:00"
+          "postedAt": "2026-11-03T15:30:00"
         },
         {
           "title": "Why X Games Athletes Are Becoming Owners",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 439,
+          "impr": 454,
           "paidImpr": 24,
-          "orgImpr": 415,
-          "views": 544,
+          "orgImpr": 430,
+          "views": 545,
           "eng": 6,
-          "er": 1.37,
+          "er": 1.32,
           "spend": 0.19,
           "url": "https://www.youtube.com/shorts/GzXJpnhZMrE",
-          "postedAt": "2026-11-03T16:30:00"
+          "postedAt": "2026-11-03T15:30:00"
         },
         {
           "title": "\u201cThe X Games has always been counterculture, and that's part of the beauty of this.\u201d\u2060 \u2060 X Games CEO Jeremy Bloom explain",
@@ -20594,22 +20594,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 4.33,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/DfTA3a-CcvL/",
-          "postedAt": "2026-11-03T18:03:00"
+          "postedAt": "2026-11-03T17:03:00"
         },
         {
           "title": "\u201cThese are value creators, these are company makers.\u201d X Games CEO Jeremy Bloom explains how the right investment partner",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 359,
+          "impr": 363,
           "paidImpr": 0,
-          "orgImpr": 359,
-          "views": 359,
+          "orgImpr": 363,
+          "views": 363,
           "eng": 25,
-          "er": 6.96,
+          "er": 6.89,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7704426053241965838",
-          "postedAt": "2026-11-04T16:08:00"
+          "postedAt": "2026-11-04T15:08:00"
         },
         {
           "title": "\u201cThese are value creators, these are company makers.\u201d  X Games CEO Jeremy Bloom explains how the right investment partne",
@@ -20624,37 +20624,37 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.15,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2118093431343817109",
-          "postedAt": "2026-11-04T16:30:00"
+          "postedAt": "2026-11-04T15:30:00"
         },
         {
           "title": "How Jeremy Bloom Is Building the Future of the X Games",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 24852,
+          "impr": 24873,
           "paidImpr": 24353,
-          "orgImpr": 499,
-          "views": 24353,
+          "orgImpr": 520,
+          "views": 24265,
           "eng": 1006,
-          "er": 4.05,
+          "er": 4.04,
           "spend": 99.86,
           "url": "https://www.youtube.com/shorts/rreY3i2GsDo",
-          "postedAt": "2026-11-04T16:30:00"
+          "postedAt": "2026-11-04T15:30:00"
         },
         {
           "title": "\u201cThese are value creators, these are company makers.\u201d  X Games CEO Jeremy Bloom explains how the right investment partne",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 6404,
+          "impr": 6406,
           "paidImpr": 0,
-          "orgImpr": 6404,
-          "views": 37912,
+          "orgImpr": 6406,
+          "views": 2114,
           "eng": 145,
           "er": 2.26,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523847654628462592",
-          "postedAt": "2026-11-04T16:30:00"
+          "postedAt": "2026-11-04T15:30:00"
         },
         {
           "title": "\u201cThese are value creators, these are company makers.\u201d\u2060 \u2060 X Games CEO Jeremy Bloom explains how the right investment part",
@@ -20669,82 +20669,82 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.88,
           "spend": 598.0,
           "url": "https://www.instagram.com/p/DfVbRLuCKld/",
-          "postedAt": "2026-11-04T16:33:00"
+          "postedAt": "2026-11-04T15:33:00"
         },
         {
           "title": "\u201cThe X Games has always been bigger than just the sports.\u201d  X Games CEO Jeremy Bloom discusses the brand\u2019s influence on ",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 122683,
+          "impr": 122687,
           "paidImpr": 110175,
-          "orgImpr": 12508,
-          "views": 120391,
+          "orgImpr": 12512,
+          "views": 120395,
           "eng": 4145,
           "er": 3.38,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/DfnAO9Thm25/",
-          "postedAt": "2026-11-11T12:21:00"
+          "postedAt": "2026-11-11T11:21:00"
         },
         {
           "title": "\u201cThe X Games has always been bigger than just the sports.\u201d  X Games CEO @JeremyBloom11 discusses the brand's influence o",
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 35673,
+          "impr": 35702,
           "paidImpr": 26124,
-          "orgImpr": 9549,
-          "views": 1136,
+          "orgImpr": 9578,
+          "views": 1149,
           "eng": 98,
           "er": 0.27,
           "spend": 124.87,
           "url": "https://twitter.com/FOS/status/2120592398799520113",
-          "postedAt": "2026-11-11T14:00:00"
+          "postedAt": "2026-11-11T13:00:00"
         },
         {
           "title": "How the X Games Is Bringing Fans Back to Action Sports",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 39540,
+          "impr": 39575,
           "paidImpr": 38858,
-          "orgImpr": 682,
-          "views": 23918,
+          "orgImpr": 717,
+          "views": 23923,
           "eng": 1107,
           "er": 2.8,
           "spend": 99.91,
           "url": "https://www.youtube.com/shorts/M1lRk0Tu4WY",
-          "postedAt": "2026-11-11T14:30:00"
+          "postedAt": "2026-11-11T13:30:00"
         },
         {
           "title": "Full episode with Bloom including:  - The future of the X Games  - Why he won\u2019t donate to college NIL programs  - What t",
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 6620,
+          "impr": 6622,
           "paidImpr": 0,
-          "orgImpr": 6620,
+          "orgImpr": 6622,
           "views": 0,
           "eng": 1,
           "er": 0.02,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2120603893830955065",
-          "postedAt": "2026-11-11T14:45:00"
+          "postedAt": "2026-11-11T13:45:00"
         },
         {
           "title": "\u201cThe X Games has always been bigger than just the sports.\u201d  X Games CEO Jeremy Bloom discusses the brand's influence on ",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 6129,
+          "impr": 6153,
           "paidImpr": 0,
-          "orgImpr": 6129,
-          "views": 36672,
+          "orgImpr": 6153,
+          "views": 2103,
           "eng": 161,
-          "er": 2.63,
+          "er": 2.62,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526333834255253504",
-          "postedAt": "2026-11-11T16:30:00"
+          "postedAt": "2026-11-11T15:30:00"
         }
       ],
       "topPosts": [
@@ -20759,7 +20759,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "quote": "\u201cThe X Games has always been bigger than just the sports.\u201d  X Games CEO Jeremy Bloom discu",
           "platform": "Instagram",
           "er": 3.44,
-          "reach": 120391,
+          "reach": 120395,
           "url": "https://www.instagram.com/p/DfnAO9Thm25/"
         }
       ],
@@ -20779,23 +20779,23 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Tracy McGrady",
       "date": "Nov 17",
       "total": {
-        "impr": 1917304,
-        "views": 681629,
-        "er": 2.67,
-        "eng": 72894,
-        "spend": 3615.21
+        "impr": 1958187,
+        "views": 521982,
+        "er": 2.69,
+        "eng": 74343,
+        "spend": 3754.96
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 829087,
+          "impr": 829582,
           "paidImpr": 823038,
-          "orgImpr": 6049,
-          "views": 47283,
-          "eng": 4585,
+          "orgImpr": 6544,
+          "views": 47317,
+          "eng": 4586,
           "paidEng": 4494,
-          "orgEng": 91,
+          "orgEng": 92,
           "er": 0.55,
           "cpm": 0.97,
           "spend": 794.49,
@@ -20819,31 +20819,31 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 362918,
-          "paidImpr": 329670,
-          "orgImpr": 33248,
-          "views": 355095,
-          "eng": 25874,
+          "impr": 385183,
+          "paidImpr": 351257,
+          "orgImpr": 33926,
+          "views": 376733,
+          "eng": 27069,
           "paidEng": 0,
-          "orgEng": 848,
-          "er": 7.13,
-          "cpm": 5.11,
-          "spend": 1685.0,
+          "orgEng": 859,
+          "er": 7.03,
+          "cpm": 5.12,
+          "spend": 1797.0,
           "posts": 3
         },
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 139815,
-          "paidImpr": 134844,
-          "orgImpr": 4971,
-          "views": 56800,
-          "eng": 5845,
-          "paidEng": 5671,
-          "orgEng": 174,
-          "er": 4.18,
-          "cpm": 2.02,
-          "spend": 271.82,
+          "impr": 156265,
+          "paidImpr": 150996,
+          "orgImpr": 5269,
+          "views": 60102,
+          "eng": 6067,
+          "paidEng": 5891,
+          "orgEng": 176,
+          "er": 3.88,
+          "cpm": 1.98,
+          "spend": 299.57,
           "posts": 3
         },
         {
@@ -20864,14 +20864,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "LinkedIn",
           "distKind": "organic",
-          "impr": 40418,
+          "impr": 42067,
           "paidImpr": 0,
-          "orgImpr": 40418,
-          "views": 200253,
-          "eng": 1131,
+          "orgImpr": 42067,
+          "views": 15608,
+          "eng": 1161,
           "paidEng": 0,
-          "orgEng": 1131,
-          "er": 2.8,
+          "orgEng": 1161,
+          "er": 2.76,
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 3
@@ -20879,14 +20879,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 1397,
+          "impr": 1421,
           "paidImpr": 0,
-          "orgImpr": 1397,
-          "views": 1397,
-          "eng": 100,
+          "orgImpr": 1421,
+          "views": 1421,
+          "eng": 101,
           "paidEng": 0,
-          "orgEng": 100,
-          "er": 7.16,
+          "orgEng": 101,
+          "er": 7.11,
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 3
@@ -20898,15 +20898,15 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 829087,
+          "impr": 829582,
           "paidImpr": 823038,
-          "orgImpr": 6049,
-          "views": 47283,
-          "eng": 4585,
+          "orgImpr": 6544,
+          "views": 47317,
+          "eng": 4586,
           "er": 0.55,
           "spend": 794.49,
           "url": "https://youtu.be/P-yjyUFiZxY",
-          "postedAt": "2026-11-17T10:48:00"
+          "postedAt": "2026-11-17T09:48:00"
         },
         {
           "title": "Portfolio Players S3 Ep20: Tracy McGrady (pre-roll)",
@@ -20936,67 +20936,67 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 1.25,
           "spend": 125.0,
           "url": "https://twitter.com/FOS/status/2122774273903243626",
-          "postedAt": "2026-11-17T14:30:00"
+          "postedAt": "2026-11-17T13:30:00"
         },
         {
           "title": "Tracy McGrady on basketball\u2019s growth in China",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 46391,
+          "impr": 46463,
           "paidImpr": 45346,
-          "orgImpr": 1045,
-          "views": 21869,
+          "orgImpr": 1117,
+          "views": 21878,
           "eng": 2278,
-          "er": 4.91,
+          "er": 4.9,
           "spend": 99.92,
           "url": "https://www.youtube.com/shorts/BZgjKP90TO8",
-          "postedAt": "2026-11-17T14:30:00"
+          "postedAt": "2026-11-17T13:30:00"
         },
         {
           "title": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and just how it changed.\u201d  Tracy ",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 10814,
+          "impr": 10818,
           "paidImpr": 0,
-          "orgImpr": 10814,
-          "views": 61121,
+          "orgImpr": 10818,
+          "views": 3772,
           "eng": 200,
           "er": 1.85,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528511170287271938",
-          "postedAt": "2026-11-17T14:30:00"
+          "postedAt": "2026-11-17T13:30:00"
         },
         {
           "title": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and just how it changed.\u201d\u2060 \u2060 Trac",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 131689,
+          "impr": 131699,
           "paidImpr": 123054,
-          "orgImpr": 8635,
-          "views": 129266,
+          "orgImpr": 8645,
+          "views": 129276,
           "eng": 11100,
           "er": 8.43,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/Df2r2-xip7C/",
-          "postedAt": "2026-11-17T14:33:00"
+          "postedAt": "2026-11-17T13:33:00"
         },
         {
           "title": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and just how it changed.\u201d Tracy M",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 483,
+          "impr": 489,
           "paidImpr": 0,
-          "orgImpr": 483,
-          "views": 483,
-          "eng": 43,
-          "er": 8.9,
+          "orgImpr": 489,
+          "views": 489,
+          "eng": 44,
+          "er": 9.0,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7709271452536671519",
-          "postedAt": "2026-11-17T17:30:00"
+          "postedAt": "2026-11-17T16:30:00"
         },
         {
           "title": "\u201cThe opportunity came [to own] the Bills. I was like yes, this is perfect.\u201d  Tracy McGrady shares how he became a part-o",
@@ -21011,67 +21011,67 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.63,
           "spend": 124.73,
           "url": "https://twitter.com/FOS/status/2123136659348987957",
-          "postedAt": "2026-11-18T14:30:00"
+          "postedAt": "2026-11-18T13:30:00"
         },
         {
           "title": "How Tracy McGrady became an owner of the Bills",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 47237,
+          "impr": 47349,
           "paidImpr": 43925,
-          "orgImpr": 3312,
-          "views": 28975,
+          "orgImpr": 3424,
+          "views": 28988,
           "eng": 1795,
-          "er": 3.8,
+          "er": 3.79,
           "spend": 99.78,
           "url": "https://www.youtube.com/shorts/S1EM3NnyPoo",
-          "postedAt": "2026-11-18T14:30:00"
+          "postedAt": "2026-11-18T13:30:00"
         },
         {
           "title": "\u201cThe opportunity came \\[to own\\] the Bills. I was like yes, this is perfect.\u201d  Tracy McGrady shares how he became a part",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 25402,
+          "impr": 25408,
           "paidImpr": 0,
-          "orgImpr": 25402,
-          "views": 132224,
+          "orgImpr": 25408,
+          "views": 10014,
           "eng": 808,
           "er": 3.18,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528835081348530176",
-          "postedAt": "2026-11-18T14:30:00"
+          "postedAt": "2026-11-18T13:30:00"
         },
         {
           "title": "\u201cThe opportunity came [to own] the Bills. I was like yes, this is perfect.\u201d Tracy McGrady shares how he became a part-ow",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 543,
+          "impr": 555,
           "paidImpr": 0,
-          "orgImpr": 543,
-          "views": 543,
+          "orgImpr": 555,
+          "views": 555,
           "eng": 37,
-          "er": 6.81,
+          "er": 6.67,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7709527517534637342",
-          "postedAt": "2026-11-18T14:30:00"
+          "postedAt": "2026-11-18T13:30:00"
         },
         {
           "title": "\u201cThe opportunity came [to own] the Bills. I was like yes, this is perfect.\u201d\u2060 \u2060 Tracy McGrady shares how he became a part",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 133752,
+          "impr": 133821,
           "paidImpr": 114913,
-          "orgImpr": 18839,
-          "views": 131222,
-          "eng": 9501,
+          "orgImpr": 18908,
+          "views": 131291,
+          "eng": 9505,
           "er": 7.1,
           "spend": 599.0,
           "url": "https://www.instagram.com/p/Df5y-1xnFmd/",
-          "postedAt": "2026-11-18T19:33:00"
+          "postedAt": "2026-11-18T18:33:00"
         },
         {
           "title": "\u201cI grew up rooting for one team and wanting to go to that one school\u2026 Now it\u2019s \u2018hey man, how much money are you going to",
@@ -21086,67 +21086,67 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.57,
           "spend": 121.04,
           "url": "https://twitter.com/FOS/status/2126358027658010680",
-          "postedAt": "2026-11-27T11:50:00"
+          "postedAt": "2026-11-27T10:50:00"
         },
         {
           "title": "\u201cI grew up rooting for one team and wanting to go to that one school\u2026 Now it\u2019s \u2018hey man, how much money are you going to",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 4202,
+          "impr": 5841,
           "paidImpr": 0,
-          "orgImpr": 4202,
-          "views": 6908,
-          "eng": 123,
-          "er": 2.93,
+          "orgImpr": 5841,
+          "views": 1822,
+          "eng": 153,
+          "er": 2.62,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532120812922007553",
-          "postedAt": "2026-11-27T12:30:00"
+          "postedAt": "2026-11-27T11:30:00"
         },
         {
           "title": "\u201cI grew up rooting for one team and wanting to go to that one school\u2026 Now it\u2019s \u2018hey man, how much money are you going to",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 371,
+          "impr": 377,
           "paidImpr": 0,
-          "orgImpr": 371,
-          "views": 371,
+          "orgImpr": 377,
+          "views": 377,
           "eng": 20,
-          "er": 5.39,
+          "er": 5.31,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7712894336857345294",
-          "postedAt": "2026-11-27T12:30:00"
+          "postedAt": "2026-11-27T11:30:00"
         },
         {
           "title": "\u201cI grew up rooting for one team and wanting to go to that one school\u2026 Now it\u2019s \u2018hey man, how much money are you going to",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 97477,
-          "paidImpr": 91703,
-          "orgImpr": 5774,
-          "views": 94607,
-          "eng": 5273,
-          "er": 5.41,
-          "spend": 487.0,
+          "impr": 119663,
+          "paidImpr": 113290,
+          "orgImpr": 6373,
+          "views": 116166,
+          "eng": 6464,
+          "er": 5.4,
+          "spend": 599.0,
           "url": "https://www.instagram.com/p/DgQOEjeBBvB/",
-          "postedAt": "2026-11-27T12:33:00"
+          "postedAt": "2026-11-27T11:33:00"
         },
         {
           "title": "Tracy McGrady on how NIL changed youth sports",
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 46187,
-          "paidImpr": 45573,
-          "orgImpr": 614,
-          "views": 5956,
-          "eng": 1772,
-          "er": 3.84,
-          "spend": 72.12,
+          "impr": 62453,
+          "paidImpr": 61725,
+          "orgImpr": 728,
+          "views": 9236,
+          "eng": 1994,
+          "er": 3.19,
+          "spend": 99.87,
           "url": "https://www.youtube.com/shorts/ZpNgZ1TnQY8",
-          "postedAt": "2026-11-27T13:30:00"
+          "postedAt": "2026-11-27T12:30:00"
         }
       ],
       "topPosts": [
@@ -21154,25 +21154,25 @@ window.EPISODES_BY_CAMPAIGN = {
           "quote": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and",
           "platform": "Instagram",
           "er": 8.59,
-          "reach": 129266,
+          "reach": 129276,
           "url": "https://www.instagram.com/p/Df2r2-xip7C/"
         },
         {
           "quote": "\u201cThe opportunity came [to own] the Bills. I was like yes, this is perfect.\u201d\u2060 \u2060 Tracy McGra",
           "platform": "Instagram",
           "er": 7.24,
-          "reach": 131222,
+          "reach": 131291,
           "url": "https://www.instagram.com/p/Df5y-1xnFmd/"
         }
       ],
       "callouts": [
         {
           "kind": "pos",
-          "text": "TikTok leading with 7.2% ER on 1.4K impr."
+          "text": "TikTok leading with 7.1% ER on 1.4K impr."
         },
         {
           "kind": "pos",
-          "text": "LinkedIn resonating \u2014 100% organic share on 40.4K impr."
+          "text": "LinkedIn resonating \u2014 100% organic share on 42.1K impr."
         }
       ]
     },
@@ -21181,102 +21181,102 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "David Adelman",
       "date": "Dec 1",
       "total": {
-        "impr": 51137,
-        "views": 32354,
-        "er": 1.05,
-        "eng": 536,
-        "spend": 0
+        "impr": 1367340,
+        "views": 334301,
+        "er": 3.03,
+        "eng": 41396,
+        "spend": 2337.83
       },
       "perChannel": [
         {
+          "name": "YouTube In-feed",
+          "distKind": "organic+boosted",
+          "impr": 793529,
+          "paidImpr": 788607,
+          "orgImpr": 4922,
+          "views": 26568,
+          "eng": 28926,
+          "paidEng": 28898,
+          "orgEng": 28,
+          "er": 3.65,
+          "cpm": 1.2,
+          "spend": 948.87,
+          "posts": 1
+        },
+        {
           "name": "Instagram",
-          "distKind": "organic",
-          "impr": 19280,
-          "paidImpr": 0,
-          "orgImpr": 19280,
-          "views": 19280,
-          "eng": 302,
+          "distKind": "organic+boosted",
+          "impr": 257613,
+          "paidImpr": 224782,
+          "orgImpr": 32831,
+          "views": 251498,
+          "eng": 9363,
           "paidEng": 0,
-          "orgEng": 302,
-          "er": 1.57,
-          "cpm": 0.0,
-          "spend": 0.0,
-          "posts": 2
+          "orgEng": 526,
+          "er": 3.63,
+          "cpm": 5.29,
+          "spend": 1189.0,
+          "posts": 3
         },
         {
           "name": "X",
-          "distKind": "organic",
-          "impr": 15422,
-          "paidImpr": 0,
-          "orgImpr": 15422,
-          "views": 2672,
-          "eng": 19,
+          "distKind": "organic+boosted",
+          "impr": 223607,
+          "paidImpr": 194362,
+          "orgImpr": 29246,
+          "views": 3530,
+          "eng": 584,
           "paidEng": 0,
-          "orgEng": 25,
-          "er": 0.12,
+          "orgEng": 33,
+          "er": 0.26,
           "cpm": 0.0,
           "spend": 0.0,
+          "posts": 4
+        },
+        {
+          "name": "YouTube Shorts",
+          "distKind": "organic+boosted",
+          "impr": 76566,
+          "paidImpr": 72326,
+          "orgImpr": 4240,
+          "views": 46676,
+          "eng": 2260,
+          "paidEng": 2226,
+          "orgEng": 34,
+          "er": 2.95,
+          "cpm": 2.76,
+          "spend": 199.96,
           "posts": 2
         },
         {
           "name": "LinkedIn",
           "distKind": "organic",
-          "impr": 9437,
+          "impr": 14653,
           "paidImpr": 0,
-          "orgImpr": 9437,
-          "views": 7011,
-          "eng": 133,
+          "orgImpr": 14653,
+          "views": 4657,
+          "eng": 186,
           "paidEng": 0,
-          "orgEng": 133,
-          "er": 1.41,
+          "orgEng": 186,
+          "er": 1.27,
           "cpm": 0.0,
           "spend": 0.0,
-          "posts": 2
-        },
-        {
-          "name": "YouTube In-feed",
-          "distKind": "organic",
-          "impr": 3556,
-          "paidImpr": 0,
-          "orgImpr": 3556,
-          "views": 521,
-          "eng": 16,
-          "paidEng": 0,
-          "orgEng": 16,
-          "er": 0.45,
-          "cpm": 0.0,
-          "spend": 0.0,
-          "posts": 1
-        },
-        {
-          "name": "YouTube Shorts",
-          "distKind": "organic",
-          "impr": 2455,
-          "paidImpr": 0,
-          "orgImpr": 2455,
-          "views": 1883,
-          "eng": 13,
-          "paidEng": 0,
-          "orgEng": 13,
-          "er": 0.53,
-          "cpm": 0.0,
-          "spend": 0.0,
-          "posts": 2
+          "posts": 3
         },
         {
           "name": "TikTok",
           "distKind": "organic",
-          "impr": 987,
+          "impr": 1372,
           "paidImpr": 0,
-          "orgImpr": 987,
-          "views": 987,
-          "eng": 53,
+          "orgImpr": 1372,
+          "views": 1372,
+          "eng": 77,
           "paidEng": 0,
-          "orgEng": 53,
-          "er": 5.37,
+          "orgEng": 77,
+          "er": 5.61,
           "cpm": 0.0,
           "spend": 0.0,
-          "posts": 2
+          "posts": 3
         }
       ],
       "posts": [
@@ -21284,185 +21284,267 @@ window.EPISODES_BY_CAMPAIGN = {
           "title": "Inside the Business Behind the 76ers and NJ Devils",
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 3556,
-          "paidImpr": 0,
-          "orgImpr": 3556,
-          "views": 521,
-          "eng": 16,
-          "er": 0.45,
-          "spend": 0,
+          "distKind": "organic+boosted",
+          "impr": 793529,
+          "paidImpr": 788607,
+          "orgImpr": 4922,
+          "views": 26568,
+          "eng": 28926,
+          "er": 3.65,
+          "spend": 948.87,
           "url": "https://youtu.be/E6GjGFJGKSg",
-          "postedAt": "2026-12-01T10:10:00"
+          "postedAt": "2026-12-01T09:10:00"
         },
         {
           "title": "\u201cI think there\u2019s great demand for our product.\u201d  76ers co-owner @david_adelman tells FOS why he believes NBA expansion i",
           "platform": "X",
           "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 9016,
-          "paidImpr": 0,
-          "orgImpr": 9016,
-          "views": 1844,
-          "eng": 7,
-          "er": 0.08,
+          "distKind": "organic+boosted",
+          "impr": 115589,
+          "paidImpr": 106315,
+          "orgImpr": 9275,
+          "views": 1923,
+          "eng": 447,
+          "er": 0.39,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2127877901483700572",
-          "postedAt": "2026-12-01T16:30:00"
+          "postedAt": "2026-12-01T15:30:00"
+        },
+        {
+          "title": "76ers co-owner explains why NBA expansion is inevitable",
+          "platform": "YouTube Shorts",
+          "accountName": "Front Office Sports",
+          "distKind": "organic+boosted",
+          "impr": 25900,
+          "paidImpr": 22171,
+          "orgImpr": 3729,
+          "views": 30504,
+          "eng": 1362,
+          "er": 5.26,
+          "spend": 99.91,
+          "url": "https://www.youtube.com/shorts/PeR2bvZYq3M",
+          "postedAt": "2026-12-01T15:30:00"
         },
         {
           "title": "\u201cI think there\u2019s great demand for our product.\u201d  Philadelphia 76ers co-owner David Adelman tells FOS why he believes Nat",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 5270,
+          "impr": 5595,
           "paidImpr": 0,
-          "orgImpr": 5270,
-          "views": 4740,
-          "eng": 78,
-          "er": 1.48,
+          "orgImpr": 5595,
+          "views": 1857,
+          "eng": 82,
+          "er": 1.47,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533629202286223362",
-          "postedAt": "2026-12-01T16:30:00"
-        },
-        {
-          "title": "76ers co-owner explains why NBA expansion is inevitable",
-          "platform": "YouTube Shorts",
-          "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 2340,
-          "paidImpr": 0,
-          "orgImpr": 2340,
-          "views": 1636,
-          "eng": 11,
-          "er": 0.47,
-          "spend": 0,
-          "url": "https://www.youtube.com/shorts/PeR2bvZYq3M",
-          "postedAt": "2026-12-01T16:30:00"
+          "postedAt": "2026-12-01T15:30:00"
         },
         {
           "title": "\u201cI think there\u2019s great demand for our product.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS why he believes NBA expansion ",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 12721,
-          "paidImpr": 0,
-          "orgImpr": 12721,
-          "views": 12721,
-          "eng": 120,
-          "er": 0.94,
-          "spend": 0,
+          "distKind": "organic+boosted",
+          "impr": 131713,
+          "paidImpr": 116419,
+          "orgImpr": 15294,
+          "views": 130172,
+          "eng": 5308,
+          "er": 4.03,
+          "spend": 593.0,
           "url": "https://www.instagram.com/p/Dga8ufAskDH/",
-          "postedAt": "2026-12-01T16:33:00"
+          "postedAt": "2026-12-01T15:33:00"
         },
         {
           "title": "\u201cI think there\u2019s great demand for our product.\u201d 76ers co-owner David Adelman tells FOS why he believes NBA expansion is ",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 667,
+          "impr": 715,
           "paidImpr": 0,
-          "orgImpr": 667,
-          "views": 667,
+          "orgImpr": 715,
+          "views": 715,
           "eng": 32,
-          "er": 4.8,
+          "er": 4.48,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7714476913527491853",
-          "postedAt": "2026-12-01T18:10:00"
+          "postedAt": "2026-12-01T17:10:00"
         },
         {
           "title": "\u201cYou want to create an experience for people.\u201d  76ers co-owner @david_adelman tells FOS why developing an entertainment ",
           "platform": "X",
           "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 6406,
-          "paidImpr": 0,
-          "orgImpr": 6406,
-          "views": 828,
-          "eng": 12,
-          "er": 0.19,
+          "distKind": "organic+boosted",
+          "impr": 94586,
+          "paidImpr": 88047,
+          "orgImpr": 6539,
+          "views": 843,
+          "eng": 123,
+          "er": 0.13,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2128232748514996604",
-          "postedAt": "2026-12-02T16:00:00"
+          "postedAt": "2026-12-02T15:00:00"
+        },
+        {
+          "title": "How sports teams are building entire experiences around games",
+          "platform": "YouTube Shorts",
+          "accountName": "Front Office Sports",
+          "distKind": "organic+boosted",
+          "impr": 50666,
+          "paidImpr": 50155,
+          "orgImpr": 511,
+          "views": 16172,
+          "eng": 898,
+          "er": 1.77,
+          "spend": 100.05,
+          "url": "https://www.youtube.com/shorts/zvlTJfZO-iQ",
+          "postedAt": "2026-12-02T15:30:00"
         },
         {
           "title": "\u201cYou want to create an experience for people.\u201d 76ers co-owner David Adelman tells FOS why developing an entertainment hu",
           "platform": "TikTok",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 320,
+          "impr": 357,
           "paidImpr": 0,
-          "orgImpr": 320,
-          "views": 320,
-          "eng": 21,
-          "er": 6.56,
+          "orgImpr": 357,
+          "views": 357,
+          "eng": 22,
+          "er": 6.16,
           "spend": 0,
           "url": "https://tiktok.com/@frontofficesports/video/7714767159817211166",
-          "postedAt": "2026-12-02T16:30:00"
-        },
-        {
-          "title": "How sports teams are building entire experiences around games",
-          "platform": "YouTube Shorts",
-          "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 115,
-          "paidImpr": 0,
-          "orgImpr": 115,
-          "views": 247,
-          "eng": 2,
-          "er": 1.74,
-          "spend": 0,
-          "url": "https://www.youtube.com/shorts/zvlTJfZO-iQ",
-          "postedAt": "2026-12-02T16:30:00"
+          "postedAt": "2026-12-02T15:30:00"
         },
         {
           "title": "\u201cYou want to create an experience for people.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS why developing an entertainment",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 6559,
-          "paidImpr": 0,
-          "orgImpr": 6559,
-          "views": 6559,
-          "eng": 182,
-          "er": 2.77,
-          "spend": 0,
+          "distKind": "organic+boosted",
+          "impr": 119076,
+          "paidImpr": 108363,
+          "orgImpr": 10713,
+          "views": 114502,
+          "eng": 3956,
+          "er": 3.32,
+          "spend": 596.0,
           "url": "https://www.instagram.com/p/DgdhosUh2rp/",
-          "postedAt": "2026-12-02T16:33:00"
+          "postedAt": "2026-12-02T15:33:00"
         },
         {
           "title": "\u201cYou want to create an experience for people.\u201d  Philadelphia 76ers co-owner David Adelman tells FOS why developing an en",
           "platform": "LinkedIn",
           "accountName": "Front Office Sports",
           "distKind": "organic",
-          "impr": 4167,
+          "impr": 4444,
           "paidImpr": 0,
-          "orgImpr": 4167,
-          "views": 2271,
-          "eng": 55,
-          "er": 1.32,
+          "orgImpr": 4444,
+          "views": 1442,
+          "eng": 59,
+          "er": 1.33,
           "spend": 0,
           "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533951507587858434",
-          "postedAt": "2026-12-02T16:34:00"
+          "postedAt": "2026-12-02T15:34:00"
+        },
+        {
+          "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\"  76",
+          "platform": "X",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 6727,
+          "paidImpr": 0,
+          "orgImpr": 6727,
+          "views": 764,
+          "eng": 13,
+          "er": 0.19,
+          "spend": 0,
+          "url": "https://twitter.com/FOS/status/2130757732558950408",
+          "postedAt": "2026-12-09T14:13:00"
+        },
+        {
+          "title": "Full episode of Portfolio Players with David Adelman:   - What the LeBron effect looks like in Philly - The NFL abroad a",
+          "platform": "X",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 6705,
+          "paidImpr": 0,
+          "orgImpr": 6705,
+          "views": 0,
+          "eng": 1,
+          "er": 0.01,
+          "spend": 0,
+          "url": "https://twitter.com/FOS/status/2130757734752735418",
+          "postedAt": "2026-12-09T14:13:00"
+        },
+        {
+          "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\"  Ph",
+          "platform": "LinkedIn",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 4614,
+          "paidImpr": 0,
+          "orgImpr": 4614,
+          "views": 1358,
+          "eng": 45,
+          "er": 0.98,
+          "spend": 0,
+          "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536523979059236864",
+          "postedAt": "2026-12-09T15:30:00"
+        },
+        {
+          "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\" 76e",
+          "platform": "TikTok",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 300,
+          "paidImpr": 0,
+          "orgImpr": 300,
+          "views": 300,
+          "eng": 23,
+          "er": 7.67,
+          "spend": 0,
+          "url": "https://tiktok.com/@frontofficesports/video/7717406729599749390",
+          "postedAt": "2026-12-09T15:30:00"
+        },
+        {
+          "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\"\u2060 \u2060 ",
+          "platform": "Instagram",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 6824,
+          "paidImpr": 0,
+          "orgImpr": 6824,
+          "views": 6824,
+          "eng": 99,
+          "er": 1.45,
+          "spend": 0,
+          "url": "https://www.instagram.com/p/Dgvminbp2tZ/",
+          "postedAt": "2026-12-09T16:03:00"
         }
       ],
       "topPosts": [
         {
-          "quote": "\u201cYou want to create an experience for people.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS w",
+          "quote": "\u201cI think there\u2019s great demand for our product.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS ",
           "platform": "Instagram",
-          "er": 2.77,
-          "reach": 6559,
-          "url": "https://www.instagram.com/p/DgdhosUh2rp/"
+          "er": 4.08,
+          "reach": 130172,
+          "url": "https://www.instagram.com/p/Dga8ufAskDH/"
+        },
+        {
+          "quote": "Inside the Business Behind the 76ers and NJ Devils",
+          "platform": "YouTube",
+          "er": 3.65,
+          "reach": 26568,
+          "url": "https://youtu.be/E6GjGFJGKSg"
         }
       ],
       "callouts": [
         {
           "kind": "pos",
-          "text": "TikTok leading with 5.4% ER on 987 impr."
+          "text": "TikTok leading with 5.6% ER on 1.4K impr."
         },
         {
           "kind": "pos",
-          "text": "Instagram resonating \u2014 100% organic share on 19.3K impr."
+          "text": "LinkedIn resonating \u2014 100% organic share on 14.7K impr."
         }
       ]
     }
@@ -29841,7 +29923,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7420570894995005441",
-      "postedAt": "2026-01-23T15:59:00",
+      "postedAt": "2026-01-23T14:59:00",
       "epId": "trailer"
     },
     {
@@ -29865,7 +29947,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2014810648002040166",
-      "postedAt": "2026-01-23T16:21:00",
+      "postedAt": "2026-01-23T15:21:00",
       "epId": "trailer"
     },
     {
@@ -29889,7 +29971,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DT3mIgPEcdQ/",
-      "postedAt": "2026-01-23T16:43:00",
+      "postedAt": "2026-01-23T15:43:00",
       "epId": "trailer"
     },
     {
@@ -29913,7 +29995,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/LWtCVt9KnqY",
-      "postedAt": "2026-01-23T16:45:00",
+      "postedAt": "2026-01-23T15:45:00",
       "epId": "trailer"
     },
     {
@@ -29924,12 +30006,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1058041,
       "paidImpr": 1029710,
       "orgImpr": 28331,
-      "views": 44090,
+      "views": 44280,
       "reach": 0,
-      "eng": 3612,
+      "eng": 3615,
       "er": 0.34,
       "spend": 551.16,
-      "watchTimeMin": 218249.9,
+      "watchTimeMin": 218723.7,
       "clicks": null,
       "ctr": 0.34,
       "cpc": 2.92,
@@ -29937,7 +30019,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/yzCZ18JnQ2A",
-      "postedAt": "2026-01-27T10:01:00",
+      "postedAt": "2026-01-27T09:01:00",
       "epId": "ep1"
     },
     {
@@ -29985,7 +30067,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2016202571447157107",
-      "postedAt": "2026-01-27T12:32:00",
+      "postedAt": "2026-01-27T11:32:00",
       "epId": "ep1"
     },
     {
@@ -30009,7 +30091,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/JlshM0PB5VI",
-      "postedAt": "2026-01-27T12:41:00",
+      "postedAt": "2026-01-27T11:41:00",
       "epId": "ep1"
     },
     {
@@ -30033,7 +30115,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7422026339685236736",
-      "postedAt": "2026-01-27T16:23:00",
+      "postedAt": "2026-01-27T15:23:00",
       "epId": "ep1"
     },
     {
@@ -30057,7 +30139,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUB6GDPjC7W/",
-      "postedAt": "2026-01-27T16:51:00",
+      "postedAt": "2026-01-27T15:51:00",
       "epId": "ep1"
     },
     {
@@ -30081,7 +30163,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/nkqbJEzlLB4",
-      "postedAt": "2026-01-28T16:10:00",
+      "postedAt": "2026-01-28T15:10:00",
       "epId": "ep1"
     },
     {
@@ -30105,7 +30187,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7422391055095963648",
-      "postedAt": "2026-01-28T16:32:00",
+      "postedAt": "2026-01-28T15:32:00",
       "epId": "ep1"
     },
     {
@@ -30129,7 +30211,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2016629140447797250",
-      "postedAt": "2026-01-28T16:47:00",
+      "postedAt": "2026-01-28T15:47:00",
       "epId": "ep1"
     },
     {
@@ -30153,7 +30235,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUEsIX2Dr4h/",
-      "postedAt": "2026-01-28T18:45:00",
+      "postedAt": "2026-01-28T17:45:00",
       "epId": "ep1"
     },
     {
@@ -30177,7 +30259,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUHRfuBClok/",
-      "postedAt": "2026-01-29T18:54:00",
+      "postedAt": "2026-01-29T17:54:00",
       "epId": "ep1"
     },
     {
@@ -30201,7 +30283,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS_News_/status/2017024966185865251",
-      "postedAt": "2026-01-29T19:00:00",
+      "postedAt": "2026-01-29T18:00:00",
       "epId": "ep1"
     },
     {
@@ -30225,7 +30307,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2018791605864370299",
-      "postedAt": "2026-02-03T16:00:00",
+      "postedAt": "2026-02-03T15:00:00",
       "epId": "ep1"
     },
     {
@@ -30249,7 +30331,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7424506289344593920",
-      "postedAt": "2026-02-03T16:30:00",
+      "postedAt": "2026-02-03T15:30:00",
       "epId": "ep1"
     },
     {
@@ -30260,12 +30342,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 74713,
       "paidImpr": 70370,
       "orgImpr": 4343,
-      "views": 71763,
+      "views": 71858,
       "reach": 0,
       "eng": 26553,
       "er": 35.54,
       "spend": 200.12,
-      "watchTimeMin": 21592.0,
+      "watchTimeMin": 21668.1,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -30273,7 +30355,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/vqYe6pmoc14",
-      "postedAt": "2026-02-03T17:29:00",
+      "postedAt": "2026-02-03T16:29:00",
       "epId": "ep1"
     },
     {
@@ -30297,7 +30379,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUWomrrCbKM/",
-      "postedAt": "2026-02-04T18:00:00",
+      "postedAt": "2026-02-04T17:00:00",
       "epId": "ep1"
     },
     {
@@ -30321,7 +30403,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2037675354572079447",
-      "postedAt": "2026-03-27T19:37:00",
+      "postedAt": "2026-03-27T18:37:00",
       "epId": "ep1"
     },
     {
@@ -30345,7 +30427,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2037675616330199473",
-      "postedAt": "2026-03-27T19:38:00",
+      "postedAt": "2026-03-27T18:38:00",
       "epId": "ep1"
     },
     {
@@ -30369,7 +30451,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2050615518701223952",
-      "postedAt": "2026-05-02T12:36:00",
+      "postedAt": "2026-05-02T11:36:00",
       "epId": "ep1"
     },
     {
@@ -30393,7 +30475,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2050615818161963321",
-      "postedAt": "2026-05-02T12:38:00",
+      "postedAt": "2026-05-02T11:38:00",
       "epId": "ep1"
     },
     {
@@ -30417,7 +30499,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/U11yD_Kdthw",
-      "postedAt": "2026-05-15T11:50:00",
+      "postedAt": "2026-05-15T10:50:00",
       "epId": "ep1"
     },
     {
@@ -30441,7 +30523,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7640183004303740173",
-      "postedAt": "2026-05-15T15:00:00",
+      "postedAt": "2026-05-15T14:00:00",
       "epId": "ep1"
     },
     {
@@ -30465,7 +30547,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYYEmN_mWl2/",
-      "postedAt": "2026-05-15T18:33:00",
+      "postedAt": "2026-05-15T17:33:00",
       "epId": "ep1"
     },
     {
@@ -30489,7 +30571,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/xW3fz52xFVg",
-      "postedAt": "2026-05-21T09:04:00",
+      "postedAt": "2026-05-21T08:04:00",
       "epId": "ep1"
     },
     {
@@ -30513,7 +30595,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYskF-oCO_2/",
-      "postedAt": "2026-05-23T17:33:00",
+      "postedAt": "2026-05-23T16:33:00",
       "epId": "ep1"
     },
     {
@@ -30537,7 +30619,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/nuuTkGxpkqk",
-      "postedAt": "2026-02-10T10:01:00",
+      "postedAt": "2026-02-10T09:01:00",
       "epId": "ep2"
     },
     {
@@ -30585,7 +30667,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUlz6l0DbCw/",
-      "postedAt": "2026-02-10T15:30:00",
+      "postedAt": "2026-02-10T14:30:00",
       "epId": "ep2"
     },
     {
@@ -30609,7 +30691,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2021325755158827063",
-      "postedAt": "2026-02-10T15:49:00",
+      "postedAt": "2026-02-10T14:49:00",
       "epId": "ep2"
     },
     {
@@ -30633,7 +30715,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/0xlBGzSHQuM",
-      "postedAt": "2026-02-10T15:54:00",
+      "postedAt": "2026-02-10T14:54:00",
       "epId": "ep2"
     },
     {
@@ -30657,7 +30739,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2021341778604065173",
-      "postedAt": "2026-02-10T16:53:00",
+      "postedAt": "2026-02-10T15:53:00",
       "epId": "ep2"
     },
     {
@@ -30681,7 +30763,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7427112326522236929",
-      "postedAt": "2026-02-10T17:13:00",
+      "postedAt": "2026-02-10T16:13:00",
       "epId": "ep2"
     },
     {
@@ -30705,7 +30787,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2021696283220627926",
-      "postedAt": "2026-02-11T16:22:00",
+      "postedAt": "2026-02-11T15:22:00",
       "epId": "ep2"
     },
     {
@@ -30729,7 +30811,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/6tFANIBWyuc",
-      "postedAt": "2026-02-11T16:25:00",
+      "postedAt": "2026-02-11T15:25:00",
       "epId": "ep2"
     },
     {
@@ -30753,7 +30835,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7427465822115205120",
-      "postedAt": "2026-02-11T16:37:00",
+      "postedAt": "2026-02-11T15:37:00",
       "epId": "ep2"
     },
     {
@@ -30777,7 +30859,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUos72TDf9D/",
-      "postedAt": "2026-02-11T18:26:00",
+      "postedAt": "2026-02-11T17:26:00",
       "epId": "ep2"
     },
     {
@@ -30801,7 +30883,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1388446179961635/",
-      "postedAt": "2026-02-11T18:26:00",
+      "postedAt": "2026-02-11T17:26:00",
       "epId": "ep2"
     },
     {
@@ -30825,7 +30907,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DU6lia1lzxg/",
-      "postedAt": "2026-02-18T17:07:00",
+      "postedAt": "2026-02-18T16:07:00",
       "epId": "ep2"
     },
     {
@@ -30849,7 +30931,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7430010278588657664",
-      "postedAt": "2026-02-18T17:08:00",
+      "postedAt": "2026-02-18T16:08:00",
       "epId": "ep2"
     },
     {
@@ -30873,7 +30955,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/LOXUkygFBrU",
-      "postedAt": "2026-02-18T18:19:00",
+      "postedAt": "2026-02-18T17:19:00",
       "epId": "ep2"
     },
     {
@@ -30897,7 +30979,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2024265914258948319",
-      "postedAt": "2026-02-18T18:32:00",
+      "postedAt": "2026-02-18T17:32:00",
       "epId": "ep2"
     },
     {
@@ -30921,7 +31003,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2024266065409098028",
-      "postedAt": "2026-02-18T18:33:00",
+      "postedAt": "2026-02-18T17:33:00",
       "epId": "ep2"
     },
     {
@@ -30945,7 +31027,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/sq0xjYZix24",
-      "postedAt": "2026-02-24T10:01:00",
+      "postedAt": "2026-02-24T09:01:00",
       "epId": "ep3"
     },
     {
@@ -30993,7 +31075,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/_ZV9Bbtigco",
-      "postedAt": "2026-02-24T15:37:00",
+      "postedAt": "2026-02-24T14:37:00",
       "epId": "ep3"
     },
     {
@@ -31017,7 +31099,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVKL-fCFRpl/",
-      "postedAt": "2026-02-24T18:32:00",
+      "postedAt": "2026-02-24T17:32:00",
       "epId": "ep3"
     },
     {
@@ -31041,7 +31123,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7432374634353954816",
-      "postedAt": "2026-02-25T10:00:00",
+      "postedAt": "2026-02-25T09:00:00",
       "epId": "ep3"
     },
     {
@@ -31065,7 +31147,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2026725130429186291",
-      "postedAt": "2026-02-25T13:25:00",
+      "postedAt": "2026-02-25T12:25:00",
       "epId": "ep3"
     },
     {
@@ -31089,7 +31171,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2026725252152352819",
-      "postedAt": "2026-02-25T13:25:00",
+      "postedAt": "2026-02-25T12:25:00",
       "epId": "ep3"
     },
     {
@@ -31113,7 +31195,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/fc6JZzuQrf4",
-      "postedAt": "2026-02-25T16:46:00",
+      "postedAt": "2026-02-25T15:46:00",
       "epId": "ep3"
     },
     {
@@ -31137,7 +31219,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7432542466571993088",
-      "postedAt": "2026-02-25T16:52:00",
+      "postedAt": "2026-02-25T15:52:00",
       "epId": "ep3"
     },
     {
@@ -31161,7 +31243,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2026779162187329718",
-      "postedAt": "2026-02-25T16:59:00",
+      "postedAt": "2026-02-25T15:59:00",
       "epId": "ep3"
     },
     {
@@ -31185,7 +31267,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2026779233784136168",
-      "postedAt": "2026-02-25T16:59:00",
+      "postedAt": "2026-02-25T15:59:00",
       "epId": "ep3"
     },
     {
@@ -31209,7 +31291,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVMmmM3gb35/",
-      "postedAt": "2026-02-25T17:04:00",
+      "postedAt": "2026-02-25T16:04:00",
       "epId": "ep3"
     },
     {
@@ -31233,7 +31315,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1400898702049716/",
-      "postedAt": "2026-02-25T17:04:00",
+      "postedAt": "2026-02-25T16:04:00",
       "epId": "ep3"
     },
     {
@@ -31257,7 +31339,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GKQyJWUgHGY",
-      "postedAt": "2026-03-04T17:00:00",
+      "postedAt": "2026-03-04T16:00:00",
       "epId": "ep3"
     },
     {
@@ -31281,7 +31363,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2029315952056386022",
-      "postedAt": "2026-03-04T17:00:00",
+      "postedAt": "2026-03-04T16:00:00",
       "epId": "ep3"
     },
     {
@@ -31305,7 +31387,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7435074324270579712",
-      "postedAt": "2026-03-04T17:00:00",
+      "postedAt": "2026-03-04T16:00:00",
       "epId": "ep3"
     },
     {
@@ -31329,7 +31411,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVen7xvCbF_/",
-      "postedAt": "2026-03-04T17:30:00",
+      "postedAt": "2026-03-04T16:30:00",
       "epId": "ep3"
     },
     {
@@ -31353,7 +31435,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1406954188110834/",
-      "postedAt": "2026-03-04T17:30:00",
+      "postedAt": "2026-03-04T16:30:00",
       "epId": "ep3"
     },
     {
@@ -31377,7 +31459,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2029678842479341595",
-      "postedAt": "2026-03-05T17:02:00",
+      "postedAt": "2026-03-05T16:02:00",
       "epId": "ep3"
     },
     {
@@ -31388,12 +31470,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1164970,
       "paidImpr": 1145974,
       "orgImpr": 18996,
-      "views": 36607,
+      "views": 36705,
       "reach": 0,
-      "eng": 5996,
+      "eng": 5997,
       "er": 0.51,
       "spend": 599.53,
-      "watchTimeMin": 243019.8,
+      "watchTimeMin": 243479.3,
       "clicks": null,
       "ctr": 0.25,
       "cpc": 3.8,
@@ -31401,7 +31483,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/uvSKUmYa6Kg",
-      "postedAt": "2026-03-10T10:07:00",
+      "postedAt": "2026-03-10T09:07:00",
       "epId": "ep4"
     },
     {
@@ -31449,7 +31531,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVt9faZgfQ8/",
-      "postedAt": "2026-03-10T16:58:00",
+      "postedAt": "2026-03-10T15:58:00",
       "epId": "ep4"
     },
     {
@@ -31473,7 +31555,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1411696884303231/",
-      "postedAt": "2026-03-10T16:58:00",
+      "postedAt": "2026-03-10T15:58:00",
       "epId": "ep4"
     },
     {
@@ -31497,7 +31579,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2031478954268254612",
-      "postedAt": "2026-03-10T17:15:00",
+      "postedAt": "2026-03-10T16:15:00",
       "epId": "ep4"
     },
     {
@@ -31521,7 +31603,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7437244763872862208",
-      "postedAt": "2026-03-10T17:15:00",
+      "postedAt": "2026-03-10T16:15:00",
       "epId": "ep4"
     },
     {
@@ -31545,7 +31627,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/CYFnoA2na4A",
-      "postedAt": "2026-03-10T17:15:00",
+      "postedAt": "2026-03-10T16:15:00",
       "epId": "ep4"
     },
     {
@@ -31569,7 +31651,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2031750744458809546",
-      "postedAt": "2026-03-11T11:15:00",
+      "postedAt": "2026-03-11T10:15:00",
       "epId": "ep4"
     },
     {
@@ -31593,7 +31675,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVwgb5wiQz6/",
-      "postedAt": "2026-03-11T16:32:00",
+      "postedAt": "2026-03-11T15:32:00",
       "epId": "ep4"
     },
     {
@@ -31617,7 +31699,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1412490960890490/",
-      "postedAt": "2026-03-11T16:32:00",
+      "postedAt": "2026-03-11T15:32:00",
       "epId": "ep4"
     },
     {
@@ -31641,7 +31723,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2031837566417113541",
-      "postedAt": "2026-03-11T17:00:00",
+      "postedAt": "2026-03-11T16:00:00",
       "epId": "ep4"
     },
     {
@@ -31665,7 +31747,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/kis1Vi_DN6M",
-      "postedAt": "2026-03-11T17:00:00",
+      "postedAt": "2026-03-11T16:00:00",
       "epId": "ep4"
     },
     {
@@ -31689,7 +31771,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7437592120284299264",
-      "postedAt": "2026-03-11T17:00:00",
+      "postedAt": "2026-03-11T16:00:00",
       "epId": "ep4"
     },
     {
@@ -31713,7 +31795,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DWCjk0qARin/",
-      "postedAt": "2026-03-18T16:56:00",
+      "postedAt": "2026-03-18T15:56:00",
       "epId": "ep4"
     },
     {
@@ -31737,7 +31819,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1418674683605451/",
-      "postedAt": "2026-03-18T16:56:00",
+      "postedAt": "2026-03-18T15:56:00",
       "epId": "ep4"
     },
     {
@@ -31761,7 +31843,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2034378056400355565",
-      "postedAt": "2026-03-18T17:15:00",
+      "postedAt": "2026-03-18T16:15:00",
       "epId": "ep4"
     },
     {
@@ -31785,7 +31867,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7440145784714518530",
-      "postedAt": "2026-03-18T17:23:00",
+      "postedAt": "2026-03-18T16:23:00",
       "epId": "ep4"
     },
     {
@@ -31809,7 +31891,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hNnQ5SozcU0",
-      "postedAt": "2026-03-18T18:30:00",
+      "postedAt": "2026-03-18T17:30:00",
       "epId": "ep4"
     },
     {
@@ -31833,7 +31915,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/R4E1tKfoJy4",
-      "postedAt": "2026-03-24T10:00:00",
+      "postedAt": "2026-03-24T09:00:00",
       "epId": "ep5"
     },
     {
@@ -31881,7 +31963,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DWR9vNkgRXJ/",
-      "postedAt": "2026-03-24T16:32:00",
+      "postedAt": "2026-03-24T15:32:00",
       "epId": "ep5"
     },
     {
@@ -31905,7 +31987,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1424085823064337/",
-      "postedAt": "2026-03-24T16:32:00",
+      "postedAt": "2026-03-24T15:32:00",
       "epId": "ep5"
     },
     {
@@ -31929,7 +32011,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7442307804297752576",
-      "postedAt": "2026-03-24T16:34:00",
+      "postedAt": "2026-03-24T15:34:00",
       "epId": "ep5"
     },
     {
@@ -31953,7 +32035,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2036548613371748719",
-      "postedAt": "2026-03-24T17:00:00",
+      "postedAt": "2026-03-24T16:00:00",
       "epId": "ep5"
     },
     {
@@ -31977,7 +32059,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2036549190570967052",
-      "postedAt": "2026-03-24T17:02:00",
+      "postedAt": "2026-03-24T16:02:00",
       "epId": "ep5"
     },
     {
@@ -32001,7 +32083,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/F9xLnkXdxKc",
-      "postedAt": "2026-03-24T17:30:00",
+      "postedAt": "2026-03-24T16:30:00",
       "epId": "ep5"
     },
     {
@@ -32025,7 +32107,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DWUihYhgXqm/",
-      "postedAt": "2026-03-25T16:32:00",
+      "postedAt": "2026-03-25T15:32:00",
       "epId": "ep5"
     },
     {
@@ -32049,7 +32131,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1425008446305408/",
-      "postedAt": "2026-03-25T16:32:00",
+      "postedAt": "2026-03-25T15:32:00",
       "epId": "ep5"
     },
     {
@@ -32073,7 +32155,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7442670613099565056",
-      "postedAt": "2026-03-25T16:36:00",
+      "postedAt": "2026-03-25T15:36:00",
       "epId": "ep5"
     },
     {
@@ -32097,7 +32179,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ChE2w-u4gC0",
-      "postedAt": "2026-03-25T16:43:00",
+      "postedAt": "2026-03-25T15:43:00",
       "epId": "ep5"
     },
     {
@@ -32121,7 +32203,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2036911003083170204",
-      "postedAt": "2026-03-25T17:00:00",
+      "postedAt": "2026-03-25T16:00:00",
       "epId": "ep5"
     },
     {
@@ -32145,7 +32227,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2036913553022607857",
-      "postedAt": "2026-03-25T17:10:00",
+      "postedAt": "2026-03-25T16:10:00",
       "epId": "ep5"
     },
     {
@@ -32169,7 +32251,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2037903086207795245",
-      "postedAt": "2026-03-28T10:42:00",
+      "postedAt": "2026-03-28T09:42:00",
       "epId": "ep5"
     },
     {
@@ -32193,7 +32275,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7445220283348799489",
-      "postedAt": "2026-04-01T17:27:00",
+      "postedAt": "2026-04-01T16:27:00",
       "epId": "ep5"
     },
     {
@@ -32217,7 +32299,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/U2JW_UdMUZ0",
-      "postedAt": "2026-04-01T17:37:00",
+      "postedAt": "2026-04-01T16:37:00",
       "epId": "ep5"
     },
     {
@@ -32241,7 +32323,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2039459036244942917",
-      "postedAt": "2026-04-01T17:45:00",
+      "postedAt": "2026-04-01T16:45:00",
       "epId": "ep5"
     },
     {
@@ -32265,7 +32347,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2039459651511591056",
-      "postedAt": "2026-04-01T17:47:00",
+      "postedAt": "2026-04-01T16:47:00",
       "epId": "ep5"
     },
     {
@@ -32289,7 +32371,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DWmuQBWJu73/",
-      "postedAt": "2026-04-01T18:00:00",
+      "postedAt": "2026-04-01T17:00:00",
       "epId": "ep5"
     },
     {
@@ -32313,7 +32395,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1431094149030171/",
-      "postedAt": "2026-04-01T18:00:00",
+      "postedAt": "2026-04-01T17:00:00",
       "epId": "ep5"
     },
     {
@@ -32337,7 +32419,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/dSVJU1eYBmI",
-      "postedAt": "2026-04-07T10:00:00",
+      "postedAt": "2026-04-07T09:00:00",
       "epId": "ep6"
     },
     {
@@ -32385,7 +32467,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DW2AwFaAXG6/",
-      "postedAt": "2026-04-07T16:34:00",
+      "postedAt": "2026-04-07T15:34:00",
       "epId": "ep6"
     },
     {
@@ -32409,7 +32491,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1436091945197058/",
-      "postedAt": "2026-04-07T16:34:00",
+      "postedAt": "2026-04-07T15:34:00",
       "epId": "ep6"
     },
     {
@@ -32433,7 +32515,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7447381866015412224",
-      "postedAt": "2026-04-07T16:37:00",
+      "postedAt": "2026-04-07T15:37:00",
       "epId": "ep6"
     },
     {
@@ -32457,7 +32539,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/dCc__WnE-II",
-      "postedAt": "2026-04-07T16:41:00",
+      "postedAt": "2026-04-07T15:41:00",
       "epId": "ep6"
     },
     {
@@ -32481,7 +32563,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2041622255667470416",
-      "postedAt": "2026-04-07T17:00:00",
+      "postedAt": "2026-04-07T16:00:00",
       "epId": "ep6"
     },
     {
@@ -32505,7 +32587,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2041622050297516271",
-      "postedAt": "2026-04-07T17:00:00",
+      "postedAt": "2026-04-07T16:00:00",
       "epId": "ep6"
     },
     {
@@ -32529,7 +32611,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-04-08T11:24:00",
+      "postedAt": "2026-04-08T10:24:00",
       "epId": "ep6"
     },
     {
@@ -32553,7 +32635,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7447686208534704128",
-      "postedAt": "2026-04-08T12:46:00",
+      "postedAt": "2026-04-08T11:46:00",
       "epId": "ep6"
     },
     {
@@ -32577,7 +32659,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2041927804443324872",
-      "postedAt": "2026-04-08T13:15:00",
+      "postedAt": "2026-04-08T12:15:00",
       "epId": "ep6"
     },
     {
@@ -32601,7 +32683,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/9PsLY6IPPTM",
-      "postedAt": "2026-04-08T13:15:00",
+      "postedAt": "2026-04-08T12:15:00",
       "epId": "ep6"
     },
     {
@@ -32625,7 +32707,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2041929003536089147",
-      "postedAt": "2026-04-08T13:19:00",
+      "postedAt": "2026-04-08T12:19:00",
       "epId": "ep6"
     },
     {
@@ -32649,7 +32731,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DW4Q6qFJtnD/",
-      "postedAt": "2026-04-08T13:30:00",
+      "postedAt": "2026-04-08T12:30:00",
       "epId": "ep6"
     },
     {
@@ -32673,7 +32755,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1436805605125692/",
-      "postedAt": "2026-04-08T13:30:00",
+      "postedAt": "2026-04-08T12:30:00",
       "epId": "ep6"
     },
     {
@@ -32697,7 +32779,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2044453525787197911",
-      "postedAt": "2026-04-15T12:31:00",
+      "postedAt": "2026-04-15T11:31:00",
       "epId": "ep6"
     },
     {
@@ -32721,7 +32803,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450219668214206464",
-      "postedAt": "2026-04-15T12:33:00",
+      "postedAt": "2026-04-15T11:33:00",
       "epId": "ep6"
     },
     {
@@ -32745,7 +32827,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2044454350672564493",
-      "postedAt": "2026-04-15T12:34:00",
+      "postedAt": "2026-04-15T11:34:00",
       "epId": "ep6"
     },
     {
@@ -32769,7 +32851,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXKZo6yjqZZ/",
-      "postedAt": "2026-04-15T14:33:00",
+      "postedAt": "2026-04-15T13:33:00",
       "epId": "ep6"
     },
     {
@@ -32793,7 +32875,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1442561921216727/",
-      "postedAt": "2026-04-15T14:33:00",
+      "postedAt": "2026-04-15T13:33:00",
       "epId": "ep6"
     },
     {
@@ -32817,7 +32899,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/3JR0TKNIsZY",
-      "postedAt": "2026-04-16T09:36:00",
+      "postedAt": "2026-04-16T08:36:00",
       "epId": "ep6"
     },
     {
@@ -32841,7 +32923,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2047401931924988063",
-      "postedAt": "2026-04-23T15:47:00",
+      "postedAt": "2026-04-23T14:47:00",
       "epId": "ep6"
     },
     {
@@ -32865,7 +32947,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2048851621145137365",
-      "postedAt": "2026-04-27T15:47:00",
+      "postedAt": "2026-04-27T14:47:00",
       "epId": "ep6"
     },
     {
@@ -32889,7 +32971,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/EBH-MSJld_0",
-      "postedAt": "2026-04-21T10:00:00",
+      "postedAt": "2026-04-21T09:00:00",
       "epId": "ep7"
     },
     {
@@ -32937,7 +33019,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2045126168861405628",
-      "postedAt": "2026-04-17T09:04:00",
+      "postedAt": "2026-04-17T08:04:00",
       "epId": "ep7"
     },
     {
@@ -32961,7 +33043,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452450029144899584",
-      "postedAt": "2026-04-21T16:16:00",
+      "postedAt": "2026-04-21T15:16:00",
       "epId": "ep7"
     },
     {
@@ -32985,7 +33067,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXaHAitgeT3/",
-      "postedAt": "2026-04-21T17:01:00",
+      "postedAt": "2026-04-21T16:01:00",
       "epId": "ep7"
     },
     {
@@ -33009,7 +33091,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1447721270700792/",
-      "postedAt": "2026-04-21T17:01:00",
+      "postedAt": "2026-04-21T16:01:00",
       "epId": "ep7"
     },
     {
@@ -33033,7 +33115,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2046703018649739659",
-      "postedAt": "2026-04-21T17:30:00",
+      "postedAt": "2026-04-21T16:30:00",
       "epId": "ep7"
     },
     {
@@ -33057,7 +33139,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/4xSOJ7gVso8",
-      "postedAt": "2026-04-21T17:30:00",
+      "postedAt": "2026-04-21T16:30:00",
       "epId": "ep7"
     },
     {
@@ -33081,7 +33163,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1447753270697592/",
-      "postedAt": "2026-04-21T18:00:00",
+      "postedAt": "2026-04-21T17:00:00",
       "epId": "ep7"
     },
     {
@@ -33105,7 +33187,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452816630910382080",
-      "postedAt": "2026-04-22T16:32:00",
+      "postedAt": "2026-04-22T15:32:00",
       "epId": "ep7"
     },
     {
@@ -33129,7 +33211,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXco1a_gQSQ/",
-      "postedAt": "2026-04-22T16:34:00",
+      "postedAt": "2026-04-22T15:34:00",
       "epId": "ep7"
     },
     {
@@ -33153,7 +33235,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1448549103951342/",
-      "postedAt": "2026-04-22T16:34:00",
+      "postedAt": "2026-04-22T15:34:00",
       "epId": "ep7"
     },
     {
@@ -33177,7 +33259,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/M1HzM0ri4Ds",
-      "postedAt": "2026-04-22T16:38:00",
+      "postedAt": "2026-04-22T15:38:00",
       "epId": "ep7"
     },
     {
@@ -33201,7 +33283,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2047056447112986902",
-      "postedAt": "2026-04-22T16:54:00",
+      "postedAt": "2026-04-22T15:54:00",
       "epId": "ep7"
     },
     {
@@ -33225,7 +33307,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2047056448576733533",
-      "postedAt": "2026-04-22T16:54:00",
+      "postedAt": "2026-04-22T15:54:00",
       "epId": "ep7"
     },
     {
@@ -33249,7 +33331,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2049190863448768610",
-      "postedAt": "2026-04-28T14:15:00",
+      "postedAt": "2026-04-28T13:15:00",
       "epId": "ep7"
     },
     {
@@ -33273,7 +33355,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455324891420975106",
-      "postedAt": "2026-04-29T14:39:00",
+      "postedAt": "2026-04-29T13:39:00",
       "epId": "ep7"
     },
     {
@@ -33297,7 +33379,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Li18hQ8Pt9c",
-      "postedAt": "2026-04-29T14:43:00",
+      "postedAt": "2026-04-29T13:43:00",
       "epId": "ep7"
     },
     {
@@ -33321,7 +33403,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2049569125958066285",
-      "postedAt": "2026-04-29T15:18:00",
+      "postedAt": "2026-04-29T14:18:00",
       "epId": "ep7"
     },
     {
@@ -33345,7 +33427,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2049569127740621093",
-      "postedAt": "2026-04-29T15:18:00",
+      "postedAt": "2026-04-29T14:18:00",
       "epId": "ep7"
     },
     {
@@ -33369,7 +33451,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXujlLzPhne/",
-      "postedAt": "2026-04-29T15:33:00",
+      "postedAt": "2026-04-29T14:33:00",
       "epId": "ep7"
     },
     {
@@ -33393,7 +33475,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1454713083334944/",
-      "postedAt": "2026-04-29T15:33:00",
+      "postedAt": "2026-04-29T14:33:00",
       "epId": "ep7"
     },
     {
@@ -33417,7 +33499,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7634276064478514463",
-      "postedAt": "2026-04-29T16:10:00",
+      "postedAt": "2026-04-29T15:10:00",
       "epId": "ep7"
     },
     {
@@ -33441,7 +33523,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2049972060856955270",
-      "postedAt": "2026-04-30T18:00:00",
+      "postedAt": "2026-04-30T17:00:00",
       "epId": "ep7"
     },
     {
@@ -33465,7 +33547,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7636503981337955615",
-      "postedAt": "2026-05-06T11:00:00",
+      "postedAt": "2026-05-06T10:00:00",
       "epId": "ep7"
     },
     {
@@ -33489,7 +33571,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DY0MQKch-HH/",
-      "postedAt": "2026-05-26T16:36:00",
+      "postedAt": "2026-05-26T15:36:00",
       "epId": "ep7"
     },
     {
@@ -33513,7 +33595,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2059390368714834274",
-      "postedAt": "2026-05-26T17:45:00",
+      "postedAt": "2026-05-26T16:45:00",
       "epId": "ep7"
     },
     {
@@ -33524,7 +33606,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1510473,
       "paidImpr": 1492287,
       "orgImpr": 18186,
-      "views": 28965,
+      "views": 29131,
       "reach": 0,
       "eng": 10756,
       "er": 0.71,
@@ -33537,7 +33619,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/l6Gwk_euC6k",
-      "postedAt": "2026-05-05T10:01:00",
+      "postedAt": "2026-05-05T09:01:00",
       "epId": "ep8"
     },
     {
@@ -33585,7 +33667,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DX95pk0hnoM/",
-      "postedAt": "2026-05-05T14:35:00",
+      "postedAt": "2026-05-05T13:35:00",
       "epId": "ep8"
     },
     {
@@ -33609,7 +33691,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hOjxEJl9wFE",
-      "postedAt": "2026-05-05T14:39:00",
+      "postedAt": "2026-05-05T13:39:00",
       "epId": "ep8"
     },
     {
@@ -33633,7 +33715,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7636479903872978207",
-      "postedAt": "2026-05-05T14:42:00",
+      "postedAt": "2026-05-05T13:42:00",
       "epId": "ep8"
     },
     {
@@ -33657,7 +33739,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7457525245717999616",
-      "postedAt": "2026-05-05T16:23:00",
+      "postedAt": "2026-05-05T15:23:00",
       "epId": "ep8"
     },
     {
@@ -33681,7 +33763,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2051760481820369245",
-      "postedAt": "2026-05-05T16:26:00",
+      "postedAt": "2026-05-05T15:26:00",
       "epId": "ep8"
     },
     {
@@ -33705,7 +33787,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2051760609515954595",
-      "postedAt": "2026-05-05T16:27:00",
+      "postedAt": "2026-05-05T15:27:00",
       "epId": "ep8"
     },
     {
@@ -33729,7 +33811,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2052048240715989408",
-      "postedAt": "2026-05-06T11:30:00",
+      "postedAt": "2026-05-06T10:30:00",
       "epId": "ep8"
     },
     {
@@ -33753,7 +33835,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2052093377298997683",
-      "postedAt": "2026-05-06T14:29:00",
+      "postedAt": "2026-05-06T13:29:00",
       "epId": "ep8"
     },
     {
@@ -33777,7 +33859,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7457859375047602177",
-      "postedAt": "2026-05-06T14:31:00",
+      "postedAt": "2026-05-06T13:31:00",
       "epId": "ep8"
     },
     {
@@ -33801,7 +33883,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYAeKdNB-kB/",
-      "postedAt": "2026-05-06T14:33:00",
+      "postedAt": "2026-05-06T13:33:00",
       "epId": "ep8"
     },
     {
@@ -33825,7 +33907,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2052094995629257023",
-      "postedAt": "2026-05-06T14:35:00",
+      "postedAt": "2026-05-06T13:35:00",
       "epId": "ep8"
     },
     {
@@ -33849,7 +33931,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7636849849014422814",
-      "postedAt": "2026-05-06T14:38:00",
+      "postedAt": "2026-05-06T13:38:00",
       "epId": "ep8"
     },
     {
@@ -33873,7 +33955,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/HsUZk3-VWJs",
-      "postedAt": "2026-05-06T14:39:00",
+      "postedAt": "2026-05-06T13:39:00",
       "epId": "ep8"
     },
     {
@@ -33884,7 +33966,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 23751,
       "paidImpr": 0,
       "orgImpr": 23751,
-      "views": 7888,
+      "views": 7590,
       "reach": 0,
       "eng": 513,
       "er": 2.16,
@@ -33897,7 +33979,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459268915508973568",
-      "postedAt": "2026-05-10T14:30:00",
+      "postedAt": "2026-05-10T13:30:00",
       "epId": "ep8"
     },
     {
@@ -33921,7 +34003,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7638302792347700493",
-      "postedAt": "2026-05-10T14:30:00",
+      "postedAt": "2026-05-10T13:30:00",
       "epId": "ep8"
     },
     {
@@ -33945,7 +34027,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/HQN_W60ZuPg",
-      "postedAt": "2026-05-10T14:30:00",
+      "postedAt": "2026-05-10T13:30:00",
       "epId": "ep8"
     },
     {
@@ -33969,7 +34051,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1464378962368356/",
-      "postedAt": "2026-05-10T14:31:00",
+      "postedAt": "2026-05-10T13:31:00",
       "epId": "ep8"
     },
     {
@@ -33993,7 +34075,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2053546864507822262",
-      "postedAt": "2026-05-10T14:45:00",
+      "postedAt": "2026-05-10T13:45:00",
       "epId": "ep8"
     },
     {
@@ -34017,7 +34099,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYK0mv_DMou/",
-      "postedAt": "2026-05-10T15:03:00",
+      "postedAt": "2026-05-10T14:03:00",
       "epId": "ep8"
     },
     {
@@ -34041,7 +34123,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054660453456859459",
-      "postedAt": "2026-05-13T16:30:00",
+      "postedAt": "2026-05-13T15:30:00",
       "epId": "ep8"
     },
     {
@@ -34065,7 +34147,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/duWUsltNJPk",
-      "postedAt": "2026-05-13T16:30:00",
+      "postedAt": "2026-05-13T15:30:00",
       "epId": "ep8"
     },
     {
@@ -34089,7 +34171,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460341387914358784",
-      "postedAt": "2026-05-13T16:30:00",
+      "postedAt": "2026-05-13T15:30:00",
       "epId": "ep8"
     },
     {
@@ -34113,7 +34195,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7639388031488757006",
-      "postedAt": "2026-05-13T16:30:00",
+      "postedAt": "2026-05-13T15:30:00",
       "epId": "ep8"
     },
     {
@@ -34137,7 +34219,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054660762317070406",
-      "postedAt": "2026-05-13T16:31:00",
+      "postedAt": "2026-05-13T15:31:00",
       "epId": "ep8"
     },
     {
@@ -34161,7 +34243,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYTB6aQn79o/",
-      "postedAt": "2026-05-13T19:33:00",
+      "postedAt": "2026-05-13T18:33:00",
       "epId": "ep8"
     },
     {
@@ -34185,7 +34267,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2056095083166863540",
-      "postedAt": "2026-05-17T15:30:00",
+      "postedAt": "2026-05-17T14:30:00",
       "epId": "ep8"
     },
     {
@@ -34201,7 +34283,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 11486,
       "er": 0.34,
       "spend": 1297.75,
-      "watchTimeMin": 1243528.8,
+      "watchTimeMin": 1243840.9,
       "clicks": null,
       "ctr": 0.28,
       "cpc": 3.89,
@@ -34209,7 +34291,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/LurMedA3mdw",
-      "postedAt": "2026-05-19T10:00:00",
+      "postedAt": "2026-05-19T09:00:00",
       "epId": "ep9"
     },
     {
@@ -34257,7 +34339,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2050241423551701249",
-      "postedAt": "2026-05-01T11:50:00",
+      "postedAt": "2026-05-01T10:50:00",
       "epId": "ep9"
     },
     {
@@ -34281,7 +34363,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2050241424868729023",
-      "postedAt": "2026-05-01T11:50:00",
+      "postedAt": "2026-05-01T10:50:00",
       "epId": "ep9"
     },
     {
@@ -34305,7 +34387,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXzcAgBjr4m/",
-      "postedAt": "2026-05-01T13:02:00",
+      "postedAt": "2026-05-01T12:02:00",
       "epId": "ep9"
     },
     {
@@ -34329,7 +34411,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1456412083165044/",
-      "postedAt": "2026-05-01T13:02:00",
+      "postedAt": "2026-05-01T12:02:00",
       "epId": "ep9"
     },
     {
@@ -34353,7 +34435,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7456039146864803840",
-      "postedAt": "2026-05-01T13:57:00",
+      "postedAt": "2026-05-01T12:57:00",
       "epId": "ep9"
     },
     {
@@ -34377,7 +34459,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2051730095446847926",
-      "postedAt": "2026-05-05T14:25:00",
+      "postedAt": "2026-05-05T13:25:00",
       "epId": "ep9"
     },
     {
@@ -34401,7 +34483,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2051730096700956895",
-      "postedAt": "2026-05-05T14:25:00",
+      "postedAt": "2026-05-05T13:25:00",
       "epId": "ep9"
     },
     {
@@ -34425,7 +34507,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DX-EczLgTx4/",
-      "postedAt": "2026-05-05T16:08:00",
+      "postedAt": "2026-05-05T15:08:00",
       "epId": "ep9"
     },
     {
@@ -34433,15 +34515,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 129835,
+      "impr": 129936,
       "paidImpr": 0,
-      "orgImpr": 129835,
-      "views": 129835,
+      "orgImpr": 129936,
+      "views": 129936,
       "reach": 112823,
-      "eng": 8667,
+      "eng": 8680,
       "er": 6.68,
       "spend": 0,
-      "watchTimeMin": 64505.0,
+      "watchTimeMin": 64554.7,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -34449,7 +34531,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7636507618525154573",
-      "postedAt": "2026-05-05T16:30:00",
+      "postedAt": "2026-05-05T15:30:00",
       "epId": "ep9"
     },
     {
@@ -34521,7 +34603,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054306944026911003",
-      "postedAt": "2026-05-12T17:05:00",
+      "postedAt": "2026-05-12T16:05:00",
       "epId": "ep9"
     },
     {
@@ -34545,7 +34627,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054307057881239724",
-      "postedAt": "2026-05-12T17:05:00",
+      "postedAt": "2026-05-12T16:05:00",
       "epId": "ep9"
     },
     {
@@ -34569,7 +34651,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054307306662138269",
-      "postedAt": "2026-05-12T17:06:00",
+      "postedAt": "2026-05-12T16:06:00",
       "epId": "ep9"
     },
     {
@@ -34593,7 +34675,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYQZvUyCYSR/",
-      "postedAt": "2026-05-12T19:03:00",
+      "postedAt": "2026-05-12T18:03:00",
       "epId": "ep9"
     },
     {
@@ -34601,12 +34683,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 187737,
+      "impr": 191575,
       "paidImpr": 0,
-      "orgImpr": 187737,
-      "views": 175433,
+      "orgImpr": 191575,
+      "views": 86696,
       "reach": 0,
-      "eng": 3933,
+      "eng": 3999,
       "er": 2.09,
       "spend": 0,
       "watchTimeMin": null,
@@ -34617,7 +34699,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460128243074117632",
-      "postedAt": "2026-05-13T07:30:00",
+      "postedAt": "2026-05-13T06:30:00",
       "epId": "ep9"
     },
     {
@@ -34641,7 +34723,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2056799927808790803",
-      "postedAt": "2026-05-19T14:11:00",
+      "postedAt": "2026-05-19T13:11:00",
       "epId": "ep9"
     },
     {
@@ -34665,7 +34747,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2056800031588389047",
-      "postedAt": "2026-05-19T14:11:00",
+      "postedAt": "2026-05-19T13:11:00",
       "epId": "ep9"
     },
     {
@@ -34689,7 +34771,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYiC0iyvb7H/",
-      "postedAt": "2026-05-19T15:27:00",
+      "postedAt": "2026-05-19T14:27:00",
       "epId": "ep9"
     },
     {
@@ -34713,7 +34795,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462568335470231554",
-      "postedAt": "2026-05-19T15:30:00",
+      "postedAt": "2026-05-19T14:30:00",
       "epId": "ep9"
     },
     {
@@ -34737,7 +34819,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-05-19T16:09:00",
+      "postedAt": "2026-05-19T15:09:00",
       "epId": "ep9"
     },
     {
@@ -34761,7 +34843,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7641668744560790814",
-      "postedAt": "2026-05-19T17:00:00",
+      "postedAt": "2026-05-19T16:00:00",
       "epId": "ep9"
     },
     {
@@ -34785,7 +34867,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/g3MOd3wPsdY",
-      "postedAt": "2026-05-19T17:00:00",
+      "postedAt": "2026-05-19T16:00:00",
       "epId": "ep9"
     },
     {
@@ -34809,7 +34891,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462947888315314178",
-      "postedAt": "2026-05-20T15:30:00",
+      "postedAt": "2026-05-20T14:30:00",
       "epId": "ep9"
     },
     {
@@ -34833,7 +34915,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7642060320298585375",
-      "postedAt": "2026-05-20T15:37:00",
+      "postedAt": "2026-05-20T14:37:00",
       "epId": "ep9"
     },
     {
@@ -34857,7 +34939,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/WTPBx-oZ2ns",
-      "postedAt": "2026-05-20T15:38:00",
+      "postedAt": "2026-05-20T14:38:00",
       "epId": "ep9"
     },
     {
@@ -34881,7 +34963,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS_News_/status/2057200942202663356",
-      "postedAt": "2026-05-20T16:45:00",
+      "postedAt": "2026-05-20T15:45:00",
       "epId": "ep9"
     },
     {
@@ -34905,7 +34987,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYk1xxxJfKq/",
-      "postedAt": "2026-05-20T17:30:00",
+      "postedAt": "2026-05-20T16:30:00",
       "epId": "ep9"
     },
     {
@@ -34929,7 +35011,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-05-20T19:08:00",
+      "postedAt": "2026-05-20T18:08:00",
       "epId": "ep9"
     },
     {
@@ -34977,7 +35059,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYnHRy6hDaG/",
-      "postedAt": "2026-05-21T14:44:00",
+      "postedAt": "2026-05-21T13:44:00",
       "epId": "ep9"
     },
     {
@@ -35001,7 +35083,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2057533890911170927",
-      "postedAt": "2026-05-21T14:48:00",
+      "postedAt": "2026-05-21T13:48:00",
       "epId": "ep9"
     },
     {
@@ -35025,7 +35107,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2057533889187381507",
-      "postedAt": "2026-05-21T14:48:00",
+      "postedAt": "2026-05-21T13:48:00",
       "epId": "ep9"
     },
     {
@@ -35049,7 +35131,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7642420066906066207",
-      "postedAt": "2026-05-21T14:53:00",
+      "postedAt": "2026-05-21T13:53:00",
       "epId": "ep9"
     },
     {
@@ -35073,7 +35155,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/PZRyBJUtmDk",
-      "postedAt": "2026-05-21T14:53:00",
+      "postedAt": "2026-05-21T13:53:00",
       "epId": "ep9"
     },
     {
@@ -35097,7 +35179,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-05-21T15:14:00",
+      "postedAt": "2026-05-21T14:14:00",
       "epId": "ep9"
     },
     {
@@ -35121,7 +35203,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463299940665188352",
-      "postedAt": "2026-05-21T15:30:00",
+      "postedAt": "2026-05-21T14:30:00",
       "epId": "ep9"
     },
     {
@@ -35145,7 +35227,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2057921944134078669",
-      "postedAt": "2026-05-22T16:30:00",
+      "postedAt": "2026-05-22T15:30:00",
       "epId": "ep9"
     },
     {
@@ -35169,7 +35251,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DY2iutDpPZS/",
-      "postedAt": "2026-05-27T14:31:00",
+      "postedAt": "2026-05-27T13:31:00",
       "epId": "ep9"
     },
     {
@@ -35193,7 +35275,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7644641312267914509",
-      "postedAt": "2026-05-27T14:33:00",
+      "postedAt": "2026-05-27T13:33:00",
       "epId": "ep9"
     },
     {
@@ -35217,7 +35299,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/EZazBmhkTh0",
-      "postedAt": "2026-05-27T14:39:00",
+      "postedAt": "2026-05-27T13:39:00",
       "epId": "ep9"
     },
     {
@@ -35241,7 +35323,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2059707458352804252",
-      "postedAt": "2026-05-27T14:45:00",
+      "postedAt": "2026-05-27T13:45:00",
       "epId": "ep9"
     },
     {
@@ -35265,7 +35347,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2059708478050931104",
-      "postedAt": "2026-05-27T14:49:00",
+      "postedAt": "2026-05-27T13:49:00",
       "epId": "ep9"
     },
     {
@@ -35276,7 +35358,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 168358,
       "paidImpr": 0,
       "orgImpr": 168358,
-      "views": 80341,
+      "views": 78760,
       "reach": 0,
       "eng": 6109,
       "er": 3.63,
@@ -35289,7 +35371,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7465470960217960449",
-      "postedAt": "2026-05-27T15:30:00",
+      "postedAt": "2026-05-27T14:30:00",
       "epId": "ep9"
     },
     {
@@ -35313,7 +35395,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/j7XTfP-icus",
-      "postedAt": "2026-06-02T10:00:00",
+      "postedAt": "2026-06-02T09:00:00",
       "epId": "ep10"
     },
     {
@@ -35361,7 +35443,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2037159181262750016",
-      "postedAt": "2026-03-26T09:26:00",
+      "postedAt": "2026-03-26T08:26:00",
       "epId": "ep10"
     },
     {
@@ -35385,7 +35467,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZFxwb1hs46/",
-      "postedAt": "2026-06-02T12:30:00",
+      "postedAt": "2026-06-02T11:30:00",
       "epId": "ep10"
     },
     {
@@ -35409,7 +35491,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2061847811784859912",
-      "postedAt": "2026-06-02T12:30:00",
+      "postedAt": "2026-06-02T11:30:00",
       "epId": "ep10"
     },
     {
@@ -35433,7 +35515,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ATlwBvT6OP0",
-      "postedAt": "2026-06-02T12:30:00",
+      "postedAt": "2026-06-02T11:30:00",
       "epId": "ep10"
     },
     {
@@ -35457,7 +35539,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7646830566779768094",
-      "postedAt": "2026-06-02T12:30:00",
+      "postedAt": "2026-06-02T11:30:00",
       "epId": "ep10"
     },
     {
@@ -35481,7 +35563,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2061848719260094891",
-      "postedAt": "2026-06-02T12:33:00",
+      "postedAt": "2026-06-02T11:33:00",
       "epId": "ep10"
     },
     {
@@ -35505,7 +35587,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7467601236276514817",
-      "postedAt": "2026-06-02T14:30:00",
+      "postedAt": "2026-06-02T13:30:00",
       "epId": "ep10"
     },
     {
@@ -35529,7 +35611,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2062251723125608506",
-      "postedAt": "2026-06-03T15:15:00",
+      "postedAt": "2026-06-03T14:15:00",
       "epId": "ep10"
     },
     {
@@ -35553,7 +35635,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZIrF86phJx/",
-      "postedAt": "2026-06-03T15:30:00",
+      "postedAt": "2026-06-03T14:30:00",
       "epId": "ep10"
     },
     {
@@ -35577,7 +35659,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/JDLtPQagBRc",
-      "postedAt": "2026-06-03T16:30:00",
+      "postedAt": "2026-06-03T15:30:00",
       "epId": "ep10"
     },
     {
@@ -35601,7 +35683,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7468011566404157442",
-      "postedAt": "2026-06-03T16:30:00",
+      "postedAt": "2026-06-03T15:30:00",
       "epId": "ep10"
     },
     {
@@ -35609,15 +35691,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 24006,
+      "impr": 24108,
       "paidImpr": 0,
-      "orgImpr": 24006,
-      "views": 24006,
+      "orgImpr": 24108,
+      "views": 24108,
       "reach": 21773,
-      "eng": 655,
-      "er": 2.73,
+      "eng": 660,
+      "er": 2.74,
       "spend": 0,
-      "watchTimeMin": 4334.8,
+      "watchTimeMin": 4347.6,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -35625,7 +35707,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7647245586583932190",
-      "postedAt": "2026-06-03T16:30:00",
+      "postedAt": "2026-06-03T15:30:00",
       "epId": "ep10"
     },
     {
@@ -35649,7 +35731,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZbIN5jJe58/",
-      "postedAt": "2026-06-10T19:30:00",
+      "postedAt": "2026-06-10T18:30:00",
       "epId": "ep10"
     },
     {
@@ -35673,7 +35755,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470619853557530624",
-      "postedAt": "2026-06-10T19:36:00",
+      "postedAt": "2026-06-10T18:36:00",
       "epId": "ep10"
     },
     {
@@ -35697,7 +35779,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2064854767822569764",
-      "postedAt": "2026-06-10T19:38:00",
+      "postedAt": "2026-06-10T18:38:00",
       "epId": "ep10"
     },
     {
@@ -35721,7 +35803,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2064854894524178930",
-      "postedAt": "2026-06-10T19:39:00",
+      "postedAt": "2026-06-10T18:39:00",
       "epId": "ep10"
     },
     {
@@ -35745,7 +35827,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/iy5DuxneGJE",
-      "postedAt": "2026-06-10T20:00:00",
+      "postedAt": "2026-06-10T19:00:00",
       "epId": "ep10"
     },
     {
@@ -35769,7 +35851,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7649906738702896414",
-      "postedAt": "2026-06-10T20:00:00",
+      "postedAt": "2026-06-10T19:00:00",
       "epId": "ep10"
     },
     {
@@ -35793,7 +35875,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7476335918124040192",
-      "postedAt": "2026-06-26T14:30:00",
+      "postedAt": "2026-06-26T13:30:00",
       "epId": "ep10"
     },
     {
@@ -35804,12 +35886,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 123659,
       "paidImpr": 48470,
       "orgImpr": 75189,
-      "views": 96913,
+      "views": 97010,
       "reach": 0,
-      "eng": 3404,
-      "er": 2.75,
+      "eng": 3407,
+      "er": 2.76,
       "spend": 149.22,
-      "watchTimeMin": 27834.3,
+      "watchTimeMin": 27875.4,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -35817,7 +35899,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/8HWyGVJDKN4",
-      "postedAt": "2026-06-26T15:30:00",
+      "postedAt": "2026-06-26T14:30:00",
       "epId": "ep10"
     },
     {
@@ -35841,7 +35923,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7655788584183598349",
-      "postedAt": "2026-06-26T15:30:00",
+      "postedAt": "2026-06-26T14:30:00",
       "epId": "ep10"
     },
     {
@@ -35865,7 +35947,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DaD5Y9iir2C/",
-      "postedAt": "2026-06-26T15:33:00",
+      "postedAt": "2026-06-26T14:33:00",
       "epId": "ep10"
     },
     {
@@ -35889,7 +35971,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2070593983877718189",
-      "postedAt": "2026-06-26T15:44:00",
+      "postedAt": "2026-06-26T14:44:00",
       "epId": "ep10"
     },
     {
@@ -35913,7 +35995,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/e1XMuNPB57s",
-      "postedAt": "2026-06-16T10:00:00",
+      "postedAt": "2026-06-16T09:00:00",
       "epId": "ep11"
     },
     {
@@ -35961,7 +36043,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2066993939307979221",
-      "postedAt": "2026-06-16T17:18:00",
+      "postedAt": "2026-06-16T16:18:00",
       "epId": "ep11"
     },
     {
@@ -35985,7 +36067,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2066994673206341659",
-      "postedAt": "2026-06-16T17:21:00",
+      "postedAt": "2026-06-16T16:21:00",
       "epId": "ep11"
     },
     {
@@ -36009,7 +36091,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7472761999580463104",
-      "postedAt": "2026-06-16T17:28:00",
+      "postedAt": "2026-06-16T16:28:00",
       "epId": "ep11"
     },
     {
@@ -36033,7 +36115,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/rzxjU-VvxCc",
-      "postedAt": "2026-06-16T17:33:00",
+      "postedAt": "2026-06-16T16:33:00",
       "epId": "ep11"
     },
     {
@@ -36057,7 +36139,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7652124139129425166",
-      "postedAt": "2026-06-16T18:30:00",
+      "postedAt": "2026-06-16T17:30:00",
       "epId": "ep11"
     },
     {
@@ -36081,7 +36163,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZqeDMvEUIe/",
-      "postedAt": "2026-06-16T18:33:00",
+      "postedAt": "2026-06-16T17:33:00",
       "epId": "ep11"
     },
     {
@@ -36105,7 +36187,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2067328928864190716",
-      "postedAt": "2026-06-17T15:30:00",
+      "postedAt": "2026-06-17T14:30:00",
       "epId": "ep11"
     },
     {
@@ -36129,7 +36211,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZsuPnem-OQ/",
-      "postedAt": "2026-06-17T15:33:00",
+      "postedAt": "2026-06-17T14:33:00",
       "epId": "ep11"
     },
     {
@@ -36153,7 +36235,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2067330534900932677",
-      "postedAt": "2026-06-17T15:36:00",
+      "postedAt": "2026-06-17T14:36:00",
       "epId": "ep11"
     },
     {
@@ -36177,7 +36259,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/WbIN8qEHs5c",
-      "postedAt": "2026-06-17T16:30:00",
+      "postedAt": "2026-06-17T15:30:00",
       "epId": "ep11"
     },
     {
@@ -36201,7 +36283,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7473079538042826752",
-      "postedAt": "2026-06-17T16:30:00",
+      "postedAt": "2026-06-17T15:30:00",
       "epId": "ep11"
     },
     {
@@ -36225,7 +36307,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/PsW0M2Ww0_4",
-      "postedAt": "2026-06-24T13:00:00",
+      "postedAt": "2026-06-24T12:00:00",
       "epId": "ep11"
     },
     {
@@ -36249,7 +36331,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7654663156911869214",
-      "postedAt": "2026-06-24T13:00:00",
+      "postedAt": "2026-06-24T12:00:00",
       "epId": "ep11"
     },
     {
@@ -36273,7 +36355,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZ-oiDahxni/",
-      "postedAt": "2026-06-24T14:29:00",
+      "postedAt": "2026-06-24T13:29:00",
       "epId": "ep11"
     },
     {
@@ -36284,7 +36366,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 20823,
       "paidImpr": 0,
       "orgImpr": 20823,
-      "views": 7713,
+      "views": 7570,
       "reach": 0,
       "eng": 482,
       "er": 2.31,
@@ -36297,7 +36379,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7475258225211158528",
-      "postedAt": "2026-06-24T14:30:00",
+      "postedAt": "2026-06-24T13:30:00",
       "epId": "ep11"
     },
     {
@@ -36321,7 +36403,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2069865642954539163",
-      "postedAt": "2026-06-24T15:30:00",
+      "postedAt": "2026-06-24T14:30:00",
       "epId": "ep11"
     },
     {
@@ -36345,7 +36427,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2069866556419371042",
-      "postedAt": "2026-06-24T15:33:00",
+      "postedAt": "2026-06-24T14:33:00",
       "epId": "ep11"
     },
     {
@@ -36369,7 +36451,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2074581835045085437",
-      "postedAt": "2026-07-07T15:50:00",
+      "postedAt": "2026-07-07T14:50:00",
       "epId": "ep11"
     },
     {
@@ -36393,7 +36475,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2074582029304205499",
-      "postedAt": "2026-07-07T15:51:00",
+      "postedAt": "2026-07-07T14:51:00",
       "epId": "ep11"
     },
     {
@@ -36417,7 +36499,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/4JKxqi7gCaM",
-      "postedAt": "2026-06-30T10:00:00",
+      "postedAt": "2026-06-30T09:00:00",
       "epId": "ep12"
     },
     {
@@ -36465,7 +36547,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2072039970689167439",
-      "postedAt": "2026-06-30T15:30:00",
+      "postedAt": "2026-06-30T14:30:00",
       "epId": "ep12"
     },
     {
@@ -36489,7 +36571,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2072046958282244274",
-      "postedAt": "2026-06-30T15:57:00",
+      "postedAt": "2026-06-30T14:57:00",
       "epId": "ep12"
     },
     {
@@ -36513,7 +36595,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7477820291599986689",
-      "postedAt": "2026-06-30T16:28:00",
+      "postedAt": "2026-06-30T15:28:00",
       "epId": "ep12"
     },
     {
@@ -36537,7 +36619,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DaOXklDhxD8/",
-      "postedAt": "2026-06-30T17:07:00",
+      "postedAt": "2026-06-30T16:07:00",
       "epId": "ep12"
     },
     {
@@ -36561,7 +36643,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7657300426361998622",
-      "postedAt": "2026-06-30T17:16:00",
+      "postedAt": "2026-06-30T16:16:00",
       "epId": "ep12"
     },
     {
@@ -36585,7 +36667,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/atVuEQWOHqY",
-      "postedAt": "2026-06-30T17:17:00",
+      "postedAt": "2026-06-30T16:17:00",
       "epId": "ep12"
     },
     {
@@ -36609,7 +36691,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7478182309989404674",
-      "postedAt": "2026-07-01T16:26:00",
+      "postedAt": "2026-07-01T15:26:00",
       "epId": "ep12"
     },
     {
@@ -36633,7 +36715,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2072420558407417912",
-      "postedAt": "2026-07-01T16:42:00",
+      "postedAt": "2026-07-01T15:42:00",
       "epId": "ep12"
     },
     {
@@ -36657,7 +36739,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2072420726510862747",
-      "postedAt": "2026-07-01T16:42:00",
+      "postedAt": "2026-07-01T15:42:00",
       "epId": "ep12"
     },
     {
@@ -36681,7 +36763,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7657680237903334687",
-      "postedAt": "2026-07-01T17:50:00",
+      "postedAt": "2026-07-01T16:50:00",
       "epId": "ep12"
     },
     {
@@ -36705,7 +36787,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DaRCP0gh0qG/",
-      "postedAt": "2026-07-01T17:58:00",
+      "postedAt": "2026-07-01T16:58:00",
       "epId": "ep12"
     },
     {
@@ -36729,7 +36811,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/8I6K7nEpSRo",
-      "postedAt": "2026-07-02T09:24:00",
+      "postedAt": "2026-07-02T08:24:00",
       "epId": "ep12"
     },
     {
@@ -36753,7 +36835,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2074954174073380890",
-      "postedAt": "2026-07-08T16:30:00",
+      "postedAt": "2026-07-08T15:30:00",
       "epId": "ep12"
     },
     {
@@ -36777,7 +36859,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Wi1aEEMUWIY",
-      "postedAt": "2026-07-08T16:30:00",
+      "postedAt": "2026-07-08T15:30:00",
       "epId": "ep12"
     },
     {
@@ -36801,7 +36883,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480697518184398848",
-      "postedAt": "2026-07-08T16:30:00",
+      "postedAt": "2026-07-08T15:30:00",
       "epId": "ep12"
     },
     {
@@ -36825,7 +36907,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7660257075921947917",
-      "postedAt": "2026-07-08T16:30:00",
+      "postedAt": "2026-07-08T15:30:00",
       "epId": "ep12"
     },
     {
@@ -36849,7 +36931,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dai5y0SDfJ3/",
-      "postedAt": "2026-07-08T16:33:00",
+      "postedAt": "2026-07-08T15:33:00",
       "epId": "ep12"
     },
     {
@@ -36873,7 +36955,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2074956244553547782",
-      "postedAt": "2026-07-08T16:38:00",
+      "postedAt": "2026-07-08T15:38:00",
       "epId": "ep12"
     },
     {
@@ -36897,7 +36979,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/RVcA3zXKzPM",
-      "postedAt": "2026-07-14T10:00:00",
+      "postedAt": "2026-07-14T09:00:00",
       "epId": "ep13"
     },
     {
@@ -36945,7 +37027,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2077389940850127196",
-      "postedAt": "2026-07-15T09:48:00",
+      "postedAt": "2026-07-15T08:48:00",
       "epId": "ep13"
     },
     {
@@ -36969,7 +37051,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2077390164263895198",
-      "postedAt": "2026-07-15T09:49:00",
+      "postedAt": "2026-07-15T08:49:00",
       "epId": "ep13"
     },
     {
@@ -36993,7 +37075,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/lOVaRLEZu_w",
-      "postedAt": "2026-07-15T09:52:00",
+      "postedAt": "2026-07-15T08:52:00",
       "epId": "ep13"
     },
     {
@@ -37017,7 +37099,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7662752105391738142",
-      "postedAt": "2026-07-15T09:52:00",
+      "postedAt": "2026-07-15T08:52:00",
       "epId": "ep13"
     },
     {
@@ -37041,7 +37123,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483171447834710017",
-      "postedAt": "2026-07-15T10:51:00",
+      "postedAt": "2026-07-15T09:51:00",
       "epId": "ep13"
     },
     {
@@ -37065,7 +37147,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2077838176018727005",
-      "postedAt": "2026-07-16T15:30:00",
+      "postedAt": "2026-07-16T14:30:00",
       "epId": "ep13"
     },
     {
@@ -37089,7 +37171,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483601298429358080",
-      "postedAt": "2026-07-16T16:00:00",
+      "postedAt": "2026-07-16T15:00:00",
       "epId": "ep13"
     },
     {
@@ -37113,7 +37195,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2077845810868371903",
-      "postedAt": "2026-07-16T16:00:00",
+      "postedAt": "2026-07-16T15:00:00",
       "epId": "ep13"
     },
     {
@@ -37137,7 +37219,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Da3nIIxlmf4/",
-      "postedAt": "2026-07-16T17:33:00",
+      "postedAt": "2026-07-16T16:33:00",
       "epId": "ep13"
     },
     {
@@ -37161,7 +37243,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/usOvZFmvF5E",
-      "postedAt": "2026-07-16T18:00:00",
+      "postedAt": "2026-07-16T17:00:00",
       "epId": "ep13"
     },
     {
@@ -37169,15 +37251,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 1088,
+      "impr": 1100,
       "paidImpr": 0,
-      "orgImpr": 1088,
-      "views": 1088,
+      "orgImpr": 1100,
+      "views": 1100,
       "reach": 844,
       "eng": 22,
-      "er": 2.02,
+      "er": 2.0,
       "spend": 0,
-      "watchTimeMin": 127.0,
+      "watchTimeMin": 129.3,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -37185,7 +37267,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7663217215004495135",
-      "postedAt": "2026-07-16T18:00:00",
+      "postedAt": "2026-07-16T17:00:00",
       "epId": "ep13"
     },
     {
@@ -37209,7 +37291,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Da038CmhtKK/",
-      "postedAt": "2026-07-18T18:30:00",
+      "postedAt": "2026-07-18T17:30:00",
       "epId": "ep13"
     },
     {
@@ -37233,7 +37315,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2080019564679614867",
-      "postedAt": "2026-07-22T15:58:00",
+      "postedAt": "2026-07-22T14:58:00",
       "epId": "ep13"
     },
     {
@@ -37257,7 +37339,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2080019654295126180",
-      "postedAt": "2026-07-22T15:58:00",
+      "postedAt": "2026-07-22T14:58:00",
       "epId": "ep13"
     },
     {
@@ -37281,7 +37363,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485785389476225024",
-      "postedAt": "2026-07-22T16:30:00",
+      "postedAt": "2026-07-22T15:30:00",
       "epId": "ep13"
     },
     {
@@ -37305,7 +37387,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DbG89Q8AEPO/",
-      "postedAt": "2026-07-22T16:33:00",
+      "postedAt": "2026-07-22T15:33:00",
       "epId": "ep13"
     },
     {
@@ -37329,7 +37411,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7665483201086786830",
-      "postedAt": "2026-07-22T18:30:00",
+      "postedAt": "2026-07-22T17:30:00",
       "epId": "ep13"
     },
     {
@@ -37353,7 +37435,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/WYy-U4T9h_E",
-      "postedAt": "2026-07-22T19:30:00",
+      "postedAt": "2026-07-22T18:30:00",
       "epId": "ep13"
     },
     {
@@ -37377,7 +37459,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/IXPGyVQO8H0",
-      "postedAt": "2026-07-28T14:13:00",
+      "postedAt": "2026-07-28T13:13:00",
       "epId": "ep14"
     },
     {
@@ -37425,7 +37507,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2082193745852698955",
-      "postedAt": "2026-07-28T15:57:00",
+      "postedAt": "2026-07-28T14:57:00",
       "epId": "ep14"
     },
     {
@@ -37449,7 +37531,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2082194286599078367",
-      "postedAt": "2026-07-28T15:59:00",
+      "postedAt": "2026-07-28T14:59:00",
       "epId": "ep14"
     },
     {
@@ -37473,7 +37555,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/lom3atKQJyo",
-      "postedAt": "2026-07-28T16:30:00",
+      "postedAt": "2026-07-28T15:30:00",
       "epId": "ep14"
     },
     {
@@ -37497,7 +37579,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7487968931329171456",
-      "postedAt": "2026-07-28T16:35:00",
+      "postedAt": "2026-07-28T15:35:00",
       "epId": "ep14"
     },
     {
@@ -37521,7 +37603,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DbWaaKbhX4e/",
-      "postedAt": "2026-07-28T16:37:00",
+      "postedAt": "2026-07-28T15:37:00",
       "epId": "ep14"
     },
     {
@@ -37545,7 +37627,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/2HvF227vuqc",
-      "postedAt": "2026-07-29T12:11:00",
+      "postedAt": "2026-07-29T11:11:00",
       "epId": "ep14"
     },
     {
@@ -37553,15 +37635,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 483,
+      "impr": 488,
       "paidImpr": 0,
-      "orgImpr": 483,
-      "views": 483,
+      "orgImpr": 488,
+      "views": 488,
       "reach": 411,
       "eng": 13,
-      "er": 2.69,
+      "er": 2.66,
       "spend": 0,
-      "watchTimeMin": 27.0,
+      "watchTimeMin": 27.3,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -37569,7 +37651,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7667983163087441183",
-      "postedAt": "2026-07-29T12:11:00",
+      "postedAt": "2026-07-29T11:11:00",
       "epId": "ep14"
     },
     {
@@ -37593,7 +37675,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOSTonight/status/2082507694787977234",
-      "postedAt": "2026-07-29T12:45:00",
+      "postedAt": "2026-07-29T11:45:00",
       "epId": "ep14"
     },
     {
@@ -37617,7 +37699,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DbYwxQLE6F-/",
-      "postedAt": "2026-07-29T14:33:00",
+      "postedAt": "2026-07-29T13:33:00",
       "epId": "ep14"
     },
     {
@@ -37641,7 +37723,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7488267229667631104",
-      "postedAt": "2026-07-29T16:30:00",
+      "postedAt": "2026-07-29T15:30:00",
       "epId": "ep14"
     },
     {
@@ -37665,7 +37747,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2084376258108944495",
-      "postedAt": "2026-08-03T16:30:00",
+      "postedAt": "2026-08-03T15:30:00",
       "epId": "ep14"
     },
     {
@@ -37689,7 +37771,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7669906121053719821",
-      "postedAt": "2026-08-03T16:33:00",
+      "postedAt": "2026-08-03T15:33:00",
       "epId": "ep14"
     },
     {
@@ -37713,7 +37795,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2085101033051533572",
-      "postedAt": "2026-08-05T16:30:00",
+      "postedAt": "2026-08-05T15:30:00",
       "epId": "ep14"
     },
     {
@@ -37737,7 +37819,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Y9JBz4QL51Y",
-      "postedAt": "2026-08-05T16:30:00",
+      "postedAt": "2026-08-05T15:30:00",
       "epId": "ep14"
     },
     {
@@ -37761,7 +37843,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7490850987524435968",
-      "postedAt": "2026-08-05T16:30:00",
+      "postedAt": "2026-08-05T15:30:00",
       "epId": "ep14"
     },
     {
@@ -37785,7 +37867,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7670647518274866445",
-      "postedAt": "2026-08-05T16:30:00",
+      "postedAt": "2026-08-05T15:30:00",
       "epId": "ep14"
     },
     {
@@ -37809,7 +37891,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2085101317911986286",
-      "postedAt": "2026-08-05T16:31:00",
+      "postedAt": "2026-08-05T15:31:00",
       "epId": "ep14"
     },
     {
@@ -37833,7 +37915,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DbrDhf-GFsj/",
-      "postedAt": "2026-08-05T17:03:00",
+      "postedAt": "2026-08-05T16:03:00",
       "epId": "ep14"
     },
     {
@@ -37848,16 +37930,16 @@ window.POSTS_BY_CAMPAIGN = {
       "reach": 0,
       "eng": 711,
       "er": 5.91,
-      "spend": 176.9,
+      "spend": 176.0,
       "watchTimeMin": null,
       "clicks": 0,
       "ctr": 5.53,
-      "cpc": 0.27,
-      "cpm": 14.7,
+      "cpc": 0.26,
+      "cpm": 14.63,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/4680625025490140/",
-      "postedAt": "2026-08-06T09:35:00",
+      "postedAt": "2026-08-06T08:35:00",
       "epId": "ep14"
     },
     {
@@ -37881,7 +37963,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/F-4_BOOmYjU",
-      "postedAt": "2026-08-25T10:00:00",
+      "postedAt": "2026-08-25T09:00:00",
       "epId": "ep15"
     },
     {
@@ -37929,7 +38011,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2092622775097622858",
-      "postedAt": "2026-08-26T10:38:00",
+      "postedAt": "2026-08-26T09:38:00",
       "epId": "ep15"
     },
     {
@@ -37953,7 +38035,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2092622930064671169",
-      "postedAt": "2026-08-26T10:39:00",
+      "postedAt": "2026-08-26T09:39:00",
       "epId": "ep15"
     },
     {
@@ -37977,7 +38059,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/c_sg-5e0JWQ",
-      "postedAt": "2026-08-26T14:19:00",
+      "postedAt": "2026-08-26T13:19:00",
       "epId": "ep15"
     },
     {
@@ -38001,7 +38083,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7678409299374230815",
-      "postedAt": "2026-08-26T14:29:00",
+      "postedAt": "2026-08-26T13:29:00",
       "epId": "ep15"
     },
     {
@@ -38012,7 +38094,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 54556,
       "paidImpr": 0,
       "orgImpr": 54556,
-      "views": 26489,
+      "views": 26444,
       "reach": 0,
       "eng": 1878,
       "er": 3.44,
@@ -38025,7 +38107,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498389105878155264",
-      "postedAt": "2026-08-26T14:30:00",
+      "postedAt": "2026-08-26T13:30:00",
       "epId": "ep15"
     },
     {
@@ -38049,7 +38131,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DchEvfuFY3F/",
-      "postedAt": "2026-08-26T16:33:00",
+      "postedAt": "2026-08-26T15:33:00",
       "epId": "ep15"
     },
     {
@@ -38073,7 +38155,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7678766465503317261",
-      "postedAt": "2026-08-27T13:35:00",
+      "postedAt": "2026-08-27T12:35:00",
       "epId": "ep15"
     },
     {
@@ -38097,7 +38179,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2093051778174464487",
-      "postedAt": "2026-08-27T15:03:00",
+      "postedAt": "2026-08-27T14:03:00",
       "epId": "ep15"
     },
     {
@@ -38121,7 +38203,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2093066238926684619",
-      "postedAt": "2026-08-27T16:00:00",
+      "postedAt": "2026-08-27T15:00:00",
       "epId": "ep15"
     },
     {
@@ -38145,7 +38227,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498793273092669441",
-      "postedAt": "2026-08-27T16:30:00",
+      "postedAt": "2026-08-27T15:30:00",
       "epId": "ep15"
     },
     {
@@ -38169,7 +38251,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dcjpi2XAdtN/",
-      "postedAt": "2026-08-27T16:33:00",
+      "postedAt": "2026-08-27T15:33:00",
       "epId": "ep15"
     },
     {
@@ -38193,7 +38275,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/vJJ24AZ1iIU",
-      "postedAt": "2026-08-27T18:00:00",
+      "postedAt": "2026-08-27T17:00:00",
       "epId": "ep15"
     },
     {
@@ -38204,7 +38286,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 49417,
       "paidImpr": 0,
       "orgImpr": 49417,
-      "views": 23847,
+      "views": 23819,
       "reach": 0,
       "eng": 1066,
       "er": 2.16,
@@ -38217,7 +38299,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500998951442227201",
-      "postedAt": "2026-09-02T15:32:00",
+      "postedAt": "2026-09-02T14:32:00",
       "epId": "ep15"
     },
     {
@@ -38241,7 +38323,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2095233559455809749",
-      "postedAt": "2026-09-02T15:33:00",
+      "postedAt": "2026-09-02T14:33:00",
       "epId": "ep15"
     },
     {
@@ -38265,7 +38347,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2095234771538293121",
-      "postedAt": "2026-09-02T15:37:00",
+      "postedAt": "2026-09-02T14:37:00",
       "epId": "ep15"
     },
     {
@@ -38276,12 +38358,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 35728,
       "paidImpr": 34857,
       "orgImpr": 871,
-      "views": 35877,
+      "views": 35878,
       "reach": 0,
       "eng": 2925,
       "er": 8.19,
       "spend": 99.75,
-      "watchTimeMin": 3049.3,
+      "watchTimeMin": 3050.4,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -38289,7 +38371,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/vYxt25swhhI",
-      "postedAt": "2026-09-02T15:43:00",
+      "postedAt": "2026-09-02T14:43:00",
       "epId": "ep15"
     },
     {
@@ -38313,7 +38395,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7681026245643078942",
-      "postedAt": "2026-09-02T15:45:00",
+      "postedAt": "2026-09-02T14:45:00",
       "epId": "ep15"
     },
     {
@@ -38337,7 +38419,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dc11aw_jxWT/",
-      "postedAt": "2026-09-03T18:03:00",
+      "postedAt": "2026-09-03T17:03:00",
       "epId": "ep15"
     },
     {
@@ -38352,7 +38434,7 @@ window.POSTS_BY_CAMPAIGN = {
       "reach": 0,
       "eng": 29,
       "er": 0.03,
-      "spend": 265.17,
+      "spend": 265.0,
       "watchTimeMin": null,
       "clicks": 2,
       "ctr": 0.17,
@@ -38361,7 +38443,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1801605754351309/",
-      "postedAt": "2026-09-08T10:01:00",
+      "postedAt": "2026-09-08T09:01:00",
       "epId": "ep15"
     },
     {
@@ -38385,7 +38467,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2102463823667925201",
-      "postedAt": "2026-09-22T14:23:00",
+      "postedAt": "2026-09-22T13:23:00",
       "epId": "ep15"
     },
     {
@@ -38396,12 +38478,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1355148,
       "paidImpr": 1318291,
       "orgImpr": 36857,
-      "views": 45300,
+      "views": 45320,
       "reach": 0,
       "eng": 3361,
       "er": 0.25,
       "spend": 797.98,
-      "watchTimeMin": 206047.5,
+      "watchTimeMin": 206248.0,
       "clicks": null,
       "ctr": 0.51,
       "cpc": 1.88,
@@ -38409,7 +38491,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/CceP_Z7pKEw",
-      "postedAt": "2026-09-08T10:00:00",
+      "postedAt": "2026-09-08T09:00:00",
       "epId": "ep16"
     },
     {
@@ -38457,7 +38539,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2097361822927995178",
-      "postedAt": "2026-09-08T12:30:00",
+      "postedAt": "2026-09-08T11:30:00",
       "epId": "ep16"
     },
     {
@@ -38468,12 +38550,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 27893,
       "paidImpr": 27077,
       "orgImpr": 816,
-      "views": 27375,
+      "views": 27377,
       "reach": 0,
       "eng": 1263,
       "er": 4.53,
       "spend": 99.94,
-      "watchTimeMin": 2753.1,
+      "watchTimeMin": 2754.1,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -38481,7 +38563,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ahvPhHf9SnQ",
-      "postedAt": "2026-09-08T12:30:00",
+      "postedAt": "2026-09-08T11:30:00",
       "epId": "ep16"
     },
     {
@@ -38492,7 +38574,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 10607,
       "paidImpr": 0,
       "orgImpr": 10607,
-      "views": 3513,
+      "views": 3493,
       "reach": 0,
       "eng": 313,
       "er": 2.95,
@@ -38505,7 +38587,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503119102698233856",
-      "postedAt": "2026-09-08T12:30:00",
+      "postedAt": "2026-09-08T11:30:00",
       "epId": "ep16"
     },
     {
@@ -38529,7 +38611,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7683205933631032606",
-      "postedAt": "2026-09-08T12:43:00",
+      "postedAt": "2026-09-08T11:43:00",
       "epId": "ep16"
     },
     {
@@ -38537,10 +38619,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 167003,
+      "impr": 167004,
       "paidImpr": 150480,
-      "orgImpr": 16523,
-      "views": 163541,
+      "orgImpr": 16524,
+      "views": 163542,
       "reach": 117890,
       "eng": 1992,
       "er": 1.19,
@@ -38553,7 +38635,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdCp9EMionL/",
-      "postedAt": "2026-09-08T17:33:00",
+      "postedAt": "2026-09-08T16:33:00",
       "epId": "ep16"
     },
     {
@@ -38577,7 +38659,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7683579064992451871",
-      "postedAt": "2026-09-09T12:51:00",
+      "postedAt": "2026-09-09T11:51:00",
       "epId": "ep16"
     },
     {
@@ -38601,7 +38683,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2097731761040175385",
-      "postedAt": "2026-09-09T13:00:00",
+      "postedAt": "2026-09-09T12:00:00",
       "epId": "ep16"
     },
     {
@@ -38617,7 +38699,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 1441,
       "er": 4.79,
       "spend": 99.62,
-      "watchTimeMin": 2111.4,
+      "watchTimeMin": 2111.6,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -38625,7 +38707,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/K8lZ7FyNMqU",
-      "postedAt": "2026-09-09T14:30:00",
+      "postedAt": "2026-09-09T13:30:00",
       "epId": "ep16"
     },
     {
@@ -38636,7 +38718,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 8298,
       "paidImpr": 0,
       "orgImpr": 8298,
-      "views": 2609,
+      "views": 2594,
       "reach": 0,
       "eng": 120,
       "er": 1.45,
@@ -38649,7 +38731,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503484588363665408",
-      "postedAt": "2026-09-09T14:30:00",
+      "postedAt": "2026-09-09T13:30:00",
       "epId": "ep16"
     },
     {
@@ -38673,7 +38755,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdHe87ACA8z/",
-      "postedAt": "2026-09-10T14:33:00",
+      "postedAt": "2026-09-10T13:33:00",
       "epId": "ep16"
     },
     {
@@ -38697,7 +38779,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2100321323826528539",
-      "postedAt": "2026-09-16T16:30:00",
+      "postedAt": "2026-09-16T15:30:00",
       "epId": "ep16"
     },
     {
@@ -38705,10 +38787,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 10625,
+      "impr": 10624,
       "paidImpr": 0,
-      "orgImpr": 10625,
-      "views": 3988,
+      "orgImpr": 10624,
+      "views": 3968,
       "reach": 0,
       "eng": 280,
       "er": 2.64,
@@ -38721,7 +38803,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506040149395365890",
-      "postedAt": "2026-09-16T16:30:00",
+      "postedAt": "2026-09-16T15:30:00",
       "epId": "ep16"
     },
     {
@@ -38745,7 +38827,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/oAeMm-FGaa8",
-      "postedAt": "2026-09-16T17:30:00",
+      "postedAt": "2026-09-16T16:30:00",
       "epId": "ep16"
     },
     {
@@ -38769,7 +38851,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7686186199052045599",
-      "postedAt": "2026-09-16T17:30:00",
+      "postedAt": "2026-09-16T16:30:00",
       "epId": "ep16"
     },
     {
@@ -38777,12 +38859,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 74188,
+      "impr": 74197,
       "paidImpr": 55789,
-      "orgImpr": 18399,
-      "views": 74568,
+      "orgImpr": 18408,
+      "views": 74577,
       "reach": 54362,
-      "eng": 4478,
+      "eng": 4479,
       "er": 6.04,
       "spend": 599.0,
       "watchTimeMin": null,
@@ -38793,7 +38875,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdXQTg2DrU-/",
-      "postedAt": "2026-09-16T17:33:00",
+      "postedAt": "2026-09-16T16:33:00",
       "epId": "ep16"
     },
     {
@@ -38809,7 +38891,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 3900,
       "er": 0.29,
       "spend": 797.5,
-      "watchTimeMin": 182334.3,
+      "watchTimeMin": 182356.3,
       "clicks": null,
       "ctr": 0.34,
       "cpc": 2.98,
@@ -38817,7 +38899,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/3adoVU_UAEs",
-      "postedAt": "2026-09-22T10:00:00",
+      "postedAt": "2026-09-22T09:00:00",
       "epId": "ep17"
     },
     {
@@ -38849,15 +38931,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 1589,
+      "impr": 1607,
       "paidImpr": 0,
-      "orgImpr": 1589,
-      "views": 1589,
-      "reach": 1321,
+      "orgImpr": 1607,
+      "views": 1607,
+      "reach": 1325,
       "eng": 29,
-      "er": 1.83,
+      "er": 1.8,
       "spend": 0,
-      "watchTimeMin": 253.4,
+      "watchTimeMin": 255.7,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -38865,7 +38947,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7688395751696682253",
-      "postedAt": "2026-09-22T12:22:00",
+      "postedAt": "2026-09-22T11:22:00",
       "epId": "ep17"
     },
     {
@@ -38889,7 +38971,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2102435253906497559",
-      "postedAt": "2026-09-22T12:30:00",
+      "postedAt": "2026-09-22T11:30:00",
       "epId": "ep17"
     },
     {
@@ -38897,10 +38979,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 11559,
+      "impr": 11590,
       "paidImpr": 0,
-      "orgImpr": 11559,
-      "views": 4396,
+      "orgImpr": 11590,
+      "views": 4060,
       "reach": 0,
       "eng": 190,
       "er": 1.64,
@@ -38913,7 +38995,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508193098477240321",
-      "postedAt": "2026-09-22T12:30:00",
+      "postedAt": "2026-09-22T11:30:00",
       "epId": "ep17"
     },
     {
@@ -38937,7 +39019,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ya7r5eTcyVQ",
-      "postedAt": "2026-09-22T14:16:00",
+      "postedAt": "2026-09-22T13:16:00",
       "epId": "ep17"
     },
     {
@@ -38961,7 +39043,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdmmNOtjA4x/",
-      "postedAt": "2026-09-22T16:33:00",
+      "postedAt": "2026-09-22T15:33:00",
       "epId": "ep17"
     },
     {
@@ -38985,7 +39067,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2102865592688480557",
-      "postedAt": "2026-09-23T17:00:00",
+      "postedAt": "2026-09-23T16:00:00",
       "epId": "ep17"
     },
     {
@@ -38996,12 +39078,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 29151,
       "paidImpr": 25112,
       "orgImpr": 4039,
-      "views": 26738,
+      "views": 26741,
       "reach": 0,
       "eng": 1950,
       "er": 6.69,
       "spend": 100.0,
-      "watchTimeMin": 2331.1,
+      "watchTimeMin": 2330.8,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -39009,7 +39091,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hVNo0i4Tbk4",
-      "postedAt": "2026-09-23T17:08:00",
+      "postedAt": "2026-09-23T16:08:00",
       "epId": "ep17"
     },
     {
@@ -39020,7 +39102,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 10267,
       "paidImpr": 0,
       "orgImpr": 10267,
-      "views": 3314,
+      "views": 3285,
       "reach": 0,
       "eng": 260,
       "er": 2.53,
@@ -39033,7 +39115,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508628468633538560",
-      "postedAt": "2026-09-23T18:30:00",
+      "postedAt": "2026-09-23T17:30:00",
       "epId": "ep17"
     },
     {
@@ -39057,7 +39139,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7688841263205911839",
-      "postedAt": "2026-09-23T19:00:00",
+      "postedAt": "2026-09-23T18:00:00",
       "epId": "ep17"
     },
     {
@@ -39065,10 +39147,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 135314,
+      "impr": 135317,
       "paidImpr": 109368,
-      "orgImpr": 25946,
-      "views": 133695,
+      "orgImpr": 25949,
+      "views": 133698,
       "reach": 114594,
       "eng": 4114,
       "er": 3.04,
@@ -39081,7 +39163,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Ddr6HWHCX9g/",
-      "postedAt": "2026-09-24T18:03:00",
+      "postedAt": "2026-09-24T17:03:00",
       "epId": "ep17"
     },
     {
@@ -39105,7 +39187,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dd7OHP4FYkg/",
-      "postedAt": "2026-09-30T16:46:00",
+      "postedAt": "2026-09-30T15:46:00",
       "epId": "ep17"
     },
     {
@@ -39129,7 +39211,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2105399786555969702",
-      "postedAt": "2026-09-30T16:50:00",
+      "postedAt": "2026-09-30T15:50:00",
       "epId": "ep17"
     },
     {
@@ -39140,12 +39222,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 29893,
       "paidImpr": 27462,
       "orgImpr": 2431,
-      "views": 28671,
+      "views": 28672,
       "reach": 0,
       "eng": 1388,
       "er": 4.64,
       "spend": 99.87,
-      "watchTimeMin": 2905.2,
+      "watchTimeMin": 2905.9,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -39153,7 +39235,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Xtiv6e_5hfA",
-      "postedAt": "2026-09-30T17:00:00",
+      "postedAt": "2026-09-30T16:00:00",
       "epId": "ep17"
     },
     {
@@ -39161,10 +39243,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 830,
+      "impr": 831,
       "paidImpr": 0,
-      "orgImpr": 830,
-      "views": 830,
+      "orgImpr": 831,
+      "views": 831,
       "reach": 645,
       "eng": 23,
       "er": 2.77,
@@ -39177,7 +39259,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7691430981110091038",
-      "postedAt": "2026-09-30T17:10:00",
+      "postedAt": "2026-09-30T16:10:00",
       "epId": "ep17"
     },
     {
@@ -39185,10 +39267,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 4562,
+      "impr": 4564,
       "paidImpr": 0,
-      "orgImpr": 4562,
-      "views": 1240,
+      "orgImpr": 4564,
+      "views": 1229,
       "reach": 0,
       "eng": 56,
       "er": 1.23,
@@ -39201,7 +39283,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7511163880371417088",
-      "postedAt": "2026-09-30T18:30:00",
+      "postedAt": "2026-09-30T17:30:00",
       "epId": "ep17"
     },
     {
@@ -39209,15 +39291,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 1304159,
+      "impr": 1305060,
       "paidImpr": 1289841,
-      "orgImpr": 14318,
-      "views": 44615,
+      "orgImpr": 15219,
+      "views": 44660,
       "reach": 0,
       "eng": 6572,
       "er": 0.5,
       "spend": 797.08,
-      "watchTimeMin": 175700.2,
+      "watchTimeMin": 175826.2,
       "clicks": null,
       "ctr": 0.38,
       "cpc": 2.57,
@@ -39225,7 +39307,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/jeFmhcOtRzo",
-      "postedAt": "2026-10-20T15:00:00",
+      "postedAt": "2026-10-20T14:00:00",
       "epId": "ep18"
     },
     {
@@ -39273,7 +39355,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2112642511302783167",
-      "postedAt": "2026-10-20T16:30:00",
+      "postedAt": "2026-10-20T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39281,10 +39363,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 38603,
+      "impr": 38602,
       "paidImpr": 0,
-      "orgImpr": 38603,
-      "views": 123256,
+      "orgImpr": 38602,
+      "views": 16219,
       "reach": 0,
       "eng": 808,
       "er": 2.09,
@@ -39297,7 +39379,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518401003914678272",
-      "postedAt": "2026-10-20T16:30:00",
+      "postedAt": "2026-10-20T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39305,13 +39387,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 27117,
+      "impr": 27162,
       "paidImpr": 25074,
-      "orgImpr": 2043,
-      "views": 26104,
+      "orgImpr": 2088,
+      "views": 26106,
       "reach": 0,
       "eng": 1899,
-      "er": 7.0,
+      "er": 6.99,
       "spend": 99.89,
       "watchTimeMin": 3672.5,
       "clicks": null,
@@ -39321,7 +39403,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GTdq6MgvvL4",
-      "postedAt": "2026-10-20T16:30:00",
+      "postedAt": "2026-10-20T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39329,15 +39411,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 1006,
+      "impr": 1007,
       "paidImpr": 0,
-      "orgImpr": 1006,
-      "views": 1006,
+      "orgImpr": 1007,
+      "views": 1007,
       "reach": 859,
       "eng": 53,
-      "er": 5.27,
+      "er": 5.26,
       "spend": 0,
-      "watchTimeMin": 130.9,
+      "watchTimeMin": 131.5,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -39345,7 +39427,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7698849938096016654",
-      "postedAt": "2026-10-20T16:30:00",
+      "postedAt": "2026-10-20T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39369,7 +39451,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2112643972724400487",
-      "postedAt": "2026-10-20T16:35:00",
+      "postedAt": "2026-10-20T15:35:00",
       "epId": "ep18"
     },
     {
@@ -39377,10 +39459,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 185581,
+      "impr": 185583,
       "paidImpr": 177734,
-      "orgImpr": 7847,
-      "views": 183000,
+      "orgImpr": 7849,
+      "views": 183002,
       "reach": 139811,
       "eng": 3030,
       "er": 1.63,
@@ -39393,7 +39475,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DevBEFREf_Y/",
-      "postedAt": "2026-10-20T19:33:00",
+      "postedAt": "2026-10-20T18:33:00",
       "epId": "ep18"
     },
     {
@@ -39417,7 +39499,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DexDh3llHo-/",
-      "postedAt": "2026-10-21T14:33:00",
+      "postedAt": "2026-10-21T13:33:00",
       "epId": "ep18"
     },
     {
@@ -39425,15 +39507,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 81043,
+      "impr": 81051,
       "paidImpr": 80140,
-      "orgImpr": 903,
+      "orgImpr": 911,
       "views": 80141,
       "reach": 0,
       "eng": 5511,
       "er": 6.8,
       "spend": 293.78,
-      "watchTimeMin": 8557.8,
+      "watchTimeMin": 8557.9,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -39441,7 +39523,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/gEnNlT_DxoA",
-      "postedAt": "2026-10-21T16:30:00",
+      "postedAt": "2026-10-21T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39465,7 +39547,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2113004898543419667",
-      "postedAt": "2026-10-21T16:30:00",
+      "postedAt": "2026-10-21T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39473,10 +39555,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 5494,
+      "impr": 5495,
       "paidImpr": 0,
-      "orgImpr": 5494,
-      "views": 7646,
+      "orgImpr": 5495,
+      "views": 1436,
       "reach": 0,
       "eng": 49,
       "er": 0.89,
@@ -39489,7 +39571,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518724332781576192",
-      "postedAt": "2026-10-21T16:30:00",
+      "postedAt": "2026-10-21T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39497,13 +39579,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 503,
+      "impr": 504,
       "paidImpr": 0,
-      "orgImpr": 503,
-      "views": 503,
+      "orgImpr": 504,
+      "views": 504,
       "reach": 450,
       "eng": 10,
-      "er": 1.99,
+      "er": 1.98,
       "spend": 0,
       "watchTimeMin": 47.5,
       "clicks": null,
@@ -39513,7 +39595,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7699176537957960974",
-      "postedAt": "2026-10-21T16:30:00",
+      "postedAt": "2026-10-21T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39537,7 +39619,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2113008739091415228",
-      "postedAt": "2026-10-21T16:45:00",
+      "postedAt": "2026-10-21T15:45:00",
       "epId": "ep18"
     },
     {
@@ -39561,7 +39643,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2115534070222328255",
-      "postedAt": "2026-10-28T16:00:00",
+      "postedAt": "2026-10-28T15:00:00",
       "epId": "ep18"
     },
     {
@@ -39569,15 +39651,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 1784,
+      "impr": 1786,
       "paidImpr": 0,
-      "orgImpr": 1784,
-      "views": 1784,
+      "orgImpr": 1786,
+      "views": 1786,
       "reach": 1605,
       "eng": 106,
       "er": 5.94,
       "spend": 0,
-      "watchTimeMin": 336.5,
+      "watchTimeMin": 336.7,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -39585,7 +39667,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7701810996633128206",
-      "postedAt": "2026-10-28T16:00:00",
+      "postedAt": "2026-10-28T15:00:00",
       "epId": "ep18"
     },
     {
@@ -39593,15 +39675,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 24463,
+      "impr": 24663,
       "paidImpr": 22777,
-      "orgImpr": 1686,
-      "views": 23143,
+      "orgImpr": 1886,
+      "views": 23145,
       "reach": 0,
       "eng": 1520,
-      "er": 6.21,
+      "er": 6.16,
       "spend": 99.71,
-      "watchTimeMin": 2143.4,
+      "watchTimeMin": 2144.1,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -39609,7 +39691,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/evpDnlTLq-w",
-      "postedAt": "2026-10-28T16:30:00",
+      "postedAt": "2026-10-28T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39617,10 +39699,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 14400,
+      "impr": 14401,
       "paidImpr": 0,
-      "orgImpr": 14400,
-      "views": 70425,
+      "orgImpr": 14401,
+      "views": 5521,
       "reach": 0,
       "eng": 307,
       "er": 2.13,
@@ -39633,7 +39715,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521295458787545088",
-      "postedAt": "2026-10-28T16:30:00",
+      "postedAt": "2026-10-28T15:30:00",
       "epId": "ep18"
     },
     {
@@ -39641,10 +39723,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 93443,
+      "impr": 93444,
       "paidImpr": 77225,
-      "orgImpr": 16218,
-      "views": 92893,
+      "orgImpr": 16219,
+      "views": 92894,
       "reach": 68008,
       "eng": 11461,
       "er": 12.27,
@@ -39657,7 +39739,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfDkESMD2nc/",
-      "postedAt": "2026-10-28T19:03:00",
+      "postedAt": "2026-10-28T18:03:00",
       "epId": "ep18"
     },
     {
@@ -39665,15 +39747,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 1099836,
+      "impr": 1100173,
       "paidImpr": 1094152,
-      "orgImpr": 5684,
-      "views": 46511,
+      "orgImpr": 6021,
+      "views": 46524,
       "reach": 0,
-      "eng": 3018,
+      "eng": 3019,
       "er": 0.27,
       "spend": 798.13,
-      "watchTimeMin": 256030.9,
+      "watchTimeMin": 256078.0,
       "clicks": null,
       "ctr": 0.77,
       "cpc": 1.48,
@@ -39681,7 +39763,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/5ui3ZgEZczg",
-      "postedAt": "2026-11-03T10:00:00",
+      "postedAt": "2026-11-03T09:00:00",
       "epId": "ep19"
     },
     {
@@ -39713,13 +39795,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 1205,
+      "impr": 1207,
       "paidImpr": 0,
-      "orgImpr": 1205,
-      "views": 1205,
+      "orgImpr": 1207,
+      "views": 1207,
       "reach": 1072,
       "eng": 22,
-      "er": 1.83,
+      "er": 1.82,
       "spend": 0,
       "watchTimeMin": 73.0,
       "clicks": null,
@@ -39729,7 +39811,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7704058224474918175",
-      "postedAt": "2026-11-03T16:20:00",
+      "postedAt": "2026-11-03T15:20:00",
       "epId": "ep19"
     },
     {
@@ -39737,10 +39819,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 6384,
+      "impr": 6386,
       "paidImpr": 0,
-      "orgImpr": 6384,
-      "views": 33506,
+      "orgImpr": 6386,
+      "views": 1928,
       "reach": 0,
       "eng": 72,
       "er": 1.13,
@@ -39753,7 +39835,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523495901143912448",
-      "postedAt": "2026-11-03T16:27:00",
+      "postedAt": "2026-11-03T15:27:00",
       "epId": "ep19"
     },
     {
@@ -39777,7 +39859,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2117731042731680181",
-      "postedAt": "2026-11-03T16:30:00",
+      "postedAt": "2026-11-03T15:30:00",
       "epId": "ep19"
     },
     {
@@ -39785,15 +39867,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 439,
+      "impr": 454,
       "paidImpr": 24,
-      "orgImpr": 415,
-      "views": 544,
+      "orgImpr": 430,
+      "views": 545,
       "reach": 0,
       "eng": 6,
-      "er": 1.37,
+      "er": 1.32,
       "spend": 0.19,
-      "watchTimeMin": 106.8,
+      "watchTimeMin": 109.0,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -39801,7 +39883,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GzXJpnhZMrE",
-      "postedAt": "2026-11-03T16:30:00",
+      "postedAt": "2026-11-03T15:30:00",
       "epId": "ep19"
     },
     {
@@ -39825,7 +39907,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfTA3a-CcvL/",
-      "postedAt": "2026-11-03T18:03:00",
+      "postedAt": "2026-11-03T17:03:00",
       "epId": "ep19"
     },
     {
@@ -39833,15 +39915,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 359,
+      "impr": 363,
       "paidImpr": 0,
-      "orgImpr": 359,
-      "views": 359,
-      "reach": 294,
+      "orgImpr": 363,
+      "views": 363,
+      "reach": 298,
       "eng": 25,
-      "er": 6.96,
+      "er": 6.89,
       "spend": 0,
-      "watchTimeMin": 31.9,
+      "watchTimeMin": 32.1,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -39849,7 +39931,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7704426053241965838",
-      "postedAt": "2026-11-04T16:08:00",
+      "postedAt": "2026-11-04T15:08:00",
       "epId": "ep19"
     },
     {
@@ -39873,7 +39955,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2118093431343817109",
-      "postedAt": "2026-11-04T16:30:00",
+      "postedAt": "2026-11-04T15:30:00",
       "epId": "ep19"
     },
     {
@@ -39881,15 +39963,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 24852,
+      "impr": 24873,
       "paidImpr": 24353,
-      "orgImpr": 499,
-      "views": 24353,
+      "orgImpr": 520,
+      "views": 24265,
       "reach": 0,
       "eng": 1006,
-      "er": 4.05,
+      "er": 4.04,
       "spend": 99.86,
-      "watchTimeMin": 1603.0,
+      "watchTimeMin": 1905.6,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -39897,7 +39979,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/rreY3i2GsDo",
-      "postedAt": "2026-11-04T16:30:00",
+      "postedAt": "2026-11-04T15:30:00",
       "epId": "ep19"
     },
     {
@@ -39905,10 +39987,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 6404,
+      "impr": 6406,
       "paidImpr": 0,
-      "orgImpr": 6404,
-      "views": 37912,
+      "orgImpr": 6406,
+      "views": 2114,
       "reach": 0,
       "eng": 145,
       "er": 2.26,
@@ -39921,7 +40003,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523847654628462592",
-      "postedAt": "2026-11-04T16:30:00",
+      "postedAt": "2026-11-04T15:30:00",
       "epId": "ep19"
     },
     {
@@ -39933,7 +40015,7 @@ window.POSTS_BY_CAMPAIGN = {
       "paidImpr": 115505,
       "orgImpr": 7567,
       "views": 121512,
-      "reach": 85670,
+      "reach": 85671,
       "eng": 3547,
       "er": 2.88,
       "spend": 598.0,
@@ -39945,7 +40027,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfVbRLuCKld/",
-      "postedAt": "2026-11-04T16:33:00",
+      "postedAt": "2026-11-04T15:33:00",
       "epId": "ep19"
     },
     {
@@ -39953,11 +40035,11 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 122683,
+      "impr": 122687,
       "paidImpr": 110175,
-      "orgImpr": 12508,
-      "views": 120391,
-      "reach": 88748,
+      "orgImpr": 12512,
+      "views": 120395,
+      "reach": 88750,
       "eng": 4145,
       "er": 3.38,
       "spend": 599.0,
@@ -39969,7 +40051,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfnAO9Thm25/",
-      "postedAt": "2026-11-11T12:21:00",
+      "postedAt": "2026-11-11T11:21:00",
       "epId": "ep19"
     },
     {
@@ -39977,10 +40059,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 35673,
+      "impr": 35702,
       "paidImpr": 26124,
-      "orgImpr": 9549,
-      "views": 1136,
+      "orgImpr": 9578,
+      "views": 1149,
       "reach": 0,
       "eng": 98,
       "er": 0.27,
@@ -39993,7 +40075,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2120592398799520113",
-      "postedAt": "2026-11-11T14:00:00",
+      "postedAt": "2026-11-11T13:00:00",
       "epId": "ep19"
     },
     {
@@ -40001,15 +40083,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 39540,
+      "impr": 39575,
       "paidImpr": 38858,
-      "orgImpr": 682,
-      "views": 23918,
+      "orgImpr": 717,
+      "views": 23923,
       "reach": 0,
       "eng": 1107,
       "er": 2.8,
       "spend": 99.91,
-      "watchTimeMin": 1285.3,
+      "watchTimeMin": 1286.4,
       "clicks": null,
       "ctr": 0.62,
       "cpc": 4.16,
@@ -40017,7 +40099,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/M1lRk0Tu4WY",
-      "postedAt": "2026-11-11T14:30:00",
+      "postedAt": "2026-11-11T13:30:00",
       "epId": "ep19"
     },
     {
@@ -40025,9 +40107,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 6620,
+      "impr": 6622,
       "paidImpr": 0,
-      "orgImpr": 6620,
+      "orgImpr": 6622,
       "views": 0,
       "reach": 0,
       "eng": 1,
@@ -40041,7 +40123,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2120603893830955065",
-      "postedAt": "2026-11-11T14:45:00",
+      "postedAt": "2026-11-11T13:45:00",
       "epId": "ep19"
     },
     {
@@ -40049,13 +40131,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 6129,
+      "impr": 6153,
       "paidImpr": 0,
-      "orgImpr": 6129,
-      "views": 36672,
+      "orgImpr": 6153,
+      "views": 2103,
       "reach": 0,
       "eng": 161,
-      "er": 2.63,
+      "er": 2.62,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -40065,7 +40147,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526333834255253504",
-      "postedAt": "2026-11-11T16:30:00",
+      "postedAt": "2026-11-11T15:30:00",
       "epId": "ep19"
     },
     {
@@ -40073,15 +40155,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 829087,
+      "impr": 829582,
       "paidImpr": 823038,
-      "orgImpr": 6049,
+      "orgImpr": 6544,
       "views": 0,
       "reach": 0,
-      "eng": 4585,
+      "eng": 4586,
       "er": 0.55,
       "spend": 794.49,
-      "watchTimeMin": 47225.5,
+      "watchTimeMin": 47335.2,
       "clicks": null,
       "ctr": 0.34,
       "cpc": 4.01,
@@ -40089,7 +40171,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/P-yjyUFiZxY",
-      "postedAt": "2026-11-17T10:48:00",
+      "postedAt": "2026-11-17T09:48:00",
       "epId": "ep20"
     },
     {
@@ -40137,7 +40219,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2122774273903243626",
-      "postedAt": "2026-11-17T14:30:00",
+      "postedAt": "2026-11-17T13:30:00",
       "epId": "ep20"
     },
     {
@@ -40145,15 +40227,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 46391,
+      "impr": 46463,
       "paidImpr": 45346,
-      "orgImpr": 1045,
-      "views": 21869,
+      "orgImpr": 1117,
+      "views": 21878,
       "reach": 0,
       "eng": 2278,
-      "er": 4.91,
+      "er": 4.9,
       "spend": 99.92,
-      "watchTimeMin": 2744.9,
+      "watchTimeMin": 2747.1,
       "clicks": null,
       "ctr": 0.82,
       "cpc": 2.7,
@@ -40161,7 +40243,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/BZgjKP90TO8",
-      "postedAt": "2026-11-17T14:30:00",
+      "postedAt": "2026-11-17T13:30:00",
       "epId": "ep20"
     },
     {
@@ -40169,10 +40251,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 10814,
+      "impr": 10818,
       "paidImpr": 0,
-      "orgImpr": 10814,
-      "views": 61121,
+      "orgImpr": 10818,
+      "views": 3772,
       "reach": 0,
       "eng": 200,
       "er": 1.85,
@@ -40185,7 +40267,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528511170287271938",
-      "postedAt": "2026-11-17T14:30:00",
+      "postedAt": "2026-11-17T13:30:00",
       "epId": "ep20"
     },
     {
@@ -40193,11 +40275,11 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 131689,
+      "impr": 131699,
       "paidImpr": 123054,
-      "orgImpr": 8635,
-      "views": 129266,
-      "reach": 91696,
+      "orgImpr": 8645,
+      "views": 129276,
+      "reach": 91706,
       "eng": 11100,
       "er": 8.43,
       "spend": 599.0,
@@ -40209,7 +40291,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Df2r2-xip7C/",
-      "postedAt": "2026-11-17T14:33:00",
+      "postedAt": "2026-11-17T13:33:00",
       "epId": "ep20"
     },
     {
@@ -40217,15 +40299,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 483,
+      "impr": 489,
       "paidImpr": 0,
-      "orgImpr": 483,
-      "views": 483,
+      "orgImpr": 489,
+      "views": 489,
       "reach": 445,
-      "eng": 43,
-      "er": 8.9,
+      "eng": 44,
+      "er": 9.0,
       "spend": 0,
-      "watchTimeMin": 87.3,
+      "watchTimeMin": 89.9,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -40233,7 +40315,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7709271452536671519",
-      "postedAt": "2026-11-17T17:30:00",
+      "postedAt": "2026-11-17T16:30:00",
       "epId": "ep20"
     },
     {
@@ -40257,7 +40339,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2123136659348987957",
-      "postedAt": "2026-11-18T14:30:00",
+      "postedAt": "2026-11-18T13:30:00",
       "epId": "ep20"
     },
     {
@@ -40265,15 +40347,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 47237,
+      "impr": 47349,
       "paidImpr": 43925,
-      "orgImpr": 3312,
-      "views": 28975,
+      "orgImpr": 3424,
+      "views": 28988,
       "reach": 0,
       "eng": 1795,
-      "er": 3.8,
+      "er": 3.79,
       "spend": 99.78,
-      "watchTimeMin": 4603.5,
+      "watchTimeMin": 4610.4,
       "clicks": null,
       "ctr": 0.18,
       "cpc": 12.47,
@@ -40281,7 +40363,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/S1EM3NnyPoo",
-      "postedAt": "2026-11-18T14:30:00",
+      "postedAt": "2026-11-18T13:30:00",
       "epId": "ep20"
     },
     {
@@ -40289,10 +40371,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 25402,
+      "impr": 25408,
       "paidImpr": 0,
-      "orgImpr": 25402,
-      "views": 132224,
+      "orgImpr": 25408,
+      "views": 10014,
       "reach": 0,
       "eng": 808,
       "er": 3.18,
@@ -40305,7 +40387,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528835081348530176",
-      "postedAt": "2026-11-18T14:30:00",
+      "postedAt": "2026-11-18T13:30:00",
       "epId": "ep20"
     },
     {
@@ -40313,15 +40395,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 543,
+      "impr": 555,
       "paidImpr": 0,
-      "orgImpr": 543,
-      "views": 543,
+      "orgImpr": 555,
+      "views": 555,
       "reach": 473,
       "eng": 37,
-      "er": 6.81,
+      "er": 6.67,
       "spend": 0,
-      "watchTimeMin": 144.7,
+      "watchTimeMin": 151.5,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -40329,7 +40411,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7709527517534637342",
-      "postedAt": "2026-11-18T14:30:00",
+      "postedAt": "2026-11-18T13:30:00",
       "epId": "ep20"
     },
     {
@@ -40337,12 +40419,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 133752,
+      "impr": 133821,
       "paidImpr": 114913,
-      "orgImpr": 18839,
-      "views": 131222,
-      "reach": 96474,
-      "eng": 9501,
+      "orgImpr": 18908,
+      "views": 131291,
+      "reach": 96549,
+      "eng": 9505,
       "er": 7.1,
       "spend": 599.0,
       "watchTimeMin": null,
@@ -40353,7 +40435,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Df5y-1xnFmd/",
-      "postedAt": "2026-11-18T19:33:00",
+      "postedAt": "2026-11-18T18:33:00",
       "epId": "ep20"
     },
     {
@@ -40377,7 +40459,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2126358027658010680",
-      "postedAt": "2026-11-27T11:50:00",
+      "postedAt": "2026-11-27T10:50:00",
       "epId": "ep20"
     },
     {
@@ -40385,13 +40467,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 4202,
+      "impr": 5841,
       "paidImpr": 0,
-      "orgImpr": 4202,
-      "views": 6908,
+      "orgImpr": 5841,
+      "views": 1822,
       "reach": 0,
-      "eng": 123,
-      "er": 2.93,
+      "eng": 153,
+      "er": 2.62,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -40401,7 +40483,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532120812922007553",
-      "postedAt": "2026-11-27T12:30:00",
+      "postedAt": "2026-11-27T11:30:00",
       "epId": "ep20"
     },
     {
@@ -40409,15 +40491,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 371,
+      "impr": 377,
       "paidImpr": 0,
-      "orgImpr": 371,
-      "views": 371,
+      "orgImpr": 377,
+      "views": 377,
       "reach": 348,
       "eng": 20,
-      "er": 5.39,
+      "er": 5.31,
       "spend": 0,
-      "watchTimeMin": 30.8,
+      "watchTimeMin": 28.4,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -40425,7 +40507,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7712894336857345294",
-      "postedAt": "2026-11-27T12:30:00",
+      "postedAt": "2026-11-27T11:30:00",
       "epId": "ep20"
     },
     {
@@ -40433,23 +40515,23 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 97477,
-      "paidImpr": 91703,
-      "orgImpr": 5774,
-      "views": 94607,
-      "reach": 81390,
-      "eng": 5273,
-      "er": 5.41,
-      "spend": 487.0,
+      "impr": 119663,
+      "paidImpr": 113290,
+      "orgImpr": 6373,
+      "views": 116166,
+      "reach": 91481,
+      "eng": 6464,
+      "er": 5.4,
+      "spend": 599.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": 0.11,
-      "cpc": 4.73,
-      "cpm": 5.31,
+      "ctr": 0.12,
+      "cpc": 4.54,
+      "cpm": 5.29,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgQOEjeBBvB/",
-      "postedAt": "2026-11-27T12:33:00",
+      "postedAt": "2026-11-27T11:33:00",
       "epId": "ep20"
     },
     {
@@ -40457,61 +40539,61 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 46187,
-      "paidImpr": 45573,
-      "orgImpr": 614,
-      "views": 5956,
+      "impr": 62453,
+      "paidImpr": 61725,
+      "orgImpr": 728,
+      "views": 9236,
       "reach": 0,
-      "eng": 1772,
-      "er": 3.84,
-      "spend": 72.12,
-      "watchTimeMin": 962.8,
+      "eng": 1994,
+      "er": 3.19,
+      "spend": 99.87,
+      "watchTimeMin": 1434.1,
       "clicks": null,
-      "ctr": 0.55,
-      "cpc": 2.88,
-      "cpm": 1.58,
+      "ctr": 0.7,
+      "cpc": 2.32,
+      "cpm": 1.62,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ZpNgZ1TnQY8",
-      "postedAt": "2026-11-27T13:30:00",
+      "postedAt": "2026-11-27T12:30:00",
       "epId": "ep20"
     },
     {
       "title": "Inside the Business Behind the 76ers and NJ Devils",
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 3556,
-      "paidImpr": 0,
-      "orgImpr": 3556,
-      "views": 521,
+      "distKind": "organic+boosted",
+      "impr": 793529,
+      "paidImpr": 788607,
+      "orgImpr": 4922,
+      "views": 26568,
       "reach": 0,
-      "eng": 16,
-      "er": 0.45,
-      "spend": 0,
-      "watchTimeMin": 1393.7,
+      "eng": 28926,
+      "er": 3.65,
+      "spend": 948.87,
+      "watchTimeMin": 77462.3,
       "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
+      "ctr": 0.77,
+      "cpc": 1.56,
+      "cpm": 1.2,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/E6GjGFJGKSg",
-      "postedAt": "2026-12-01T10:10:00",
+      "postedAt": "2026-12-01T09:10:00",
       "epId": "ep21"
     },
     {
       "title": "\u201cI think there\u2019s great demand for our product.\u201d  76ers co-owner @david_adelman tells FOS why he believes NBA expansion i",
       "platform": "X",
       "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 9016,
-      "paidImpr": 0,
-      "orgImpr": 9016,
-      "views": 1844,
+      "distKind": "organic+boosted",
+      "impr": 115589,
+      "paidImpr": 106315,
+      "orgImpr": 9275,
+      "views": 1923,
       "reach": 0,
-      "eng": 7,
-      "er": 0.08,
+      "eng": 447,
+      "er": 0.39,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -40521,7 +40603,31 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127877901483700572",
-      "postedAt": "2026-12-01T16:30:00",
+      "postedAt": "2026-12-01T15:30:00",
+      "epId": "ep21"
+    },
+    {
+      "title": "76ers co-owner explains why NBA expansion is inevitable",
+      "platform": "YouTube Shorts",
+      "accountName": "Front Office Sports",
+      "distKind": "organic+boosted",
+      "impr": 25900,
+      "paidImpr": 22171,
+      "orgImpr": 3729,
+      "views": 30504,
+      "reach": 0,
+      "eng": 1362,
+      "er": 5.26,
+      "spend": 99.91,
+      "watchTimeMin": 1857.3,
+      "clicks": null,
+      "ctr": 0.0,
+      "cpc": 0.0,
+      "cpm": 4.51,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.youtube.com/shorts/PeR2bvZYq3M",
+      "postedAt": "2026-12-01T15:30:00",
       "epId": "ep21"
     },
     {
@@ -40529,13 +40635,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 5270,
+      "impr": 5595,
       "paidImpr": 0,
-      "orgImpr": 5270,
-      "views": 4740,
+      "orgImpr": 5595,
+      "views": 1857,
       "reach": 0,
-      "eng": 78,
-      "er": 1.48,
+      "eng": 82,
+      "er": 1.47,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -40545,55 +40651,31 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533629202286223362",
-      "postedAt": "2026-12-01T16:30:00",
-      "epId": "ep21"
-    },
-    {
-      "title": "76ers co-owner explains why NBA expansion is inevitable",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 2340,
-      "paidImpr": 0,
-      "orgImpr": 2340,
-      "views": 1636,
-      "reach": 0,
-      "eng": 11,
-      "er": 0.47,
-      "spend": 0,
-      "watchTimeMin": 298.3,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/PeR2bvZYq3M",
-      "postedAt": "2026-12-01T16:30:00",
+      "postedAt": "2026-12-01T15:30:00",
       "epId": "ep21"
     },
     {
       "title": "\u201cI think there\u2019s great demand for our product.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS why he believes NBA expansion ",
       "platform": "Instagram",
       "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 12721,
-      "paidImpr": 0,
-      "orgImpr": 12721,
-      "views": 12721,
-      "reach": 9282,
-      "eng": 120,
-      "er": 0.94,
-      "spend": 0,
+      "distKind": "organic+boosted",
+      "impr": 131713,
+      "paidImpr": 116419,
+      "orgImpr": 15294,
+      "views": 130172,
+      "reach": 98263,
+      "eng": 5308,
+      "er": 4.03,
+      "spend": 593.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
+      "ctr": 0.13,
+      "cpc": 3.95,
+      "cpm": 5.09,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dga8ufAskDH/",
-      "postedAt": "2026-12-01T16:33:00",
+      "postedAt": "2026-12-01T15:33:00",
       "epId": "ep21"
     },
     {
@@ -40601,15 +40683,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 667,
+      "impr": 715,
       "paidImpr": 0,
-      "orgImpr": 667,
-      "views": 667,
-      "reach": 574,
+      "orgImpr": 715,
+      "views": 715,
+      "reach": 646,
       "eng": 32,
-      "er": 4.8,
+      "er": 4.48,
       "spend": 0,
-      "watchTimeMin": 82.7,
+      "watchTimeMin": 87.3,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -40617,21 +40699,21 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7714476913527491853",
-      "postedAt": "2026-12-01T18:10:00",
+      "postedAt": "2026-12-01T17:10:00",
       "epId": "ep21"
     },
     {
       "title": "\u201cYou want to create an experience for people.\u201d  76ers co-owner @david_adelman tells FOS why developing an entertainment ",
       "platform": "X",
       "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 6406,
-      "paidImpr": 0,
-      "orgImpr": 6406,
-      "views": 828,
+      "distKind": "organic+boosted",
+      "impr": 94586,
+      "paidImpr": 88047,
+      "orgImpr": 6539,
+      "views": 843,
       "reach": 0,
-      "eng": 12,
-      "er": 0.19,
+      "eng": 123,
+      "er": 0.13,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -40641,7 +40723,31 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128232748514996604",
-      "postedAt": "2026-12-02T16:00:00",
+      "postedAt": "2026-12-02T15:00:00",
+      "epId": "ep21"
+    },
+    {
+      "title": "How sports teams are building entire experiences around games",
+      "platform": "YouTube Shorts",
+      "accountName": "Front Office Sports",
+      "distKind": "organic+boosted",
+      "impr": 50666,
+      "paidImpr": 50155,
+      "orgImpr": 511,
+      "views": 16172,
+      "reach": 0,
+      "eng": 898,
+      "er": 1.77,
+      "spend": 100.05,
+      "watchTimeMin": 1341.9,
+      "clicks": null,
+      "ctr": 1.1,
+      "cpc": 1.82,
+      "cpm": 1.99,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.youtube.com/shorts/zvlTJfZO-iQ",
+      "postedAt": "2026-12-02T15:30:00",
       "epId": "ep21"
     },
     {
@@ -40649,15 +40755,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 320,
+      "impr": 357,
       "paidImpr": 0,
-      "orgImpr": 320,
-      "views": 320,
-      "reach": 236,
-      "eng": 21,
-      "er": 6.56,
+      "orgImpr": 357,
+      "views": 357,
+      "reach": 310,
+      "eng": 22,
+      "er": 6.16,
       "spend": 0,
-      "watchTimeMin": 35.3,
+      "watchTimeMin": 36.5,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -40665,55 +40771,31 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7714767159817211166",
-      "postedAt": "2026-12-02T16:30:00",
-      "epId": "ep21"
-    },
-    {
-      "title": "How sports teams are building entire experiences around games",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 115,
-      "paidImpr": 0,
-      "orgImpr": 115,
-      "views": 247,
-      "reach": 0,
-      "eng": 2,
-      "er": 1.74,
-      "spend": 0,
-      "watchTimeMin": 43.4,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/zvlTJfZO-iQ",
-      "postedAt": "2026-12-02T16:30:00",
+      "postedAt": "2026-12-02T15:30:00",
       "epId": "ep21"
     },
     {
       "title": "\u201cYou want to create an experience for people.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS why developing an entertainment",
       "platform": "Instagram",
       "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 6559,
-      "paidImpr": 0,
-      "orgImpr": 6559,
-      "views": 6559,
-      "reach": 5235,
-      "eng": 182,
-      "er": 2.77,
-      "spend": 0,
+      "distKind": "organic+boosted",
+      "impr": 119076,
+      "paidImpr": 108363,
+      "orgImpr": 10713,
+      "views": 114502,
+      "reach": 80751,
+      "eng": 3956,
+      "er": 3.32,
+      "spend": 596.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
+      "ctr": 0.07,
+      "cpc": 8.39,
+      "cpm": 5.5,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgdhosUh2rp/",
-      "postedAt": "2026-12-02T16:33:00",
+      "postedAt": "2026-12-02T15:33:00",
       "epId": "ep21"
     },
     {
@@ -40721,13 +40803,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 4167,
+      "impr": 4444,
       "paidImpr": 0,
-      "orgImpr": 4167,
-      "views": 2271,
+      "orgImpr": 4444,
+      "views": 1442,
       "reach": 0,
-      "eng": 55,
-      "er": 1.32,
+      "eng": 59,
+      "er": 1.33,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -40737,8 +40819,176 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533951507587858434",
-      "postedAt": "2026-12-02T16:34:00",
+      "postedAt": "2026-12-02T15:34:00",
       "epId": "ep21"
+    },
+    {
+      "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\"  76",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 6727,
+      "paidImpr": 0,
+      "orgImpr": 6727,
+      "views": 764,
+      "reach": 0,
+      "eng": 13,
+      "er": 0.19,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2130757732558950408",
+      "postedAt": "2026-12-09T14:13:00",
+      "epId": "ep21"
+    },
+    {
+      "title": "Full episode of Portfolio Players with David Adelman:   - What the LeBron effect looks like in Philly - The NFL abroad a",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 6705,
+      "paidImpr": 0,
+      "orgImpr": 6705,
+      "views": 0,
+      "reach": 0,
+      "eng": 1,
+      "er": 0.01,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2130757734752735418",
+      "postedAt": "2026-12-09T14:13:00",
+      "epId": "ep21"
+    },
+    {
+      "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\"  Ph",
+      "platform": "LinkedIn",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 4614,
+      "paidImpr": 0,
+      "orgImpr": 4614,
+      "views": 1358,
+      "reach": 0,
+      "eng": 45,
+      "er": 0.98,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536523979059236864",
+      "postedAt": "2026-12-09T15:30:00",
+      "epId": "ep21"
+    },
+    {
+      "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\" 76e",
+      "platform": "TikTok",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 300,
+      "paidImpr": 0,
+      "orgImpr": 300,
+      "views": 300,
+      "reach": 0,
+      "eng": 23,
+      "er": 7.67,
+      "spend": 0,
+      "watchTimeMin": 27.6,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://tiktok.com/@frontofficesports/video/7717406729599749390",
+      "postedAt": "2026-12-09T15:30:00",
+      "epId": "ep21"
+    },
+    {
+      "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\"\u2060 \u2060 ",
+      "platform": "Instagram",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 6824,
+      "paidImpr": 0,
+      "orgImpr": 6824,
+      "views": 6824,
+      "reach": 5518,
+      "eng": 99,
+      "er": 1.45,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.instagram.com/p/Dgvminbp2tZ/",
+      "postedAt": "2026-12-09T16:03:00",
+      "epId": "ep21"
+    },
+    {
+      "title": "Georgia linebacker Chris Cole is balancing a standout season, a growing NIL portfolio, and plans for medical school.  Co",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 24602,
+      "paidImpr": 0,
+      "orgImpr": 24602,
+      "views": 0,
+      "reach": 0,
+      "eng": 868,
+      "er": 3.53,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2128897368573583840",
+      "postedAt": "2026-12-04T11:01:00",
+      "epId": null
+    },
+    {
+      "title": "76ers owner explains why there should be NIL caps in college sports",
+      "platform": "YouTube Shorts",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 0,
+      "paidImpr": 0,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.youtube.com/shorts/kY_M43eCi68",
+      "postedAt": "2026-12-09T15:30:00",
+      "epId": null
     }
   ],
   "spectrum": [
@@ -54906,20 +55156,6 @@ window.CONTENT_CALENDAR = {
             "originalDate": "2026-12-10",
             "history": [],
             "createdAt": "2026-12-10T12:00:00.000Z"
-          },
-          {
-            "id": "i_mxhuq9x00rdez",
-            "platform": "YouTube",
-            "date": null,
-            "time": null,
-            "status": "tbd",
-            "distribution": null,
-            "actualDate": null,
-            "postUrl": null,
-            "note": "",
-            "originalDate": null,
-            "history": [],
-            "createdAt": "2026-12-10T17:49:26.853Z"
           }
         ]
       },
@@ -55588,10 +55824,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "portfolio_players_ms.csv",
-    "fileSizeKb": 305.4,
+    "fileSizeKb": 321.7,
     "lastModified": "2026-12-10",
     "exists": true,
-    "postsContributed": 432
+    "postsContributed": 439
   },
   {
     "campaignId": "etrade",
