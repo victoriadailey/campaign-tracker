@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-10T15:54:02Z";
+window.LAST_REFRESHED = "2026-12-10T16:04:12Z";
 
 
 
@@ -6157,10 +6157,12 @@ window.CAMPAIGNS = [
     "posts": 25,
     "blurb": "The Come Up and Breaking Barriers \u2014 bringing Just Ingredients' athlete roster to life through creator-led video and static storytelling",
     "views": 6857438,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
     "engagements": 174329,
     "goalSplit": [],
     "benchmarkCategory": "Multimedia Reporter-Led - Franchise",
-    "lifecycle": "wrapped",
+    "lifecycle": "active",
     "channels": [
       {
         "name": "TikTok",
@@ -6419,6 +6421,7 @@ window.CAMPAIGNS = [
     "pacingComponents": [
       {
         "label": "Breaking Barriers \u2014 Static",
+        "metric": "impressions",
         "impressions": {
           "delivered": 706936,
           "goal": 450000
@@ -6426,6 +6429,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Breaking Barriers \u2014 Video",
+        "metric": "impressions",
         "impressions": {
           "delivered": 1778076,
           "goal": 1250000
@@ -6433,6 +6437,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "The Come Up \u2014 Static",
+        "metric": "impressions",
         "impressions": {
           "delivered": 1732844,
           "goal": 850000
@@ -6440,6 +6445,7 @@ window.CAMPAIGNS = [
       },
       {
         "label": "The Come Up \u2014 Video",
+        "metric": "impressions",
         "impressions": {
           "delivered": 3731359,
           "goal": 3750000
@@ -6450,8 +6456,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-30T18:34:21Z",
-    "measureFrozenAsOf": "2026-12-09"
+    "lastUpdatedExports": "2026-11-30T18:34:21Z"
   },
   {
     "id": "jlab_thecomeup",
@@ -53859,12 +53864,6 @@ window.DATA_HEALTH = {
       "id": "whirlpool_pll_stadium_status",
       "partner": "Whirlpool",
       "asOf": "2026-11-16",
-      "wrapped": true
-    },
-    {
-      "id": "just_ingredients_2026",
-      "partner": "Just Ingredients",
-      "asOf": "2026-12-09",
       "wrapped": true
     },
     {
