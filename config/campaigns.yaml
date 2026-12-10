@@ -1934,7 +1934,7 @@ campaigns:
     series_italic: Franchises
     type: social
     benchmark_category: "Multimedia Reporter-Led - Franchise"
-    lifecycle: wrapped     # wrapped via dashboard 2026-12-09
+    lifecycle: wrapped     # wrapped via dashboard 2026-12-09 (card % to goal floors below 100: 99.5% reads 99%)
     flight_start: 2026-09-01
     flight_end: 2026-10-31
     impression_goal: 6300000
