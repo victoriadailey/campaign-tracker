@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-10T20:23:41Z";
+window.LAST_REFRESHED = "2026-12-10T20:24:17Z";
 
 
 
@@ -28402,21 +28402,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "posts": 1
         },
         {
-          "name": "YouTube Shorts",
-          "distKind": "organic+boosted",
-          "impr": 399355,
-          "paidImpr": 398935,
-          "orgImpr": 420,
-          "views": 46031,
-          "eng": 23119,
-          "paidEng": 23066,
-          "orgEng": 53,
-          "er": 5.79,
-          "cpm": 3.83,
-          "spend": 1526.14,
-          "posts": 3
-        },
-        {
           "name": "TikTok",
           "distKind": "organic+boosted",
           "impr": 516875,
@@ -28430,6 +28415,36 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 1.56,
           "spend": 452.0,
           "posts": 2
+        },
+        {
+          "name": "YouTube Shorts",
+          "distKind": "organic+boosted",
+          "impr": 399640,
+          "paidImpr": 398935,
+          "orgImpr": 705,
+          "views": 160087,
+          "eng": 23161,
+          "paidEng": 23066,
+          "orgEng": 95,
+          "er": 5.8,
+          "cpm": 3.83,
+          "spend": 1526.14,
+          "posts": 3
+        },
+        {
+          "name": "X",
+          "distKind": "organic+boosted",
+          "impr": 107535,
+          "paidImpr": 92479,
+          "orgImpr": 15056,
+          "views": 48048,
+          "eng": 552,
+          "paidEng": 378,
+          "orgEng": 11,
+          "er": 0.51,
+          "cpm": 2.05,
+          "spend": 189.83,
+          "posts": 3
         },
         {
           "name": "YouTube Shorts",
@@ -53866,21 +53881,45 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": "tuck_long"
     },
     {
+      "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic+boosted",
+      "impr": 229032,
+      "paidImpr": 220523,
+      "orgImpr": 8513,
+      "views": 1108,
+      "reach": 0,
+      "eng": 1457,
+      "er": 0.64,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2126443453202481432",
+      "postedAt": "2026-11-27T17:30:00",
+      "epId": "tuck_long"
+    },
+    {
       "title": "Justin Tuck shares his biggest lessons going from the NFL to Wall Street",
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 140041,
+      "impr": 140087,
       "paidImpr": 139034,
-      "orgImpr": 1007,
-      "views": 413337,
+      "orgImpr": 1053,
+      "views": 413345,
       "reach": 0,
       "eng": 45280,
-      "er": 32.33,
+      "er": 32.32,
       "spend": 2902.32,
-      "watchTimeMin": 38292.5,
+      "watchTimeMin": 38292.8,
       "clicks": null,
-      "ctr": 1.15,
+      "ctr": 1.14,
       "cpc": 2.38,
       "cpm": 2.72,
       "videoViews100Pct": null,
