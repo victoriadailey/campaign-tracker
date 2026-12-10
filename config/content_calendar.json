@@ -90,13 +90,26 @@
           "platform": null,
           "date": "2026-12-10",
           "time": null,
-          "status": "tentative",
-          "distribution": null,
+          "status": "confirmed",
+          "distribution": "organic+boosted",
           "actualDate": null,
           "postUrl": null,
           "note": "",
           "originalDate": "2026-12-10",
-          "history": [],
+          "history": [
+            {
+              "at": "2026-12-10T17:50:47.749Z",
+              "kind": "status",
+              "fromDate": "2026-12-10",
+              "toDate": "2026-12-10",
+              "fromTime": null,
+              "toTime": null,
+              "fromStatus": "tentative",
+              "toStatus": "confirmed",
+              "reason": null,
+              "note": null
+            }
+          ],
           "createdAt": "2026-12-10T12:00:00.000Z"
         }
       ]
