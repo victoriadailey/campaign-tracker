@@ -199,4 +199,28 @@ test('client colours are stable and distinct', () => {
   assert.equal(new Set(Object.values(a)).size, Object.keys(a).length);
 });
 
+
+test('cross-posts of one published post collapse into one card (display only); data/metrics stay per-platform', () => {
+  const mk = (platform, time, title) => ({ title: title === undefined ? 'Same text 🎙️' : title, platform, distKind: 'organic', postedAt: '2026-12-07T' + time + ':00-08:00', url: 'u-' + platform + time });
+  const posts = { ss: [mk('X', '07:29'), mk('Threads', '07:30'), mk('LinkedIn', '07:11'), mk('X', '12:30', 'Different post'),
+    mk('X', '08:00', ''), mk('Instagram Stories', '08:00', ''),            // untitled posts are never merged
+    Object.assign(mk('X', '07:30'), { postedAt: '2026-12-08T07:30:00-08:00', url: 'next-day' })] };   // same text, other day
+  const items = C.buildItems({ campaigns, postsByCampaign: posts, plan: C.emptyPlan(), refs });
+  const day = items.filter(i => i.date === '2026-12-07');
+  const cards = C.groupDay(day);
+  assert.equal(day.length, 6);                       // instances untouched
+  assert.equal(cards.length, 4);                     // 3 cross-posts → 1 card; different post + 2 untitled stay
+  const g = cards.filter(c => c.group)[0];
+  assert.deepEqual(g.platforms, ['LinkedIn', 'X', 'Threads']);   // time-ordered
+  assert.equal(g.group.length, 3);
+  assert.equal(C.groupDay(items.filter(i => i.date === '2026-12-08')).length, 1);   // other day not merged
+  assert.equal(C.metrics(items, '2026-12-01', '2026-12-31', '2026-12-10').published, 7);   // still per-platform
+});
+
+test('planned items are never merged (each can be moved on its own)', () => {
+  const p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'A', instances: [{ platform: 'X', date: '2026-12-20' }, { platform: 'TikTok', date: '2026-12-20' }] });
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(C.groupDay(items).length, 2);
+});
+
 if (!IS_NODE) console.log('\n' + results.pass + ' passed, ' + results.fail + ' failed');

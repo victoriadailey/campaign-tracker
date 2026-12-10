@@ -137,7 +137,9 @@ function calContrast(hsl) {
   return L > .4 ? '#1f1a15' : '#fff';
 }
 const calStyle = (colors, client) => ({ '--c': colors[client] || '#888', '--ct': calContrast(colors[client]) });
-const calTip = (it) => [it.client + ' · ' + it.campaign, it.title, [it.platform, it.format].filter(Boolean).join(' · '), CalendarOps.STATUS_LABEL[it.status]].filter(Boolean).join('\n');
+const calPlats = (it) => (it.platforms && it.platforms.length > 1 ? it.platforms : [it.platform]);
+const calBadge = (it) => calPlats(it).map(calAbbr).join('·');
+const calTip = (it) => [it.client + ' · ' + it.campaign, it.title, it.platforms && it.platforms.length > 1 ? 'Posted on ' + it.platforms.join(', ') : [it.platform, it.format].filter(Boolean).join(' · '), CalendarOps.STATUS_LABEL[it.status]].filter(Boolean).join('\n');
 
 function CalPill({ status }) {
   return <span className={'cal-pill ' + status}>{CAL_ICON[status]} {CalendarOps.STATUS_LABEL[status]}</span>;
@@ -189,7 +191,7 @@ function CalChip({ it, colors, today, showTime, dragging, onOpen, onDragStart, o
       draggable={canDrag}
       onDragStart={canDrag ? (e) => onDragStart(e, it) : undefined} onDragEnd={canDrag ? onDragEnd : undefined}
       onClick={(e) => { e.stopPropagation(); onOpen(it); }}>
-      <span className="p">{calAbbr(it.platform)}</span>
+      <span className="p">{calBadge(it)}</span>
       <span className="t">{(showTime && it.time ? CalendarOps.fmtTime(it.time).replace(':00', '') + ' ' : '') + it.title}</span>
       <span className="i">{past ? '!' : CAL_ICON[it.status]}</span>
       {week && <span className="m"><span>{it.client}</span>{it.format && <span>· {it.format}</span>}</span>}
@@ -253,7 +255,7 @@ function CalQueue({ items, colors, dragging, over, setOver, onOpen, onDragStart,
 }
 
 // ------------------------------------------------------------ detail drawer
-function CalDetail({ item, allItems, colors, today, onClose, onOpenCampaign, onSelect }) {
+function CalDetail({ item, group, allItems, colors, today, onClose, onOpenCampaign, onSelect }) {
   const CO = CalendarOps;
   const isPlan = item.source === 'plan';
   const initial = () => ({
@@ -345,7 +347,7 @@ function CalDetail({ item, allItems, colors, today, onClose, onOpenCampaign, onS
           <div className="cal-d-title">{item.title}</div>
           <div style={{ marginTop: 8, display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
             <CalPill status={item.status}/>
-            {item.platform && <span className="cal-pill">{item.platform}{item.placement ? ' · ' + item.placement : ''}</span>}
+            {item.platform && <span className="cal-pill">{group && group.length > 1 ? calPlats(Object.assign({}, item, { platforms: Array.from(new Set(group.map(g => g.platform))) })).join(' · ') : item.platform + (item.placement ? ' · ' + item.placement : '')}</span>}
             {CO.isPastDue(item, today) && <span className="cal-pill" style={{ borderColor: 'var(--warning)', color: 'var(--warning)' }}>! Past date — not marked published</span>}
           </div>
         </div>
@@ -355,8 +357,23 @@ function CalDetail({ item, allItems, colors, today, onClose, onOpenCampaign, onS
             <>
               <div className="cal-f"><div className="lb">Published</div>
                 <div style={{ fontSize: 14 }}>{CO.fmtLong(item.actualDate)}{item.time ? ' · ' + CO.fmtTime(item.time) : ''}{item.accountName ? ' · ' + item.accountName : ''}</div></div>
-              <div className="cal-f"><div className="lb">Distribution</div><div style={{ fontSize: 14 }}>{item.distribution ? CO.DIST_LABEL[item.distribution] || item.distribution : '—'}</div></div>
-              {item.postUrl && <div className="cal-f"><div className="lb">Live post</div><a href={item.postUrl} target="_blank" rel="noreferrer" style={{ fontSize: 13, color: 'var(--ink)', wordBreak: 'break-all' }}>{item.postUrl} <Ic.ext/></a></div>}
+              {group && group.length > 1 ? (
+                <div className="cal-f"><div className="lb">Posted on {group.length} platforms — shown as one card on the calendar</div>
+                  <div className="cal-inst-list">
+                    {group.map(g => (
+                      <div key={g.key} className="cal-inst-row" style={{ cursor: 'default' }}>
+                        <span className="cal-chip st-tbd" style={Object.assign({ width: 'auto', padding: '1px 5px' }, calStyle(colors, g.client))}><span className="p">{calAbbr(g.platform)}</span></span>
+                        {g.platform}{g.placement ? ' · ' + g.placement : ''}
+                        <span className="d">{g.time ? CO.fmtTime(g.time) + ' · ' : ''}{g.distribution ? CO.DIST_LABEL[g.distribution] || g.distribution : ''}</span>
+                        {g.postUrl && <a href={g.postUrl} target="_blank" rel="noreferrer" style={{ color: 'var(--ink)' }} aria-label="Open post"><Ic.ext/></a>}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ) : (<>
+                <div className="cal-f"><div className="lb">Distribution</div><div style={{ fontSize: 14 }}>{item.distribution ? CO.DIST_LABEL[item.distribution] || item.distribution : '—'}</div></div>
+                {item.postUrl && <div className="cal-f"><div className="lb">Live post</div><a href={item.postUrl} target="_blank" rel="noreferrer" style={{ fontSize: 13, color: 'var(--ink)', wordBreak: 'break-all' }}>{item.postUrl} <Ic.ext/></a></div>}
+              </>)}
               <div style={{ fontSize: 12.5, color: 'var(--ink-3)', lineHeight: 1.5 }}>This post is already live and comes from the campaign’s reporting data, so it can’t be edited here. Performance lives on the campaign page.</div>
               <div className="cal-d-actions"><button className="cal-btn-sm pri" onClick={() => { onClose(); onOpenCampaign && onOpenCampaign(item.campaignId); }}>Open campaign →</button></div>
             </>
@@ -616,11 +633,12 @@ function ContentCalendar({ onOpenCampaign }) {
   const rangeStart = view === 'week' ? CO.startOfWeek(cursor) : CO.startOfMonth(cursor);
   const rangeEnd = view === 'week' ? CO.addDays(rangeStart, 6) : CO.endOfMonth(cursor);
   const metrics = React.useMemo(() => CO.metrics(items, rangeStart, rangeEnd, today), [items, rangeStart, rangeEnd, today]);
-  const byDate = React.useMemo(() => {
-    const m = {};
-    items.forEach(i => { if (i.date) (m[i.date] = m[i.date] || []).push(i); });
+  // Cross-posts of the same published post collapse into one card (display only).
+  const { byDate, groupByKey } = React.useMemo(() => {
+    const m = {}, gm = {};
+    CO.groupDay(items.filter(i => i.date)).forEach(c => { (m[c.date] = m[c.date] || []).push(c); if (c.group) gm[c.key] = c.group; });
     Object.keys(m).forEach(k => m[k].sort(CO.sortItems));
-    return m;
+    return { byDate: m, groupByKey: gm };
   }, [items]);
 
   // ---- filter options
@@ -735,7 +753,7 @@ function ContentCalendar({ onOpenCampaign }) {
             <div className="cal-mgroup" style={{ flex: '2 1 260px' }}>
               <div className="cal-mgroup-l">Actually live</div>
               <div className="cal-mrow">
-                <div className="cal-m actual"><div className="v">{metrics.published}</div><div className="l">Published</div></div>
+                <div className="cal-m actual" title="Counts each platform\u2019s post separately, even when cross-posts are shown as one card"><div className="v">{metrics.published}</div><div className="l">Published</div></div>
                 <div className="cal-m"><div className="v">{metrics.clients}</div><div className="l">of {clientsAll.length} clients active</div></div>
                 <div className="cal-m"><div className="v">{metrics.campaigns}</div><div className="l">of {activeCampaigns.length} campaigns</div></div>
               </div>
@@ -833,7 +851,7 @@ function ContentCalendar({ onOpenCampaign }) {
                         {byDate[iso].map(it => (
                           <button key={it.key} className={'cal-ag-row st-' + it.status} style={calStyle(colors, it.client)} onClick={() => setSelKey(it.key)}>
                             <span className="tm">{it.time ? CO.fmtTime(it.time) : 'All day'}</span>
-                            <span className="ti"><b>{it.title}</b><small>{it.client} · {it.campaign} · {it.platform || 'Platform TBD'}{it.format ? ' · ' + it.format : ''}{it.distribution ? ' · ' + CO.DIST_LABEL[it.distribution] : ''}{CO.isPastDue(it, today) ? ' · ⚠ past date, not marked published' : ''}</small></span>
+                            <span className="ti"><b>{it.title}</b><small>{it.client} · {it.campaign} · {calPlats(it).map(p => p || 'Platform TBD').join(', ')}{it.format ? ' · ' + it.format : ''}{it.distribution ? ' · ' + CO.DIST_LABEL[it.distribution] : ''}{CO.isPastDue(it, today) ? ' · ⚠ past date, not marked published' : ''}</small></span>
                             <CalPill status={it.status}/>
                           </button>
                         ))}
@@ -860,7 +878,7 @@ function ContentCalendar({ onOpenCampaign }) {
               {(byDate[dayPop] || []).map(it => (
                 <button key={it.key} className={'cal-ag-row st-' + it.status} style={calStyle(colors, it.client)} onClick={() => { setDayPop(null); setSelKey(it.key); }}>
                   <span className="tm">{it.time ? CO.fmtTime(it.time) : 'All day'}</span>
-                  <span className="ti"><b>{it.title}</b><small>{it.client} · {it.platform || 'Platform TBD'}</small></span>
+                  <span className="ti"><b>{it.title}</b><small>{it.client} · {calPlats(it).map(p => p || 'Platform TBD').join(', ')}</small></span>
                   <CalPill status={it.status}/>
                 </button>
               ))}
@@ -873,7 +891,7 @@ function ContentCalendar({ onOpenCampaign }) {
         </>
       )}
 
-      {sel && <CalDetail item={sel} allItems={allItems} colors={colors} today={today} onClose={() => setSelKey(null)} onOpenCampaign={onOpenCampaign} onSelect={(s) => setSelKey(s.key)}/>}
+      {sel && <CalDetail item={sel} group={groupByKey[sel.key]} allItems={allItems} colors={colors} today={today} onClose={() => setSelKey(null)} onOpenCampaign={onOpenCampaign} onSelect={(s) => setSelKey(s.key)}/>}
       {adding && <CalAdd campaigns={activeCampaigns} plan={store.plan} refs={refs} defaultDate={adding.date} onClose={() => setAdding(null)} onDone={(m) => { setAdding(null); say(m); }}/>}
       {move && <CalMoveDialog move={move} onCancel={() => setMove(null)} onConfirm={(r, n) => { const m = move; setMove(null); commitMove(m.item, m.toDate, r, n); }}/>}
       {toast && <div className={'cal-toast' + (toast.kind === 'err' ? ' err' : '')} role="status">{toast.msg}<button onClick={() => setToast(null)}>OK</button></div>}

@@ -404,6 +404,34 @@
     (a.time || '99:99').localeCompare(b.time || '99:99') ||
     a.client.localeCompare(b.client) || String(a.title).localeCompare(String(b.title));
 
+  /** Collapse cross-posts for DISPLAY: already-published posts from reporting data that share
+   *  campaign + day + identical text (e.g. one Copilot post that went out on X, Threads and
+   *  LinkedIn) become ONE card listing every platform. Data is untouched — each platform is
+   *  still its own instance (metrics, filters, detail panel); only the card is combined.
+   *  Planned (editable) items are never merged so each can still be moved on its own.
+   *  Returns a list of items; a merged card is its earliest member plus `group` (all members,
+   *  time-sorted) and `platforms` (unique, in order). */
+  const normTitle = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
+  function groupDay(list) {
+    const slots = [], byKey = new Map();
+    for (const it of list) {
+      const t = normTitle(it.title);
+      if (it.source !== 'measure' || !it.date || !t || /^\(untitled/.test(t)) { slots.push(it); continue; }
+      const k = it.campaignId + '|' + it.date + '|' + t;
+      let g = byKey.get(k);
+      if (!g) { g = []; byKey.set(k, g); slots.push(g); }
+      g.push(it);
+    }
+    return slots.map(x => {
+      if (!Array.isArray(x)) return x;
+      if (x.length === 1) return x[0];
+      const sorted = x.slice().sort(sortItems);
+      const platforms = [];
+      sorted.forEach(m => { const n = m.platform || 'Platform TBD'; if (!platforms.includes(n)) platforms.push(n); });
+      return Object.assign({}, sorted[0], { group: sorted, platforms });
+    });
+  }
+
   /** Queue structure: client → campaign → deliverable → instances. */
   function queueTree(items) {
     const tree = {};
@@ -422,6 +450,6 @@
     fmtShort, fmtLong, fmtTime, newId,
     emptyPlan, normalizeInstance, applyOp, applyOps, findDeliverable, findInstance,
     basePlatform, placementOf, clientColors, buildItems,
-    emptyFilters, hasFilters, matches, applyFilters, metrics, isQueued, isPastDue, sortItems, queueTree,
+    emptyFilters, hasFilters, matches, applyFilters, metrics, isQueued, isPastDue, sortItems, queueTree, groupDay,
   };
 });
