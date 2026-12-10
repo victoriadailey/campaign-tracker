@@ -1,7 +1,7 @@
 episode_id,episode_date,episode_title,channel,post_type,post_url,published_at,copilot_tagged,paid_boost,paid_spend_usd,impressions,engagements,link_clicks,listens_attributed,notes,updated_at
 (flight),,,AudienceLift,,,,TRUE,TRUE,2000,119743,,,,"AudienceLift web player — WRAPPED $2,000 campaign, final 119,743 impr (55,668 + 64,075).",2026-12-09
-(flight),,,AudienceLift,,,,TRUE,TRUE,775,132466,,,,"AudienceLift web player — 3 active campaigns (Sports 48,410 / Business 35,836 / News 48,220 = 132,466 impr). $2,500 budget each = $7,500 committed; ~12/8/11% delivered ≈ $775 spent to date. Listens flow through Megaphone.",2026-12-09
-(flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,1184,550000,,,,"Overcast paid — ESTIMATED delivered (spend $1,184). Spotify/Reddit paid not yet launched.",2026-12-07
+(flight),,,AudienceLift,,,,TRUE,TRUE,1575,266707,,,,"AudienceLift — 4 active campaigns. Preferred Apps (79,916 impr / $15,000 budget, 3% paced ≈ $450) + 3 web players: Sports (67,502 / $2,500, 16% ≈ $400), Business (54,725 / $2,500, 14% ≈ $350), News (64,564 / $2,500, 15% ≈ $375). Total 266,707 impr, ~$1,575 spent of $22,500 committed (spend = budget × pacing %). Listens flow through Megaphone.",2026-12-10
+(flight),,,Spotify/Reddit/Overcast (Paid),,,,TRUE,,1674,759640,,,,"Overcast paid — prorated to the Microsoft key-art integration (since 11/26), equal daily delivery, occurred through 12/10. 4 ad buys: 230,241 + 237,963 + 201,746 + 89,690 = 759,640 impr; $840 + $630 + $126 + $78 = $1,674 spend. Pre-11/26 share goes to growth budget. Spotify/Reddit paid not yet launched.",2026-12-10
 ep-2026-11-30,2026-11-30,FOS Today — Mon Nov 30,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127447833498558927,2026-11-30T18:01,TRUE,,,5424,,,,Baker X post — Rodgers legacy clip; public Views at pull,2026-12-07
 ep-2026-12-01,2026-12-01,FOS Today — Tue Dec 1,Baker & Dan,tweet,https://x.com/BakerMachado/status/2127766693258678406,2026-12-01T15:08,TRUE,,,4719,,,,Baker X post — MLB lockout; public Views at pull,2026-12-07
 ep-2026-12-02,2026-12-02,FOS Today — Wed Dec 2,Baker & Dan,tweet,https://x.com/BakerMachado/status/2128131546464838130,2026-12-02T15:17,TRUE,,,4646,,,,Baker X post — MLB lockout day 1; public Views at pull,2026-12-07
@@ -11,5 +11,5 @@ ep-2026-12-04,2026-12-04,FOS Today — Fri Dec 4,Baker & Dan,tweet,https://x.com
 (flight),,,Baker & Dan,linkedin,https://www.linkedin.com/feed/update/urn:li:activity:7533903062931890176,,TRUE,,,749,,,,Baker LinkedIn post — client-reported impressions,2026-12-07
 (flight),,,Baker & Dan,linkedin,https://www.linkedin.com/feed/update/urn:li:activity:7533173668114399232,,TRUE,,,5240,,,,Baker LinkedIn post — client-reported impressions,2026-12-07
 (flight),,,.com homepage,,,,TRUE,,,10440,,,,FOS.com homepage placement — cumulative impressions,2026-12-09
-(flight),,,Spotify Discovery Events,,,,TRUE,,,21188,,,,Spotify discovery events — cumulative,2026-12-09
-(flight),,,In-Show Audio Ads,,,,TRUE,,,39231,,,,Audio ads served within the show (DAI) — cumulative. Counts toward blended total.,2026-12-09
+(flight),,,Spotify Discovery Events,,,,TRUE,,,25845,,,,Spotify discovery events — cumulative,2026-12-10
+(flight),,,In-Show Audio Ads,,,,TRUE,,,48098,,,,Audio ads served within the show (DAI) — cumulative. Counts toward blended total.,2026-12-10
