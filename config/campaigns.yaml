@@ -2217,8 +2217,8 @@ campaigns:
       - { group: impressions, label: "X",             impression_goal: 5_443_860 }
       - { group: impressions, label: "AudienceLift",  impression_goal: 5_000_000 }  # Preferred Apps + Web Player
       - { group: impressions, label: "Spotify/Reddit/Overcast (Paid)", impression_goal: 2_000_000 }
-      - { group: impressions, label: "LinkedIn",      impression_goal: 500_000 }
-      - { group: impressions, label: "Threads & Facebook", impression_goal: 450_000 }
+      - { group: impressions, label: "LinkedIn",      impression_goal: 250_000 }
+      - { group: impressions, label: "Threads & Facebook", impression_goal: 700_000 }
       - { group: impressions, label: "Baker & Dan",   impression_goal: 200_000 }
       # .com homepage is a per-day placement (~2k/day, starting Fri Dec 4), not per-post.
       - { group: impressions, label: ".com homepage", impression_goal: 50_000 }
