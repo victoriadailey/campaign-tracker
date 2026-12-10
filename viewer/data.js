@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-10T18:47:13Z";
+window.LAST_REFRESHED = "2026-12-10T19:23:54Z";
 
 
 
@@ -385,25 +385,25 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 49095829,
+      "delivered": 48307222,
       "goal": 41700000
     },
     "budget": {
-      "delivered": 76689.43,
+      "delivered": 75740.56,
       "goal": 70000.0
     },
     "color": "ft-3",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 2.97,
-    "cpm": 1.89,
+    "er": 2.96,
+    "cpm": 1.91,
     "episodes": 22,
-    "posts": 443,
+    "posts": 442,
     "blurb": "Sports ownership & investing series. Mark Cuban (Ep. 9) just launched \u2014 Cuban + Donovan upcoming will round out the season.",
-    "views": 13842870,
+    "views": 13840689,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 1459798,
+    "engagements": 1430900,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -411,18 +411,18 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 28454325,
-        "eng": 149209,
-        "er": 0.52,
-        "cpm": 0.63,
+        "impressions": 27665718,
+        "eng": 120311,
+        "er": 0.43,
+        "cpm": 0.61,
         "color": "#E00922",
-        "delta": 4.9,
+        "delta": -13.0,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
         },
         "organicImpressions": 2047622,
-        "views": 600679
+        "views": 598498
       },
       {
         "name": "YouTube Pre-roll",
@@ -9246,9 +9246,9 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 148289119,
-    "eng": 3589155,
-    "er": 2.42,
+    "impressions": 147500512,
+    "eng": 3560257,
+    "er": 2.41,
     "cpm": 1.13,
     "color": "#E00922",
     "delta": -87.9,
@@ -9257,7 +9257,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 66482,
-    "views": 30907715
+    "views": 30905534
   },
   {
     "name": "TikTok",
@@ -21181,27 +21181,27 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "David Adelman",
       "date": "Dec 1",
       "total": {
-        "impr": 2207649,
-        "views": 336482,
-        "er": 2.13,
-        "eng": 73571,
-        "spend": 3582.39
+        "impr": 1419042,
+        "views": 334301,
+        "er": 1.26,
+        "eng": 44673,
+        "spend": 2633.52
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 1588432,
-          "paidImpr": 1583510,
+          "impr": 799825,
+          "paidImpr": 794903,
           "orgImpr": 4922,
-          "views": 5995,
-          "eng": 32136,
-          "paidEng": 32108,
+          "views": 3814,
+          "eng": 3238,
+          "paidEng": 3210,
           "orgEng": 28,
-          "er": 2.02,
-          "cpm": 0.98,
-          "spend": 1558.72,
-          "posts": 2
+          "er": 0.4,
+          "cpm": 0.77,
+          "spend": 609.85,
+          "posts": 1
         },
         {
           "name": "Instagram",
@@ -21300,30 +21300,15 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 793529,
-          "paidImpr": 788607,
+          "impr": 799825,
+          "paidImpr": 794903,
           "orgImpr": 4922,
           "views": 3814,
-          "eng": 28926,
-          "er": 3.65,
-          "spend": 948.87,
-          "url": "https://youtu.be/E6GjGFJGKSg",
-          "postedAt": "2026-12-01T09:10:00"
-        },
-        {
-          "title": "Portfolio Players S3 Ep21: David Adelman (in-feed)",
-          "platform": "YouTube In-feed",
-          "accountName": null,
-          "distKind": "paid",
-          "impr": 794903,
-          "paidImpr": 794903,
-          "orgImpr": 0,
-          "views": 2181,
-          "eng": 3210,
+          "eng": 3238,
           "er": 0.4,
           "spend": 609.85,
-          "url": null,
-          "postedAt": null
+          "url": "https://youtu.be/E6GjGFJGKSg",
+          "postedAt": "2026-12-01T09:10:00"
         },
         {
           "title": "Portfolio Players S3 Ep21: David Adelman (pre-roll)",
@@ -21575,11 +21560,11 @@ window.EPISODES_BY_CAMPAIGN = {
           "url": "https://www.instagram.com/p/Dga8ufAskDH/"
         },
         {
-          "quote": "Inside the Business Behind the 76ers and NJ Devils",
-          "platform": "YouTube",
-          "er": 3.65,
-          "reach": 26568,
-          "url": "https://youtu.be/E6GjGFJGKSg"
+          "quote": "\u201cYou want to create an experience for people.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS w",
+          "platform": "Instagram",
+          "er": 3.45,
+          "reach": 114502,
+          "url": "https://www.instagram.com/p/DgdhosUh2rp/"
         }
       ],
       "callouts": [
@@ -34320,14 +34305,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 2086655,
-      "paidImpr": 794903,
+      "impr": 3340171,
+      "paidImpr": 2048419,
       "orgImpr": 1291752,
       "views": 0,
       "reach": 0,
-      "eng": 14696,
-      "er": 0.7,
-      "spend": 1907.6,
+      "eng": 11486,
+      "er": 0.34,
+      "spend": 1297.75,
       "watchTimeMin": 1243840.9,
       "clicks": null,
       "ctr": 0.28,
@@ -40608,19 +40593,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 793529,
-      "paidImpr": 788607,
+      "impr": 799825,
+      "paidImpr": 794903,
       "orgImpr": 4922,
       "views": 26568,
       "reach": 0,
-      "eng": 28926,
-      "er": 3.65,
-      "spend": 948.87,
+      "eng": 3238,
+      "er": 0.4,
+      "spend": 609.85,
       "watchTimeMin": 77462.3,
       "clicks": null,
       "ctr": 0.77,
       "cpc": 1.56,
-      "cpm": 1.2,
+      "cpm": 0.77,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/E6GjGFJGKSg",
@@ -55907,7 +55892,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 11.2,
     "lastModified": "2026-12-10",
     "exists": true,
-    "postsContributed": 22
+    "postsContributed": 21
   },
   {
     "campaignId": "etrade",
