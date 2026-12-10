@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-10T16:04:12Z";
+window.LAST_REFRESHED = "2026-12-10T17:35:55Z";
 
 
 
@@ -29841,7 +29841,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7420570894995005441",
-      "postedAt": "2026-01-23T15:59:00"
+      "postedAt": "2026-01-23T15:59:00",
+      "epId": "trailer"
     },
     {
       "title": "The conversations with those who are reshaping the business of sports happen here.   Season 3 of Portfolio Players prese",
@@ -29864,7 +29865,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2014810648002040166",
-      "postedAt": "2026-01-23T16:21:00"
+      "postedAt": "2026-01-23T16:21:00",
+      "epId": "trailer"
     },
     {
       "title": "Who are the minds shaping the business of sports? Athletes, team owners, and investors go deep with us on Portfolio Play",
@@ -29887,7 +29889,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DT3mIgPEcdQ/",
-      "postedAt": "2026-01-23T16:43:00"
+      "postedAt": "2026-01-23T16:43:00",
+      "epId": "trailer"
     },
     {
       "title": "Who are the athletes, team owners, and investors shaping the business of sports?",
@@ -29910,7 +29913,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/LWtCVt9KnqY",
-      "postedAt": "2026-01-23T16:45:00"
+      "postedAt": "2026-01-23T16:45:00",
+      "epId": "trailer"
     },
     {
       "title": "Mike Repole: How I Built Billion-Dollar Brands, Teamed With Tom Brady & Bet Big on Spring Football",
@@ -29933,7 +29937,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/yzCZ18JnQ2A",
-      "postedAt": "2026-01-27T10:01:00"
+      "postedAt": "2026-01-27T10:01:00",
+      "epId": "ep1"
     },
     {
       "title": "Portfolio Players S3 Ep1: Mike Repole (pre-roll)",
@@ -29956,7 +29961,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep1"
     },
     {
       "title": "Sports entrepreneur Mike Repole joins @readDanwrite for an unfiltered conversation around:   \ud83d\udcb0 Building billion-dollar b",
@@ -29979,7 +29985,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2016202571447157107",
-      "postedAt": "2026-01-27T12:32:00"
+      "postedAt": "2026-01-27T12:32:00",
+      "epId": "ep1"
     },
     {
       "title": "Billionaire Built Brands With Kobe, Tom Brady & The Rock Shares His Secrets #sportsbusiness",
@@ -30002,7 +30009,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/JlshM0PB5VI",
-      "postedAt": "2026-01-27T12:41:00"
+      "postedAt": "2026-01-27T12:41:00",
+      "epId": "ep1"
     },
     {
       "title": "Beverage billionaire, sports entrepreneur, and owner of NOBULL, Mike Repole joins Daniel Roberts for a wide-ranging conv",
@@ -30025,7 +30033,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7422026339685236736",
-      "postedAt": "2026-01-27T16:23:00"
+      "postedAt": "2026-01-27T16:23:00",
+      "epId": "ep1"
     },
     {
       "title": "Meet Mike Repole - the sports entrepreneur responsible for building billion-dollar brands like Vitamin Water, BodyArmor ",
@@ -30048,7 +30057,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUB6GDPjC7W/",
-      "postedAt": "2026-01-27T16:51:00"
+      "postedAt": "2026-01-27T16:51:00",
+      "epId": "ep1"
     },
     {
       "title": "What's the 2nd Biggest Sport in the US?",
@@ -30071,7 +30081,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/nkqbJEzlLB4",
-      "postedAt": "2026-01-28T16:10:00"
+      "postedAt": "2026-01-28T16:10:00",
+      "epId": "ep1"
     },
     {
       "title": "What's the number two sport in the United States?   If you said college football, you might be onto something.    United",
@@ -30094,7 +30105,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7422391055095963648",
-      "postedAt": "2026-01-28T16:32:00"
+      "postedAt": "2026-01-28T16:32:00",
+      "epId": "ep1"
     },
     {
       "title": "Tom Brady's business partner and billionaire entrepreneur @repolestable firmly believes that college football only trail",
@@ -30117,7 +30129,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2016629140447797250",
-      "postedAt": "2026-01-28T16:47:00"
+      "postedAt": "2026-01-28T16:47:00",
+      "epId": "ep1"
     },
     {
       "title": "College football stands as a powerhouse in the U.S. sports landscape, second only to the NFL, according to billionaire s",
@@ -30140,7 +30153,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUEsIX2Dr4h/",
-      "postedAt": "2026-01-28T18:45:00"
+      "postedAt": "2026-01-28T18:45:00",
+      "epId": "ep1"
     },
     {
       "title": "\u201c[Tom Brady] ran a faster 40 (yard dash) at 45 years old than he did at the combine\u201d   NOBULL\u2019s Mike Repole explains how",
@@ -30163,7 +30177,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUHRfuBClok/",
-      "postedAt": "2026-01-29T18:54:00"
+      "postedAt": "2026-01-29T18:54:00",
+      "epId": "ep1"
     },
     {
       "title": "\u201c[Tom Brady] ran a faster 40 (yard dash) at 45 years old than he did at the combine.\u201d   NOBULL\u2019s Mike Repole explains ho",
@@ -30186,7 +30201,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS_News_/status/2017024966185865251",
-      "postedAt": "2026-01-29T19:00:00"
+      "postedAt": "2026-01-29T19:00:00",
+      "epId": "ep1"
     },
     {
       "title": "How much has Mike Repole given in NIL money to St. John\u2019s?   \u201cMore than Mark Cuban gives to Indiana,\u201d he says.   Repole ",
@@ -30209,7 +30225,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2018791605864370299",
-      "postedAt": "2026-02-03T16:00:00"
+      "postedAt": "2026-02-03T16:00:00",
+      "epId": "ep1"
     },
     {
       "title": "How much has Mike Repole given in NIL money to St. John\u2019s?   \u201cMore than Mark Cuban gives to Indiana,\u201d he says.   Repole ",
@@ -30232,7 +30249,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7424506289344593920",
-      "postedAt": "2026-02-03T16:30:00"
+      "postedAt": "2026-02-03T16:30:00",
+      "epId": "ep1"
     },
     {
       "title": "How much has Mike Repole given in NIL money to St. John\u2019s?",
@@ -30255,7 +30273,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/vqYe6pmoc14",
-      "postedAt": "2026-02-03T17:29:00"
+      "postedAt": "2026-02-03T17:29:00",
+      "epId": "ep1"
     },
     {
       "title": "How much has Mike Repole given in NIL money to St. John\u2019s?  \u201cMore than Mark Cuban gives to Indiana,\u201d he says.  Repole gi",
@@ -30278,7 +30297,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUWomrrCbKM/",
-      "postedAt": "2026-02-04T18:00:00"
+      "postedAt": "2026-02-04T18:00:00",
+      "epId": "ep1"
     },
     {
       "title": "\u201cMore than Mark Cuban gives to Indiana\u2026 it\u2019s millions.\u201d  Vitaminwater cofounder Mike Repole spoke on Portfolio Players a",
@@ -30301,7 +30321,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2037675354572079447",
-      "postedAt": "2026-03-27T19:37:00"
+      "postedAt": "2026-03-27T19:37:00",
+      "epId": "ep1"
     },
     {
       "title": "Full episode of Portfolio Players with Mike Repole including: - How BodyArmor scaled to an $8B valuation - Why he merged",
@@ -30324,7 +30345,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2037675616330199473",
-      "postedAt": "2026-03-27T19:38:00"
+      "postedAt": "2026-03-27T19:38:00",
+      "epId": "ep1"
     },
     {
       "title": "Mike Repole wanted to buy a horse when he became successful. Now, he's had a horse in the Kentucky Derby 12 times.  @Rep",
@@ -30347,7 +30369,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2050615518701223952",
-      "postedAt": "2026-05-02T12:36:00"
+      "postedAt": "2026-05-02T12:36:00",
+      "epId": "ep1"
     },
     {
       "title": "@RepoleStable Watch Mike Repole's full interview on Portfolio Players here \u2b07\ufe0f",
@@ -30370,7 +30393,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2050615818161963321",
-      "postedAt": "2026-05-02T12:38:00"
+      "postedAt": "2026-05-02T12:38:00",
+      "epId": "ep1"
     },
     {
       "title": "Billionaire Sports Investor Mike Repole Wants to Buy the Jets #nfl",
@@ -30393,7 +30417,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/U11yD_Kdthw",
-      "postedAt": "2026-05-15T11:50:00"
+      "postedAt": "2026-05-15T11:50:00",
+      "epId": "ep1"
     },
     {
       "title": "Mike Repole says he would help New York Jets owner Woody Johnson out for free. Hear the full story on the latest episode",
@@ -30416,7 +30441,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7640183004303740173",
-      "postedAt": "2026-05-15T15:00:00"
+      "postedAt": "2026-05-15T15:00:00",
+      "epId": "ep1"
     },
     {
       "title": "Mike Repole says he would help New York Jets owner Woody Johnson out for free. \u2060 \u2060 Hear the full story on the latest epi",
@@ -30439,7 +30465,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYYEmN_mWl2/",
-      "postedAt": "2026-05-15T18:33:00"
+      "postedAt": "2026-05-15T18:33:00",
+      "epId": "ep1"
     },
     {
       "title": "Women's Volleyball is THE Next Big Sports Investment #lovb",
@@ -30462,7 +30489,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/xW3fz52xFVg",
-      "postedAt": "2026-05-21T09:04:00"
+      "postedAt": "2026-05-21T09:04:00",
+      "epId": "ep1"
     },
     {
       "title": "BodyArmor cofounder Mike Repole tells FOS that the sport that he'd invest in right now is women's volleyball.\u2060 \u2060 Repole ",
@@ -30485,7 +30513,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYskF-oCO_2/",
-      "postedAt": "2026-05-23T17:33:00"
+      "postedAt": "2026-05-23T17:33:00",
+      "epId": "ep1"
     },
     {
       "title": "How Athletes Unlimited Is Rewriting the Business Model of Women\u2019s Sports",
@@ -30508,7 +30537,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/nuuTkGxpkqk",
-      "postedAt": "2026-02-10T10:01:00"
+      "postedAt": "2026-02-10T10:01:00",
+      "epId": "ep2"
     },
     {
       "title": "Portfolio Players S3 Ep2: Jon Patricof (pre-roll)",
@@ -30531,7 +30561,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep2"
     },
     {
       "title": "On this episode of Portfolio Players, @auprosports co-founder & CEO Jon Patricof explains how leagues win by putting fan",
@@ -30554,7 +30585,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUlz6l0DbCw/",
-      "postedAt": "2026-02-10T15:30:00"
+      "postedAt": "2026-02-10T15:30:00",
+      "epId": "ep2"
     },
     {
       "title": "Athletes Unlimited co-founder &amp; CEO Jon Patricof joined @readDanwrite on Portfolio Players to discuss: \u2022 why he buil",
@@ -30577,7 +30609,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2021325755158827063",
-      "postedAt": "2026-02-10T15:49:00"
+      "postedAt": "2026-02-10T15:49:00",
+      "epId": "ep2"
     },
     {
       "title": "Is @AUProSports the future of sports league models?",
@@ -30600,7 +30633,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/0xlBGzSHQuM",
-      "postedAt": "2026-02-10T15:54:00"
+      "postedAt": "2026-02-10T15:54:00",
+      "epId": "ep2"
     },
     {
       "title": "@readDanwrite @AUProSports Full episode here:",
@@ -30623,7 +30657,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2021341778604065173",
-      "postedAt": "2026-02-10T16:53:00"
+      "postedAt": "2026-02-10T16:53:00",
+      "epId": "ep2"
     },
     {
       "title": "Athletes Unlimited CEO Jon Patricof joins FOS editor-in-chief Daniel Roberts on the latest episode of Portfolio Players ",
@@ -30646,7 +30681,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7427112326522236929",
-      "postedAt": "2026-02-10T17:13:00"
+      "postedAt": "2026-02-10T17:13:00",
+      "epId": "ep2"
     },
     {
       "title": "\u201cIf interest in women\u2019s pro basketball doesn\u2019t grow then we\u2019re just going to continue to be a small fish in a big pond.\u201d",
@@ -30669,7 +30705,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2021696283220627926",
-      "postedAt": "2026-02-11T16:22:00"
+      "postedAt": "2026-02-11T16:22:00",
+      "epId": "ep2"
     },
     {
       "title": "Why @AUProSports needs the WNBA to SUCCEED as well! #womenssports",
@@ -30692,7 +30729,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/6tFANIBWyuc",
-      "postedAt": "2026-02-11T16:25:00"
+      "postedAt": "2026-02-11T16:25:00",
+      "epId": "ep2"
     },
     {
       "title": "Athletes Unlimited CEO Jon Patricof joins Portfolio Players",
@@ -30715,7 +30753,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7427465822115205120",
-      "postedAt": "2026-02-11T16:37:00"
+      "postedAt": "2026-02-11T16:37:00",
+      "epId": "ep2"
     },
     {
       "title": "\u201cIf interest in women\u2019s pro basketball doesn\u2019t grow then we\u2019re just going to continue to be a small fish in a big pond.\u201d",
@@ -30738,7 +30777,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DUos72TDf9D/",
-      "postedAt": "2026-02-11T18:26:00"
+      "postedAt": "2026-02-11T18:26:00",
+      "epId": "ep2"
     },
     {
       "title": "\u201cIf interest in women\u2019s pro basketball doesn\u2019t grow then we\u2019re just going to continue to be a small fish in a big pond.\u201d",
@@ -30761,7 +30801,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1388446179961635/",
-      "postedAt": "2026-02-11T18:26:00"
+      "postedAt": "2026-02-11T18:26:00",
+      "epId": "ep2"
     },
     {
       "title": "\u201cIt\u2019s hard to understand historically what it\u2019s like to be a women\u2019s softball fan.\u201d   Co-founder and CEO of @auprosports",
@@ -30784,7 +30825,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DU6lia1lzxg/",
-      "postedAt": "2026-02-18T17:07:00"
+      "postedAt": "2026-02-18T17:07:00",
+      "epId": "ep2"
     },
     {
       "title": "\u201cIt\u2019s hard to understand historically what it\u2019s like to be a women\u2019s softball fan.\u201d   Co-founder & CEO of Athletes Unlim",
@@ -30807,7 +30849,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7430010278588657664",
-      "postedAt": "2026-02-18T17:08:00"
+      "postedAt": "2026-02-18T17:08:00",
+      "epId": "ep2"
     },
     {
       "title": "How @theAUSLofficial is Changing Pro Softball",
@@ -30830,7 +30873,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/LOXUkygFBrU",
-      "postedAt": "2026-02-18T18:19:00"
+      "postedAt": "2026-02-18T18:19:00",
+      "epId": "ep2"
     },
     {
       "title": "From @newyorkcityfc to @AUsports, Jon Patricof the CEO &amp; Co-founder of Athletes Unlimited discusses the evolving mod",
@@ -30853,7 +30897,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2024265914258948319",
-      "postedAt": "2026-02-18T18:32:00"
+      "postedAt": "2026-02-18T18:32:00",
+      "epId": "ep2"
     },
     {
       "title": "",
@@ -30876,7 +30921,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2024266065409098028",
-      "postedAt": "2026-02-18T18:33:00"
+      "postedAt": "2026-02-18T18:33:00",
+      "epId": "ep2"
     },
     {
       "title": "Leslie Osborne: From USWNT Star to NWSL Team Owner",
@@ -30899,7 +30945,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/sq0xjYZix24",
-      "postedAt": "2026-02-24T10:01:00"
+      "postedAt": "2026-02-24T10:01:00",
+      "epId": "ep3"
     },
     {
       "title": "Portfolio Players S3 Ep3: Leslie Osborne (pre-roll)",
@@ -30922,7 +30969,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep3"
     },
     {
       "title": "Women Are Shaping the FUTURE of Sports! #nwsl",
@@ -30945,7 +30993,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/_ZV9Bbtigco",
-      "postedAt": "2026-02-24T15:37:00"
+      "postedAt": "2026-02-24T15:37:00",
+      "epId": "ep3"
     },
     {
       "title": "From founding @wearebayfc to investing in @LOVB San Francisco, Leslie Osborne explains how athletes are shaping the futu",
@@ -30968,7 +31017,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVKL-fCFRpl/",
-      "postedAt": "2026-02-24T18:32:00"
+      "postedAt": "2026-02-24T18:32:00",
+      "epId": "ep3"
     },
     {
       "title": "Bay FC cofounder and former #USWNT star Leslie Osborne Lewis joins Daniel Roberts on the latest episode of Portfolio Pla",
@@ -30991,7 +31041,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7432374634353954816",
-      "postedAt": "2026-02-25T10:00:00"
+      "postedAt": "2026-02-25T10:00:00",
+      "epId": "ep3"
     },
     {
       "title": "Cofounder of @wearebayfc and USWNT alum @leslieosborne12 on women\u2019s sports ownership:  NWSL expansion boom Athletes as i",
@@ -31014,7 +31065,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2026725130429186291",
-      "postedAt": "2026-02-25T13:25:00"
+      "postedAt": "2026-02-25T13:25:00",
+      "epId": "ep3"
     },
     {
       "title": "@wearebayfc @LeslieOsborne12",
@@ -31037,7 +31089,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2026725252152352819",
-      "postedAt": "2026-02-25T13:25:00"
+      "postedAt": "2026-02-25T13:25:00",
+      "epId": "ep3"
     },
     {
       "title": "Who is the FEMALE Messi? #nwsl",
@@ -31060,7 +31113,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/fc6JZzuQrf4",
-      "postedAt": "2026-02-25T16:46:00"
+      "postedAt": "2026-02-25T16:46:00",
+      "epId": "ep3"
     },
     {
       "title": "Is there a women\u2019s soccer player who has #Messi level appeal? Perhaps not. But according to Bay FC cofounder Leslie Osbo",
@@ -31083,7 +31137,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7432542466571993088",
-      "postedAt": "2026-02-25T16:52:00"
+      "postedAt": "2026-02-25T16:52:00",
+      "epId": "ep3"
     },
     {
       "title": "\u201cIf we would have lost her it would have set us back.\u201d  BayFC founder @LeslieOsborne12 discusses how the NWSL had to do ",
@@ -31106,7 +31161,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2026779162187329718",
-      "postedAt": "2026-02-25T16:59:00"
+      "postedAt": "2026-02-25T16:59:00",
+      "epId": "ep3"
     },
     {
       "title": "",
@@ -31129,7 +31185,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2026779233784136168",
-      "postedAt": "2026-02-25T16:59:00"
+      "postedAt": "2026-02-25T16:59:00",
+      "epId": "ep3"
     },
     {
       "title": "Is there a female Messi? Perhaps not. But according to @wearebayfc cofounder @leslieosborne12, USWNT and NWSL\u2019s Trinity ",
@@ -31152,7 +31209,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVMmmM3gb35/",
-      "postedAt": "2026-02-25T17:04:00"
+      "postedAt": "2026-02-25T17:04:00",
+      "epId": "ep3"
     },
     {
       "title": "Is there a female Messi? Perhaps not. But according to @wearebayfc cofounder @leslieosborne12, USWNT and NWSL\u2019s Trinity ",
@@ -31175,7 +31233,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1400898702049716/",
-      "postedAt": "2026-02-25T17:04:00"
+      "postedAt": "2026-02-25T17:04:00",
+      "epId": "ep3"
     },
     {
       "title": "NWSL Owner says \u201cAthletes are an asset class\"",
@@ -31198,7 +31257,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GKQyJWUgHGY",
-      "postedAt": "2026-03-04T17:00:00"
+      "postedAt": "2026-03-04T17:00:00",
+      "epId": "ep3"
     },
     {
       "title": "Are female athletes the most undervalued asset class in sports?  @wearebayfc founder @LeslieOsborne12 makes the case on ",
@@ -31221,7 +31281,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2029315952056386022",
-      "postedAt": "2026-03-04T17:00:00"
+      "postedAt": "2026-03-04T17:00:00",
+      "epId": "ep3"
     },
     {
       "title": "For years, athletes built value for leagues, sponsors, and media companies. But they weren\u2019t always in the ownership roo",
@@ -31244,7 +31305,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7435074324270579712",
-      "postedAt": "2026-03-04T17:00:00"
+      "postedAt": "2026-03-04T17:00:00",
+      "epId": "ep3"
     },
     {
       "title": "Athletes aren\u2019t just talent. \u201cThey\u2019re an asset class.\u201d  \u201cTime. Experience. Success. Brand. Image. Likeness.\u201d  That\u2019s how",
@@ -31267,7 +31329,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVen7xvCbF_/",
-      "postedAt": "2026-03-04T17:30:00"
+      "postedAt": "2026-03-04T17:30:00",
+      "epId": "ep3"
     },
     {
       "title": "Athletes aren\u2019t just talent. \u201cThey\u2019re an asset class.\u201d  \u201cTime. Experience. Success. Brand. Image. Likeness.\u201d  That\u2019s how",
@@ -31290,7 +31353,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1406954188110834/",
-      "postedAt": "2026-03-04T17:30:00"
+      "postedAt": "2026-03-04T17:30:00",
+      "epId": "ep3"
     },
     {
       "title": "Bay FC cofounder Leslie Osborne says her club learned a lot from Angel City's ownership debacle and \"massive cap table.\"",
@@ -31313,7 +31377,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2029678842479341595",
-      "postedAt": "2026-03-05T17:02:00"
+      "postedAt": "2026-03-05T17:02:00",
+      "epId": "ep3"
     },
     {
       "title": "Paul Rabil: Why Owning a Team Is a 100x Bet",
@@ -31336,7 +31401,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/uvSKUmYa6Kg",
-      "postedAt": "2026-03-10T10:07:00"
+      "postedAt": "2026-03-10T10:07:00",
+      "epId": "ep4"
     },
     {
       "title": "Portfolio Players S3 Ep4: Paul Rabil (pre-roll)",
@@ -31359,7 +31425,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep4"
     },
     {
       "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Premier Lacrosse League.  PLL President and Cofo",
@@ -31382,7 +31449,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVt9faZgfQ8/",
-      "postedAt": "2026-03-10T16:58:00"
+      "postedAt": "2026-03-10T16:58:00",
+      "epId": "ep4"
     },
     {
       "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Professional Lacrosse League.  PLL President and",
@@ -31405,7 +31473,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1411696884303231/",
-      "postedAt": "2026-03-10T16:58:00"
+      "postedAt": "2026-03-10T16:58:00",
+      "epId": "ep4"
     },
     {
       "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Professional Lacrosse League.  PLL President and",
@@ -31428,7 +31497,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2031478954268254612",
-      "postedAt": "2026-03-10T17:15:00"
+      "postedAt": "2026-03-10T17:15:00",
+      "epId": "ep4"
     },
     {
       "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Premier Lacrosse League.  Premier Lacrosse Leagu",
@@ -31451,7 +31521,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7437244763872862208",
-      "postedAt": "2026-03-10T17:15:00"
+      "postedAt": "2026-03-10T17:15:00",
+      "epId": "ep4"
     },
     {
       "title": "PLL Founder 50x returns in sports, AI, and the future of PLL",
@@ -31474,7 +31545,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/CYFnoA2na4A",
-      "postedAt": "2026-03-10T17:15:00"
+      "postedAt": "2026-03-10T17:15:00",
+      "epId": "ep4"
     },
     {
       "title": "50-100x returns in sports ownership. AI-proof assets. The future of the Premier Lacrosse League.  PLL President and Cofo",
@@ -31497,7 +31569,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2031750744458809546",
-      "postedAt": "2026-03-11T11:15:00"
+      "postedAt": "2026-03-11T11:15:00",
+      "epId": "ep4"
     },
     {
       "title": "Sports ownership has returned 50-100x over the last 35 years. The stock market? 15x over the same period.  Cofounder and",
@@ -31520,7 +31593,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DVwgb5wiQz6/",
-      "postedAt": "2026-03-11T16:32:00"
+      "postedAt": "2026-03-11T16:32:00",
+      "epId": "ep4"
     },
     {
       "title": "Sports ownership has returned 50-100x over the last 35 years. The stock market? 15x over the same period.  Cofounder and",
@@ -31543,7 +31617,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1412490960890490/",
-      "postedAt": "2026-03-11T16:32:00"
+      "postedAt": "2026-03-11T16:32:00",
+      "epId": "ep4"
     },
     {
       "title": "Sports ownership has returned 50-100x over the last 35 years. The stock market? 15x over the same period.   PLL cofounde",
@@ -31566,7 +31641,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2031837566417113541",
-      "postedAt": "2026-03-11T17:00:00"
+      "postedAt": "2026-03-11T17:00:00",
+      "epId": "ep4"
     },
     {
       "title": "50x returns in 35 years: Why Capital Is Flooding Into Sports Ownership",
@@ -31589,7 +31665,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/kis1Vi_DN6M",
-      "postedAt": "2026-03-11T17:00:00"
+      "postedAt": "2026-03-11T17:00:00",
+      "epId": "ep4"
     },
     {
       "title": "Jerry Jones bought the Dallas Cowboys for $140 million in 1989.  The franchise is now worth $11 billion.  That's not an ",
@@ -31612,7 +31689,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7437592120284299264",
-      "postedAt": "2026-03-11T17:00:00"
+      "postedAt": "2026-03-11T17:00:00",
+      "epId": "ep4"
     },
     {
       "title": "What if AI replaced referees\u2026 and got every call right? PLL president and cofounder @paulrabil argues that might actuall",
@@ -31635,7 +31713,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DWCjk0qARin/",
-      "postedAt": "2026-03-18T16:56:00"
+      "postedAt": "2026-03-18T16:56:00",
+      "epId": "ep4"
     },
     {
       "title": "What if AI replaced referees\u2026 and got every call right? PLL president and cofounder @paulrabil argues that might actuall",
@@ -31658,7 +31737,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1418674683605451/",
-      "postedAt": "2026-03-18T16:56:00"
+      "postedAt": "2026-03-18T16:56:00",
+      "epId": "ep4"
     },
     {
       "title": "What if AI replaced referees and got every call right?   @PremierLacrosse president @paulrabil argues that perfect offic",
@@ -31681,7 +31761,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2034378056400355565",
-      "postedAt": "2026-03-18T17:15:00"
+      "postedAt": "2026-03-18T17:15:00",
+      "epId": "ep4"
     },
     {
       "title": "Is perfect officiating via AI actually bad for sports? Premier Lacrosse League cofounder and President Paul Rabil thinks",
@@ -31704,7 +31785,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7440145784714518530",
-      "postedAt": "2026-03-18T17:23:00"
+      "postedAt": "2026-03-18T17:23:00",
+      "epId": "ep4"
     },
     {
       "title": "Would AI officiating ruin sports?",
@@ -31727,7 +31809,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hNnQ5SozcU0",
-      "postedAt": "2026-03-18T18:30:00"
+      "postedAt": "2026-03-18T18:30:00",
+      "epId": "ep4"
     },
     {
       "title": "How Women\u2019s Soccer Became the Smartest Bet in Sports",
@@ -31750,7 +31833,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/R4E1tKfoJy4",
-      "postedAt": "2026-03-24T10:00:00"
+      "postedAt": "2026-03-24T10:00:00",
+      "epId": "ep5"
     },
     {
       "title": "Portfolio Players S3 Ep5: Assia Grazioli-Venier (pre-roll)",
@@ -31773,7 +31857,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep5"
     },
     {
       "title": "\u201cThere is so much capital that wants to come into sports right now... it is going to burst.\u201d   Assia Grazioli-Venier of ",
@@ -31796,7 +31881,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DWR9vNkgRXJ/",
-      "postedAt": "2026-03-24T16:32:00"
+      "postedAt": "2026-03-24T16:32:00",
+      "epId": "ep5"
     },
     {
       "title": "\u201cThere is so much capital that wants to come into sports right now... it is going to burst.\u201d   Assia Grazioli-Venier of ",
@@ -31819,7 +31905,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1424085823064337/",
-      "postedAt": "2026-03-24T16:32:00"
+      "postedAt": "2026-03-24T16:32:00",
+      "epId": "ep5"
     },
     {
       "title": "\"There is so much capital that wants to come into sports right now... it is going to burst.\"   Assia Grazioli-Venier of ",
@@ -31842,7 +31929,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7442307804297752576",
-      "postedAt": "2026-03-24T16:34:00"
+      "postedAt": "2026-03-24T16:34:00",
+      "epId": "ep5"
     },
     {
       "title": "\"There is so much capital that wants to come into sports right now... it is going to burst.\"   @assiagrazioli of Muse Ca",
@@ -31865,7 +31953,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2036548613371748719",
-      "postedAt": "2026-03-24T17:00:00"
+      "postedAt": "2026-03-24T17:00:00",
+      "epId": "ep5"
     },
     {
       "title": "Full episode of Portfolio Players with Assia Grazioli-Venier:",
@@ -31888,7 +31977,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2036549190570967052",
-      "postedAt": "2026-03-24T17:02:00"
+      "postedAt": "2026-03-24T17:02:00",
+      "epId": "ep5"
     },
     {
       "title": "The sports investment bubble is about to burst",
@@ -31911,7 +32001,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/F9xLnkXdxKc",
-      "postedAt": "2026-03-24T17:30:00"
+      "postedAt": "2026-03-24T17:30:00",
+      "epId": "ep5"
     },
     {
       "title": "\u201cOne of the things that has grown the attention and interest in soccer in this country is actually women\u2019s soccer.\u201d  NWS",
@@ -31934,7 +32025,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DWUihYhgXqm/",
-      "postedAt": "2026-03-25T16:32:00"
+      "postedAt": "2026-03-25T16:32:00",
+      "epId": "ep5"
     },
     {
       "title": "\u201cOne of the things that has grown the attention and interest in soccer in this country is actually women\u2019s soccer.\u201d  NWS",
@@ -31957,7 +32049,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1425008446305408/",
-      "postedAt": "2026-03-25T16:32:00"
+      "postedAt": "2026-03-25T16:32:00",
+      "epId": "ep5"
     },
     {
       "title": "\"One of the things that has grown the attention and interest in soccer in this country is actually women\u2019s soccer.\"  Ass",
@@ -31980,7 +32073,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7442670613099565056",
-      "postedAt": "2026-03-25T16:36:00"
+      "postedAt": "2026-03-25T16:36:00",
+      "epId": "ep5"
     },
     {
       "title": "How Women\u2019s Soccer Is Driving the Sport\u2019s Growth in the U.S.",
@@ -32003,7 +32097,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ChE2w-u4gC0",
-      "postedAt": "2026-03-25T16:43:00"
+      "postedAt": "2026-03-25T16:43:00",
+      "epId": "ep5"
     },
     {
       "title": "\"No judgment for the MLS, but it just hasn\u2019t been able to compete with European soccer.\"  @NWSL investor @assiagrazioli ",
@@ -32026,7 +32121,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2036911003083170204",
-      "postedAt": "2026-03-25T17:00:00"
+      "postedAt": "2026-03-25T17:00:00",
+      "epId": "ep5"
     },
     {
       "title": "Full conversation with Assia Grazioli-Venier including:  - Why the sports investment bubble will burst - Her Juventus bo",
@@ -32049,7 +32145,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2036913553022607857",
-      "postedAt": "2026-03-25T17:10:00"
+      "postedAt": "2026-03-25T17:10:00",
+      "epId": "ep5"
     },
     {
       "title": "Full conversation with Assia Grazioli-Venier including:  - Why the sports investment bubble will burst  - Her Juventus b",
@@ -32072,7 +32169,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2037903086207795245",
-      "postedAt": "2026-03-28T10:42:00"
+      "postedAt": "2026-03-28T10:42:00",
+      "epId": "ep5"
     },
     {
       "title": "The \"experience prerequisite\" in sports ownership has long been a barrier to entry \u2013 especially for women.   \"If you use",
@@ -32095,7 +32193,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7445220283348799489",
-      "postedAt": "2026-04-01T17:27:00"
+      "postedAt": "2026-04-01T17:27:00",
+      "epId": "ep5"
     },
     {
       "title": "From $5M to $200M: How Michele Kang Changed Women's Soccer Valuations Forever",
@@ -32118,7 +32217,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/U2JW_UdMUZ0",
-      "postedAt": "2026-04-01T17:37:00"
+      "postedAt": "2026-04-01T17:37:00",
+      "epId": "ep5"
     },
     {
       "title": "\"If you use that narrative, then there's no woman that's ever going to own a sports team.\"  NWSL investor @assiagrazioli",
@@ -32141,7 +32241,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2039459036244942917",
-      "postedAt": "2026-04-01T17:45:00"
+      "postedAt": "2026-04-01T17:45:00",
+      "epId": "ep5"
     },
     {
       "title": "Full conversation with Assia Grazioli-Venier including: - Why the sports investment bubble will burst - Celebrity invest",
@@ -32164,7 +32265,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2039459651511591056",
-      "postedAt": "2026-04-01T17:47:00"
+      "postedAt": "2026-04-01T17:47:00",
+      "epId": "ep5"
     },
     {
       "title": "\u201cIf you use that narrative, then there\u2019s no woman that\u2019s ever going to own a sports team. How do you go from 0 to 1?\u201d   ",
@@ -32187,7 +32289,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DWmuQBWJu73/",
-      "postedAt": "2026-04-01T18:00:00"
+      "postedAt": "2026-04-01T18:00:00",
+      "epId": "ep5"
     },
     {
       "title": "\u201cIf you use that narrative, then there\u2019s no woman that\u2019s ever going to own a sports team. How do you go from 0 to 1?\u201d   ",
@@ -32210,7 +32313,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1431094149030171/",
-      "postedAt": "2026-04-01T18:00:00"
+      "postedAt": "2026-04-01T18:00:00",
+      "epId": "ep5"
     },
     {
       "title": "From Olympic Gold to Founder: Allyson Felix\u2019s Next Chapter",
@@ -32233,7 +32337,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/dSVJU1eYBmI",
-      "postedAt": "2026-04-07T10:00:00"
+      "postedAt": "2026-04-07T10:00:00",
+      "epId": "ep6"
     },
     {
       "title": "Portfolio Players S3 Ep 6: Allyson Felix (pre-roll) - REDO",
@@ -32256,7 +32361,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep6"
     },
     {
       "title": "\u201cAthletes are owning their voice more\u2026 They do have influence and they\u2019re doing something with that.\u201d  11-time Olympic m",
@@ -32279,7 +32385,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DW2AwFaAXG6/",
-      "postedAt": "2026-04-07T16:34:00"
+      "postedAt": "2026-04-07T16:34:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cAthletes are owning their voice more\u2026 They do have influence and they\u2019re doing something with that.\u201d  11-time Olympic m",
@@ -32302,7 +32409,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1436091945197058/",
-      "postedAt": "2026-04-07T16:34:00"
+      "postedAt": "2026-04-07T16:34:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cAthletes are owning their voice more\u2026 They do have influence and they\u2019re doing something with that.\u201d  11-time Olympic m",
@@ -32325,7 +32433,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7447381866015412224",
-      "postedAt": "2026-04-07T16:37:00"
+      "postedAt": "2026-04-07T16:37:00",
+      "epId": "ep6"
     },
     {
       "title": "Allyson Felix: The world is noticing women's sports",
@@ -32348,7 +32457,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/dCc__WnE-II",
-      "postedAt": "2026-04-07T16:41:00"
+      "postedAt": "2026-04-07T16:41:00",
+      "epId": "ep6"
     },
     {
       "title": "Full episode of Portfolio Players with Allyson Felix:",
@@ -32371,7 +32481,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2041622255667470416",
-      "postedAt": "2026-04-07T17:00:00"
+      "postedAt": "2026-04-07T17:00:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cAthletes are owning their voice more\u2026 They do have influence and they\u2019re doing something with that.\u201d  11-time Olympic m",
@@ -32394,7 +32505,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2041622050297516271",
-      "postedAt": "2026-04-07T17:00:00"
+      "postedAt": "2026-04-07T17:00:00",
+      "epId": "ep6"
     },
     {
       "title": "",
@@ -32417,7 +32529,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-04-08T11:24:00"
+      "postedAt": "2026-04-08T11:24:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cWe\u2019ve been shouting from the rooftops a long time\u2026 and it does feel like the world is taking notice.\u201d  11-time Olympic ",
@@ -32440,7 +32553,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7447686208534704128",
-      "postedAt": "2026-04-08T12:46:00"
+      "postedAt": "2026-04-08T12:46:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cWe\u2019ve been shouting from the rooftops a long time\u2026 and it does feel like the world is taking notice.\u201d  11-time Olympic ",
@@ -32463,7 +32577,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2041927804443324872",
-      "postedAt": "2026-04-08T13:15:00"
+      "postedAt": "2026-04-08T13:15:00",
+      "epId": "ep6"
     },
     {
       "title": "Gold medalist Allyson Felix: Investors are noticing the power of women\u2019s sports",
@@ -32486,7 +32601,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/9PsLY6IPPTM",
-      "postedAt": "2026-04-08T13:15:00"
+      "postedAt": "2026-04-08T13:15:00",
+      "epId": "ep6"
     },
     {
       "title": "Full conversation with Allyson Felix including:  - What the LA28 Olympics will mean for the city - Why she left Nike and",
@@ -32509,7 +32625,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2041929003536089147",
-      "postedAt": "2026-04-08T13:19:00"
+      "postedAt": "2026-04-08T13:19:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cWe\u2019ve been shouting from the rooftops a long time\u2026 and it does feel like the world is taking notice.\u201d  11-time Olympic ",
@@ -32532,7 +32649,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DW4Q6qFJtnD/",
-      "postedAt": "2026-04-08T13:30:00"
+      "postedAt": "2026-04-08T13:30:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cWe\u2019ve been shouting from the rooftops a long time\u2026 and it does feel like the world is taking notice.\u201d  11-time Olympic ",
@@ -32555,7 +32673,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1436805605125692/",
-      "postedAt": "2026-04-08T13:30:00"
+      "postedAt": "2026-04-08T13:30:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cJust bet on myself\u2026 Go after some of the big dreams.\u201d  11-time Olympic medalist @allysonfelix shares the best advice sh",
@@ -32578,7 +32697,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2044453525787197911",
-      "postedAt": "2026-04-15T12:31:00"
+      "postedAt": "2026-04-15T12:31:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cJust bet on myself\u2026 Go after some of the big dreams.\u201d  11-time Olympic medalist Allyson Felix shares the best advice sh",
@@ -32601,7 +32721,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450219668214206464",
-      "postedAt": "2026-04-15T12:33:00"
+      "postedAt": "2026-04-15T12:33:00",
+      "epId": "ep6"
     },
     {
       "title": "Full conversation with Allyson Felix including:  - What the LA28 Olympics will mean for the city  - Why she left Nike an",
@@ -32624,7 +32745,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2044454350672564493",
-      "postedAt": "2026-04-15T12:34:00"
+      "postedAt": "2026-04-15T12:34:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cJust bet on myself\u2026 Go after some of the big dreams.\u201d  11-time Olympic medalist Allyson Felix shares the best advice sh",
@@ -32647,7 +32769,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXKZo6yjqZZ/",
-      "postedAt": "2026-04-15T14:33:00"
+      "postedAt": "2026-04-15T14:33:00",
+      "epId": "ep6"
     },
     {
       "title": "\u201cJust bet on myself\u2026 Go after some of the big dreams.\u201d  11-time Olympic medalist Allyson Felix shares the best advice sh",
@@ -32670,7 +32793,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1442561921216727/",
-      "postedAt": "2026-04-15T14:33:00"
+      "postedAt": "2026-04-15T14:33:00",
+      "epId": "ep6"
     },
     {
       "title": "11-time Olympian Allyson Felix shares the best advice she's received",
@@ -32693,7 +32817,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/3JR0TKNIsZY",
-      "postedAt": "2026-04-16T09:36:00"
+      "postedAt": "2026-04-16T09:36:00",
+      "epId": "ep6"
     },
     {
       "title": "Allyson Felix told FOS her Nike exit over maternity policies didn\u2019t benefit her, but helped athletes that came after her",
@@ -32716,7 +32841,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2047401931924988063",
-      "postedAt": "2026-04-23T15:47:00"
+      "postedAt": "2026-04-23T15:47:00",
+      "epId": "ep6"
     },
     {
       "title": "Allyson Felix spoke with FOS last month about the positive impact the 2028 Olympics will have on her hometown of LA.   N",
@@ -32739,7 +32865,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2048851621145137365",
-      "postedAt": "2026-04-27T15:47:00"
+      "postedAt": "2026-04-27T15:47:00",
+      "epId": "ep6"
     },
     {
       "title": "Inside Brandon Marshall\u2019s Athlete Media Empire",
@@ -32762,7 +32889,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/EBH-MSJld_0",
-      "postedAt": "2026-04-21T10:00:00"
+      "postedAt": "2026-04-21T10:00:00",
+      "epId": "ep7"
     },
     {
       "title": "Portfolio Players S3 Ep7: Brandon Marshall (pre-roll)",
@@ -32785,7 +32913,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep7"
     },
     {
       "title": "Full story: Brandon Marshall Nearly Quit FS1 Over Nick Wright Argument \u2b07\ufe0f",
@@ -32808,7 +32937,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2045126168861405628",
-      "postedAt": "2026-04-17T09:04:00"
+      "postedAt": "2026-04-17T09:04:00",
+      "epId": "ep7"
     },
     {
       "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player's advo",
@@ -32831,7 +32961,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452450029144899584",
-      "postedAt": "2026-04-21T16:16:00"
+      "postedAt": "2026-04-21T16:16:00",
+      "epId": "ep7"
     },
     {
       "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player\u2019s advo",
@@ -32854,7 +32985,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXaHAitgeT3/",
-      "postedAt": "2026-04-21T17:01:00"
+      "postedAt": "2026-04-21T17:01:00",
+      "epId": "ep7"
     },
     {
       "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player\u2019s advo",
@@ -32877,7 +33009,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1447721270700792/",
-      "postedAt": "2026-04-21T17:01:00"
+      "postedAt": "2026-04-21T17:01:00",
+      "epId": "ep7"
     },
     {
       "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player's advo",
@@ -32900,7 +33033,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2046703018649739659",
-      "postedAt": "2026-04-21T17:30:00"
+      "postedAt": "2026-04-21T17:30:00",
+      "epId": "ep7"
     },
     {
       "title": "How Brandon Marshall became the first active player to do TV full-time",
@@ -32923,7 +33057,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/4xSOJ7gVso8",
-      "postedAt": "2026-04-21T17:30:00"
+      "postedAt": "2026-04-21T17:30:00",
+      "epId": "ep7"
     },
     {
       "title": "Brandon Marshall was the first active NFL player to do full-time broadcasting. His strategy? Always be the player\u2019s advo",
@@ -32946,7 +33081,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1447753270697592/",
-      "postedAt": "2026-04-21T18:00:00"
+      "postedAt": "2026-04-21T18:00:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d  Former National Football League \\(NF",
@@ -32969,7 +33105,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452816630910382080",
-      "postedAt": "2026-04-22T16:32:00"
+      "postedAt": "2026-04-22T16:32:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d   Former NFL All-Pro wide receiver Br",
@@ -32992,7 +33129,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXco1a_gQSQ/",
-      "postedAt": "2026-04-22T16:34:00"
+      "postedAt": "2026-04-22T16:34:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d   Former NFL All-Pro wide receiver Br",
@@ -33015,7 +33153,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1448549103951342/",
-      "postedAt": "2026-04-22T16:34:00"
+      "postedAt": "2026-04-22T16:34:00",
+      "epId": "ep7"
     },
     {
       "title": "Brandon Marshall: Athletes should start media career while playing",
@@ -33038,7 +33177,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/M1HzM0ri4Ds",
-      "postedAt": "2026-04-22T16:38:00"
+      "postedAt": "2026-04-22T16:38:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d  Former @NFL All-Pro wide receiver Br",
@@ -33061,7 +33201,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2047056447112986902",
-      "postedAt": "2026-04-22T16:54:00"
+      "postedAt": "2026-04-22T16:54:00",
+      "epId": "ep7"
     },
     {
       "title": "Full episode with Brandon Marshall including:  - How athlete-owned media is competing with traditional TV - The challeng",
@@ -33084,7 +33225,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2047056448576733533",
-      "postedAt": "2026-04-22T16:54:00"
+      "postedAt": "2026-04-22T16:54:00",
+      "epId": "ep7"
     },
     {
       "title": "Full episode with Brandon Marshall including:  - How athlete-owned media is competing with traditional TV  - The challen",
@@ -33107,7 +33249,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2049190863448768610",
-      "postedAt": "2026-04-28T14:15:00"
+      "postedAt": "2026-04-28T14:15:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d  Former All-P",
@@ -33130,7 +33273,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455324891420975106",
-      "postedAt": "2026-04-29T14:39:00"
+      "postedAt": "2026-04-29T14:39:00",
+      "epId": "ep7"
     },
     {
       "title": "Why pro athletes should not join TV networks",
@@ -33153,7 +33297,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Li18hQ8Pt9c",
-      "postedAt": "2026-04-29T14:43:00"
+      "postedAt": "2026-04-29T14:43:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d  Former All-P",
@@ -33176,7 +33321,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2049569125958066285",
-      "postedAt": "2026-04-29T15:18:00"
+      "postedAt": "2026-04-29T15:18:00",
+      "epId": "ep7"
     },
     {
       "title": "Full episode with Brandon Marshall including: - How athlete-owned media is competing with traditional TV - The challenge",
@@ -33199,7 +33345,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2049569127740621093",
-      "postedAt": "2026-04-29T15:18:00"
+      "postedAt": "2026-04-29T15:18:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d  Former All-P",
@@ -33222,7 +33369,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXujlLzPhne/",
-      "postedAt": "2026-04-29T15:33:00"
+      "postedAt": "2026-04-29T15:33:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d  Former All-P",
@@ -33245,7 +33393,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1454713083334944/",
-      "postedAt": "2026-04-29T15:33:00"
+      "postedAt": "2026-04-29T15:33:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cWe have more reach than 90% of these linear shows. We got to a million subscribers in less than 2 years.\u201d Former All-Pr",
@@ -33268,7 +33417,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7634276064478514463",
-      "postedAt": "2026-04-29T16:10:00"
+      "postedAt": "2026-04-29T16:10:00",
+      "epId": "ep7"
     },
     {
       "title": "Brandon Marshall walked away from sports talk TV\u2014the six-time Pro Bowl receiver said the pressure landed him in therapy.",
@@ -33291,7 +33441,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2049972060856955270",
-      "postedAt": "2026-04-30T18:00:00"
+      "postedAt": "2026-04-30T18:00:00",
+      "epId": "ep7"
     },
     {
       "title": "\u201cIf I wait until the end of my days, post-career... I\u2019m not going to be relevant.\u201d Former NFL All-Pro wide receiver Bran",
@@ -33314,7 +33465,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7636503981337955615",
-      "postedAt": "2026-05-06T11:00:00"
+      "postedAt": "2026-05-06T11:00:00",
+      "epId": "ep7"
     },
     {
       "title": "Former all-pro wide receiver Brandon Marshall reacts to NFL salary increases since his retirement in 2019.  \u201c$30 million",
@@ -33337,7 +33489,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DY0MQKch-HH/",
-      "postedAt": "2026-05-26T16:36:00"
+      "postedAt": "2026-05-26T16:36:00",
+      "epId": "ep7"
     },
     {
       "title": "In 2013, Brandon Marshall was the highest paid receiver in the NFL, earning $9.1M per year.  Today, the highest paid rec",
@@ -33360,7 +33513,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2059390368714834274",
-      "postedAt": "2026-05-26T17:45:00"
+      "postedAt": "2026-05-26T17:45:00",
+      "epId": "ep7"
     },
     {
       "title": "Legendary NBA Exec Dishes on Michael Jordan, David Stern, Knicks & More",
@@ -33383,7 +33537,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/l6Gwk_euC6k",
-      "postedAt": "2026-05-05T10:01:00"
+      "postedAt": "2026-05-05T10:01:00",
+      "epId": "ep8"
     },
     {
       "title": "Portfolio Players S3 Ep8: Dave Checketts (pre-roll)",
@@ -33406,7 +33561,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep8"
     },
     {
       "title": "Dave Checketts has spent decades building and investing in sports franchises. His biggest takeaway? Scarcity is what dri",
@@ -33429,7 +33585,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DX95pk0hnoM/",
-      "postedAt": "2026-05-05T14:35:00"
+      "postedAt": "2026-05-05T14:35:00",
+      "epId": "ep8"
     },
     {
       "title": "David Checketts breaks down ownership strategy, league economics, and more.",
@@ -33452,7 +33609,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hOjxEJl9wFE",
-      "postedAt": "2026-05-05T14:39:00"
+      "postedAt": "2026-05-05T14:39:00",
+      "epId": "ep8"
     },
     {
       "title": "Dave Checketts has spent decades building and investing in sports franchises. His biggest takeaway? Scarcity is what dri",
@@ -33475,7 +33633,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7636479903872978207",
-      "postedAt": "2026-05-05T14:42:00"
+      "postedAt": "2026-05-05T14:42:00",
+      "epId": "ep8"
     },
     {
       "title": "Dave Checketts has spent decades building and investing in sports franchises. His biggest takeaway? Scarcity is what dri",
@@ -33498,7 +33657,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7457525245717999616",
-      "postedAt": "2026-05-05T16:23:00"
+      "postedAt": "2026-05-05T16:23:00",
+      "epId": "ep8"
     },
     {
       "title": "Dave Checketts has spent decades building and investing in sports franchises. His biggest takeaway? Scarcity drives valu",
@@ -33521,7 +33681,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2051760481820369245",
-      "postedAt": "2026-05-05T16:26:00"
+      "postedAt": "2026-05-05T16:26:00",
+      "epId": "ep8"
     },
     {
       "title": "Full episode with Dave Checketts:",
@@ -33544,7 +33705,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2051760609515954595",
-      "postedAt": "2026-05-05T16:27:00"
+      "postedAt": "2026-05-05T16:27:00",
+      "epId": "ep8"
     },
     {
       "title": "Are sports leagues getting too cozy with sportsbooks?   Former Knicks president Dave Checketts tells FOS his concerns ab",
@@ -33567,7 +33729,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2052048240715989408",
-      "postedAt": "2026-05-06T11:30:00"
+      "postedAt": "2026-05-06T11:30:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201c[NIL money] will take any person\u2014the best person\u2014and it will lessen their motivation.\u201d  Former Knicks president Dave Ch",
@@ -33590,7 +33753,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2052093377298997683",
-      "postedAt": "2026-05-06T14:29:00"
+      "postedAt": "2026-05-06T14:29:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201c\\[NIL money\\] typically will take any person\u2014the best person\u2014and it will lessen their motivation.\u201d  Former New York Kni",
@@ -33613,7 +33777,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7457859375047602177",
-      "postedAt": "2026-05-06T14:31:00"
+      "postedAt": "2026-05-06T14:31:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201c[NIL money] typically will take any person\u2014the best person\u2014and it will lessen their motivation.\u201d  Former Knicks preside",
@@ -33636,7 +33801,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYAeKdNB-kB/",
-      "postedAt": "2026-05-06T14:33:00"
+      "postedAt": "2026-05-06T14:33:00",
+      "epId": "ep8"
     },
     {
       "title": "Full episode with Dave Checketts including: - The influx of gambling in pro sports: good or bad? - The time MSG didn't s",
@@ -33659,7 +33825,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2052094995629257023",
-      "postedAt": "2026-05-06T14:35:00"
+      "postedAt": "2026-05-06T14:35:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201c[NIL money] typically will take any person\u2014the best person\u2014and it will lessen their motivation.\u201d Former Knicks presiden",
@@ -33682,7 +33849,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7636849849014422814",
-      "postedAt": "2026-05-06T14:38:00"
+      "postedAt": "2026-05-06T14:38:00",
+      "epId": "ep8"
     },
     {
       "title": "Former Knicks president on NIL: We\u2019re setting them up for disaster",
@@ -33705,7 +33873,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/HsUZk3-VWJs",
-      "postedAt": "2026-05-06T14:39:00"
+      "postedAt": "2026-05-06T14:39:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201cThere\u2019s only one New York Knicks.\u201d  Long-time sports executive Dave Checketts explains why the Knicks will always retai",
@@ -33728,7 +33897,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459268915508973568",
-      "postedAt": "2026-05-10T14:30:00"
+      "postedAt": "2026-05-10T14:30:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201cThere\u2019s only one New York Knicks.\u201d Long-time sports executive Dave Checketts explains why the #Knicks will always retai",
@@ -33751,7 +33921,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7638302792347700493",
-      "postedAt": "2026-05-10T14:30:00"
+      "postedAt": "2026-05-10T14:30:00",
+      "epId": "ep8"
     },
     {
       "title": "Long-time sports executive Dave Checketts explains why the #Knicks will always retain their value.",
@@ -33774,7 +33945,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/HQN_W60ZuPg",
-      "postedAt": "2026-05-10T14:30:00"
+      "postedAt": "2026-05-10T14:30:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201cThere\u2019s only one New York Knicks.\u201d  Long-time sports executive Dave Checketts explains why the Knicks will always retai",
@@ -33797,7 +33969,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1464378962368356/",
-      "postedAt": "2026-05-10T14:31:00"
+      "postedAt": "2026-05-10T14:31:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201cThere\u2019s only one New York Knicks.\u201d  Long-time sports executive Dave Checketts explains why the Knicks will always retai",
@@ -33820,7 +33993,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2053546864507822262",
-      "postedAt": "2026-05-10T14:45:00"
+      "postedAt": "2026-05-10T14:45:00",
+      "epId": "ep8"
     },
     {
       "title": "\u201cThere\u2019s only one New York Knicks.\u201d \u2060 \u2060 Long-time sports executive Dave Checketts explains why the Knicks will always re",
@@ -33843,7 +34017,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYK0mv_DMou/",
-      "postedAt": "2026-05-10T15:03:00"
+      "postedAt": "2026-05-10T15:03:00",
+      "epId": "ep8"
     },
     {
       "title": "\"That's a different kind of investment with a lot of risk... I don't like losing money.\"  Former Knicks president Dave C",
@@ -33866,7 +34041,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054660453456859459",
-      "postedAt": "2026-05-13T16:30:00"
+      "postedAt": "2026-05-13T16:30:00",
+      "epId": "ep8"
     },
     {
       "title": "Why investing in established leagues is safer than startups",
@@ -33889,7 +34065,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/duWUsltNJPk",
-      "postedAt": "2026-05-13T16:30:00"
+      "postedAt": "2026-05-13T16:30:00",
+      "epId": "ep8"
     },
     {
       "title": "\"That's a different kind of investment with a lot of risk... I don't like losing money.\"  Former Knicks president Dave C",
@@ -33912,7 +34089,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460341387914358784",
-      "postedAt": "2026-05-13T16:30:00"
+      "postedAt": "2026-05-13T16:30:00",
+      "epId": "ep8"
     },
     {
       "title": "\"That's a different kind of investment with a lot of risk... I don't like losing money.\" Former Knicks president Dave Ch",
@@ -33935,7 +34113,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7639388031488757006",
-      "postedAt": "2026-05-13T16:30:00"
+      "postedAt": "2026-05-13T16:30:00",
+      "epId": "ep8"
     },
     {
       "title": "Full Portfolio Players episode with Dave Checketts:",
@@ -33958,7 +34137,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054660762317070406",
-      "postedAt": "2026-05-13T16:31:00"
+      "postedAt": "2026-05-13T16:31:00",
+      "epId": "ep8"
     },
     {
       "title": "\"That's a different kind of investment with a lot of risk... I don't like losing money.\"\u2060 \u2060 Former Knicks president Dave",
@@ -33981,7 +34161,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYTB6aQn79o/",
-      "postedAt": "2026-05-13T19:33:00"
+      "postedAt": "2026-05-13T19:33:00",
+      "epId": "ep8"
     },
     {
       "title": "Full Portfolio Players episode with Dave Checketts:",
@@ -34004,7 +34185,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2056095083166863540",
-      "postedAt": "2026-05-17T15:30:00"
+      "postedAt": "2026-05-17T15:30:00",
+      "epId": "ep8"
     },
     {
       "title": "Mark Cuban Explains The Business of Owning an NBA Team",
@@ -34027,7 +34209,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/LurMedA3mdw",
-      "postedAt": "2026-05-19T10:00:00"
+      "postedAt": "2026-05-19T10:00:00",
+      "epId": "ep9"
     },
     {
       "title": "Portfolio Players S3 Ep9: Mark Cuban (pre-roll)",
@@ -34050,7 +34233,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep9"
     },
     {
       "title": "Exclusive:  \"If there was any chance of being able to do that anymore, I would.\"  Mark Cuban admits he was involved with",
@@ -34073,7 +34257,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2050241423551701249",
-      "postedAt": "2026-05-01T11:50:00"
+      "postedAt": "2026-05-01T11:50:00",
+      "epId": "ep9"
     },
     {
       "title": "Full interview with Mark Cuban on Portfolio Players presented by @etrade coming soon.",
@@ -34096,7 +34281,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2050241424868729023",
-      "postedAt": "2026-05-01T11:50:00"
+      "postedAt": "2026-05-01T11:50:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban says he was approached by people unhappy with new Mavs ownership about possibly buying the team back, and he ",
@@ -34119,7 +34305,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DXzcAgBjr4m/",
-      "postedAt": "2026-05-01T13:02:00"
+      "postedAt": "2026-05-01T13:02:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban says he was approached by people unhappy with new Mavs ownership about possibly buying the team back, and he ",
@@ -34142,7 +34329,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1456412083165044/",
-      "postedAt": "2026-05-01T13:02:00"
+      "postedAt": "2026-05-01T13:02:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban says he was approached by people unhappy with new Mavs ownership about possibly buying the team back, and he ",
@@ -34165,7 +34353,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7456039146864803840",
-      "postedAt": "2026-05-01T13:57:00"
+      "postedAt": "2026-05-01T13:57:00",
+      "epId": "ep9"
     },
     {
       "title": "\"I'll put up the money and we can go get Fernando [Mendoza].\"  Mark Cuban tells FOS that he provided the NIL money which",
@@ -34188,7 +34377,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2051730095446847926",
-      "postedAt": "2026-05-05T14:25:00"
+      "postedAt": "2026-05-05T14:25:00",
+      "epId": "ep9"
     },
     {
       "title": "Full interview with Mark Cuban on Portfolio Players presented by @etrade coming soon.",
@@ -34211,7 +34401,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2051730096700956895",
-      "postedAt": "2026-05-05T14:25:00"
+      "postedAt": "2026-05-05T14:25:00",
+      "epId": "ep9"
     },
     {
       "title": "Exclusive: Mark Cuban says he paid for Indiana to sign Fernando Mendoza.  Cuban revealed to FOS that once Indiana AD Sco",
@@ -34234,7 +34425,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DX-EczLgTx4/",
-      "postedAt": "2026-05-05T16:08:00"
+      "postedAt": "2026-05-05T16:08:00",
+      "epId": "ep9"
     },
     {
       "title": "Exclusive: Mark Cuban says he paid for Indiana to sign Fernando Mendoza. Cuban revealed to FOS that once Indiana AD Scot",
@@ -34257,7 +34449,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7636507618525154573",
-      "postedAt": "2026-05-05T16:30:00"
+      "postedAt": "2026-05-05T16:30:00",
+      "epId": "ep9"
     },
     {
       "title": "Snapchat Spotlight \u2014 Cuban (5/5)",
@@ -34280,7 +34473,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.snapchat.com/@fossnap/spotlight/W7_EDlXWTBiXAEEniNoMPwAAYZXZ0emVwbnd4AZ37FoP4AZ37Fk-lAAAAAw",
-      "postedAt": "2026-05-05T19:20:36-07:00"
+      "postedAt": "2026-05-05T19:20:36-07:00",
+      "epId": "ep9"
     },
     {
       "title": "Snapchat Highlight \u2014 Cuban (5/6)",
@@ -34303,7 +34497,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.snapchat.com/@fossnap/highlight/a0cf513e-a9f7-5958-8ba1-d2dbc38a097f",
-      "postedAt": "2026-05-06T05:34:31-07:00"
+      "postedAt": "2026-05-06T05:34:31-07:00",
+      "epId": "ep9"
     },
     {
       "title": "Would Mark Cuban consider buying a different NBA team?  \u201cI would... I wouldn't want a cold-weather team. If it was a war",
@@ -34326,7 +34521,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054306944026911003",
-      "postedAt": "2026-05-12T17:05:00"
+      "postedAt": "2026-05-12T17:05:00",
+      "epId": "ep9"
     },
     {
       "title": "More from Portfolio Players with Cuban here:",
@@ -34349,7 +34545,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054307057881239724",
-      "postedAt": "2026-05-12T17:05:00"
+      "postedAt": "2026-05-12T17:05:00",
+      "epId": "ep9"
     },
     {
       "title": "Full episode of Portfolio Players presented by @etrade coming next week.",
@@ -34372,7 +34569,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2054307306662138269",
-      "postedAt": "2026-05-12T17:06:00"
+      "postedAt": "2026-05-12T17:06:00",
+      "epId": "ep9"
     },
     {
       "title": "Would Mark Cuban consider buying a different NBA team?\u2060 \u2060 \u201cI would... I wouldn't want a cold-weather team. If it was a w",
@@ -34395,7 +34593,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYQZvUyCYSR/",
-      "postedAt": "2026-05-12T19:03:00"
+      "postedAt": "2026-05-12T19:03:00",
+      "epId": "ep9"
     },
     {
       "title": "Would Mark Cuban consider buying a different NBA team?  \u201cI would... I wouldn't want a cold-weather team. If it was a war",
@@ -34418,7 +34617,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460128243074117632",
-      "postedAt": "2026-05-13T07:30:00"
+      "postedAt": "2026-05-13T07:30:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban says the business of sports is changing fast.  The former Mavericks owner joined Portfolio Players presented ",
@@ -34441,7 +34641,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2056799927808790803",
-      "postedAt": "2026-05-19T14:11:00"
+      "postedAt": "2026-05-19T14:11:00",
+      "epId": "ep9"
     },
     {
       "title": "Full episode:",
@@ -34464,7 +34665,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2056800031588389047",
-      "postedAt": "2026-05-19T14:11:00"
+      "postedAt": "2026-05-19T14:11:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban believes the future of sports will look very different from the past.  The former Mavericks owner joined Port",
@@ -34487,7 +34689,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYiC0iyvb7H/",
-      "postedAt": "2026-05-19T15:27:00"
+      "postedAt": "2026-05-19T15:27:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban believes the business of sports is changing faster than ever.  The former Mavericks owner joined Portfolio Pl",
@@ -34510,7 +34713,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462568335470231554",
-      "postedAt": "2026-05-19T15:30:00"
+      "postedAt": "2026-05-19T15:30:00",
+      "epId": "ep9"
     },
     {
       "title": "",
@@ -34533,7 +34737,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-05-19T16:09:00"
+      "postedAt": "2026-05-19T16:09:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban believes the future of sports will look very different from the past. The former Mavericks owner joined Portf",
@@ -34556,7 +34761,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7641668744560790814",
-      "postedAt": "2026-05-19T17:00:00"
+      "postedAt": "2026-05-19T17:00:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban tells all: Mavs sale, NIL, NBA expansion, sports betting & more",
@@ -34579,7 +34785,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/g3MOd3wPsdY",
-      "postedAt": "2026-05-19T17:00:00"
+      "postedAt": "2026-05-19T17:00:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d  Mark Cuban breaks down why NIL is great",
@@ -34602,7 +34809,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462947888315314178",
-      "postedAt": "2026-05-20T15:30:00"
+      "postedAt": "2026-05-20T15:30:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d\u2028\u2028Mark Cuban breaks down his thoughts on ",
@@ -34625,7 +34833,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7642060320298585375",
-      "postedAt": "2026-05-20T15:37:00"
+      "postedAt": "2026-05-20T15:37:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban says NIL is great for professional sports",
@@ -34648,7 +34857,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/WTPBx-oZ2ns",
-      "postedAt": "2026-05-20T15:38:00"
+      "postedAt": "2026-05-20T15:38:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d  Mark Cuban breaks down his thoughts on ",
@@ -34671,7 +34881,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS_News_/status/2057200942202663356",
-      "postedAt": "2026-05-20T16:45:00"
+      "postedAt": "2026-05-20T16:45:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d\u2028\u2028Mark Cuban breaks down his thoughts on ",
@@ -34694,7 +34905,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYk1xxxJfKq/",
-      "postedAt": "2026-05-20T17:30:00"
+      "postedAt": "2026-05-20T17:30:00",
+      "epId": "ep9"
     },
     {
       "title": "",
@@ -34717,7 +34929,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-05-20T19:08:00"
+      "postedAt": "2026-05-20T19:08:00",
+      "epId": "ep9"
     },
     {
       "title": "Snapchat Spotlight \u2014 Cuban (5/21)",
@@ -34740,7 +34953,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.snapchat.com/@fossnap/spotlight/W7_EDlXWTBiXAEEniNoMPwAAYdmlubXZ1c3JsAZ5LizLqAZ5Liw_ZAAAAAw",
-      "postedAt": "2026-05-21T10:17:45-07:00"
+      "postedAt": "2026-05-21T10:17:45-07:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban builds his dream NBA franchise \ud83c\udfc0  He joins us on the new episode of Portfolio Players presented by @etrade_fr",
@@ -34763,7 +34977,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DYnHRy6hDaG/",
-      "postedAt": "2026-05-21T14:44:00"
+      "postedAt": "2026-05-21T14:44:00",
+      "epId": "ep9"
     },
     {
       "title": "Full podcast with Mark Cuban including:  - Why the NBA should cut games to 40 minutes  - Selling the Mavs: the real stor",
@@ -34786,7 +35001,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2057533890911170927",
-      "postedAt": "2026-05-21T14:48:00"
+      "postedAt": "2026-05-21T14:48:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban builds his dream NBA franchise   He joins us on the new episode of Portfolio Players presented by @etrade.",
@@ -34809,7 +35025,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2057533889187381507",
-      "postedAt": "2026-05-21T14:48:00"
+      "postedAt": "2026-05-21T14:48:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban builds his dream NBA franchise  He joins us on the new episode of Portfolio Players presented by E*TRADE from",
@@ -34832,7 +35049,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7642420066906066207",
-      "postedAt": "2026-05-21T14:53:00"
+      "postedAt": "2026-05-21T14:53:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban builds his dream NBA franchise",
@@ -34855,7 +35073,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/PZRyBJUtmDk",
-      "postedAt": "2026-05-21T14:53:00"
+      "postedAt": "2026-05-21T14:53:00",
+      "epId": "ep9"
     },
     {
       "title": "",
@@ -34878,7 +35097,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-05-21T15:14:00"
+      "postedAt": "2026-05-21T15:14:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban builds his dream NBA franchise   He joins us on the new episode of Portfolio Players presented by E\\*TRADE fr",
@@ -34901,7 +35121,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463299940665188352",
-      "postedAt": "2026-05-21T15:30:00"
+      "postedAt": "2026-05-21T15:30:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIt\u2019s great for the players. It forces them to be smarter about money earlier.\u201d  Mark Cuban breaks down his thoughts on ",
@@ -34924,7 +35145,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2057921944134078669",
-      "postedAt": "2026-05-22T16:30:00"
+      "postedAt": "2026-05-22T16:30:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIf the NBA went from 48 minutes to 40 minutes, it would change it 180 degrees for the better.\u201d\u2028\u2028Mark Cuban shares his t",
@@ -34947,7 +35169,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DY2iutDpPZS/",
-      "postedAt": "2026-05-27T14:31:00"
+      "postedAt": "2026-05-27T14:31:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIf the NBA went from 48 minutes to 40 minutes, it would change it 180 degrees for the better.\u201d\u2028\u2028Mark Cuban shares his t",
@@ -34970,7 +35193,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7644641312267914509",
-      "postedAt": "2026-05-27T14:33:00"
+      "postedAt": "2026-05-27T14:33:00",
+      "epId": "ep9"
     },
     {
       "title": "Mark Cuban makes the case for cutting NBA game time from 48 minutes to 40",
@@ -34993,7 +35217,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/EZazBmhkTh0",
-      "postedAt": "2026-05-27T14:39:00"
+      "postedAt": "2026-05-27T14:39:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIf the NBA went from 48 minutes to 40 minutes, it would change it 180 degrees for the better.\u201d  Mark Cuban shares his t",
@@ -35016,7 +35241,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2059707458352804252",
-      "postedAt": "2026-05-27T14:45:00"
+      "postedAt": "2026-05-27T14:45:00",
+      "epId": "ep9"
     },
     {
       "title": "Full conversation with @mcuban including:  - How he helped bring Fernando Mendoza to Indiana and his approach to NIL - W",
@@ -35039,7 +35265,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2059708478050931104",
-      "postedAt": "2026-05-27T14:49:00"
+      "postedAt": "2026-05-27T14:49:00",
+      "epId": "ep9"
     },
     {
       "title": "\u201cIf the NBA went from 48 minutes to 40 minutes, it would change it 180 degrees for the better.\u201d  Mark Cuban shares his t",
@@ -35062,7 +35289,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7465470960217960449",
-      "postedAt": "2026-05-27T15:30:00"
+      "postedAt": "2026-05-27T15:30:00",
+      "epId": "ep9"
     },
     {
       "title": "Landon Donovan: What Soccer in America Still Needs",
@@ -35085,7 +35313,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/j7XTfP-icus",
-      "postedAt": "2026-06-02T10:00:00"
+      "postedAt": "2026-06-02T10:00:00",
+      "epId": "ep10"
     },
     {
       "title": "Portfolio Players S3 Ep10: Landon Donovan (pre-roll)",
@@ -35108,7 +35337,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep10"
     },
     {
       "title": "\"The best investment you can make anywhere in sports right now is the NWSL.\" --@landondonovan to @readdanwrite on an upc",
@@ -35131,7 +35361,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2037159181262750016",
-      "postedAt": "2026-03-26T09:26:00"
+      "postedAt": "2026-03-26T09:26:00",
+      "epId": "ep10"
     },
     {
       "title": "Landon Donovan is one of the greatest players in MLS history\u2014but where would he put his money today? The NWSL.  The form",
@@ -35154,7 +35385,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZFxwb1hs46/",
-      "postedAt": "2026-06-02T12:30:00"
+      "postedAt": "2026-06-02T12:30:00",
+      "epId": "ep10"
     },
     {
       "title": "Landon Donovan is one of the greatest players in MLS history\u2014but where would he put his money today? The NWSL.  The form",
@@ -35177,7 +35409,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2061847811784859912",
-      "postedAt": "2026-06-02T12:30:00"
+      "postedAt": "2026-06-02T12:30:00",
+      "epId": "ep10"
     },
     {
       "title": "Landon Donovan shares thoughts on World Cup, MLS, NWSL, and more",
@@ -35200,7 +35433,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ATlwBvT6OP0",
-      "postedAt": "2026-06-02T12:30:00"
+      "postedAt": "2026-06-02T12:30:00",
+      "epId": "ep10"
     },
     {
       "title": "Landon Donovan is one of the greatest players in MLS history\u2014but where would he put his money today? The NWSL. The forme",
@@ -35223,7 +35457,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7646830566779768094",
-      "postedAt": "2026-06-02T12:30:00"
+      "postedAt": "2026-06-02T12:30:00",
+      "epId": "ep10"
     },
     {
       "title": "Full episode of Portfolio Players with Landon Donovan:",
@@ -35246,7 +35481,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2061848719260094891",
-      "postedAt": "2026-06-02T12:33:00"
+      "postedAt": "2026-06-02T12:33:00",
+      "epId": "ep10"
     },
     {
       "title": "Landon Donovan is one of the greatest players in Major League Soccer history\u2014but where would he put his money today? The",
@@ -35269,7 +35505,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7467601236276514817",
-      "postedAt": "2026-06-02T14:30:00"
+      "postedAt": "2026-06-02T14:30:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cThe best investment you can make probably anywhere in sports right now is the NWSL.\u201d  Former USMNT captain Landon Donov",
@@ -35292,7 +35529,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2062251723125608506",
-      "postedAt": "2026-06-03T15:15:00"
+      "postedAt": "2026-06-03T15:15:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cThe best investment you can make probably anywhere in sports right now is the NWSL.\u201d  Former USMNT captain Landon Donov",
@@ -35315,7 +35553,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZIrF86phJx/",
-      "postedAt": "2026-06-03T15:30:00"
+      "postedAt": "2026-06-03T15:30:00",
+      "epId": "ep10"
     },
     {
       "title": "Landon Donovan: NWSL is the best investment you can make in sports",
@@ -35338,7 +35577,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/JDLtPQagBRc",
-      "postedAt": "2026-06-03T16:30:00"
+      "postedAt": "2026-06-03T16:30:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cThe best investment you can make probably anywhere in sports right now is the National Women's Soccer League \\(NWSL\\).\u201d",
@@ -35361,7 +35601,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7468011566404157442",
-      "postedAt": "2026-06-03T16:30:00"
+      "postedAt": "2026-06-03T16:30:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cThe best investment you can make probably anywhere in sports right now is the NWSL.\u201d Former USMNT captain Landon Donova",
@@ -35384,7 +35625,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7647245586583932190",
-      "postedAt": "2026-06-03T16:30:00"
+      "postedAt": "2026-06-03T16:30:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cIt\u2019s really smart for [ownership groups] to have either former players or agents or people who really understand the sp",
@@ -35407,7 +35649,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZbIN5jJe58/",
-      "postedAt": "2026-06-10T19:30:00"
+      "postedAt": "2026-06-10T19:30:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cIt\u2019s really smart for \\[ownership groups\\] to have either former players or agents or people who really understand the ",
@@ -35430,7 +35673,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470619853557530624",
-      "postedAt": "2026-06-10T19:36:00"
+      "postedAt": "2026-06-10T19:36:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cIt\u2019s really smart for [ownership groups] to have either former players or agents or people who really understand the sp",
@@ -35453,7 +35697,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2064854767822569764",
-      "postedAt": "2026-06-10T19:38:00"
+      "postedAt": "2026-06-10T19:38:00",
+      "epId": "ep10"
     },
     {
       "title": "Full episode of Portfolio Players with Landon Donovan:",
@@ -35476,7 +35721,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2064854894524178930",
-      "postedAt": "2026-06-10T19:39:00"
+      "postedAt": "2026-06-10T19:39:00",
+      "epId": "ep10"
     },
     {
       "title": "Landon Donovan explains what sports ownership groups are missing",
@@ -35499,7 +35745,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/iy5DuxneGJE",
-      "postedAt": "2026-06-10T20:00:00"
+      "postedAt": "2026-06-10T20:00:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cIt\u2019s really smart for [ownership groups] to have either former players or agents or people who really understand the sp",
@@ -35522,7 +35769,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7649906738702896414",
-      "postedAt": "2026-06-10T20:00:00"
+      "postedAt": "2026-06-10T20:00:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cYou\u2019re not competing just against sports in our country\u2014you\u2019re also competing with soccer around the world.\u201d  Former US",
@@ -35545,7 +35793,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7476335918124040192",
-      "postedAt": "2026-06-26T14:30:00"
+      "postedAt": "2026-06-26T14:30:00",
+      "epId": "ep10"
     },
     {
       "title": "Landon Donovan explains how MLS can become a world-class league",
@@ -35568,7 +35817,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/8HWyGVJDKN4",
-      "postedAt": "2026-06-26T15:30:00"
+      "postedAt": "2026-06-26T15:30:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cYou\u2019re not competing just against sports in our country\u2014you\u2019re also competing with soccer around the world.\u201d \u00a0 Former U",
@@ -35591,7 +35841,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7655788584183598349",
-      "postedAt": "2026-06-26T15:30:00"
+      "postedAt": "2026-06-26T15:30:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cYou\u2019re not competing just against sports in our country\u2014you\u2019re also competing with soccer around the world.\u201d\u2060 \u2060 Former ",
@@ -35614,7 +35865,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DaD5Y9iir2C/",
-      "postedAt": "2026-06-26T15:33:00"
+      "postedAt": "2026-06-26T15:33:00",
+      "epId": "ep10"
     },
     {
       "title": "\u201cYou\u2019re not competing just against sports in our country\u2014you\u2019re also competing with soccer around the world.\u201d  Former US",
@@ -35637,7 +35889,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2070593983877718189",
-      "postedAt": "2026-06-26T15:44:00"
+      "postedAt": "2026-06-26T15:44:00",
+      "epId": "ep10"
     },
     {
       "title": "Midge Purce: The NWSL Needs to Listen to Players",
@@ -35660,7 +35913,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/e1XMuNPB57s",
-      "postedAt": "2026-06-16T10:00:00"
+      "postedAt": "2026-06-16T10:00:00",
+      "epId": "ep11"
     },
     {
       "title": "Portfolio Players S3 Ep11: Midge Purce (pre-roll)",
@@ -35683,7 +35937,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep11"
     },
     {
       "title": "\u201cI was envious... I actually wish that in my sport, we were more unified in saying, 'we\u2019re not going to do this. We don\u2019",
@@ -35706,7 +35961,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2066993939307979221",
-      "postedAt": "2026-06-16T17:18:00"
+      "postedAt": "2026-06-16T17:18:00",
+      "epId": "ep11"
     },
     {
       "title": "@etrade Full episode with Midge Purce including:  \u27a1\ufe0f The business of women's soccer \u27a1\ufe0f Player advocacy \u27a1\ufe0f The future of ",
@@ -35729,7 +35985,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2066994673206341659",
-      "postedAt": "2026-06-16T17:21:00"
+      "postedAt": "2026-06-16T17:21:00",
+      "epId": "ep11"
     },
     {
       "title": "\u201cI was envious... I actually wish that in my sport, we were more unified in saying, 'we\u2019re not going to do this. We don\u2019",
@@ -35752,7 +36009,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7472761999580463104",
-      "postedAt": "2026-06-16T17:28:00"
+      "postedAt": "2026-06-16T17:28:00",
+      "epId": "ep11"
     },
     {
       "title": "NWSL star Midge Purce says she was \u201cenvious\u201d of WNBA CBA deal",
@@ -35775,7 +36033,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/rzxjU-VvxCc",
-      "postedAt": "2026-06-16T17:33:00"
+      "postedAt": "2026-06-16T17:33:00",
+      "epId": "ep11"
     },
     {
       "title": "\u201cI was envious... I actually wish that in my sport, we were more unified in saying, 'we\u2019re not going to do this. We don\u2019",
@@ -35798,7 +36057,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7652124139129425166",
-      "postedAt": "2026-06-16T18:30:00"
+      "postedAt": "2026-06-16T18:30:00",
+      "epId": "ep11"
     },
     {
       "title": "\u201cI was envious... I actually wish that in my sport, we were more unified in saying, 'we\u2019re not going to do this. We don\u2019",
@@ -35821,7 +36081,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZqeDMvEUIe/",
-      "postedAt": "2026-06-16T18:33:00"
+      "postedAt": "2026-06-16T18:33:00",
+      "epId": "ep11"
     },
     {
       "title": "\"To give publications like ESPN [and others] the authority to decide who's worth being paid in a league they don't cover",
@@ -35844,7 +36105,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2067328928864190716",
-      "postedAt": "2026-06-17T15:30:00"
+      "postedAt": "2026-06-17T15:30:00",
+      "epId": "ep11"
     },
     {
       "title": "\"To give publications like ESPN [and others] the authority to decide who's worth being paid in a league they don't cover",
@@ -35867,7 +36129,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZsuPnem-OQ/",
-      "postedAt": "2026-06-17T15:33:00"
+      "postedAt": "2026-06-17T15:33:00",
+      "epId": "ep11"
     },
     {
       "title": "Full episode of Portfolio Players with Midge Purce:",
@@ -35890,7 +36153,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2067330534900932677",
-      "postedAt": "2026-06-17T15:36:00"
+      "postedAt": "2026-06-17T15:36:00",
+      "epId": "ep11"
     },
     {
       "title": "NWSL star Midge Purce doesn\u2019t think media should decide player pay",
@@ -35913,7 +36177,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/WbIN8qEHs5c",
-      "postedAt": "2026-06-17T16:30:00"
+      "postedAt": "2026-06-17T16:30:00",
+      "epId": "ep11"
     },
     {
       "title": "\"To give publications like ESPN \\[and others\\] the authority to decide who's worth being paid in a league they don't cov",
@@ -35936,7 +36201,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7473079538042826752",
-      "postedAt": "2026-06-17T16:30:00"
+      "postedAt": "2026-06-17T16:30:00",
+      "epId": "ep11"
     },
     {
       "title": "NWSL star Midge Purce shares thoughts on the NWSL\u2019s rival league\u2014the USL",
@@ -35959,7 +36225,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/PsW0M2Ww0_4",
-      "postedAt": "2026-06-24T13:00:00"
+      "postedAt": "2026-06-24T13:00:00",
+      "epId": "ep11"
     },
     {
       "title": "\u201cI hate that the attention is split, but I love that so many players are getting an opportunity to play.\u201d NWSL star Midg",
@@ -35982,7 +36249,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7654663156911869214",
-      "postedAt": "2026-06-24T13:00:00"
+      "postedAt": "2026-06-24T13:00:00",
+      "epId": "ep11"
     },
     {
       "title": "\u201cI hate that the attention is split, but I love that so many players are getting an opportunity to play.\u201d  NWSL star Mid",
@@ -36005,7 +36273,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DZ-oiDahxni/",
-      "postedAt": "2026-06-24T14:29:00"
+      "postedAt": "2026-06-24T14:29:00",
+      "epId": "ep11"
     },
     {
       "title": "\u201cI hate that the attention is split, but I love that so many players are getting an opportunity to play.\u201d  National Wome",
@@ -36028,7 +36297,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7475258225211158528",
-      "postedAt": "2026-06-24T14:30:00"
+      "postedAt": "2026-06-24T14:30:00",
+      "epId": "ep11"
     },
     {
       "title": "\u201cI hate that the attention is split, but I love that so many players are getting an opportunity to play.\u201d  NWSL star Mid",
@@ -36051,7 +36321,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2069865642954539163",
-      "postedAt": "2026-06-24T15:30:00"
+      "postedAt": "2026-06-24T15:30:00",
+      "epId": "ep11"
     },
     {
       "title": "Full episode of Portfolio Players with Midge Purce:",
@@ -36074,7 +36345,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2069866556419371042",
-      "postedAt": "2026-06-24T15:33:00"
+      "postedAt": "2026-06-24T15:33:00",
+      "epId": "ep11"
     },
     {
       "title": "Gotham FC star Midge Purce told FOS in May that the NWSL doesn't \"have the facilities to support us playing in a cold ma",
@@ -36097,7 +36369,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2074581835045085437",
-      "postedAt": "2026-07-07T15:50:00"
+      "postedAt": "2026-07-07T15:50:00",
+      "epId": "ep11"
     },
     {
       "title": "Full episode of Portfolio Players with Midge Purce:",
@@ -36120,7 +36393,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2074582029304205499",
-      "postedAt": "2026-07-07T15:51:00"
+      "postedAt": "2026-07-07T15:51:00",
+      "epId": "ep11"
     },
     {
       "title": "NBA Alum Josh Childress on European Expansion, Stanford NIL Funding",
@@ -36143,7 +36417,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/4JKxqi7gCaM",
-      "postedAt": "2026-06-30T10:00:00"
+      "postedAt": "2026-06-30T10:00:00",
+      "epId": "ep12"
     },
     {
       "title": "Portfolio Players S3 Ep12: Josh Childress (pre-roll)",
@@ -36166,7 +36441,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep12"
     },
     {
       "title": "\"The biggest thing for these student athletes but also... the biggest concern, [is] making sure they are coming into thi",
@@ -36189,7 +36465,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2072039970689167439",
-      "postedAt": "2026-06-30T15:30:00"
+      "postedAt": "2026-06-30T15:30:00",
+      "epId": "ep12"
     },
     {
       "title": "Full conversation with Josh Childress including: - Stanford's move to the ACC - Investing in the Portland Thorns - Priva",
@@ -36212,7 +36489,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2072046958282244274",
-      "postedAt": "2026-06-30T15:57:00"
+      "postedAt": "2026-06-30T15:57:00",
+      "epId": "ep12"
     },
     {
       "title": "\"The biggest thing for these student athletes but also... the biggest concern, \\[is\\] making sure they are coming into t",
@@ -36235,7 +36513,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7477820291599986689",
-      "postedAt": "2026-06-30T16:28:00"
+      "postedAt": "2026-06-30T16:28:00",
+      "epId": "ep12"
     },
     {
       "title": "\u201cThe biggest thing for these student athletes but also... the biggest concern, [is] making sure they are coming into thi",
@@ -36258,7 +36537,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DaOXklDhxD8/",
-      "postedAt": "2026-06-30T17:07:00"
+      "postedAt": "2026-06-30T17:07:00",
+      "epId": "ep12"
     },
     {
       "title": "\"The biggest thing for these student athletes but also... the biggest concern, [is] making sure they are coming into thi",
@@ -36281,7 +36561,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7657300426361998622",
-      "postedAt": "2026-06-30T17:16:00"
+      "postedAt": "2026-06-30T17:16:00",
+      "epId": "ep12"
     },
     {
       "title": "Former NBA star Josh Childress on NIL\u2019s impact on college athletes",
@@ -36304,7 +36585,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/atVuEQWOHqY",
-      "postedAt": "2026-06-30T17:17:00"
+      "postedAt": "2026-06-30T17:17:00",
+      "epId": "ep12"
     },
     {
       "title": "\"Sports over the last 5-7 years has become an institutionally investable asset class.\"  Former National Basketball Assoc",
@@ -36327,7 +36609,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7478182309989404674",
-      "postedAt": "2026-07-01T16:26:00"
+      "postedAt": "2026-07-01T16:26:00",
+      "epId": "ep12"
     },
     {
       "title": "\"Sports over the last 5-7 years has become an institutionally investable asset class.\"  Former NBA player Josh Childress",
@@ -36350,7 +36633,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2072420558407417912",
-      "postedAt": "2026-07-01T16:42:00"
+      "postedAt": "2026-07-01T16:42:00",
+      "epId": "ep12"
     },
     {
       "title": "Full conversation with Josh Childress including: - Stanford's move to the ACC - NIL's impact on college and pro athletes",
@@ -36373,7 +36657,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2072420726510862747",
-      "postedAt": "2026-07-01T16:42:00"
+      "postedAt": "2026-07-01T16:42:00",
+      "epId": "ep12"
     },
     {
       "title": "Sports over the last 5-7 years has become an institutionally investable asset class.\" Former NBA player Josh Childress e",
@@ -36396,7 +36681,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7657680237903334687",
-      "postedAt": "2026-07-01T17:50:00"
+      "postedAt": "2026-07-01T17:50:00",
+      "epId": "ep12"
     },
     {
       "title": "\u201cSports over the last 5-7 years has become an institutionally investable asset class.\u201d  Former NBA player Josh Childress",
@@ -36419,7 +36705,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DaRCP0gh0qG/",
-      "postedAt": "2026-07-01T17:58:00"
+      "postedAt": "2026-07-01T17:58:00",
+      "epId": "ep12"
     },
     {
       "title": "Josh Childress on Sports as an Asset Class",
@@ -36442,7 +36729,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/8I6K7nEpSRo",
-      "postedAt": "2026-07-02T09:24:00"
+      "postedAt": "2026-07-02T09:24:00",
+      "epId": "ep12"
     },
     {
       "title": "\u201cYou\u2019re starting to see a shift in where marketing dollars are going.\u201d  Former NBA player Josh Childress tells FOS why b",
@@ -36465,7 +36753,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2074954174073380890",
-      "postedAt": "2026-07-08T16:30:00"
+      "postedAt": "2026-07-08T16:30:00",
+      "epId": "ep12"
     },
     {
       "title": "Women\u2019s sports is such a popular investment",
@@ -36488,7 +36777,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Wi1aEEMUWIY",
-      "postedAt": "2026-07-08T16:30:00"
+      "postedAt": "2026-07-08T16:30:00",
+      "epId": "ep12"
     },
     {
       "title": "\u201cYou\u2019re starting to see a shift in where marketing dollars are going.\u201d  Former National Basketball Association \\(NBA\\) p",
@@ -36511,7 +36801,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480697518184398848",
-      "postedAt": "2026-07-08T16:30:00"
+      "postedAt": "2026-07-08T16:30:00",
+      "epId": "ep12"
     },
     {
       "title": "\u201cYou\u2019re starting to see a shift in where marketing dollars are going.\u201d Former NBA player Josh Childress tells FOS why br",
@@ -36534,7 +36825,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7660257075921947917",
-      "postedAt": "2026-07-08T16:30:00"
+      "postedAt": "2026-07-08T16:30:00",
+      "epId": "ep12"
     },
     {
       "title": "\u201cYou\u2019re starting to see a shift in where marketing dollars are going.\u201d\u2060 \u2060 Former NBA player Josh Childress tells FOS why",
@@ -36557,7 +36849,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dai5y0SDfJ3/",
-      "postedAt": "2026-07-08T16:33:00"
+      "postedAt": "2026-07-08T16:33:00",
+      "epId": "ep12"
     },
     {
       "title": "Full episode with Josh Childress:",
@@ -36580,7 +36873,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2074956244553547782",
-      "postedAt": "2026-07-08T16:38:00"
+      "postedAt": "2026-07-08T16:38:00",
+      "epId": "ep12"
     },
     {
       "title": "How the Clase Azul Tequila Founder Runs His Soccer Clubs",
@@ -36603,7 +36897,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/RVcA3zXKzPM",
-      "postedAt": "2026-07-14T10:00:00"
+      "postedAt": "2026-07-14T10:00:00",
+      "epId": "ep13"
     },
     {
       "title": "Portfolio Players S3 Ep13: Arturo Lomeli (pre-roll)",
@@ -36626,7 +36921,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep13"
     },
     {
       "title": "\u201cInvestors are looking for the equity in the long term, not the cash flow.\u201d  Clase Azul founder Arturo Lomel\u00ed tells FOS ",
@@ -36649,7 +36945,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2077389940850127196",
-      "postedAt": "2026-07-15T09:48:00"
+      "postedAt": "2026-07-15T09:48:00",
+      "epId": "ep13"
     },
     {
       "title": "Full episode of Portfolio Players with Arturo Lomeli:",
@@ -36672,7 +36969,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2077390164263895198",
-      "postedAt": "2026-07-15T09:49:00"
+      "postedAt": "2026-07-15T09:49:00",
+      "epId": "ep13"
     },
     {
       "title": "Why investors want to own sports teams",
@@ -36695,7 +36993,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/lOVaRLEZu_w",
-      "postedAt": "2026-07-15T09:52:00"
+      "postedAt": "2026-07-15T09:52:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cInvestors are looking for the equity in the long term, not the cash flow.\u201d Clase Azul founder Arturo Lomel\u00ed tells FOS w",
@@ -36718,7 +37017,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7662752105391738142",
-      "postedAt": "2026-07-15T09:52:00"
+      "postedAt": "2026-07-15T09:52:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cInvestors are looking for the equity in the long term, not the cash flow.\u201d  Clase Azul M\u00e9xico founder Arturo Lomel\u00ed tel",
@@ -36741,7 +37041,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483171447834710017",
-      "postedAt": "2026-07-15T10:51:00"
+      "postedAt": "2026-07-15T10:51:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cWe\u2019ve been losing money for 10 years\u2026 We do it because we feel responsible to give back.\u201d  Clase Azul founder Arturo Lo",
@@ -36764,7 +37065,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2077838176018727005",
-      "postedAt": "2026-07-16T15:30:00"
+      "postedAt": "2026-07-16T15:30:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cWe\u2019ve been losing money for 10 years\u2026 We do it because we feel responsible to give back.\u201d  Clase Azul founder Arturo Lo",
@@ -36787,7 +37089,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483601298429358080",
-      "postedAt": "2026-07-16T16:00:00"
+      "postedAt": "2026-07-16T16:00:00",
+      "epId": "ep13"
     },
     {
       "title": "Full episode of Portfolio Players with Arturo Lomel\u00ed:",
@@ -36810,7 +37113,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2077845810868371903",
-      "postedAt": "2026-07-16T16:00:00"
+      "postedAt": "2026-07-16T16:00:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cWe\u2019ve been losing money for 10 years\u2026 We do it because we feel responsible to give back.\u201d\u2060 \u2060 Clase Azul founder Arturo ",
@@ -36833,7 +37137,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Da3nIIxlmf4/",
-      "postedAt": "2026-07-16T17:33:00"
+      "postedAt": "2026-07-16T17:33:00",
+      "epId": "ep13"
     },
     {
       "title": "Clase Azul tequila founder explains why he owns soccer teams",
@@ -36856,7 +37161,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/usOvZFmvF5E",
-      "postedAt": "2026-07-16T18:00:00"
+      "postedAt": "2026-07-16T18:00:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cWe\u2019ve been losing money for 10 years\u2026 We do it because we feel responsible to give back.\u201d Clase Azul founder Arturo Lom",
@@ -36879,7 +37185,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7663217215004495135",
-      "postedAt": "2026-07-16T18:00:00"
+      "postedAt": "2026-07-16T18:00:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cInvestors are looking for the equity in the long term, not the cash flow.\u201d  Clase Azul founder Arturo Lomel\u00ed tells FOS ",
@@ -36902,7 +37209,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Da038CmhtKK/",
-      "postedAt": "2026-07-18T18:30:00"
+      "postedAt": "2026-07-18T18:30:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cWe\u2019re never going to sell\u2026 We like to create where there is nothing, bring our magic, and make it work.\u201d  Clase Azul fo",
@@ -36925,7 +37233,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2080019564679614867",
-      "postedAt": "2026-07-22T15:58:00"
+      "postedAt": "2026-07-22T15:58:00",
+      "epId": "ep13"
     },
     {
       "title": "Full conversation with Clase Azul founder Arturo Lomeli: - Owning 2 soccer clubs... and losing money  - How drinking les",
@@ -36948,7 +37257,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2080019654295126180",
-      "postedAt": "2026-07-22T15:58:00"
+      "postedAt": "2026-07-22T15:58:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cWe\u2019re never going to sell\u2026 We like to create where there is nothing, bring our magic, and make it work.\u201d  Clase Azul M\u00e9",
@@ -36971,7 +37281,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485785389476225024",
-      "postedAt": "2026-07-22T16:30:00"
+      "postedAt": "2026-07-22T16:30:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cWe\u2019re never going to sell\u2026 We like to create where there is nothing, bring our magic, and make it work.\u201d\u2060 \u2060 Clase Azul ",
@@ -36994,7 +37305,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DbG89Q8AEPO/",
-      "postedAt": "2026-07-22T16:33:00"
+      "postedAt": "2026-07-22T16:33:00",
+      "epId": "ep13"
     },
     {
       "title": "\u201cWe\u2019re never going to sell\u2026 We like to create where there is nothing, bring our magic, and make it work.\u201d \u00a0 Clase Azul f",
@@ -37017,7 +37329,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7665483201086786830",
-      "postedAt": "2026-07-22T18:30:00"
+      "postedAt": "2026-07-22T18:30:00",
+      "epId": "ep13"
     },
     {
       "title": "Clase Azul's founder on why they'll never sell",
@@ -37040,7 +37353,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/WYy-U4T9h_E",
-      "postedAt": "2026-07-22T19:30:00"
+      "postedAt": "2026-07-22T19:30:00",
+      "epId": "ep13"
     },
     {
       "title": "Saints Great Marques Colston Turns to Ownership",
@@ -37063,7 +37377,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/IXPGyVQO8H0",
-      "postedAt": "2026-07-28T14:13:00"
+      "postedAt": "2026-07-28T14:13:00",
+      "epId": "ep14"
     },
     {
       "title": "Portfolio Players S3 Ep14: Marques Colston (pre-roll)",
@@ -37086,7 +37401,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep14"
     },
     {
       "title": "\u201cIf I would\u2019ve had access to [NIL], I may not have been as hungry as I was.\u201d  Former NFL wide receiver Marques Colston d",
@@ -37109,7 +37425,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2082193745852698955",
-      "postedAt": "2026-07-28T15:57:00"
+      "postedAt": "2026-07-28T15:57:00",
+      "epId": "ep14"
     },
     {
       "title": "Full episode of Portfolio Players with Marques Colston:  - Why equity doesn't pay the bills - Investing in an English so",
@@ -37132,7 +37449,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2082194286599078367",
-      "postedAt": "2026-07-28T15:59:00"
+      "postedAt": "2026-07-28T15:59:00",
+      "epId": "ep14"
     },
     {
       "title": "Marques Colston on the impact of NIL on college athletes",
@@ -37155,7 +37473,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/lom3atKQJyo",
-      "postedAt": "2026-07-28T16:30:00"
+      "postedAt": "2026-07-28T16:30:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cIf I would\u2019ve had access to \\[NIL\\], I may not have been as hungry as I was.\u201d  Former National Football League \\(NFL\\) ",
@@ -37178,7 +37497,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7487968931329171456",
-      "postedAt": "2026-07-28T16:35:00"
+      "postedAt": "2026-07-28T16:35:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cIf I would\u2019ve had access to [NIL], I may not have been as hungry as I was.\u201d  Former NFL wide receiver Marques Colston d",
@@ -37201,7 +37521,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DbWaaKbhX4e/",
-      "postedAt": "2026-07-28T16:37:00"
+      "postedAt": "2026-07-28T16:37:00",
+      "epId": "ep14"
     },
     {
       "title": "How Marques Colston helps athletes find investment opportunities",
@@ -37224,7 +37545,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/2HvF227vuqc",
-      "postedAt": "2026-07-29T12:11:00"
+      "postedAt": "2026-07-29T12:11:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cEquity is not paying the bills.\u201d Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest in",
@@ -37247,7 +37569,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7667983163087441183",
-      "postedAt": "2026-07-29T12:11:00"
+      "postedAt": "2026-07-29T12:11:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cEquity is not paying the bills.\u201d  Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest i",
@@ -37270,7 +37593,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOSTonight/status/2082507694787977234",
-      "postedAt": "2026-07-29T12:45:00"
+      "postedAt": "2026-07-29T12:45:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cEquity is not paying the bills.\u201d\u2060 \u2060 Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest",
@@ -37293,7 +37617,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DbYwxQLE6F-/",
-      "postedAt": "2026-07-29T14:33:00"
+      "postedAt": "2026-07-29T14:33:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cEquity is not paying the bills.\u201d  Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest i",
@@ -37316,7 +37641,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7488267229667631104",
-      "postedAt": "2026-07-29T16:30:00"
+      "postedAt": "2026-07-29T16:30:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cEquity is not paying the bills.\u201d  Former NFL wide receiver Marques Colston tells FOS how he\u2019s helping athletes invest i",
@@ -37339,7 +37665,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2084376258108944495",
-      "postedAt": "2026-08-03T16:30:00"
+      "postedAt": "2026-08-03T16:30:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cIf I would\u2019ve had access to [NIL], I may not have been as hungry as I was.\u201d Former NFL wide receiver Marques Colston di",
@@ -37362,7 +37689,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7669906121053719821",
-      "postedAt": "2026-08-03T16:33:00"
+      "postedAt": "2026-08-03T16:33:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in [venture capital deals].\u201d  Former NFL wi",
@@ -37385,7 +37713,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2085101033051533572",
-      "postedAt": "2026-08-05T16:30:00"
+      "postedAt": "2026-08-05T16:30:00",
+      "epId": "ep14"
     },
     {
       "title": "The relationships between athletes and VC firms",
@@ -37408,7 +37737,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Y9JBz4QL51Y",
-      "postedAt": "2026-08-05T16:30:00"
+      "postedAt": "2026-08-05T16:30:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in \\[venture capital deals\\].\u201d  Former Nati",
@@ -37431,7 +37761,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7490850987524435968",
-      "postedAt": "2026-08-05T16:30:00"
+      "postedAt": "2026-08-05T16:30:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in [venture capital deals].\u201d \u00a0 Former NFL w",
@@ -37454,7 +37785,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7670647518274866445",
-      "postedAt": "2026-08-05T16:30:00"
+      "postedAt": "2026-08-05T16:30:00",
+      "epId": "ep14"
     },
     {
       "title": "Full conversation with Marques Colston: - Soccer fandom vs. NFL fandom - Is there unlimited demand for football? - Why m",
@@ -37477,7 +37809,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2085101317911986286",
-      "postedAt": "2026-08-05T16:31:00"
+      "postedAt": "2026-08-05T16:31:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in [venture capital deals].\u201d\u2060 \u2060 Former NFL ",
@@ -37500,7 +37833,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DbrDhf-GFsj/",
-      "postedAt": "2026-08-05T17:03:00"
+      "postedAt": "2026-08-05T17:03:00",
+      "epId": "ep14"
     },
     {
       "title": "\u201cVisibility has always been the biggest driver for athletes getting involved in [venture capital deals].\u201d\u2060 \u2060 Former NFL ",
@@ -37523,7 +37857,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/4680625025490140/",
-      "postedAt": "2026-08-06T09:35:00"
+      "postedAt": "2026-08-06T09:35:00",
+      "epId": "ep14"
     },
     {
       "title": "Kerri Walsh Jennings Wants to Build Volleyball\u2019s Next Era",
@@ -37546,7 +37881,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/F-4_BOOmYjU",
-      "postedAt": "2026-08-25T10:00:00"
+      "postedAt": "2026-08-25T10:00:00",
+      "epId": "ep15"
     },
     {
       "title": "Portfolio Players S3 Ep15: Kerri Walsh Jennings (pre-roll)",
@@ -37569,7 +37905,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep15"
     },
     {
       "title": "\u201cYou\u2019re literally only relevant one of those four years.\u201d  3-time Olympic beach volleyball gold medalist Kerri Walsh Jen",
@@ -37592,7 +37929,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2092622775097622858",
-      "postedAt": "2026-08-26T10:38:00"
+      "postedAt": "2026-08-26T10:38:00",
+      "epId": "ep15"
     },
     {
       "title": "Full conversation with Kerri Walsh Jennings:  \u2022 Bringing beach volleyball to a new audience \u2022 Why college sports are at ",
@@ -37615,7 +37953,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2092622930064671169",
-      "postedAt": "2026-08-26T10:39:00"
+      "postedAt": "2026-08-26T10:39:00",
+      "epId": "ep15"
     },
     {
       "title": "Kerri Walsh Jennings says the Olympics are \u201climiting\u201d",
@@ -37638,7 +37977,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/c_sg-5e0JWQ",
-      "postedAt": "2026-08-26T14:19:00"
+      "postedAt": "2026-08-26T14:19:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cYou\u2019re literally only relevant one of those 4 years.\u201d 3-time Olympic beach volleyball gold medalist Kerri Walsh Jenning",
@@ -37661,7 +38001,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7678409299374230815",
-      "postedAt": "2026-08-26T14:29:00"
+      "postedAt": "2026-08-26T14:29:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cYou\u2019re literally only relevant one of those four years.\u201d  3-time Olympic beach volleyball gold medalist Kerri Walsh Jen",
@@ -37684,7 +38025,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498389105878155264",
-      "postedAt": "2026-08-26T14:30:00"
+      "postedAt": "2026-08-26T14:30:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cYou\u2019re literally only relevant one of those 4 years.\u201d\u2060 \u2060 3-time Olympic beach volleyball gold medalist Kerri Walsh Jenn",
@@ -37707,7 +38049,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DchEvfuFY3F/",
-      "postedAt": "2026-08-26T16:33:00"
+      "postedAt": "2026-08-26T16:33:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cThey\u2019re 30+ years old, sleeping on couches just trying to get around the country to play this game, and it\u2019s really har",
@@ -37730,7 +38073,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7678766465503317261",
-      "postedAt": "2026-08-27T13:35:00"
+      "postedAt": "2026-08-27T13:35:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cThey\u2019re 30+ years old, sleeping on couches just trying to get around the country to play this game and it\u2019s really hard",
@@ -37753,7 +38097,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2093051778174464487",
-      "postedAt": "2026-08-27T15:03:00"
+      "postedAt": "2026-08-27T15:03:00",
+      "epId": "ep15"
     },
     {
       "title": "Full episode of Portfolio Players with @kerrileewalsh:",
@@ -37776,7 +38121,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2093066238926684619",
-      "postedAt": "2026-08-27T16:00:00"
+      "postedAt": "2026-08-27T16:00:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cThey\u2019re 30+ years old, sleeping on couches just trying to get around the country to play this game, and it\u2019s really har",
@@ -37799,7 +38145,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498793273092669441",
-      "postedAt": "2026-08-27T16:30:00"
+      "postedAt": "2026-08-27T16:30:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cThey\u2019re 30+ years old, sleeping on couches just trying to get around the country to play this game, and it\u2019s really har",
@@ -37822,7 +38169,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dcjpi2XAdtN/",
-      "postedAt": "2026-08-27T16:33:00"
+      "postedAt": "2026-08-27T16:33:00",
+      "epId": "ep15"
     },
     {
       "title": "Kerri Walsh Jennings on how beach volleyball can grow as a sport",
@@ -37845,7 +38193,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/vJJ24AZ1iIU",
-      "postedAt": "2026-08-27T18:00:00"
+      "postedAt": "2026-08-27T18:00:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d  3-time Olympic gold medalist Kerri Walsh Jennings speaks on ",
@@ -37868,7 +38217,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500998951442227201",
-      "postedAt": "2026-09-02T15:32:00"
+      "postedAt": "2026-09-02T15:32:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d  3-time Olympic gold medalist @kerrileewalsh speaks on why ma",
@@ -37891,7 +38241,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2095233559455809749",
-      "postedAt": "2026-09-02T15:33:00"
+      "postedAt": "2026-09-02T15:33:00",
+      "epId": "ep15"
     },
     {
       "title": "@kerrileewalsh @etrade Full episode with Kerri Walsh Jennings including:  - The state of Olympic volleyball - Why early ",
@@ -37914,7 +38265,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2095234771538293121",
-      "postedAt": "2026-09-02T15:37:00"
+      "postedAt": "2026-09-02T15:37:00",
+      "epId": "ep15"
     },
     {
       "title": "Why college sports are at risk of being cut",
@@ -37937,7 +38289,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/vYxt25swhhI",
-      "postedAt": "2026-09-02T15:43:00"
+      "postedAt": "2026-09-02T15:43:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d 3-time Olympic gold medalist Kerri Walsh Jennings speaks on w",
@@ -37960,7 +38313,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7681026245643078942",
-      "postedAt": "2026-09-02T15:45:00"
+      "postedAt": "2026-09-02T15:45:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d\u2060 \u2060 3-time Olympic gold medalist Kerri Walsh Jennings speaks o",
@@ -37983,7 +38337,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dc11aw_jxWT/",
-      "postedAt": "2026-09-03T18:03:00"
+      "postedAt": "2026-09-03T18:03:00",
+      "epId": "ep15"
     },
     {
       "title": "\u201cWe really need to find a way to fund the Olympic sports.\u201d\u2060 \u2060 3-time Olympic gold medalist Kerri Walsh Jennings speaks o",
@@ -38006,7 +38361,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1801605754351309/",
-      "postedAt": "2026-09-08T10:01:00"
+      "postedAt": "2026-09-08T10:01:00",
+      "epId": "ep15"
     },
     {
       "title": "\"We are positioned so well to be in the pole position because our structure is sound, the franchises are independent, an",
@@ -38029,7 +38385,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2102463823667925201",
-      "postedAt": "2026-09-22T14:23:00"
+      "postedAt": "2026-09-22T14:23:00",
+      "epId": "ep15"
     },
     {
       "title": "Why Private Capital Is Coming for Youth Sports",
@@ -38052,7 +38409,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/CceP_Z7pKEw",
-      "postedAt": "2026-09-08T10:00:00"
+      "postedAt": "2026-09-08T10:00:00",
+      "epId": "ep16"
     },
     {
       "title": "Portfolio Players S3 Ep16: Drew Weatherford (pre-roll)",
@@ -38075,7 +38433,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford, former FSU QB and founding partner at Weatherford Capital, shares his take on where private capital is",
@@ -38098,7 +38457,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2097361822927995178",
-      "postedAt": "2026-09-08T12:30:00"
+      "postedAt": "2026-09-08T12:30:00",
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford on where private capital is headed in sports",
@@ -38121,7 +38481,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ahvPhHf9SnQ",
-      "postedAt": "2026-09-08T12:30:00"
+      "postedAt": "2026-09-08T12:30:00",
+      "epId": "ep16"
     },
     {
       "title": "\"The global sports market is massive and under penetrated from a private capital standpoint.\"  Drew Weatherford, former ",
@@ -38144,7 +38505,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503119102698233856",
-      "postedAt": "2026-09-08T12:30:00"
+      "postedAt": "2026-09-08T12:30:00",
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford, former FSU QB and founding partner at Weatherford Capital, shares his take on where private capital is",
@@ -38167,7 +38529,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7683205933631032606",
-      "postedAt": "2026-09-08T12:43:00"
+      "postedAt": "2026-09-08T12:43:00",
+      "epId": "ep16"
     },
     {
       "title": "\"The global sports market is massive and under penetrated from a private capital standpoint.\"\u2060 \u2060 Drew Weatherford, forme",
@@ -38190,7 +38553,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdCp9EMionL/",
-      "postedAt": "2026-09-08T17:33:00"
+      "postedAt": "2026-09-08T17:33:00",
+      "epId": "ep16"
     },
     {
       "title": "The Men\u2019s World Cup, Olympics, and Women's World Cup in 2031 are all positive tailwinds for U.S. soccer. Drew Weatherfor",
@@ -38213,7 +38577,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7683579064992451871",
-      "postedAt": "2026-09-09T12:51:00"
+      "postedAt": "2026-09-09T12:51:00",
+      "epId": "ep16"
     },
     {
       "title": "The Men\u2019s World Cup, Olympics, and Women's World Cup in 2031 are all positive tailwinds for U.S. soccer.  Drew Weatherfo",
@@ -38236,7 +38601,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2097731761040175385",
-      "postedAt": "2026-09-09T13:00:00"
+      "postedAt": "2026-09-09T13:00:00",
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford on what US soccer leagues and teams need to unlock",
@@ -38259,7 +38625,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/K8lZ7FyNMqU",
-      "postedAt": "2026-09-09T14:30:00"
+      "postedAt": "2026-09-09T14:30:00",
+      "epId": "ep16"
     },
     {
       "title": "The Men\u2019s FIFA World Cup 2026\u2122 - Canada, Mexico and the United States, Olympics, and FIFA Women's World Cup\u2122 in 2031 are",
@@ -38282,7 +38649,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503484588363665408",
-      "postedAt": "2026-09-09T14:30:00"
+      "postedAt": "2026-09-09T14:30:00",
+      "epId": "ep16"
     },
     {
       "title": "The Men\u2019s World Cup, Olympics, and Women's World Cup in 2031 are all positive tailwinds for U.S. soccer.\u2060 \u2060 Drew Weather",
@@ -38305,7 +38673,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdHe87ACA8z/",
-      "postedAt": "2026-09-10T14:33:00"
+      "postedAt": "2026-09-10T14:33:00",
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford is a big believer in youth sports streaming.  The former FSU QB and founding partner at Weatherford Cap",
@@ -38328,7 +38697,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2100321323826528539",
-      "postedAt": "2026-09-16T16:30:00"
+      "postedAt": "2026-09-16T16:30:00",
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford is a big believer in youth sports streaming.  The former Florida State University quarterback and found",
@@ -38351,7 +38721,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506040149395365890",
-      "postedAt": "2026-09-16T16:30:00"
+      "postedAt": "2026-09-16T16:30:00",
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford is a big believer in youth sports streaming",
@@ -38374,7 +38745,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/oAeMm-FGaa8",
-      "postedAt": "2026-09-16T17:30:00"
+      "postedAt": "2026-09-16T17:30:00",
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford is a big believer in youth sports streaming.\u2028\u2028The former FSU quarterback and founding partner at Weathe",
@@ -38397,7 +38769,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7686186199052045599",
-      "postedAt": "2026-09-16T17:30:00"
+      "postedAt": "2026-09-16T17:30:00",
+      "epId": "ep16"
     },
     {
       "title": "Drew Weatherford is a big believer in youth sports streaming.\u2060 \u2060 The former FSU quarterback and founding partner at Weat",
@@ -38420,7 +38793,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdXQTg2DrU-/",
-      "postedAt": "2026-09-16T17:33:00"
+      "postedAt": "2026-09-16T17:33:00",
+      "epId": "ep16"
     },
     {
       "title": "How Ryan Smith Is Building the Future of Sports in Utah",
@@ -38443,7 +38817,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/3adoVU_UAEs",
-      "postedAt": "2026-09-22T10:00:00"
+      "postedAt": "2026-09-22T10:00:00",
+      "epId": "ep17"
     },
     {
       "title": "Portfolio Players S3 Ep17: Ryan Smith (pre-roll)",
@@ -38466,7 +38841,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep17"
     },
     {
       "title": "\u201cThis is my childhood team that I grew up cheering for\u2026 It\u2019s not for sale.\u201d Jazz owner Ryan Smith tells FOS about his ow",
@@ -38489,7 +38865,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7688395751696682253",
-      "postedAt": "2026-09-22T12:22:00"
+      "postedAt": "2026-09-22T12:22:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cThis is my childhood team that I grew up cheering for\u2026 It\u2019s not for sale.\u201d  Jazz owner @RyanQualtrics tells FOS about h",
@@ -38512,7 +38889,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2102435253906497559",
-      "postedAt": "2026-09-22T12:30:00"
+      "postedAt": "2026-09-22T12:30:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cThis is my childhood team that I grew up cheering for\u2026 It\u2019s not for sale.\u201d  Utah Jazz owner Ryan Smith tells FOS about ",
@@ -38535,7 +38913,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508193098477240321",
-      "postedAt": "2026-09-22T12:30:00"
+      "postedAt": "2026-09-22T12:30:00",
+      "epId": "ep17"
     },
     {
       "title": "Why NBA valuations aren\u2019t the only thing that matter for owners",
@@ -38558,7 +38937,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ya7r5eTcyVQ",
-      "postedAt": "2026-09-22T14:16:00"
+      "postedAt": "2026-09-22T14:16:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cThis is my childhood team that I grew up cheering for\u2026 It\u2019s not for sale.\u201d\u2060 \u2060 Jazz owner Ryan Smith tells FOS about his",
@@ -38581,7 +38961,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdmmNOtjA4x/",
-      "postedAt": "2026-09-22T16:33:00"
+      "postedAt": "2026-09-22T16:33:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cIt required different timing than I thought.\u201d  Jazz owner @RyanQualtrics tells FOS that he almost bought the Timberwolv",
@@ -38604,7 +38985,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2102865592688480557",
-      "postedAt": "2026-09-23T17:00:00"
+      "postedAt": "2026-09-23T17:00:00",
+      "epId": "ep17"
     },
     {
       "title": "Why the Jazz owner almost bought the Timberwolves",
@@ -38627,7 +39009,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hVNo0i4Tbk4",
-      "postedAt": "2026-09-23T17:08:00"
+      "postedAt": "2026-09-23T17:08:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cIt required different timing than I thought.\u201d  Utah Jazz owner Ryan Smith tells FOS that he almost bought the Minnesota",
@@ -38650,7 +39033,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508628468633538560",
-      "postedAt": "2026-09-23T18:30:00"
+      "postedAt": "2026-09-23T18:30:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cIt required different timing than I thought.\u201d Jazz owner Ryan Smith tells FOS that he almost bought the Timberwolves, b",
@@ -38673,7 +39057,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7688841263205911839",
-      "postedAt": "2026-09-23T19:00:00"
+      "postedAt": "2026-09-23T19:00:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cIt required different timing than I thought.\u201d\u2060 \u2060 Jazz owner Ryan Smith tells FOS that he almost bought the Timberwolves",
@@ -38696,7 +39081,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Ddr6HWHCX9g/",
-      "postedAt": "2026-09-24T18:03:00"
+      "postedAt": "2026-09-24T18:03:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cWhat can we do with sports to build the state of Utah?\u201d\u2060 \u2060 Jazz owner Ryan Smith tells FOS about the ability you have w",
@@ -38719,7 +39105,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dd7OHP4FYkg/",
-      "postedAt": "2026-09-30T16:46:00"
+      "postedAt": "2026-09-30T16:46:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cWhat can we do with sports to build the state of Utah?\u201d  Jazz owner Ryan Smith tells FOS about the ability you have wit",
@@ -38742,7 +39129,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2105399786555969702",
-      "postedAt": "2026-09-30T16:50:00"
+      "postedAt": "2026-09-30T16:50:00",
+      "epId": "ep17"
     },
     {
       "title": "How the Jazz are revitalizing Utah",
@@ -38765,7 +39153,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Xtiv6e_5hfA",
-      "postedAt": "2026-09-30T17:00:00"
+      "postedAt": "2026-09-30T17:00:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cWhat can we do with sports to build the state of Utah?\u201d Jazz owner Ryan Smith tells FOS about the ability you have with",
@@ -38788,7 +39177,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7691430981110091038",
-      "postedAt": "2026-09-30T17:10:00"
+      "postedAt": "2026-09-30T17:10:00",
+      "epId": "ep17"
     },
     {
       "title": "\u201cWhat can we do with sports to build the state of Utah?\u201d  Utah Jazz owner Ryan Smith tells FOS about the ability you hav",
@@ -38811,7 +39201,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7511163880371417088",
-      "postedAt": "2026-09-30T18:30:00"
+      "postedAt": "2026-09-30T18:30:00",
+      "epId": "ep17"
     },
     {
       "title": "Blake Griffin on Life After the NBA",
@@ -38834,7 +39225,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/jeFmhcOtRzo",
-      "postedAt": "2026-10-20T15:00:00"
+      "postedAt": "2026-10-20T15:00:00",
+      "epId": "ep18"
     },
     {
       "title": "Portfolio Players S3 Ep18: Blake Griffin (pre-roll)",
@@ -38857,7 +39249,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep18"
     },
     {
       "title": "\u201cI think it's incredible that athletes are getting paid. I think that's the right move.\u201d  Blake Griffin on NIL and why c",
@@ -38880,7 +39273,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2112642511302783167",
-      "postedAt": "2026-10-20T16:30:00"
+      "postedAt": "2026-10-20T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cI think it's incredible that athletes are getting paid. I think that's the right move.\u201d  Former National Basketball Ass",
@@ -38903,7 +39297,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518401003914678272",
-      "postedAt": "2026-10-20T16:30:00"
+      "postedAt": "2026-10-20T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "Blake Griffin on NIL and College Sports",
@@ -38926,7 +39321,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GTdq6MgvvL4",
-      "postedAt": "2026-10-20T16:30:00"
+      "postedAt": "2026-10-20T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cI think it's incredible that athletes are getting paid. I think that's the right move.\u201d Blake Griffin shares his perspe",
@@ -38949,7 +39345,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7698849938096016654",
-      "postedAt": "2026-10-20T16:30:00"
+      "postedAt": "2026-10-20T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "Full episode of Portfolio Players with Blake Griffin:",
@@ -38972,7 +39369,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2112643972724400487",
-      "postedAt": "2026-10-20T16:35:00"
+      "postedAt": "2026-10-20T16:35:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cI think it's incredible that athletes are getting paid. I think that's the right move.\u201d\u2060 \u2060 Blake Griffin shares his per",
@@ -38995,7 +39393,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DevBEFREf_Y/",
-      "postedAt": "2026-10-20T19:33:00"
+      "postedAt": "2026-10-20T19:33:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cWhat\u2019s so fun about being in the investing world is just seeing the things that come across our desk and seeing what\u2019s ",
@@ -39018,7 +39417,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DexDh3llHo-/",
-      "postedAt": "2026-10-21T14:33:00"
+      "postedAt": "2026-10-21T14:33:00",
+      "epId": "ep18"
     },
     {
       "title": "How Blake Griffin Got Into Investing",
@@ -39041,7 +39441,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/gEnNlT_DxoA",
-      "postedAt": "2026-10-21T16:30:00"
+      "postedAt": "2026-10-21T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cWhat\u2019s so fun about being in the investing world is just seeing the things that come across our desk and seeing what\u2019s ",
@@ -39064,7 +39465,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2113004898543419667",
-      "postedAt": "2026-10-21T16:30:00"
+      "postedAt": "2026-10-21T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cWhat\u2019s so fun about being in the investing world is just seeing the things that come across our desk and seeing what\u2019s ",
@@ -39087,7 +39489,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518724332781576192",
-      "postedAt": "2026-10-21T16:30:00"
+      "postedAt": "2026-10-21T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cWhat\u2019s so fun about being in the investing world is just seeing the things that come across our desk and seeing what\u2019s ",
@@ -39110,7 +39513,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7699176537957960974",
-      "postedAt": "2026-10-21T16:30:00"
+      "postedAt": "2026-10-21T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "Full conversation with Blake Griffin:  - Year 2 with Amazon's NBA crew - NIL chaos in college sports - Golf, pickleball,",
@@ -39133,7 +39537,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2113008739091415228",
-      "postedAt": "2026-10-21T16:45:00"
+      "postedAt": "2026-10-21T16:45:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cI think the NBA is sort of the obvious answer.\u201d  @blakegriffin23 explains why NBA ownership would be a natural fit and ",
@@ -39156,7 +39561,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2115534070222328255",
-      "postedAt": "2026-10-28T16:00:00"
+      "postedAt": "2026-10-28T16:00:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cI think the NBA is sort of the obvious answer.\u201d \u00a0 Blake Griffin explains why NBA ownership would be a natural fit and h",
@@ -39179,7 +39585,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7701810996633128206",
-      "postedAt": "2026-10-28T16:00:00"
+      "postedAt": "2026-10-28T16:00:00",
+      "epId": "ep18"
     },
     {
       "title": "Why Blake Griffin Wants to Own an NBA Team",
@@ -39202,7 +39609,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/evpDnlTLq-w",
-      "postedAt": "2026-10-28T16:30:00"
+      "postedAt": "2026-10-28T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cI think the NBA is sort of the obvious answer.\u201d  Blake Griffin discusses the appeal of National Basketball Association ",
@@ -39225,7 +39633,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521295458787545088",
-      "postedAt": "2026-10-28T16:30:00"
+      "postedAt": "2026-10-28T16:30:00",
+      "epId": "ep18"
     },
     {
       "title": "\u201cI think the NBA is sort of the obvious answer.\u201d\u2060 \u2060 Blake Griffin explains why NBA ownership would be a natural fit and ",
@@ -39248,7 +39657,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfDkESMD2nc/",
-      "postedAt": "2026-10-28T19:03:00"
+      "postedAt": "2026-10-28T19:03:00",
+      "epId": "ep18"
     },
     {
       "title": "How Jeremy Bloom Is Reinventing the X Games",
@@ -39271,7 +39681,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/5ui3ZgEZczg",
-      "postedAt": "2026-11-03T10:00:00"
+      "postedAt": "2026-11-03T10:00:00",
+      "epId": "ep19"
     },
     {
       "title": "Portfolio Players S3 Ep19: Jeremy Bloom (pre-roll)",
@@ -39294,7 +39705,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep19"
     },
     {
       "title": "\u201cThe X Games has always been counterculture, and that's part of the beauty of this.\u201d X Games CEO Jeremy Bloom explains w",
@@ -39317,7 +39729,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7704058224474918175",
-      "postedAt": "2026-11-03T16:20:00"
+      "postedAt": "2026-11-03T16:20:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThe X Games has always been counterculture, and that's part of the beauty of this.\u201d  X Games CEO Jeremy Bloom explains ",
@@ -39340,7 +39753,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523495901143912448",
-      "postedAt": "2026-11-03T16:27:00"
+      "postedAt": "2026-11-03T16:27:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThe X Games has always been counterculture, and that's part of the beauty of this.\u201d  X Games CEO @JeremyBloom11 explain",
@@ -39363,7 +39777,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2117731042731680181",
-      "postedAt": "2026-11-03T16:30:00"
+      "postedAt": "2026-11-03T16:30:00",
+      "epId": "ep19"
     },
     {
       "title": "Why X Games Athletes Are Becoming Owners",
@@ -39386,7 +39801,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GzXJpnhZMrE",
-      "postedAt": "2026-11-03T16:30:00"
+      "postedAt": "2026-11-03T16:30:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThe X Games has always been counterculture, and that's part of the beauty of this.\u201d\u2060 \u2060 X Games CEO Jeremy Bloom explain",
@@ -39409,7 +39825,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfTA3a-CcvL/",
-      "postedAt": "2026-11-03T18:03:00"
+      "postedAt": "2026-11-03T18:03:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThese are value creators, these are company makers.\u201d X Games CEO Jeremy Bloom explains how the right investment partner",
@@ -39432,7 +39849,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7704426053241965838",
-      "postedAt": "2026-11-04T16:08:00"
+      "postedAt": "2026-11-04T16:08:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThese are value creators, these are company makers.\u201d  X Games CEO Jeremy Bloom explains how the right investment partne",
@@ -39455,7 +39873,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2118093431343817109",
-      "postedAt": "2026-11-04T16:30:00"
+      "postedAt": "2026-11-04T16:30:00",
+      "epId": "ep19"
     },
     {
       "title": "How Jeremy Bloom Is Building the Future of the X Games",
@@ -39478,7 +39897,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/rreY3i2GsDo",
-      "postedAt": "2026-11-04T16:30:00"
+      "postedAt": "2026-11-04T16:30:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThese are value creators, these are company makers.\u201d  X Games CEO Jeremy Bloom explains how the right investment partne",
@@ -39501,7 +39921,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523847654628462592",
-      "postedAt": "2026-11-04T16:30:00"
+      "postedAt": "2026-11-04T16:30:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThese are value creators, these are company makers.\u201d\u2060 \u2060 X Games CEO Jeremy Bloom explains how the right investment part",
@@ -39524,7 +39945,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfVbRLuCKld/",
-      "postedAt": "2026-11-04T16:33:00"
+      "postedAt": "2026-11-04T16:33:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThe X Games has always been bigger than just the sports.\u201d  X Games CEO Jeremy Bloom discusses the brand\u2019s influence on ",
@@ -39547,7 +39969,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfnAO9Thm25/",
-      "postedAt": "2026-11-11T12:21:00"
+      "postedAt": "2026-11-11T12:21:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThe X Games has always been bigger than just the sports.\u201d  X Games CEO @JeremyBloom11 discusses the brand's influence o",
@@ -39570,7 +39993,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2120592398799520113",
-      "postedAt": "2026-11-11T14:00:00"
+      "postedAt": "2026-11-11T14:00:00",
+      "epId": "ep19"
     },
     {
       "title": "How the X Games Is Bringing Fans Back to Action Sports",
@@ -39593,7 +40017,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/M1lRk0Tu4WY",
-      "postedAt": "2026-11-11T14:30:00"
+      "postedAt": "2026-11-11T14:30:00",
+      "epId": "ep19"
     },
     {
       "title": "Full episode with Bloom including:  - The future of the X Games  - Why he won\u2019t donate to college NIL programs  - What t",
@@ -39616,7 +40041,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2120603893830955065",
-      "postedAt": "2026-11-11T14:45:00"
+      "postedAt": "2026-11-11T14:45:00",
+      "epId": "ep19"
     },
     {
       "title": "\u201cThe X Games has always been bigger than just the sports.\u201d  X Games CEO Jeremy Bloom discusses the brand's influence on ",
@@ -39639,7 +40065,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526333834255253504",
-      "postedAt": "2026-11-11T16:30:00"
+      "postedAt": "2026-11-11T16:30:00",
+      "epId": "ep19"
     },
     {
       "title": "How Tracy McGrady Is Building a Basketball Business Empire",
@@ -39662,7 +40089,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/P-yjyUFiZxY",
-      "postedAt": "2026-11-17T10:48:00"
+      "postedAt": "2026-11-17T10:48:00",
+      "epId": "ep20"
     },
     {
       "title": "Portfolio Players S3 Ep20: Tracy McGrady (pre-roll)",
@@ -39685,7 +40113,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ep20"
     },
     {
       "title": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and just how it changed.\u201d  Tracy ",
@@ -39708,7 +40137,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2122774273903243626",
-      "postedAt": "2026-11-17T14:30:00"
+      "postedAt": "2026-11-17T14:30:00",
+      "epId": "ep20"
     },
     {
       "title": "Tracy McGrady on basketball\u2019s growth in China",
@@ -39731,7 +40161,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/BZgjKP90TO8",
-      "postedAt": "2026-11-17T14:30:00"
+      "postedAt": "2026-11-17T14:30:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and just how it changed.\u201d  Tracy ",
@@ -39754,7 +40185,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528511170287271938",
-      "postedAt": "2026-11-17T14:30:00"
+      "postedAt": "2026-11-17T14:30:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and just how it changed.\u201d\u2060 \u2060 Trac",
@@ -39777,7 +40209,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Df2r2-xip7C/",
-      "postedAt": "2026-11-17T14:33:00"
+      "postedAt": "2026-11-17T14:33:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cI\u2019ve been going to China since 1998\u2026 I\u2019ve seen the evolution of basketball over there and just how it changed.\u201d Tracy M",
@@ -39800,7 +40233,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7709271452536671519",
-      "postedAt": "2026-11-17T17:30:00"
+      "postedAt": "2026-11-17T17:30:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cThe opportunity came [to own] the Bills. I was like yes, this is perfect.\u201d  Tracy McGrady shares how he became a part-o",
@@ -39823,7 +40257,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2123136659348987957",
-      "postedAt": "2026-11-18T14:30:00"
+      "postedAt": "2026-11-18T14:30:00",
+      "epId": "ep20"
     },
     {
       "title": "How Tracy McGrady became an owner of the Bills",
@@ -39846,7 +40281,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/S1EM3NnyPoo",
-      "postedAt": "2026-11-18T14:30:00"
+      "postedAt": "2026-11-18T14:30:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cThe opportunity came \\[to own\\] the Bills. I was like yes, this is perfect.\u201d  Tracy McGrady shares how he became a part",
@@ -39869,7 +40305,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528835081348530176",
-      "postedAt": "2026-11-18T14:30:00"
+      "postedAt": "2026-11-18T14:30:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cThe opportunity came [to own] the Bills. I was like yes, this is perfect.\u201d Tracy McGrady shares how he became a part-ow",
@@ -39892,7 +40329,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7709527517534637342",
-      "postedAt": "2026-11-18T14:30:00"
+      "postedAt": "2026-11-18T14:30:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cThe opportunity came [to own] the Bills. I was like yes, this is perfect.\u201d\u2060 \u2060 Tracy McGrady shares how he became a part",
@@ -39915,7 +40353,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Df5y-1xnFmd/",
-      "postedAt": "2026-11-18T19:33:00"
+      "postedAt": "2026-11-18T19:33:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cI grew up rooting for one team and wanting to go to that one school\u2026 Now it\u2019s \u2018hey man, how much money are you going to",
@@ -39938,7 +40377,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2126358027658010680",
-      "postedAt": "2026-11-27T11:50:00"
+      "postedAt": "2026-11-27T11:50:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cI grew up rooting for one team and wanting to go to that one school\u2026 Now it\u2019s \u2018hey man, how much money are you going to",
@@ -39961,7 +40401,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532120812922007553",
-      "postedAt": "2026-11-27T12:30:00"
+      "postedAt": "2026-11-27T12:30:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cI grew up rooting for one team and wanting to go to that one school\u2026 Now it\u2019s \u2018hey man, how much money are you going to",
@@ -39984,7 +40425,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7712894336857345294",
-      "postedAt": "2026-11-27T12:30:00"
+      "postedAt": "2026-11-27T12:30:00",
+      "epId": "ep20"
     },
     {
       "title": "\u201cI grew up rooting for one team and wanting to go to that one school\u2026 Now it\u2019s \u2018hey man, how much money are you going to",
@@ -40007,7 +40449,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgQOEjeBBvB/",
-      "postedAt": "2026-11-27T12:33:00"
+      "postedAt": "2026-11-27T12:33:00",
+      "epId": "ep20"
     },
     {
       "title": "Tracy McGrady on how NIL changed youth sports",
@@ -40030,7 +40473,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ZpNgZ1TnQY8",
-      "postedAt": "2026-11-27T13:30:00"
+      "postedAt": "2026-11-27T13:30:00",
+      "epId": "ep20"
     },
     {
       "title": "Inside the Business Behind the 76ers and NJ Devils",
@@ -40053,7 +40497,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/E6GjGFJGKSg",
-      "postedAt": "2026-12-01T10:10:00"
+      "postedAt": "2026-12-01T10:10:00",
+      "epId": "ep21"
     },
     {
       "title": "\u201cI think there\u2019s great demand for our product.\u201d  76ers co-owner @david_adelman tells FOS why he believes NBA expansion i",
@@ -40076,7 +40521,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127877901483700572",
-      "postedAt": "2026-12-01T16:30:00"
+      "postedAt": "2026-12-01T16:30:00",
+      "epId": "ep21"
     },
     {
       "title": "\u201cI think there\u2019s great demand for our product.\u201d  Philadelphia 76ers co-owner David Adelman tells FOS why he believes Nat",
@@ -40099,7 +40545,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533629202286223362",
-      "postedAt": "2026-12-01T16:30:00"
+      "postedAt": "2026-12-01T16:30:00",
+      "epId": "ep21"
     },
     {
       "title": "76ers co-owner explains why NBA expansion is inevitable",
@@ -40122,7 +40569,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/PeR2bvZYq3M",
-      "postedAt": "2026-12-01T16:30:00"
+      "postedAt": "2026-12-01T16:30:00",
+      "epId": "ep21"
     },
     {
       "title": "\u201cI think there\u2019s great demand for our product.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS why he believes NBA expansion ",
@@ -40145,7 +40593,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dga8ufAskDH/",
-      "postedAt": "2026-12-01T16:33:00"
+      "postedAt": "2026-12-01T16:33:00",
+      "epId": "ep21"
     },
     {
       "title": "\u201cI think there\u2019s great demand for our product.\u201d 76ers co-owner David Adelman tells FOS why he believes NBA expansion is ",
@@ -40168,7 +40617,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7714476913527491853",
-      "postedAt": "2026-12-01T18:10:00"
+      "postedAt": "2026-12-01T18:10:00",
+      "epId": "ep21"
     },
     {
       "title": "\u201cYou want to create an experience for people.\u201d  76ers co-owner @david_adelman tells FOS why developing an entertainment ",
@@ -40191,7 +40641,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128232748514996604",
-      "postedAt": "2026-12-02T16:00:00"
+      "postedAt": "2026-12-02T16:00:00",
+      "epId": "ep21"
     },
     {
       "title": "\u201cYou want to create an experience for people.\u201d 76ers co-owner David Adelman tells FOS why developing an entertainment hu",
@@ -40214,7 +40665,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7714767159817211166",
-      "postedAt": "2026-12-02T16:30:00"
+      "postedAt": "2026-12-02T16:30:00",
+      "epId": "ep21"
     },
     {
       "title": "How sports teams are building entire experiences around games",
@@ -40237,7 +40689,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/zvlTJfZO-iQ",
-      "postedAt": "2026-12-02T16:30:00"
+      "postedAt": "2026-12-02T16:30:00",
+      "epId": "ep21"
     },
     {
       "title": "\u201cYou want to create an experience for people.\u201d\u2060 \u2060 76ers co-owner David Adelman tells FOS why developing an entertainment",
@@ -40260,7 +40713,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgdhosUh2rp/",
-      "postedAt": "2026-12-02T16:33:00"
+      "postedAt": "2026-12-02T16:33:00",
+      "epId": "ep21"
     },
     {
       "title": "\u201cYou want to create an experience for people.\u201d  Philadelphia 76ers co-owner David Adelman tells FOS why developing an en",
@@ -40283,7 +40737,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533951507587858434",
-      "postedAt": "2026-12-02T16:34:00"
+      "postedAt": "2026-12-02T16:34:00",
+      "epId": "ep21"
     }
   ],
   "spectrum": [
@@ -40793,7 +41248,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
@@ -40816,7 +41272,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "mm": [
@@ -44307,7 +44764,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft: FOS Explains 2 (in-feed)",
@@ -44330,7 +44788,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft: FOS Explains 2 (pre-roll)",
@@ -44353,7 +44812,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft: FOS Explains video 1 (pre-roll)",
@@ -44376,7 +44836,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft FOS Explains 1 - Full ep",
@@ -44399,7 +44860,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 2_Cutdown 1",
@@ -44422,7 +44884,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 1_Cutdown 2",
@@ -44445,7 +44908,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "FOS Explains Cutdown 2",
@@ -44468,7 +44932,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 2_Cutdown 2",
@@ -44491,7 +44956,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 1_Cutdown 1",
@@ -44514,7 +44980,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 2_Full ep",
@@ -44537,7 +45004,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 1_Cutdown 2",
@@ -44560,7 +45028,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "FOS Explains 2 Cutdown 2",
@@ -44583,7 +45052,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 1_Cutdown 1",
@@ -44606,7 +45076,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 2_Cutdown 1",
@@ -44629,7 +45100,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "FOS Explains 2 Cutdown 1",
@@ -44652,7 +45124,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "FOS Explains Cutdown 1",
@@ -44675,7 +45148,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Microsoft_FOS Explains 2_Cutdown 1",
@@ -44698,7 +45172,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "prudential": [
@@ -45162,7 +45637,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "BetMGM BrandX - World Cup (impressions)",
@@ -45185,7 +45661,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "att_brandx": [
@@ -45210,7 +45687,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_Sabrina_Impressions",
@@ -45233,7 +45711,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_Flau\u2019jae_Impressions",
@@ -45256,7 +45735,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_BrandX_SarahGorden_Impressions",
@@ -45279,7 +45759,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_KelleyOhara_Impressions",
@@ -45302,7 +45783,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_Flau\u2019jae_Clicks",
@@ -45325,7 +45807,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_BrandX_SarahGorden_Clicks",
@@ -45348,7 +45831,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_JewellLoyd_Clicks - Copy",
@@ -45371,7 +45855,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_KelleyO'Hara_Clicks",
@@ -45394,7 +45879,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "AT&T_ShesConnected_SabrinaIonescu_Clicks",
@@ -45417,7 +45903,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "ally_nwsl": [
@@ -46600,7 +47087,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Apollo BrandX (Impressions) - Non Captioned",
@@ -46623,7 +47111,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Apollo BrandX (clicks)",
@@ -46646,7 +47135,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "ssim_wnba_allstar_event": [
@@ -47319,7 +47809,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/zrSQSeQ56s4",
-      "postedAt": "2026-08-12T10:52:00"
+      "postedAt": "2026-08-12T10:52:00",
+      "epId": "preston_stout"
     },
     {
       "title": "No. 1 ranked amateur golfer Preston Stout answers some fun golf questions, presented by @huntingtonbank.",
@@ -47342,7 +47833,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Db8j5tAgc1B/",
-      "postedAt": "2026-08-12T11:10:00"
+      "postedAt": "2026-08-12T11:10:00",
+      "epId": "preston_stout"
     },
     {
       "title": "",
@@ -47365,7 +47857,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-08-12T18:02:00"
+      "postedAt": "2026-08-12T18:02:00",
+      "epId": "preston_stout"
     },
     {
       "title": "Huntington Bank: Preston Stout",
@@ -47388,7 +47881,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "preston_stout"
     },
     {
       "title": "A $4.5 billion industry. Two powerhouse programs. One of the biggest games of the year. Here's what the NIL and sponsors",
@@ -47411,7 +47905,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DdcBk2igQqB/",
-      "postedAt": "2026-09-18T12:57:00"
+      "postedAt": "2026-09-18T12:57:00",
+      "epId": "ditl"
     },
     {
       "title": "Here's what the NIL and sponsorship landscape looked like in Austin last week",
@@ -47434,7 +47929,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Jbnk9DEWmJk",
-      "postedAt": "2026-09-18T13:52:00"
+      "postedAt": "2026-09-18T13:52:00",
+      "epId": "ditl"
     },
     {
       "title": "",
@@ -47457,7 +47953,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-09-18T20:51:00"
+      "postedAt": "2026-09-18T20:51:00",
+      "epId": "ditl"
     },
     {
       "title": "Huntington Bank: DITL",
@@ -47480,7 +47977,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "ditl"
     },
     {
       "title": "\u201cIt\u2019s crazy how one event can change your life.\u201d Texas golfer Farah O'Keefe tells FOS how things have changed since winn",
@@ -47503,7 +48001,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7695811765011041549",
-      "postedAt": "2026-10-12T15:30:00"
+      "postedAt": "2026-10-12T15:30:00",
+      "epId": "fos_news"
     },
     {
       "title": "Texas golfer Farah O'Keefe tells FOS how things have changed since winning a national championship.",
@@ -47526,7 +48025,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/s4yFjzpExt4",
-      "postedAt": "2026-10-12T15:30:00"
+      "postedAt": "2026-10-12T15:30:00",
+      "epId": "fos_news"
     },
     {
       "title": "\u201cIt\u2019s crazy how one event can change your life.\u201d  Texas golfer Farah O'Keefe tells FOS how things have changed since win",
@@ -47549,7 +48049,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1608521537954097/",
-      "postedAt": "2026-10-12T15:30:00"
+      "postedAt": "2026-10-12T15:30:00",
+      "epId": "fos_news"
     },
     {
       "title": "\u201cIt\u2019s crazy how one event can change your life.\u201d\u2060 \u2060 Texas golfer @farah.okeefe tells FOS how things have changed since w",
@@ -47572,7 +48073,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DeaGJZtjQEL/",
-      "postedAt": "2026-10-12T15:33:00"
+      "postedAt": "2026-10-12T15:33:00",
+      "epId": "fos_news"
     },
     {
       "title": "College sports has never been more expensive thanks to the NIL and revenue sharing era. FOS's Amanda Christovich breaks ",
@@ -47595,7 +48097,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7706287070163045645",
-      "postedAt": "2026-11-09T15:30:00"
+      "postedAt": "2026-11-09T15:30:00",
+      "epId": "fos_news"
     },
     {
       "title": "College sports has never been more expensive thanks to the NIL and revenue sharing era.",
@@ -47618,7 +48121,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/HPc2yu3CYsY",
-      "postedAt": "2026-11-09T15:30:00"
+      "postedAt": "2026-11-09T15:30:00",
+      "epId": "fos_news"
     },
     {
       "title": "College sports has never been more expensive thanks to the NIL and revenue sharing era. FOS's Amanda Christovich breaks ",
@@ -47641,7 +48145,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1638728601600057/",
-      "postedAt": "2026-11-09T15:30:00"
+      "postedAt": "2026-11-09T15:30:00",
+      "epId": "fos_news"
     },
     {
       "title": "College sports has never been more expensive thanks to the NIL and revenue sharing era. FOS's Amanda Christovich breaks ",
@@ -47664,7 +48169,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfiTTsUDDoA/",
-      "postedAt": "2026-11-09T15:33:00"
+      "postedAt": "2026-11-09T15:33:00",
+      "epId": "fos_news"
     }
   ],
   "next_league_future_of_sports": [
@@ -48245,7 +48751,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2098479186163761386",
-      "postedAt": "2026-09-11T11:30:00-07:00"
+      "postedAt": "2026-09-11T11:30:00-07:00",
+      "epId": null
     },
     {
       "title": "University of Illinois Urbana-Champaign just introduced the largest video board in college sports, so we went behind the",
@@ -48268,7 +48775,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503819262164103168",
-      "postedAt": "2026-09-11T11:30:02-07:00"
+      "postedAt": "2026-09-11T11:30:02-07:00",
+      "epId": null
     },
     {
       "title": "The largest video board in college sports",
@@ -48291,7 +48799,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/5Pp9835__MA",
-      "postedAt": "2026-09-11T11:30:23-07:00"
+      "postedAt": "2026-09-11T11:30:23-07:00",
+      "epId": null
     },
     {
       "title": "Illinois just introduced the largest video board in college sports, so we went behind the scenes for a closer look, pres",
@@ -48314,7 +48823,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": 2418,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1577589784380606/",
-      "postedAt": "2026-09-11T11:30:32-07:00"
+      "postedAt": "2026-09-11T11:30:32-07:00",
+      "epId": null
     },
     {
       "title": "Illinois just introduced the largest video board in college sports, so we went behinds the scenes for a closer look, pre",
@@ -48337,7 +48847,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": 7085,
       "videoViews3s": 92961,
       "url": "https://www.instagram.com/p/DdMg9Ccjvlq/",
-      "postedAt": "2026-09-12T10:26:14-07:00"
+      "postedAt": "2026-09-12T10:26:14-07:00",
+      "epId": null
     }
   ],
   "whirlpool_pll_stadium_status": [
@@ -48456,7 +48967,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Orlando Health - BrandX - Buzz for Bravery",
@@ -48479,7 +48991,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "next_league_brandx": [
@@ -48504,7 +49017,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "state_street": [
@@ -48529,7 +49043,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/UQQscvIOetc",
-      "postedAt": "2026-10-15T16:34:00"
+      "postedAt": "2026-10-15T16:34:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "SSIM From Here to There Nneka Full Ep (pre-roll)",
@@ -48552,7 +49067,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "from_here_to_there"
     },
     {
       "title": "WNBA legend Nneka Ogwumike retired after 15 seasons, but she's not calling it an end.  \"I see it as a transition...a way",
@@ -48575,7 +49091,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1611663007639950/",
-      "postedAt": "2026-10-15T16:44:00"
+      "postedAt": "2026-10-15T16:44:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "Nneka Ogwumike on the WNBA\u2019s transformation.",
@@ -48598,7 +49115,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/62QGHysIhDY",
-      "postedAt": "2026-10-15T16:48:00"
+      "postedAt": "2026-10-15T16:48:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "Nneka Ogwumike on the WNBA\u2019s transformation: \u00a0 \u201cFourteen years later, the success that we\u2019re experiencing today is far b",
@@ -48621,7 +49139,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7697017818323127565",
-      "postedAt": "2026-10-15T18:00:00"
+      "postedAt": "2026-10-15T18:00:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "WNBA legend @nnekaogwumike retired after 15 seasons, but she's not calling it an end.  \"I see it as a transition...a way",
@@ -48644,7 +49163,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2110853232780366108",
-      "postedAt": "2026-10-15T18:00:00"
+      "postedAt": "2026-10-15T18:00:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "Nneka Ogwumike on the WNBA\u2019s transformation:\u2060 \u2060 \u201cFourteen years later, the success that we\u2019re experiencing today is far ",
@@ -48667,7 +49187,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DeiFq-tDupS/",
-      "postedAt": "2026-10-15T19:03:00"
+      "postedAt": "2026-10-15T19:03:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "Nneka Ogwumike on the W\u2019s next cities, her top CBA ask, the investment she\u2019ll never regret, and more \ud83d\udc40 Presented by Stat",
@@ -48690,7 +49211,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7698532998026644749",
-      "postedAt": "2026-10-19T20:00:00"
+      "postedAt": "2026-10-19T20:00:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "Nneka Ogwumike on the W\u2019s next cities, her top CBA ask, the investment she\u2019ll never regret, and more",
@@ -48713,7 +49235,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/CYtFJH2i4fo",
-      "postedAt": "2026-10-19T20:00:00"
+      "postedAt": "2026-10-19T20:00:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "Nneka Ogwumike on the W\u2019s next cities, her top CBA ask, the investment she\u2019ll never regret, and more \ud83d\udc40\u2060 \u2060 \u2060 \u2060 \u2060 Presente",
@@ -48736,7 +49259,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DesjIy0iYZM/",
-      "postedAt": "2026-10-19T20:33:00"
+      "postedAt": "2026-10-19T20:33:00",
+      "epId": "from_here_to_there"
     },
     {
       "title": "Olivia Miles went from an ACL tear to the No. 2 pick in the WNBA draft, this is her story. #TheComeUp Presented by State",
@@ -48759,7 +49283,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7696583810971995405",
-      "postedAt": "2026-10-14T13:56:00"
+      "postedAt": "2026-10-14T13:56:00",
+      "epId": "come_up"
     },
     {
       "title": "Olivia Miles went from an ACL tear to the No. 2 pick in the WNBA draft, this is her story.",
@@ -48782,7 +49307,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/sVQtENkIWko",
-      "postedAt": "2026-10-14T14:00:00"
+      "postedAt": "2026-10-14T14:00:00",
+      "epId": "come_up"
     },
     {
       "title": "Olivia Miles went from an ACL tear to the No. 2 pick in the WNBA draft, this is her story. #TheComeUp\u2060 \u2060 Presented by @s",
@@ -48805,7 +49331,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DefaCdFFKX_/",
-      "postedAt": "2026-10-14T18:03:00"
+      "postedAt": "2026-10-14T18:03:00",
+      "epId": "come_up"
     },
     {
       "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp Presented by State Street Investmen",
@@ -48828,7 +49355,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7714832169193032973",
-      "postedAt": "2026-12-02T20:30:00"
+      "postedAt": "2026-12-02T20:30:00",
+      "epId": "come_up"
     },
     {
       "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp",
@@ -48851,7 +49379,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/aHspbIlCADk",
-      "postedAt": "2026-12-02T20:30:00"
+      "postedAt": "2026-12-02T20:30:00",
+      "epId": "come_up"
     },
     {
       "title": "Erica Wheeler went from undrafted out of college to an All-Star game MVP. #TheComeUp\u2060 \u2060 Presented by @statestreetim_us S",
@@ -48874,7 +49403,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dgd8-yjpAvZ/",
-      "postedAt": "2026-12-02T20:33:00"
+      "postedAt": "2026-12-02T20:33:00",
+      "epId": "come_up"
     },
     {
       "title": "Chiney Ogwumike went from playing the game to becoming one of the biggest voices in basketball.",
@@ -48897,7 +49427,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/lJktEZl5DuQ",
-      "postedAt": "2026-12-03T16:30:00"
+      "postedAt": "2026-12-03T16:30:00",
+      "epId": "come_up"
     },
     {
       "title": "Chiney Ogwumike went from playing the game to becoming one of the biggest voices in basketball. This is her story. #TheC",
@@ -48920,7 +49451,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DggeXhSsxV0/",
-      "postedAt": "2026-12-03T20:03:00"
+      "postedAt": "2026-12-03T20:03:00",
+      "epId": "come_up"
     },
     {
       "title": "Chiney Ogwumike went from playing the game to becoming one of the biggest voices in basketball. This is her story. #TheC",
@@ -48943,7 +49475,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7715510785627245838",
-      "postedAt": "2026-12-04T13:02:00"
+      "postedAt": "2026-12-04T13:02:00",
+      "epId": "come_up"
     },
     {
       "title": "Is Cheryl Reeve the greatest coach of all-time? Presented by State Street. #wnba #minnesotalynx #cherylreeve",
@@ -48966,7 +49499,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7694680428040441101",
-      "postedAt": "2026-10-09T13:30:00"
+      "postedAt": "2026-10-09T13:30:00",
+      "epId": "coach_of_the_year"
     },
     {
       "title": "Is Cheryl Reeve the greatest to ever do it?",
@@ -48989,7 +49523,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
-      "postedAt": "2026-10-09T13:30:00"
+      "postedAt": "2026-10-09T13:30:00",
+      "epId": "coach_of_the_year"
     },
     {
       "title": "Cheryl Reeve just won her fifth @statestreetim_us SPY WNBA Coach of the Year Award. The WNBA says it\u2019s the most by any c",
@@ -49012,7 +49547,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DeSDLDMDo9U/",
-      "postedAt": "2026-10-09T13:30:00"
+      "postedAt": "2026-10-09T13:30:00",
+      "epId": "coach_of_the_year"
     },
     {
       "title": "Cheryl Reeve just won her fifth @StateStreetIM SPY WNBA Coach of the Year Award, the most by any coach in major American",
@@ -49035,7 +49571,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2108610946516099461",
-      "postedAt": "2026-10-09T13:30:00"
+      "postedAt": "2026-10-09T13:30:00",
+      "epId": "coach_of_the_year"
     },
     {
       "title": "Minnesota Lynx head coach Cheryl Reeve just won her fifth State Street Investment Management SPY WNBA Coach of the Year ",
@@ -49058,7 +49595,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1605251978281053/",
-      "postedAt": "2026-10-09T13:30:00"
+      "postedAt": "2026-10-09T13:30:00",
+      "epId": "coach_of_the_year"
     },
     {
       "title": "Five Coach of the Year awards.  More than Popovich. More than Belichick. More than any coach in major American pro sport",
@@ -49081,7 +49619,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7514326721861447680",
-      "postedAt": "2026-10-09T13:30:00"
+      "postedAt": "2026-10-09T13:30:00",
+      "epId": "coach_of_the_year"
     }
   ],
   "just_ingredients_2026": [
@@ -49106,7 +49645,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DePlY1GHRtQ/",
-      "postedAt": "2026-10-08T13:31:00"
+      "postedAt": "2026-10-08T13:31:00",
+      "epId": "bb_static"
     },
     {
       "title": "No one in NCAA softball history has ever thrown a pitch as fast as Karlyn Pickens.  She set the record at 78.2 mph in Ma",
@@ -49129,7 +49669,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1604316345041283/",
-      "postedAt": "2026-10-08T13:36:00"
+      "postedAt": "2026-10-08T13:36:00",
+      "epId": "bb_static"
     },
     {
       "title": "Karlyn Pickens holds the NCAA record for the fastest pitch ever recorded\u201479.4 mph, set by breaking her own previous mark",
@@ -49152,7 +49693,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7514024176131690497",
-      "postedAt": "2026-10-08T15:30:00"
+      "postedAt": "2026-10-08T15:30:00",
+      "epId": "bb_static"
     },
     {
       "title": "This WNBA player won a championship then announced she was pregnant, and everything changed. Meet Dearica Hamby. #Breaki",
@@ -49175,7 +49717,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7696926297116937485",
-      "postedAt": "2026-10-15T12:30:00"
+      "postedAt": "2026-10-15T12:30:00",
+      "epId": "bb_video"
     },
     {
       "title": "This WNBA player won a championship then announced she was pregnant, and everything changed.",
@@ -49198,7 +49741,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/IXp2DUsENVw",
-      "postedAt": "2026-10-15T12:30:00"
+      "postedAt": "2026-10-15T12:30:00",
+      "epId": "bb_video"
     },
     {
       "title": "This WNBA player won a championship then announced she was pregnant, and everything changed. Meet Dearica Hamby. #Breaki",
@@ -49221,7 +49765,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dehf42jDQ7k/",
-      "postedAt": "2026-10-15T12:33:00"
+      "postedAt": "2026-10-15T12:33:00",
+      "epId": "bb_video"
     },
     {
       "title": "This WNBA player won a championship then announced she was pregnant, and everything changed. Meet Dearica Hamby. #Breaki",
@@ -49244,7 +49789,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7516530023617470464",
-      "postedAt": "2026-10-15T15:30:00"
+      "postedAt": "2026-10-15T15:30:00",
+      "epId": "bb_video"
     },
     {
       "title": "AJ Green went from undrafted to a $45 million contract extension and two Bucks franchise records. #TheComeUp  Presented ",
@@ -49267,7 +49813,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DezoXyYldLo/",
-      "postedAt": "2026-10-22T15:30:00"
+      "postedAt": "2026-10-22T15:30:00",
+      "epId": "cu_static"
     },
     {
       "title": "AJ Green went undrafted in 2022. Three years later, he signed a four-year, $45 million extension with the Milwaukee Buck",
@@ -49290,7 +49837,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7519028969510277121",
-      "postedAt": "2026-10-22T15:30:00"
+      "postedAt": "2026-10-22T15:30:00",
+      "epId": "cu_static"
     },
     {
       "title": "AJ Green went undrafted in 2022. Three years later, he signed a four-year, $45 million extension with the Milwaukee Buck",
@@ -49313,7 +49861,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1618801963592721/",
-      "postedAt": "2026-10-22T15:42:00"
+      "postedAt": "2026-10-22T15:42:00",
+      "epId": "cu_static"
     },
     {
       "title": "Reed Blankenship was projected as a mid-round pick in the 2021 NFL Draft. He returned to Middle Tennessee for a fifth ye",
@@ -49336,7 +49885,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7529591827616858112",
-      "postedAt": "2026-11-22T11:00:00"
+      "postedAt": "2026-11-22T11:00:00",
+      "epId": "cu_static"
     },
     {
       "title": "Reed Blankenship was projected as a mid-round pick in the 2021 NFL Draft. He returned to Middle Tennessee for a fifth ye",
@@ -49359,7 +49909,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1653713863434864/",
-      "postedAt": "2026-11-22T12:00:00"
+      "postedAt": "2026-11-22T12:00:00",
+      "epId": "cu_static"
     },
     {
       "title": "Reed Blankenship passed on the 2021 NFL Draft to return to Middle Tennessee. Nobody drafted him in 2022. This year, he s",
@@ -49382,7 +49933,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgDZmFmFV1U/",
-      "postedAt": "2026-11-22T12:00:00"
+      "postedAt": "2026-11-22T12:00:00",
+      "epId": "cu_static"
     },
     {
       "title": "From battling through a major injury to winning Olympic gold, this is Charlie McAvoy\u2019s #ComeUp story.\u2060 \u2060 Presented by @j",
@@ -49405,7 +49957,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DesEQnHlSWf/",
-      "postedAt": "2026-10-19T15:03:00"
+      "postedAt": "2026-10-19T15:03:00",
+      "epId": "cu_video"
     },
     {
       "title": "From battling through a major injury to winning Olympic gold, this is Charlie McAvoy\u2019s #ComeUp story. Presented by @Just",
@@ -49428,7 +49981,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7698372281726274830",
-      "postedAt": "2026-10-19T15:30:00"
+      "postedAt": "2026-10-19T15:30:00",
+      "epId": "cu_video"
     },
     {
       "title": "From battling through a major injury to winning Olympic gold, this is Charlie McAvoy\u2019s #ComeUp story",
@@ -49451,7 +50005,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/pVTqIH5z5TA",
-      "postedAt": "2026-10-19T15:30:00"
+      "postedAt": "2026-10-19T15:30:00",
+      "epId": "cu_video"
     },
     {
       "title": "From battling through a major injury to winning Olympic gold, this is Charlie McAvoy\u2019s #ComeUp story.  Presented by Just",
@@ -49474,7 +50029,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7517939051824345089",
-      "postedAt": "2026-10-19T15:30:00"
+      "postedAt": "2026-10-19T15:30:00",
+      "epId": "cu_video"
     },
     {
       "title": "Matthew Stafford took his HS to a 15-0 season, was drafted No. 1 overall in 2009, and won SB LVI.",
@@ -49497,7 +50053,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/pi_iobeoPB0",
-      "postedAt": "2026-10-26T11:00:00"
+      "postedAt": "2026-10-26T11:00:00",
+      "epId": "cu_video"
     },
     {
       "title": "Matthew Stafford took his high school to a 15-0 season, was drafted No. 1 overall in 2009, and won Super Bowl LVI. In 20",
@@ -49520,7 +50077,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/De97gIHD6Cd/",
-      "postedAt": "2026-10-26T13:33:00"
+      "postedAt": "2026-10-26T13:33:00",
+      "epId": "cu_video"
     },
     {
       "title": "Matthew Stafford took his high school to a 15-0 season, was drafted No. 1 overall in 2009, and won Super Bowl LVI. In 20",
@@ -49543,7 +50101,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7520558288988536832",
-      "postedAt": "2026-10-26T13:53:00"
+      "postedAt": "2026-10-26T13:53:00",
+      "epId": "cu_video"
     },
     {
       "title": "Matthew Stafford took his high school to a 15-0 season, was drafted No. 1 overall in 2009, and won Super Bowl LVI. In 20",
@@ -49566,7 +50125,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7701074129377594637",
-      "postedAt": "2026-10-26T16:00:00"
+      "postedAt": "2026-10-26T16:00:00",
+      "epId": "cu_video"
     },
     {
       "title": "Nick Saban once told Devonta Smith he was too small and now he\u2019s a Super Bowl-winning wide receiver",
@@ -49589,7 +50149,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/7xhVnh4y0uE",
-      "postedAt": "2026-11-20T14:58:00"
+      "postedAt": "2026-11-20T14:58:00",
+      "epId": "cu_video"
     },
     {
       "title": "Nick Saban once told Devonta Smith he was too small and now he\u2019s a Super Bowl-winning wide receiver. This is his #ComeUp",
@@ -49612,7 +50173,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7710393729038748942",
-      "postedAt": "2026-11-20T17:05:00"
+      "postedAt": "2026-11-20T17:05:00",
+      "epId": "cu_video"
     },
     {
       "title": "Nick Saban once told Devonta Smith he was too small and now he\u2019s a Super Bowl-winning wide receiver. This is his #ComeUp",
@@ -49635,7 +50197,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529681990372081664",
-      "postedAt": "2026-11-20T17:08:00"
+      "postedAt": "2026-11-20T17:08:00",
+      "epId": "cu_video"
     },
     {
       "title": "Nick Saban once told Devonta Smith he was too small and now he\u2019s a Super Bowl-winning wide receiver. This is his #ComeUp",
@@ -49658,7 +50221,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Df-1tN-Dr0S/",
-      "postedAt": "2026-11-20T17:33:00"
+      "postedAt": "2026-11-20T17:33:00",
+      "epId": "cu_video"
     }
   ],
   "jlab_thecomeup": [
@@ -49894,7 +50458,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/mE8cCwSJUSU",
-      "postedAt": "2026-10-24T14:00:00"
+      "postedAt": "2026-10-24T14:00:00",
+      "epId": null
     },
     {
       "title": "What makes Austin\u2019s track so unique?   F1 Academy drivers Alba Larsen, Payton Westcott, and Natalia Granada weigh in.  P",
@@ -49917,7 +50482,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2114069415495131304",
-      "postedAt": "2026-10-24T14:00:00"
+      "postedAt": "2026-10-24T14:00:00",
+      "epId": null
     },
     {
       "title": "What makes Austin\u2019s track so unique? F1 Academy drivers Alba Larsen, Payton Westcott, and Natalia Granada weigh in.\u2060 \u2060 P",
@@ -49940,7 +50506,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/De41WvblIkM/",
-      "postedAt": "2026-10-24T14:03:00"
+      "postedAt": "2026-10-24T14:03:00",
+      "epId": null
     },
     {
       "title": "What makes Austin\u2019s track so unique? F1 Academy drivers Alba Larsen, Payton Westcott, and Natalia Granada weigh in.\u2060 \u2060 P",
@@ -49963,7 +50530,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1622603646545886/",
-      "postedAt": "2026-10-26T09:47:00"
+      "postedAt": "2026-10-26T09:47:00",
+      "epId": null
     },
     {
       "title": "For F1 Academy drivers Alba Larsen and Payton Westcott, racing is their first priority. Here\u2019s how they balance it with ",
@@ -49986,7 +50554,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2116636334555070822",
-      "postedAt": "2026-10-31T16:00:00"
+      "postedAt": "2026-10-31T16:00:00",
+      "epId": null
     },
     {
       "title": "For F1 Academy drivers Alba Larsen and Payton Westcott, racing is their first priority.",
@@ -50009,7 +50578,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/U9iMB78LhQg",
-      "postedAt": "2026-10-31T16:00:00"
+      "postedAt": "2026-10-31T16:00:00",
+      "epId": null
     },
     {
       "title": "For F1 Academy drivers Alba Larsen and Payton Westcott, racing is their first priority. Here\u2019s how they balance it with ",
@@ -50032,7 +50602,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1628672562605661/",
-      "postedAt": "2026-10-31T17:00:00"
+      "postedAt": "2026-10-31T17:00:00",
+      "epId": null
     },
     {
       "title": "For F1 Academy drivers Alba Larsen and Payton Westcott, racing is their first priority. Here\u2019s how they balance it with ",
@@ -50055,7 +50626,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfLLgkNn-Nd/",
-      "postedAt": "2026-10-31T17:03:00"
+      "postedAt": "2026-10-31T17:03:00",
+      "epId": null
     },
     {
       "title": "No woman has raced in Formula One in 50 years, so F1 built a pipeline to change that.",
@@ -50078,7 +50650,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/z2Z8QGsIJzs",
-      "postedAt": "2026-11-11T15:30:00"
+      "postedAt": "2026-11-11T15:30:00",
+      "epId": null
     },
     {
       "title": "No woman has raced in Formula One in 50 years, so F1 built a pipeline to change that.  Presented by PwC",
@@ -50101,7 +50674,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1641025261370391/",
-      "postedAt": "2026-11-11T15:30:00"
+      "postedAt": "2026-11-11T15:30:00",
+      "epId": null
     },
     {
       "title": "No woman has raced in Formula One in 50 years, so F1 built a pipeline to change that. Presented by @PwC US  #f1 #racing ",
@@ -50124,7 +50698,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7706561803471326477",
-      "postedAt": "2026-11-11T15:30:00"
+      "postedAt": "2026-11-11T15:30:00",
+      "epId": null
     },
     {
       "title": "No woman has raced in Formula One in 50 years, so F1 built a pipeline to change that.\u2060 \u2060 Presented by @pwcus",
@@ -50147,7 +50722,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dfnxa8vD6ye/",
-      "postedAt": "2026-11-11T18:33:00"
+      "postedAt": "2026-11-11T18:33:00",
+      "epId": null
     },
     {
       "title": "No woman has raced in Formula One in 50 years, so F1 built a pipeline to change that.  Presented by @PwC",
@@ -50170,7 +50746,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2120924591375937801",
-      "postedAt": "2026-11-12T11:00:00"
+      "postedAt": "2026-11-12T11:00:00",
+      "epId": null
     },
     {
       "title": "F1 generated more money for Vegas than the Super Bowl did in 2023.",
@@ -50193,7 +50770,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/cIScp2VlWnQ",
-      "postedAt": "2026-11-21T13:00:00"
+      "postedAt": "2026-11-21T13:00:00",
+      "epId": null
     },
     {
       "title": "F1 generated more money for Vegas than the Super Bowl did in 2023. Here\u2019s the history behind its growth \ud83c\udfce\ufe0f  Presented by",
@@ -50216,7 +50794,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2124216274402062723",
-      "postedAt": "2026-11-21T13:00:00"
+      "postedAt": "2026-11-21T13:00:00",
+      "epId": null
     },
     {
       "title": "F1 generated more money for Vegas than the Super Bowl did in 2023. Here\u2019s the history behind its growth.  Presented by P",
@@ -50239,7 +50818,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1652793586860225/",
-      "postedAt": "2026-11-21T17:00:00"
+      "postedAt": "2026-11-21T17:00:00",
+      "epId": null
     },
     {
       "title": "F1 generated more money for Vegas than the Super Bowl did in 2023. Here\u2019s the history behind its growth \ud83c\udfce\ufe0f\u2060 \u2060 Presented ",
@@ -50262,7 +50842,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgBXLFLkoad/",
-      "postedAt": "2026-11-21T17:03:00"
+      "postedAt": "2026-11-21T17:03:00",
+      "epId": null
     }
   ],
   "zoom_fosexplains_mlb": [
@@ -50473,7 +51054,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "stifel_fostonight": [
@@ -50498,7 +51080,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/q7BSD9-ovkU",
-      "postedAt": "2026-09-18T22:15:00"
+      "postedAt": "2026-09-18T22:15:00",
+      "epId": null
     },
     {
       "title": "How the Stifel Charity Classic Is Bringing St. Louis Together For A Great Cause and Great Golf",
@@ -50521,7 +51104,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/NE0y0eIvDkk",
-      "postedAt": "2026-10-23T19:15:00"
+      "postedAt": "2026-10-23T19:15:00",
+      "epId": null
     },
     {
       "title": "Mikaela Shiffrin interviews Stifel CEO Ron Kruszewski about his connection with skiing and his vision for the future.  C",
@@ -50544,7 +51128,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Ddcf11Hv5gf/",
-      "postedAt": "2026-09-18T17:22:00"
+      "postedAt": "2026-09-18T17:22:00",
+      "epId": null
     },
     {
       "title": "Mikaela Shiffrin interviews Stifel CEO Ron Kruszewski about his connection with skiing and his vision for the future.  C",
@@ -50567,7 +51152,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/122176894142804010/",
-      "postedAt": "2026-09-18T17:22:00"
+      "postedAt": "2026-09-18T17:22:00",
+      "epId": null
     },
     {
       "title": "Mikaela Shiffrin interviews Stifel CEO Ron Kruszewski about his connection with skiing and his vision for the future.  C",
@@ -50590,7 +51176,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOSTonight/status/2101074654270025835",
-      "postedAt": "2026-09-18T17:23:00"
+      "postedAt": "2026-09-18T17:23:00",
+      "epId": null
     },
     {
       "title": "Mikaela Shiffrin interviews Stifel CEO Ron Kruszewski...",
@@ -50613,7 +51200,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/agq0C-kRF04",
-      "postedAt": "2026-09-18T17:32:00"
+      "postedAt": "2026-09-18T17:32:00",
+      "epId": null
     },
     {
       "title": "Mikaela Shiffrin interviews Stifel CEO Ron Kruszewski about his connection with skiing and his vision for the future. Ca",
@@ -50636,7 +51224,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@fostonight/video/7687008867816934670",
-      "postedAt": "2026-09-18T17:40:00"
+      "postedAt": "2026-09-18T17:40:00",
+      "epId": null
     },
     {
       "title": "From tonight's episode of Front Office Sports Tonight: Mikaela Shiffrin and Stifel CEO Ron Kruszewski on his connection ",
@@ -50659,7 +51248,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOSTonight/status/2101151795389075646",
-      "postedAt": "2026-09-18T22:30:00"
+      "postedAt": "2026-09-18T22:30:00",
+      "epId": null
     },
     {
       "title": "Lindsey Vonn shares the incredible news that she is back on the Stifel US Ski Team\u2019s World Cup roster after a remarkable",
@@ -50682,7 +51272,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DeR6LBBOLQE/",
-      "postedAt": "2026-10-09T11:12:00"
+      "postedAt": "2026-10-09T11:12:00",
+      "epId": null
     },
     {
       "title": "Lindsey Vonn shares the incredible news that she is back on the Stifel US Ski Team\u2019s World Cup roster after a remarkable",
@@ -50705,7 +51296,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@fostonight/video/7694702318532480270",
-      "postedAt": "2026-10-09T11:15:00"
+      "postedAt": "2026-10-09T11:15:00",
+      "epId": null
     },
     {
       "title": "Lindsey Vonn shares the incredible news that she is back on the Stifel US Ski Team\u2019s World Cup roster after a remarkable",
@@ -50728,7 +51320,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOSTonight/status/2108635179212550305",
-      "postedAt": "2026-10-09T14:06:00"
+      "postedAt": "2026-10-09T14:06:00",
+      "epId": null
     },
     {
       "title": "Lindsey Vonn shares that she is back on the Stifel US Ski Team's World Cup roster.",
@@ -50751,7 +51344,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/DZdl2qc76Is",
-      "postedAt": "2026-10-09T15:30:00"
+      "postedAt": "2026-10-09T15:30:00",
+      "epId": null
     },
     {
       "title": "Stifel CEO Ron Kruszewski tells FOS's Pat Dimon how their Charity Classic is bringing St. Louis together for a great cau",
@@ -50774,7 +51368,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOSTonight/status/2113786297475301774",
-      "postedAt": "2026-10-23T19:15:00"
+      "postedAt": "2026-10-23T19:15:00",
+      "epId": null
     },
     {
       "title": "Stifel CEO Ron Kruszewski tells FOS\u2019s Pat Dimon how their Charity Classic is bringing St. Louis together for a great cau",
@@ -50797,7 +51392,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/De20ApmqsnR/",
-      "postedAt": "2026-10-23T19:17:00"
+      "postedAt": "2026-10-23T19:17:00",
+      "epId": null
     },
     {
       "title": "Stifel CEO Ron Kruszewski tells FOS\u2019s Pat Dimon how their Charity Classic is bringing St. Louis together for a great cau",
@@ -50820,7 +51416,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/122180642078804010/",
-      "postedAt": "2026-10-23T19:17:00"
+      "postedAt": "2026-10-23T19:17:00",
+      "epId": null
     },
     {
       "title": "Stifel CEO Ron Kruszewski tells FOS's Pat Dimon how their Charity Classic is bringing St. Louis together for a great cau",
@@ -50843,7 +51440,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@fostonight/video/7700024018333650190",
-      "postedAt": "2026-10-23T19:26:00"
+      "postedAt": "2026-10-23T19:26:00",
+      "epId": null
     },
     {
       "title": "The Stifel Charity Classic drew record crowds to St. Louis again.  Stifel CEO Ron Kruszewski and Baseball Hall of Famer ",
@@ -50866,7 +51464,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOSTonight/status/2115103657884578231",
-      "postedAt": "2026-10-27T10:29:00"
+      "postedAt": "2026-10-27T10:29:00",
+      "epId": null
     },
     {
       "title": "The Stifel Charity Classic drew record crowds to St. Louis again.  Stifel CEO Ron Kruszewski and Baseball Hall of Famer ",
@@ -50889,7 +51488,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DfAP0RrKeZE/",
-      "postedAt": "2026-10-27T11:06:00"
+      "postedAt": "2026-10-27T11:06:00",
+      "epId": null
     },
     {
       "title": "The Stifel Charity Classic drew record crowds to St. Louis again. Stifel CEO Ron Kruszewski and Baseball Hall of Famer O",
@@ -50912,7 +51512,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@fostonight/video/7701379960694377742",
-      "postedAt": "2026-10-27T11:07:00"
+      "postedAt": "2026-10-27T11:07:00",
+      "epId": null
     },
     {
       "title": "Stifel CEO Ron Kruszewski and Baseball Hall of Famer Ozzie Smith on the Stifel Charity Classic",
@@ -50935,7 +51536,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/yZT7mkD40ko",
-      "postedAt": "2026-10-27T11:11:00"
+      "postedAt": "2026-10-27T11:11:00",
+      "epId": null
     }
   ],
   "microsoft_copilot": [
@@ -50960,7 +51562,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127398491618251090",
-      "postedAt": "2026-11-30T07:45:00"
+      "postedAt": "2026-11-30T07:45:00",
+      "epId": null
     },
     {
       "title": "WITH @BAKERMACHADO",
@@ -50983,7 +51586,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-11-30T07:45:00"
+      "postedAt": "2026-11-30T07:45:00",
+      "epId": null
     },
     {
       "title": "\u2022 What does Aaron Rodgers do next? \u2022 CFB buyouts top $110M \u2022 NBC defends Goo Goo Dolls halftime cut  Get your daily brie",
@@ -51006,7 +51610,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgXoIBGka0f",
-      "postedAt": "2026-11-30T08:32:00"
+      "postedAt": "2026-11-30T08:32:00",
+      "epId": null
     },
     {
       "title": "Florida State owes Mike Norvell $50 million.  That's nearly half of the $110 million-plus schools are on the hook for af",
@@ -51029,7 +51634,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127471239262605612",
-      "postedAt": "2026-11-30T12:34:00"
+      "postedAt": "2026-11-30T12:34:00",
+      "epId": null
     },
     {
       "title": "Listen now \ud83c\udf99\ufe0f",
@@ -51052,7 +51658,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127471386369413360",
-      "postedAt": "2026-11-30T12:34:00"
+      "postedAt": "2026-11-30T12:34:00",
+      "epId": null
     },
     {
       "title": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House  Get your daily brief on the busin",
@@ -51075,7 +51682,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533518087581532160",
-      "postedAt": "2026-12-01T07:11:00"
+      "postedAt": "2026-12-01T07:11:00",
+      "epId": null
     },
     {
       "title": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House  Get your daily brief on the busin",
@@ -51098,7 +51706,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127757105188794819",
-      "postedAt": "2026-12-01T07:30:00"
+      "postedAt": "2026-12-01T07:30:00",
+      "epId": null
     },
     {
       "title": "\u26be\ufe0f MLB\u2019s $2.8B pre-lockout spree \ud83d\udcb2 Mark Cuban eyes Tel Aviv \ud83c\udfc0 Knicks skip White House  Get your daily brief on the busin",
@@ -51121,7 +51730,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgaF31dgMMI",
-      "postedAt": "2026-12-01T07:30:00"
+      "postedAt": "2026-12-01T07:30:00",
+      "epId": null
     },
     {
       "title": "WITH @BAKERMACHADO",
@@ -51144,7 +51754,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-01T08:41:00"
+      "postedAt": "2026-12-01T08:41:00",
+      "epId": null
     },
     {
       "title": "Mark Cuban still owns 27% of the Mavericks.   Now he's reportedly exploring an investment in EuroLeague club Hapoel, jus",
@@ -51167,7 +51778,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127832606410678275",
-      "postedAt": "2026-12-01T12:30:00"
+      "postedAt": "2026-12-01T12:30:00",
+      "epId": null
     },
     {
       "title": "WITH @BAKERMACHADO",
@@ -51190,7 +51802,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-02T07:05:00"
+      "postedAt": "2026-12-02T07:05:00",
+      "epId": null
     },
     {
       "title": "\u26be\ufe0f MLB locks out players \u26f3\ufe0f Tiger Woods eyes 2027 return \ud83c\udfc8 \u201cThe Bachelor\u201d waits on Commanders  Get your daily brief on t",
@@ -51213,7 +51826,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128119494275146107",
-      "postedAt": "2026-12-02T07:30:00"
+      "postedAt": "2026-12-02T07:30:00",
+      "epId": null
     },
     {
       "title": "\u26be\ufe0f MLB locks out players \u26f3\ufe0f Tiger Woods eyes 2027 return \ud83c\udfc8 \u201cThe Bachelor\u201d waits on Commanders  Get your daily brief on t",
@@ -51236,7 +51850,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dgcqnldjq18",
-      "postedAt": "2026-12-02T07:30:00"
+      "postedAt": "2026-12-02T07:30:00",
+      "epId": null
     },
     {
       "title": "Baseball's last lockout lasted 99 days. This one could go a lot longer, with owners and players split over a salary cap.",
@@ -51259,7 +51874,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128194992342520084",
-      "postedAt": "2026-12-02T12:30:00"
+      "postedAt": "2026-12-02T12:30:00",
+      "epId": null
     },
     {
       "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
@@ -51282,7 +51898,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534237913446830082",
-      "postedAt": "2026-12-03T06:51:00"
+      "postedAt": "2026-12-03T06:51:00",
+      "epId": null
     },
     {
       "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
@@ -51305,7 +51922,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgfPY6zACcN",
-      "postedAt": "2026-12-03T07:30:00"
+      "postedAt": "2026-12-03T07:30:00",
+      "epId": null
     },
     {
       "title": "\u26be\ufe0f Are MLB owners risking 2027 to boost valuations? \ud83c\udfc8 Thanksgiving ratings records \ud83c\udf99\ufe0f Spotify unwraps new No. 1 sports p",
@@ -51328,7 +51946,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128482132410724567",
-      "postedAt": "2026-12-03T07:31:00"
+      "postedAt": "2026-12-03T07:31:00",
+      "epId": null
     },
     {
       "title": "@BAKERMACHADO",
@@ -51351,7 +51970,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-03T08:51:00"
+      "postedAt": "2026-12-03T08:51:00",
+      "epId": null
     },
     {
       "title": "The SEC's vote on whether to expel LSU, set for today, is now pushed to Monday.   Commissioner Greg Sankey will try to r",
@@ -51374,7 +51994,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128557380824863136",
-      "postedAt": "2026-12-03T12:30:00"
+      "postedAt": "2026-12-03T12:30:00",
+      "epId": null
     },
     {
       "title": "\ud83d\udd1a What ended the LSU-SEC standoff? \ud83d\udcfa Troy Aikman exits ESPN \ud83c\udfc8 \u2018The Onion\u2019 Holiday Bowl  Get your daily brief on the busi",
@@ -51397,7 +52018,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128844273202459097",
-      "postedAt": "2026-12-04T07:30:00"
+      "postedAt": "2026-12-04T07:30:00",
+      "epId": null
     },
     {
       "title": "\ud83d\udd1a What ended the LSU-SEC standoff? \ud83d\udcfa Troy Aikman exits ESPN \ud83c\udfc8 \u2018The Onion\u2019 Holiday Bowl  Get your daily brief on the busi",
@@ -51420,7 +52042,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dgh0MWLijWk",
-      "postedAt": "2026-12-04T07:30:00"
+      "postedAt": "2026-12-04T07:30:00",
+      "epId": null
     },
     {
       "title": "@BAKERMACHADO",
@@ -51443,7 +52066,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-04T09:08:00"
+      "postedAt": "2026-12-04T09:08:00",
+      "epId": null
     },
     {
       "title": "On Monday, LSU president Wade Rousse said he'd lost confidence in SEC commissioner Greg Sankey.  Three days later, the t",
@@ -51466,7 +52090,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128919514100404539",
-      "postedAt": "2026-12-04T12:29:00"
+      "postedAt": "2026-12-04T12:29:00",
+      "epId": null
     },
     {
       "title": "\ud83d\udcb0 Michigan\u2019s $24.7M goodbye \ud83c\udfc8 Big Ten blasts CFP committee \ud83c\udf7b Barstool bars shut down  Get your daily brief on the busine",
@@ -51489,7 +52114,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2129931180287905979",
-      "postedAt": "2026-12-07T07:29:00"
+      "postedAt": "2026-12-07T07:29:00",
+      "epId": null
     },
     {
       "title": "\ud83d\udcb0 Michigan\u2019s $24.7M goodbye \ud83c\udfc8 Big Ten blasts CFP committee \ud83c\udf7b Barstool bars shut down  Get your daily brief on the busine",
@@ -51512,7 +52138,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgpinRiEb3V",
-      "postedAt": "2026-12-07T07:30:00"
+      "postedAt": "2026-12-07T07:30:00",
+      "epId": null
     },
     {
       "title": "@BAKERMACHADO",
@@ -51535,7 +52162,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-07T08:50:00"
+      "postedAt": "2026-12-07T08:50:00",
+      "epId": null
     },
     {
       "title": "\"You gotta have thick skin in this position.\"  That was the CFP committee chair's take after defending national champion",
@@ -51558,7 +52186,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130006932614418505",
-      "postedAt": "2026-12-07T12:30:00"
+      "postedAt": "2026-12-07T12:30:00",
+      "epId": null
     },
     {
       "title": "\ud83c\udfc8 Bill Belichick\u2019s NFL return? \u26bd\ufe0f Jeff Bezos buys into Liverpool \ud83c\udfc0 President Trump gets Knicks ring  Get your daily brie",
@@ -51581,7 +52210,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130293568141168729",
-      "postedAt": "2026-12-08T07:29:00"
+      "postedAt": "2026-12-08T07:29:00",
+      "epId": null
     },
     {
       "title": "\ud83c\udfc8 Bill Belichick\u2019s NFL return? \u26bd\ufe0f Jeff Bezos buys into Liverpool \ud83c\udfc0 President Trump gets Knicks ring  Get your daily brie",
@@ -51604,7 +52234,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgsHX7aAhk6",
-      "postedAt": "2026-12-08T07:30:00"
+      "postedAt": "2026-12-08T07:30:00",
+      "epId": null
     },
     {
       "title": "@BAKERMACHADO",
@@ -51627,7 +52258,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-08T08:47:00"
+      "postedAt": "2026-12-08T08:47:00",
+      "epId": null
     },
     {
       "title": "Bill Belichick's UNC buyout dropped from $10 million to just $1 million.  Could he go back to the NFL?  We unpack the bu",
@@ -51650,7 +52282,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130369320064630872",
-      "postedAt": "2026-12-08T12:30:00"
+      "postedAt": "2026-12-08T12:30:00",
+      "epId": null
     },
     {
       "title": "\ud83c\udfc0 Lakers-Buss family feud ends? \ud83d\udcb0 Walmart heiress leads NBA Vegas bid \ud83c\udfc8 \u2018GTA\u2019 takes a bite out of the NFL  Get your dail",
@@ -51673,7 +52306,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130652433982398951",
-      "postedAt": "2026-12-09T07:15:00"
+      "postedAt": "2026-12-09T07:15:00",
+      "epId": null
     },
     {
       "title": "\ud83c\udfc0 Lakers-Buss family feud ends? \ud83d\udcb0 Walmart heiress leads NBA Vegas bid \ud83c\udfc8 \u2018GTA\u2019 takes a bite out of the NFL  Get your dail",
@@ -51696,7 +52330,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DguqbQWgpHf",
-      "postedAt": "2026-12-09T07:15:00"
+      "postedAt": "2026-12-09T07:15:00",
+      "epId": null
     },
     {
       "title": "",
@@ -51719,7 +52354,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-09T08:58:00"
+      "postedAt": "2026-12-09T08:58:00",
+      "epId": null
     },
     {
       "title": "$10.5 billion.  That's the expected valuation for an NBA team in Las Vegas, and Walmart heiress Nancy Walton Laurie lead",
@@ -51742,7 +52378,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130731705044734406",
-      "postedAt": "2026-12-09T12:30:00"
+      "postedAt": "2026-12-09T12:30:00",
+      "epId": null
     },
     {
       "title": "\ud83c\udfae Is \u2018GTA\u2019 a threat to sports? \u26be\ufe0f MLB back at the table \ud83c\udfc0 Jalen Brunson\u2019s big year  Get your daily brief on the business",
@@ -51765,7 +52402,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2131018344010858874",
-      "postedAt": "2026-12-10T07:29:00"
+      "postedAt": "2026-12-10T07:29:00",
+      "epId": null
     },
     {
       "title": "\ud83c\udfae Is \u2018GTA\u2019 a threat to sports? \u26be\ufe0f MLB back at the table \ud83c\udfc0 Jalen Brunson\u2019s big year  Get your daily brief on the business",
@@ -51788,7 +52426,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgxRAh0AhuN",
-      "postedAt": "2026-12-10T07:30:00"
+      "postedAt": "2026-12-10T07:30:00",
+      "epId": null
     },
     {
       "title": "",
@@ -51811,7 +52450,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-10T08:18:00"
+      "postedAt": "2026-12-10T08:18:00",
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.7",
@@ -51834,7 +52474,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.8",
@@ -51857,7 +52498,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.1 - Threads",
@@ -51880,7 +52522,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 11.30 - Threads",
@@ -51903,7 +52546,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.4 - Threads",
@@ -51926,7 +52570,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.2 - Threads",
@@ -51949,7 +52594,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.3 - Threads",
@@ -51972,7 +52618,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.9",
@@ -51995,7 +52642,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.1 - Threads",
@@ -52018,7 +52666,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.7",
@@ -52041,7 +52690,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.2 - Threads",
@@ -52064,7 +52714,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.3 - Threads",
@@ -52087,7 +52738,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.4 - Threads",
@@ -52110,7 +52762,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 11.30 - Threads",
@@ -52133,7 +52786,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.8",
@@ -52156,7 +52810,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     },
     {
       "title": "Copilot x FOST - 12.9",
@@ -52179,7 +52834,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "nylim_fosexplains": [
@@ -52344,7 +53000,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": null
     }
   ],
   "comcast_us_squash": [
@@ -52532,7 +53189,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2125634504765415473",
-      "postedAt": "2026-11-25T10:00:00"
+      "postedAt": "2026-11-25T10:00:00",
+      "epId": null
     },
     {
       "title": "Inside one of the most popular vintage sports apparel shops in NYC",
@@ -52555,7 +53213,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/5guaOI4cOjo",
-      "postedAt": "2026-11-25T12:00:00"
+      "postedAt": "2026-11-25T12:00:00",
+      "epId": null
     },
     {
       "title": "We take a look inside one of the most popular vintage sports apparel shops @mr.throwback in NYC, powered by @getspectrum",
@@ -52578,7 +53237,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLIAMwTtmA/",
-      "postedAt": "2026-11-25T12:03:00"
+      "postedAt": "2026-11-25T12:03:00",
+      "epId": null
     }
   ],
   "state_farm_football_q4": [
@@ -52603,7 +53263,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/FrdiLz0Admo",
-      "postedAt": "2026-11-25T10:53:00"
+      "postedAt": "2026-11-25T10:53:00",
+      "epId": "tuck_long"
     },
     {
       "title": "State Farm: Ahead of the Game Full Ep: Justin Tuck (pre-roll)",
@@ -52626,7 +53287,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the pressures of working o",
@@ -52649,7 +53311,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7712209053069479181",
-      "postedAt": "2026-11-25T15:30:00"
+      "postedAt": "2026-11-25T15:30:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the pressures of working o",
@@ -52672,7 +53335,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLZFPasLx4/",
-      "postedAt": "2026-11-25T15:33:00"
+      "postedAt": "2026-11-25T15:33:00",
+      "epId": "tuck_long"
     },
     {
       "title": "How the NFL helped prepare Justin Tuck for a post-career on Wall Street",
@@ -52695,7 +53359,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ElJ3YZmDqi0",
-      "postedAt": "2026-11-25T16:30:00"
+      "postedAt": "2026-11-25T16:30:00",
+      "epId": "tuck_long"
     },
     {
       "title": "\"I can guarantee you that adding an extra game is not going to be beneficial to the quality of life [after retirement].\"",
@@ -52718,7 +53383,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2125955466937159999",
-      "postedAt": "2026-11-26T09:10:00"
+      "postedAt": "2026-11-26T09:10:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the pressures of working o",
@@ -52741,7 +53407,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2126058663513399654",
-      "postedAt": "2026-11-26T16:01:00"
+      "postedAt": "2026-11-26T16:01:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild relationships when you\u2019re hot.\u201d",
@@ -52764,7 +53431,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2126364908371726396",
-      "postedAt": "2026-11-27T12:17:00"
+      "postedAt": "2026-11-27T12:17:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild relationships when you\u2019re hot.\u201d",
@@ -52787,7 +53455,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgQmHkwhf46/",
-      "postedAt": "2026-11-27T16:03:00"
+      "postedAt": "2026-11-27T16:03:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Justin Tuck shares his biggest lessons going from the NFL to Wall Street",
@@ -52810,7 +53479,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/x02RhKJvL8A",
-      "postedAt": "2026-11-27T17:30:00"
+      "postedAt": "2026-11-27T17:30:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild relationships when you\u2019re hot.\u201d",
@@ -52833,7 +53503,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7712904083744640270",
-      "postedAt": "2026-11-27T17:30:00"
+      "postedAt": "2026-11-27T17:30:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -52856,7 +53527,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2126443453202481432",
-      "postedAt": "2026-11-27T17:30:00"
+      "postedAt": "2026-11-27T17:30:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Justin Tuck's advises NFL players to \"build relationships when you're hot\"",
@@ -52879,7 +53551,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GrIJfzbGp5s",
-      "postedAt": "2026-11-27T17:30:00"
+      "postedAt": "2026-11-27T17:30:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -52902,7 +53575,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7713693351157009677",
-      "postedAt": "2026-11-29T15:30:00"
+      "postedAt": "2026-11-29T15:30:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -52925,7 +53599,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgV2nuBPFsv/",
-      "postedAt": "2026-11-29T17:03:00"
+      "postedAt": "2026-11-29T17:03:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -52948,7 +53623,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1664211292385121/",
-      "postedAt": "2026-12-01T15:00:00"
+      "postedAt": "2026-12-01T15:00:00",
+      "epId": "tuck_long"
     },
     {
       "title": "Inside Brandon Copeland\u2019s Post-NFL Money Playbook",
@@ -52971,7 +53647,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/_9Zmeg2-UBA",
-      "postedAt": "2026-12-04T17:00:00"
+      "postedAt": "2026-12-04T17:00:00",
+      "epId": "copeland_long"
     },
     {
       "title": "State Farm - Brandon Copeland Full Ep (pre-roll)",
@@ -52994,7 +53671,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null
+      "postedAt": null,
+      "epId": "copeland_long"
     },
     {
       "title": "Brandon Copeland shares what matters when everyone knows how much you make. \u201cIt takes reps with your money. Providing mo",
@@ -53017,7 +53695,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7715563284203719949",
-      "postedAt": "2026-12-04T18:00:00"
+      "postedAt": "2026-12-04T18:00:00",
+      "epId": "copeland_long"
     },
     {
       "title": "Brandon Copeland shares what matters when everyone knows how much you make.",
@@ -53040,7 +53719,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/LLPBdubqPLA",
-      "postedAt": "2026-12-04T18:00:00"
+      "postedAt": "2026-12-04T18:00:00",
+      "epId": "copeland_long"
     },
     {
       "title": "Brandon Copeland shares what matters when everyone knows how much you make.\u2060 \u2060 \u201cIt takes reps with your money. Providing",
@@ -53063,7 +53743,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dgi1iBAotLT/",
-      "postedAt": "2026-12-04T18:03:00"
+      "postedAt": "2026-12-04T18:03:00",
+      "epId": "copeland_long"
     },
     {
       "title": "What\u2019s the one financial mistake young athletes make? Brandon Copeland weighs in.",
@@ -53086,7 +53767,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/gqfPZHbxwA8",
-      "postedAt": "2026-12-06T17:00:00"
+      "postedAt": "2026-12-06T17:00:00",
+      "epId": "copeland_long"
     },
     {
       "title": "What\u2019s the one financial mistake young athletes make? Brandon Copeland weighs in. Presented by @State Farm  #nfl #footba",
@@ -53109,7 +53791,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7715565602953268494",
-      "postedAt": "2026-12-06T17:00:00"
+      "postedAt": "2026-12-06T17:00:00",
+      "epId": "copeland_long"
     },
     {
       "title": "What\u2019s the one financial mistake young athletes make? Brandon Copeland weighs in.\u2060 \u2060 Presented by @statefarm\u2060",
@@ -53132,7 +53815,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dgn_EY5PSgf/",
-      "postedAt": "2026-12-06T18:03:00"
+      "postedAt": "2026-12-06T18:03:00",
+      "epId": "copeland_long"
     },
     {
       "title": "What\u2019s the one financial mistake young athletes make? Brandon Copeland weighs in.  Presented by State Farm",
@@ -53155,7 +53839,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1671199151686335/",
-      "postedAt": "2026-12-07T10:52:00"
+      "postedAt": "2026-12-07T10:52:00",
+      "epId": "copeland_long"
     },
     {
       "title": "What\u2019s the one financial mistake young athletes make?  Brandon Copeland weighs in.  Presented by @StateFarm",
@@ -53178,7 +53863,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130075130013315365",
-      "postedAt": "2026-12-07T18:01:00"
+      "postedAt": "2026-12-07T18:01:00",
+      "epId": "copeland_long"
     },
     {
       "title": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at 4:01 p.m. ET. Here\u2019s",
@@ -53201,7 +53887,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7716593278740647181",
-      "postedAt": "2026-12-08T16:00:00"
+      "postedAt": "2026-12-08T16:00:00",
+      "epId": "copeland_long"
     },
     {
       "title": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money.",
@@ -53224,7 +53911,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hPQecnPLuSU",
-      "postedAt": "2026-12-08T16:00:00"
+      "postedAt": "2026-12-08T16:00:00",
+      "epId": "copeland_long"
     },
     {
       "title": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at 4:01 p.m. ET.   Here",
@@ -53247,7 +53935,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130407317883719858",
-      "postedAt": "2026-12-08T16:01:00"
+      "postedAt": "2026-12-08T16:01:00",
+      "epId": "copeland_long"
     },
     {
       "title": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at 4:01 p.m. ET. Here\u2019s",
@@ -53270,7 +53959,8 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dgs6n7MSLFD/",
-      "postedAt": "2026-12-08T16:01:00"
+      "postedAt": "2026-12-08T16:01:00",
+      "epId": "copeland_long"
     }
   ],
   "microsoft_fos_engineered_26_27": []
@@ -54037,6 +54727,496 @@ window.PULSE_STATE = {
       "date": "2026-10-30"
     }
   ]
+};
+
+window.CONTENT_CALENDAR = {
+  "plan": {
+    "version": 1,
+    "deliverables": []
+  },
+  "refs": {
+    "adp": {
+      "episodes": [
+        {
+          "id": "ep1",
+          "n": "Ep. 01",
+          "title": "Kim Ng on Building Competence"
+        },
+        {
+          "id": "ep2",
+          "n": "Ep. 02",
+          "title": "Inside the League of Legends Esports Ecosystem"
+        },
+        {
+          "id": "ep3",
+          "n": "Ep. 03",
+          "title": "Sarah Swanson on Women's Tennis at WTA"
+        },
+        {
+          "id": "ep4",
+          "n": "Ep. 04",
+          "title": "Inside Fastbreak AI's Schedule Engine"
+        }
+      ]
+    },
+    "etrade": {
+      "episodes": [
+        {
+          "id": "trailer",
+          "n": "Trailer",
+          "title": "Season 3 Trailer"
+        },
+        {
+          "id": "ep1",
+          "n": "Ep. 01",
+          "title": "Mike Repole on Sports Ownership"
+        },
+        {
+          "id": "ep2",
+          "n": "Ep. 02",
+          "title": "Jon Patricof on Athletes Unlimited"
+        },
+        {
+          "id": "ep3",
+          "n": "Ep. 03",
+          "title": "Leslie Osborne on Women's Soccer"
+        },
+        {
+          "id": "ep4",
+          "n": "Ep. 04",
+          "title": "Paul Rabil on PLL Ownership"
+        },
+        {
+          "id": "ep5",
+          "n": "Ep. 05",
+          "title": "Assia Grazioli-Venier on Women's Sports Investment"
+        },
+        {
+          "id": "ep6",
+          "n": "Ep. 06",
+          "title": "Allyson Felix on Women's Sports Investment"
+        },
+        {
+          "id": "ep7",
+          "n": "Ep. 07",
+          "title": "Brandon Marshall on the Athlete Media Empire"
+        },
+        {
+          "id": "ep8",
+          "n": "Ep. 08",
+          "title": "Dave Checketts on Sports Investing"
+        },
+        {
+          "id": "ep9",
+          "n": "Ep. 09",
+          "title": "Mark Cuban Explains The Business of Owning an NBA Team"
+        },
+        {
+          "id": "ep10",
+          "n": "Ep. 10",
+          "title": "Landon Donovan on Soccer in America"
+        },
+        {
+          "id": "ep11",
+          "n": "Ep. 11",
+          "title": "Midge Purce"
+        },
+        {
+          "id": "ep12",
+          "n": "Ep. 12",
+          "title": "Josh Childress"
+        },
+        {
+          "id": "ep13",
+          "n": "Ep. 13",
+          "title": "Arturo Lomeli"
+        },
+        {
+          "id": "ep14",
+          "n": "Ep. 14",
+          "title": "Marques Colston"
+        },
+        {
+          "id": "ep15",
+          "n": "Ep. 15",
+          "title": "Kerri Walsh Jennings"
+        },
+        {
+          "id": "ep16",
+          "n": "Ep. 16",
+          "title": "Drew Weatherford"
+        },
+        {
+          "id": "ep17",
+          "n": "Ep. 17",
+          "title": "Ryan Smith"
+        },
+        {
+          "id": "ep18",
+          "n": "Ep. 18",
+          "title": "Blake Griffin"
+        },
+        {
+          "id": "ep19",
+          "n": "Ep. 19",
+          "title": "Jeremy Bloom"
+        },
+        {
+          "id": "ep20",
+          "n": "Ep. 20",
+          "title": "Tracy McGrady"
+        },
+        {
+          "id": "ep21",
+          "n": "Ep. 21",
+          "title": "David Adelman"
+        }
+      ]
+    },
+    "spectrum": {
+      "episodes": [
+        {
+          "id": "nascar_ditl",
+          "n": "Part 01",
+          "title": "NASCAR \u2014 Day in the Life"
+        },
+        {
+          "id": "nascar_smb_highlight",
+          "n": "Part 02",
+          "title": "NASCAR \u2014 Small Business Highlight"
+        },
+        {
+          "id": "nascar_smb_cutdowns",
+          "n": "Part 03",
+          "title": "NASCAR \u2014 Small Business Cutdowns"
+        },
+        {
+          "id": "wc_smb_highlight",
+          "n": "Part 04",
+          "title": "World Cup \u2014 Small Business Highlight"
+        },
+        {
+          "id": "wc_smb_cutdowns",
+          "n": "Part 05",
+          "title": "World Cup \u2014 Small Business Cutdowns"
+        }
+      ]
+    },
+    "etrade_brandx": {
+      "episodes": []
+    },
+    "mm": {
+      "episodes": [
+        {
+          "id": "mm_original",
+          "n": "Part 01",
+          "title": "Morgan & Morgan"
+        },
+        {
+          "id": "case_study_redo",
+          "n": "Part 02",
+          "title": "The Case Study (Redo)"
+        }
+      ]
+    },
+    "sportclips": {
+      "episodes": [
+        {
+          "id": "mlb_minute",
+          "n": "Part 01",
+          "title": "MLB Minute"
+        },
+        {
+          "id": "off_the_pitch",
+          "n": "Part 02",
+          "title": "Off the Pitch"
+        }
+      ]
+    },
+    "onlocation": {
+      "episodes": [
+        {
+          "id": "explains",
+          "n": "Video",
+          "title": "FOS Explains: FIFA World Cup hospitality with On Location"
+        }
+      ]
+    },
+    "heineken": {
+      "episodes": [
+        {
+          "id": "editorial_fosn",
+          "n": "Video 1",
+          "title": "Editorial Video \u2014 FOS NEWS"
+        },
+        {
+          "id": "red_card_green_flag",
+          "n": "Video 2",
+          "title": "Red Card / Green Flag \u2014 FOS Main"
+        }
+      ]
+    },
+    "rbc_tst": {
+      "episodes": [
+        {
+          "id": "oreilly",
+          "n": "Bucket 01",
+          "title": "Heather O'Reilly \u2014 Longform + Cutdowns"
+        },
+        {
+          "id": "ditl_cabana",
+          "n": "Bucket 02",
+          "title": "Day in the Life + Cabana"
+        },
+        {
+          "id": "panel_event",
+          "n": "Bucket 03",
+          "title": "Panel & Event Coverage"
+        }
+      ]
+    },
+    "thrivent": {
+      "episodes": []
+    },
+    "betmgm": {
+      "episodes": [
+        {
+          "id": "fos_explains",
+          "n": "Part 01",
+          "title": "FOS Explains \u2014 Full Ep + Cutdown"
+        },
+        {
+          "id": "native_social",
+          "n": "Part 02",
+          "title": "Native Social"
+        }
+      ]
+    },
+    "state_farm": {
+      "episodes": []
+    },
+    "microsoft": {
+      "episodes": []
+    },
+    "prudential": {
+      "episodes": []
+    },
+    "betmgm_brandx": {
+      "episodes": []
+    },
+    "att_brandx": {
+      "episodes": []
+    },
+    "ally_nwsl": {
+      "episodes": []
+    },
+    "dow_lpga_impact_award": {
+      "episodes": []
+    },
+    "ehp_avp": {
+      "episodes": []
+    },
+    "threem": {
+      "episodes": [
+        {
+          "id": "engineered",
+          "n": "Part 01",
+          "title": "FOS Engineered + Cutdowns"
+        },
+        {
+          "id": "ditl",
+          "n": "Part 02",
+          "title": "DITL \u2014 Day in the Life"
+        },
+        {
+          "id": "static",
+          "n": "Part 03",
+          "title": "2 Static Posts"
+        }
+      ]
+    },
+    "apollo_gloabl_brandx": {
+      "episodes": []
+    },
+    "ssim_wnba_allstar_event": {
+      "episodes": []
+    },
+    "ubs_huddleinthehamptons": {
+      "episodes": []
+    },
+    "huntington_bank_2026": {
+      "episodes": [
+        {
+          "id": "preston_stout",
+          "n": "Video 1",
+          "title": "Preston Stout Interview"
+        },
+        {
+          "id": "ditl",
+          "n": "Video 2",
+          "title": "Day in the Life"
+        },
+        {
+          "id": "fos_news",
+          "n": "Video 3",
+          "title": "FOS News Video"
+        },
+        {
+          "id": "correspondent",
+          "n": "Video 4",
+          "title": "Correspondent-Led Social Video"
+        }
+      ]
+    },
+    "next_league_future_of_sports": {
+      "episodes": []
+    },
+    "accenture_external_creator": {
+      "episodes": []
+    },
+    "daktronics_stadiumstatus": {
+      "episodes": []
+    },
+    "whirlpool_pll_stadium_status": {
+      "episodes": []
+    },
+    "orlando_health_brandx": {
+      "episodes": []
+    },
+    "next_league_brandx": {
+      "episodes": []
+    },
+    "state_street": {
+      "episodes": [
+        {
+          "id": "from_here_to_there",
+          "n": "Series 1",
+          "title": "From Here to There"
+        },
+        {
+          "id": "come_up",
+          "n": "Series 2",
+          "title": "The Come Up"
+        },
+        {
+          "id": "coach_of_the_year",
+          "n": "Series 3",
+          "title": "Coach of the Year"
+        }
+      ]
+    },
+    "just_ingredients_2026": {
+      "episodes": [
+        {
+          "id": "bb_static",
+          "n": "Static",
+          "title": "Breaking Barriers \u2014 Karlyn Pickens"
+        },
+        {
+          "id": "bb_video",
+          "n": "Video",
+          "title": "Breaking Barriers \u2014 Dearica Hamby"
+        },
+        {
+          "id": "cu_static",
+          "n": "Static",
+          "title": "The Come Up \u2014 AJ Green & Reed Blankenship"
+        },
+        {
+          "id": "cu_video",
+          "n": "Video",
+          "title": "The Come Up \u2014 McAvoy, Stafford, Smith"
+        }
+      ]
+    },
+    "jlab_thecomeup": {
+      "episodes": []
+    },
+    "heinz_stadiumeats": {
+      "episodes": []
+    },
+    "pwc_formula1": {
+      "episodes": []
+    },
+    "zoom_fosexplains_mlb": {
+      "episodes": []
+    },
+    "sportradar_brandx": {
+      "episodes": []
+    },
+    "stifel_fostonight": {
+      "episodes": []
+    },
+    "microsoft_copilot": {
+      "episodes": []
+    },
+    "nylim_fosexplains": {
+      "episodes": [
+        {
+          "id": "full_episode",
+          "n": "Full Episode",
+          "title": "How NIL Deals Really Work"
+        },
+        {
+          "id": "cutdown",
+          "n": "Cutdown",
+          "title": "How does an NIL deal come together?"
+        }
+      ]
+    },
+    "nwsl_championship_brandx": {
+      "episodes": []
+    },
+    "comcast_us_squash": {
+      "episodes": []
+    },
+    "spectrum_fueling_dreams": {
+      "episodes": []
+    },
+    "state_farm_football_q4": {
+      "episodes": [
+        {
+          "id": "tuck_long",
+          "n": "Ep 01",
+          "title": "How Justin Tuck Went From the New York Giants to Goldman Sachs"
+        },
+        {
+          "id": "copeland_long",
+          "n": "Ep 02",
+          "title": "Brandon Copeland"
+        },
+        {
+          "id": "cook_added",
+          "n": "Added Value",
+          "title": "Kristyn Cook \u2014 Added Value Episode + Cutdown"
+        }
+      ]
+    },
+    "microsoft_fos_engineered_26_27": {
+      "episodes": [
+        {
+          "id": "ep1",
+          "n": "Ep 01",
+          "title": "FOS Engineered - Formula 1 (part 1)"
+        },
+        {
+          "id": "ep2",
+          "n": "Ep 02",
+          "title": "FOS Engineered - NFL"
+        },
+        {
+          "id": "ep3",
+          "n": "Ep 03",
+          "title": "FOS Engineered - Formula 1 (part 2)"
+        },
+        {
+          "id": "ep4",
+          "n": "Ep 04",
+          "title": "FOS Engineered - Premier League"
+        }
+      ]
+    }
+  }
 };
 
 window.DATA_ARCHIVE = [
