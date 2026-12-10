@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-10T08:34:17Z";
+window.LAST_REFRESHED = "2026-12-10T09:51:28Z";
 
 
 
@@ -7370,18 +7370,18 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 3408669,
+      "delivered": 3766074,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 7549.84,
+      "delivered": 8839.84,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 1.98,
-    "cpm": 2.45,
+    "er": 1.79,
+    "cpm": 2.58,
     "episodes": 0,
     "posts": 68,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
@@ -7568,8 +7568,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 74% of goal (10.6M of 14.3M) with 21 days left.",
-        "body": "At the current rate the campaign will fall ~3.8M impressions short of the 14.3M goal. Need to deliver 521K impr/day (1.5\u00d7 the current 340K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 81% of goal (11.7M of 14.3M) with 21 days left.",
+        "body": "At the current rate the campaign will fall ~2.7M impressions short of the 14.3M goal. Need to deliver 504K impr/day (1.3\u00d7 the current 376K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Microsoft Copilot \u00b7 Pacing"
       }
     ],
@@ -7597,10 +7597,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 2,
-        "lastUpdated": "2026-12-09",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-10",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 252209,
+          "delivered": 386450,
           "goal": 5000000
         }
       },
@@ -7611,10 +7611,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-07",
-        "staleDays": 3,
+        "lastUpdated": "2026-12-10",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 550000,
+          "delivered": 759640,
           "goal": 2000000
         }
       },
@@ -7695,10 +7695,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-09",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-10",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 21188,
+          "delivered": 25845,
           "goal": 125000
         }
       },
@@ -7737,10 +7737,10 @@ window.CAMPAIGNS = [
         "kpi": "audio",
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-09",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-10",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 39231,
+          "delivered": 48098,
           "goal": 300000
         }
       }
@@ -7762,7 +7762,7 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 802209,
+        "impressions": 1146090,
         "engagements": null,
         "er": null
       },
@@ -7772,7 +7772,7 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": 7,
         "countMode": "episodes",
-        "impressions": 31628,
+        "impressions": 36285,
         "engagements": null,
         "er": null
       },
@@ -7782,7 +7782,7 @@ window.CAMPAIGNS = [
         "metric": "Ad Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 39231,
+        "impressions": 48098,
         "engagements": null,
         "er": null
       },
@@ -9343,8 +9343,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 74% of goal (10.6M of 14.3M) with 21 days left.",
-    "body": "At the current rate the campaign will fall ~3.8M impressions short of the 14.3M goal. Need to deliver 521K impr/day (1.5\u00d7 the current 340K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 81% of goal (11.7M of 14.3M) with 21 days left.",
+    "body": "At the current rate the campaign will fall ~2.7M impressions short of the 14.3M goal. Need to deliver 504K impr/day (1.3\u00d7 the current 376K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Microsoft Copilot \u00b7 Pacing",
     "campaignId": "microsoft_copilot",
     "campaignPartner": "Microsoft Copilot"
