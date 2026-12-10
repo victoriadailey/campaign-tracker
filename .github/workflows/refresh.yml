@@ -1,22 +1,22 @@
 name: Refresh Pulse dashboard
 
-# Three trigger modes:
-#   1. Once daily (~7am ET) — keeps MS API data current without anyone clicking.
-#                          Kept to 1×/day to minimize Netlify deploys (each push
-#                          to main is a production deploy); the team uses the
-#                          "Refresh now" button for an immediate intraday pull.
+# Two trigger modes (data-driven only — no daily schedule):
+#   1. push to tests/fixtures/ or config/campaigns.yaml — fires automatically
+#                                right after a CSV upload or campaign edit lands.
+#                                This is the normal path.
 #   2. workflow_dispatch — fired by the "Refresh now" button on the dashboard
-#                          (via netlify/functions/refresh-now.js)
-#   3. push to tests/fixtures/ or config/campaigns.yaml — fires automatically
-#                                right after a CSV upload or campaign edit lands
+#                          (via netlify/functions/refresh-now.js), or run by hand.
+#
+# No scheduled cron: the Measure Studio API is retired (MS data now arrives as a
+# CSV upload), so there was nothing for a daily pull to refresh — it only spent
+# a ~15-credit Netlify deploy each morning. The dashboard now updates only when
+# new data is uploaded (or someone clicks "Refresh now").
 #
 # Concurrency is set so two refreshes can't run simultaneously and stomp on
 # each other's commit.
 
 on:
-  schedule:
-    - cron: '0 11 * * *'        # once daily ~7am ET — keeps Netlify deploys low; team hits "Refresh now" for intraday pulls
-  workflow_dispatch:             # "Refresh now" button
+  workflow_dispatch:             # "Refresh now" button / manual run
   push:
     paths:
       - 'tests/fixtures/**'      # CSV upload landed → rebuild immediately
