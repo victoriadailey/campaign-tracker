@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-10T19:46:57Z";
+window.LAST_REFRESHED = "2026-12-10T20:04:02Z";
 
 
 
@@ -7375,20 +7375,20 @@ window.CAMPAIGNS = [
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
-      "delivered": 4159514,
+      "delivered": 4245221,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 10444.54,
+      "delivered": 10744.54,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
-    "er": 2.86,
-    "cpm": 2.75,
+    "er": 2.8,
+    "cpm": 2.78,
     "episodes": 0,
-    "posts": 75,
+    "posts": 77,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 414752,
     "goalMetric": "impressions",
@@ -7678,7 +7678,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-10",
         "staleDays": 0,
         "impressions": {
-          "delivered": 386450,
+          "delivered": 456569,
           "goal": 5000000
         }
       },
@@ -7748,7 +7748,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-10",
         "staleDays": 0,
         "impressions": {
-          "delivered": 13240,
+          "delivered": 14638,
           "goal": 50000
         }
       },
@@ -7786,11 +7786,11 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "kpi": null,
         "inTotal": true,
-        "posts": 7,
+        "posts": 9,
         "lastUpdated": null,
         "staleDays": null,
         "impressions": {
-          "delivered": 31275,
+          "delivered": 42554,
           "goal": 177440
         }
       },
@@ -7818,7 +7818,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-10",
         "staleDays": 0,
         "impressions": {
-          "delivered": 48098,
+          "delivered": 51009,
           "goal": 300000
         }
       }
@@ -7840,7 +7840,7 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 1162536,
+        "impressions": 1232655,
         "engagements": null,
         "er": null
       },
@@ -7848,9 +7848,9 @@ window.CAMPAIGNS = [
         "placement": "Podcast Distribution",
         "channelsLabel": "Podcast Platforms / FOS Website",
         "metric": "Impression",
-        "count": 7,
+        "count": 9,
         "countMode": "episodes",
-        "impressions": 39085,
+        "impressions": 40483,
         "engagements": null,
         "er": null
       },
@@ -7860,7 +7860,7 @@ window.CAMPAIGNS = [
         "metric": "Ad Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 48098,
+        "impressions": 51009,
         "engagements": null,
         "er": null
       },
@@ -7868,14 +7868,14 @@ window.CAMPAIGNS = [
         "placement": "Intro & Outro Brand Mention",
         "channelsLabel": "Podcast Platforms",
         "metric": "Download/Stream",
-        "count": 7,
+        "count": 9,
         "countMode": "episodes",
-        "impressions": 31275,
+        "impressions": 42554,
         "engagements": null,
         "er": null
       }
     ],
-    "placements": 75,
+    "placements": 77,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-12-10T15:52:42Z"
