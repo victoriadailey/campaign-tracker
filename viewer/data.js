@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-10T17:35:55Z";
+window.LAST_REFRESHED = "2026-12-10T17:57:03Z";
 
 
 
@@ -54732,7 +54732,325 @@ window.PULSE_STATE = {
 window.CONTENT_CALENDAR = {
   "plan": {
     "version": 1,
-    "deliverables": []
+    "deliverables": [
+      {
+        "id": "d_seed1",
+        "campaignId": "spectrum_fueling_dreams",
+        "episodeId": null,
+        "title": "Spectrum video 2",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed1",
+            "platform": null,
+            "date": "2026-12-10",
+            "time": null,
+            "status": "tentative",
+            "distribution": null,
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-10",
+            "history": [],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_seed2",
+        "campaignId": "spectrum_fueling_dreams",
+        "episodeId": null,
+        "title": "Spectrum video 3",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed2",
+            "platform": null,
+            "date": "2026-12-16",
+            "time": null,
+            "status": "tentative",
+            "distribution": null,
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-16",
+            "history": [],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_seed3",
+        "campaignId": "huntington_bank_2026",
+        "episodeId": null,
+        "title": "Huntington Bank correspondent-led video",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed3",
+            "platform": null,
+            "date": null,
+            "time": null,
+            "status": "tbd",
+            "distribution": null,
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": null,
+            "history": [],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_seed4",
+        "campaignId": "state_street",
+        "episodeId": null,
+        "title": "From Here to There \u2014 Sandy Brondello cutdown 1",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed4",
+            "platform": null,
+            "date": "2026-12-10",
+            "time": null,
+            "status": "confirmed",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-10",
+            "history": [
+              {
+                "at": "2026-12-10T17:50:47.749Z",
+                "kind": "status",
+                "fromDate": "2026-12-10",
+                "toDate": "2026-12-10",
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tentative",
+                "toStatus": "confirmed",
+                "reason": null,
+                "note": null
+              }
+            ],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_seed5",
+        "campaignId": "state_street",
+        "episodeId": null,
+        "title": "From Here to There \u2014 Sandy Brondello cutdown 2",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed5",
+            "platform": null,
+            "date": "2026-12-11",
+            "time": null,
+            "status": "confirmed",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-11",
+            "history": [
+              {
+                "at": "2026-12-10T17:51:06.799Z",
+                "kind": "status",
+                "fromDate": "2026-12-11",
+                "toDate": "2026-12-11",
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tentative",
+                "toStatus": "confirmed",
+                "reason": null,
+                "note": null
+              }
+            ],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_seed6",
+        "campaignId": "microsoft_fos_engineered_26_27",
+        "episodeId": "ep1",
+        "title": "FOS Engineered \u2014 F1",
+        "format": null,
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed6",
+            "platform": "YouTube",
+            "date": "2026-12-10",
+            "time": null,
+            "status": "tentative",
+            "distribution": "paid",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-10",
+            "history": [],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          },
+          {
+            "id": "i_mxhuq9x00rdez",
+            "platform": "YouTube",
+            "date": null,
+            "time": null,
+            "status": "tbd",
+            "distribution": null,
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": null,
+            "history": [],
+            "createdAt": "2026-12-10T17:49:26.853Z"
+          }
+        ]
+      },
+      {
+        "id": "d_seed7",
+        "campaignId": "microsoft_fos_engineered_26_27",
+        "episodeId": "ep2",
+        "title": "FOS Engineered \u2014 NFL",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed7",
+            "platform": "YouTube",
+            "date": "2026-12-24",
+            "time": null,
+            "status": "tentative",
+            "distribution": "paid",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-21",
+            "history": [
+              {
+                "at": "2026-12-10T17:51:38.907Z",
+                "kind": "date",
+                "fromDate": "2026-12-21",
+                "toDate": "2026-12-24",
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tentative",
+                "toStatus": "tentative",
+                "reason": null,
+                "note": null
+              }
+            ],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_seed8",
+        "campaignId": "heinz_stadiumeats",
+        "episodeId": null,
+        "title": "Heinz LA video 1",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed8",
+            "platform": null,
+            "date": null,
+            "time": null,
+            "status": "tbd",
+            "distribution": null,
+            "actualDate": null,
+            "postUrl": null,
+            "note": "Targeting December \u2014 no date yet",
+            "originalDate": null,
+            "history": [],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_seed9",
+        "campaignId": "heinz_stadiumeats",
+        "episodeId": null,
+        "title": "Heinz LA video 2",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T12:00:00.000Z",
+        "instances": [
+          {
+            "id": "i_seed9",
+            "platform": null,
+            "date": null,
+            "time": null,
+            "status": "tbd",
+            "distribution": null,
+            "actualDate": null,
+            "postUrl": null,
+            "note": "Targeting December \u2014 no date yet",
+            "originalDate": null,
+            "history": [],
+            "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_mxhure343omo2",
+        "campaignId": "microsoft_fos_engineered_26_27",
+        "episodeId": null,
+        "title": "FOS Engineered Cutdowns",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-10T17:50:18.853Z",
+        "instances": [
+          {
+            "id": "i_mxhure341gxfe",
+            "platform": "Instagram",
+            "date": "2026-12-10",
+            "time": null,
+            "status": "tentative",
+            "distribution": "paid",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-10",
+            "history": [],
+            "createdAt": "2026-12-10T17:50:18.853Z"
+          },
+          {
+            "id": "i_mxhure342xp2d",
+            "platform": "YouTube",
+            "date": "2026-12-10",
+            "time": null,
+            "status": "tentative",
+            "distribution": "paid",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-10",
+            "history": [],
+            "createdAt": "2026-12-10T17:50:18.853Z"
+          }
+        ]
+      }
+    ]
   },
   "refs": {
     "adp": {
