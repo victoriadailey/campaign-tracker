@@ -1,6 +1,7 @@
 # FOS Campaign Tracker — campaign config
 # Edit and run: python -m app.viewer.refresh
 # (benchmarks live in config/benchmarks_campaigns.csv; edit this file's comments to force a refresh).
+# Content Calendar plan lives in config/content_calendar.json (see docs/CONTENT_CALENDAR.md); refresh snapshots it into data.js.
 # A campaign can set `benchmark_names: ["<name in the benchmark sheet>", ...]` to make
 # those Benchmarks-tab rows link to its page.
 

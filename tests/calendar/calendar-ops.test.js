@@ -1,0 +1,202 @@
+// Runs under Node (`node --test tests/calendar/`) AND under macOS's built-in JavaScript
+// engine, so it works on machines without Node (run from the repo root):
+//   osascript -l JavaScript tests/calendar/calendar-ops.test.js
+const IS_NODE = typeof module === 'object' && typeof require === 'function';
+let C;
+if (IS_NODE) {
+  C = require('../../viewer/calendar-ops.js');
+} else {
+  ObjC.import('Foundation');
+  const root = ObjC.unwrap($.NSFileManager.defaultManager.currentDirectoryPath);
+  const src = ObjC.unwrap($.NSString.stringWithContentsOfFileEncodingError(root + '/viewer/calendar-ops.js', 4, null));
+  C = (new Function(src + '\n; return this.CalendarOps;')).call({});
+}
+const deepEq = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const assert = {
+  equal(a, b, m) { if (a !== b) throw new Error((m || 'equal') + ': expected ' + JSON.stringify(b) + ' got ' + JSON.stringify(a)); },
+  deepEqual(a, b) { if (!deepEq(a, b)) throw new Error('deepEqual: expected ' + JSON.stringify(b) + ' got ' + JSON.stringify(a)); },
+  throws(fn, re) { let err; try { fn(); } catch (e) { err = e; } if (!err) throw new Error('expected throw'); if (re && !re.test(err.message)) throw new Error('wrong error: ' + err.message); },
+};
+const results = { pass: 0, fail: 0 };
+const test = IS_NODE ? require('node:test') : (name, fn) => {
+  try { fn(); results.pass++; console.log('ok   - ' + name); }
+  catch (e) { results.fail++; console.log('FAIL - ' + name + ' :: ' + e.message); }
+};
+
+const campaigns = [
+  { id: 'ss', partner: 'State Street', series: 'From Here to There', lifecycle: 'active' },
+  { id: 'ji', partner: 'Just Ingredients', series: 'Multiple Franchises', lifecycle: 'active' },
+  { id: 'old', partner: 'Old Co', series: 'Done', lifecycle: 'wrapped' },
+];
+const refs = { ss: { episodes: [{ id: 'ep1', n: 'Ep. 01', title: 'Olivia Miles' }] } };
+const NOW = '2026-12-10T12:00:00Z';
+const add = (plan, op) => C.applyOp(plan, op, NOW);
+const inst = (plan) => plan.deliverables.reduce((a, d) => a.concat(d.instances), []);
+const last = (arr) => arr[arr.length - 1];
+
+test('add content without a date → TBD, no date, queued', () => {
+  const p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'Cutdown A', format: 'Video',
+    instances: [{ platform: 'Instagram' }, { platform: 'TikTok' }] });
+  assert.equal(p.deliverables.length, 1);
+  assert.equal(inst(p).length, 2);
+  for (const i of inst(p)) { assert.equal(i.status, 'tbd'); assert.equal(i.date, null); }
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(items.filter(C.isQueued).length, 2);
+});
+
+test('status and date are separate: a date does not imply confirmed', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'X', instances: [{ platform: 'X' }] });
+  const id = inst(p)[0].id;
+  p = add(p, { type: 'updateInstance', id, patch: { date: '2026-12-14' } });
+  assert.equal(inst(p)[0].status, 'tentative');           // assigned a date → tentative, never confirmed
+  p = add(p, { type: 'updateInstance', id, patch: { status: 'confirmed' } });
+  assert.equal(inst(p)[0].status, 'confirmed');
+  assert.equal(inst(p)[0].date, '2026-12-14');
+});
+
+test('move to another date keeps history: original, previous, new, reason, when', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'X', instances: [{ platform: 'X', date: '2026-12-14', status: 'confirmed' }] });
+  const id = inst(p)[0].id;
+  p = C.applyOp(p, { type: 'updateInstance', id, patch: { date: '2026-12-21' }, reason: 'client_delay' }, '2026-12-11T09:00:00Z');
+  p = C.applyOp(p, { type: 'updateInstance', id, patch: { date: '2026-12-28' }, reason: 'creative_revisions', reasonNote: 'new cut' }, '2026-12-12T09:00:00Z');
+  const i = inst(p)[0];
+  assert.equal(i.originalDate, '2026-12-14');
+  assert.equal(i.history.length, 2);
+  assert.deepEqual([i.history[0].fromDate, i.history[0].toDate, i.history[0].reason, i.history[0].at], ['2026-12-14', '2026-12-21', 'client_delay', '2026-12-11T09:00:00Z']);
+  assert.deepEqual([i.history[1].fromDate, i.history[1].toDate, i.history[1].note], ['2026-12-21', '2026-12-28', 'new cut']);
+  assert.equal(i.date, '2026-12-28');
+});
+
+test('move back to TBD clears date, keeps original + history, lands in queue', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'X', instances: [{ platform: 'X', date: '2026-12-14', status: 'confirmed' }] });
+  const id = inst(p)[0].id;
+  p = add(p, { type: 'updateInstance', id, patch: { status: 'tbd', date: null }, reason: 'other' });
+  const i = inst(p)[0];
+  assert.equal(i.status, 'tbd'); assert.equal(i.date, null); assert.equal(i.time, null);
+  assert.equal(i.originalDate, '2026-12-14');
+  assert.equal(last(i.history).fromDate, '2026-12-14'); assert.equal(last(i.history).toDate, null);
+  assert.equal(C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs }).filter(C.isQueued).length, 1);
+});
+
+test('clearing the date on a confirmed item sends it to TBD', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'X', instances: [{ platform: 'X', date: '2026-12-14', status: 'confirmed' }] });
+  p = add(p, { type: 'updateInstance', id: inst(p)[0].id, patch: { date: null } });
+  assert.equal(inst(p)[0].status, 'tbd');
+});
+
+test('on hold keeps its date and stays out of upcoming/confirmed counts', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'X', instances: [{ platform: 'X', date: '2026-12-14', status: 'confirmed' }] });
+  p = add(p, { type: 'updateInstance', id: inst(p)[0].id, patch: { status: 'on_hold' } });
+  assert.equal(inst(p)[0].date, '2026-12-14');
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  const m = C.metrics(items, '2026-12-01', '2026-12-31', '2026-12-10');
+  assert.equal(m.onHold, 1); assert.equal(m.upcoming, 0); assert.equal(m.confirmed, 0);
+});
+
+test('publishing requires an actual date, kept separate from the scheduled date', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'X', instances: [{ platform: 'X' }] });
+  const id = inst(p)[0].id;
+  assert.throws(() => add(p, { type: 'updateInstance', id, patch: { status: 'published' } }), /actual publication date/);
+  p = add(p, { type: 'updateInstance', id, patch: { date: '2026-12-14', status: 'confirmed' } });
+  p = add(p, { type: 'updateInstance', id, patch: { status: 'published', actualDate: '2026-12-15' } });
+  const i = inst(p)[0];
+  assert.equal(i.date, '2026-12-14'); assert.equal(i.actualDate, '2026-12-15');
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(items[0].date, '2026-12-15');             // calendar position = when it actually went live
+});
+
+test('past-dated unpublished content is flagged past-due, never counted as published', () => {
+  const p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'X', instances: [{ platform: 'X', date: '2026-12-01', status: 'confirmed' }] });
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(C.isPastDue(items[0], '2026-12-10'), true);
+  const m = C.metrics(items, '2026-12-01', '2026-12-31', '2026-12-10');
+  assert.equal(m.published, 0); assert.equal(m.pastDue, 1); assert.equal(m.upcoming, 0);
+});
+
+test('one deliverable on three platforms is ONE deliverable with three instances', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', episodeId: 'ep1', title: 'Olivia Miles', instances: [{ platform: 'Instagram', date: '2026-12-14' }] });
+  const did = p.deliverables[0].id;
+  p = add(p, { type: 'addInstance', deliverableId: did, instance: { platform: 'TikTok', date: '2026-12-15' } });
+  p = add(p, { type: 'addInstance', deliverableId: did, instance: { platform: 'LinkedIn' } });
+  assert.equal(p.deliverables.length, 1);
+  assert.equal(inst(p).length, 3);
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(new Set(items.map(i => i.deliverableKey)).size, 1);
+  assert.equal(new Set(items.map(i => i.deliverableId)).size, 1);
+  assert.equal(items[0].episodeLabel, 'Ep. 01 — Olivia Miles');
+});
+
+test('measured posts group with planned instances under the same episode deliverable (no duplicate)', () => {
+  const p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', episodeId: 'ep1', title: 'Olivia Miles', instances: [{ platform: 'TikTok', date: '2026-12-20' }] });
+  const posts = { ss: [{ title: 'Olivia clip', platform: 'Instagram', distKind: 'organic+boosted', postedAt: '2026-12-05T09:00:00-08:00', url: 'https://i/1', epId: 'ep1' }] };
+  const items = C.buildItems({ campaigns, postsByCampaign: posts, plan: p, refs });
+  assert.equal(items.length, 2);
+  assert.equal(new Set(items.map(i => i.deliverableKey)).size, 1);
+});
+
+test('a planned instance linked by URL replaces the measured post (no double count)', () => {
+  const p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'Clip', instances: [{ platform: 'Instagram', date: '2026-12-05', status: 'published', actualDate: '2026-12-05', postUrl: 'https://i/1' }] });
+  const posts = { ss: [{ title: 'Clip', platform: 'Instagram', distKind: 'organic', postedAt: '2026-12-05T09:00:00-08:00', url: 'https://i/1' }] };
+  const items = C.buildItems({ campaigns, postsByCampaign: posts, plan: p, refs });
+  assert.equal(items.length, 1);
+  assert.equal(C.metrics(items, '2026-12-01', '2026-12-31', '2026-12-10').published, 1);
+});
+
+test('published metric counts only actually-published (measured + manually marked); TBD/tentative/canceled excluded', () => {
+  let p = C.emptyPlan();
+  p = add(p, { type: 'addDeliverable', campaignId: 'ss', title: 'A', instances: [
+    { platform: 'X', date: '2026-12-20', status: 'confirmed' },
+    { platform: 'TikTok', date: '2026-12-21', status: 'tentative' },
+    { platform: 'Facebook' },                                                // TBD
+    { platform: 'LinkedIn', date: '2026-12-22', status: 'confirmed' },
+    { platform: 'Instagram', date: '2026-12-02', status: 'published', actualDate: '2026-12-03' },
+  ] });
+  p = add(p, { type: 'updateInstance', id: p.deliverables[0].instances[3].id, patch: { status: 'canceled' } });
+  const posts = { ss: [{ title: 'Live', platform: 'YouTube Shorts', distKind: 'organic+boosted', postedAt: '2026-12-04T10:00:00-08:00', url: 'u1' },
+                       { title: 'Ads line', platform: 'YouTube Pre-roll', distKind: 'paid', postedAt: '2026-12-04T10:00:00-08:00', url: 'u2' }],
+                 old: [{ title: 'wrapped', platform: 'X', distKind: 'organic', postedAt: '2026-12-04T10:00:00-08:00', url: 'u3' }] };
+  const items = C.buildItems({ campaigns, postsByCampaign: posts, plan: p, refs });
+  const m = C.metrics(items, '2026-12-01', '2026-12-31', '2026-12-10');
+  assert.equal(m.published, 2);        // Instagram (manual) + YouTube Shorts (measured); pre-roll + wrapped campaign excluded
+  assert.equal(m.confirmed, 1); assert.equal(m.tentative, 1); assert.equal(m.unscheduled, 1); assert.equal(m.upcoming, 2);
+  assert.equal(m.clients, 1); assert.equal(m.campaigns, 1);
+  assert.equal(items.filter(i => i.title === 'Live')[0].platform, 'YouTube');
+});
+
+test('filters combine (multiple clients + platforms + status) and canceled is hidden by default', () => {
+  let p = C.emptyPlan();
+  p = add(p, { type: 'addDeliverable', campaignId: 'ss', title: 'A', instances: [{ platform: 'X', date: '2026-12-20' }, { platform: 'TikTok', date: '2026-12-20' }] });
+  p = add(p, { type: 'addDeliverable', campaignId: 'ji', title: 'B', instances: [{ platform: 'X', date: '2026-12-20', status: 'confirmed' }, { platform: 'Instagram', date: '2026-12-20' }] });
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  const f = Object.assign(C.emptyFilters(), { clients: ['State Street', 'Just Ingredients'], platforms: ['X', 'Instagram'] });
+  assert.equal(C.applyFilters(items, f).length, 3);
+  assert.equal(C.applyFilters(items, Object.assign({}, f, { statuses: ['confirmed'] })).length, 1);
+  assert.equal(C.applyFilters(items, Object.assign(C.emptyFilters(), { q: 'b x' })).length, 1);
+  assert.equal(C.applyFilters(items, C.emptyFilters()).length, 4);
+});
+
+test('invariants: TBD never has a date; invalid dates rejected; ops do not mutate input', () => {
+  const p0 = C.emptyPlan();
+  const p1 = add(p0, { type: 'addDeliverable', campaignId: 'ss', title: 'A', instances: [{ platform: 'X', date: '2026-12-20', status: 'tbd' }] });
+  assert.equal(p0.deliverables.length, 0);
+  assert.equal(inst(p1)[0].date, null);
+  assert.throws(() => add(p1, { type: 'updateInstance', id: inst(p1)[0].id, patch: { date: '2026-13-45' } }), /Invalid date/);
+  assert.throws(() => add(p1, { type: 'updateInstance', id: 'nope', patch: {} }), /not found/);
+  assert.throws(() => add(p1, { type: 'bogus' }), /Unknown op/);
+});
+
+test('date helpers: no timezone drift; month/week math', () => {
+  assert.equal(C.addDays('2026-12-31', 1), '2027-01-01');
+  assert.equal(C.startOfWeek('2026-12-10'), '2026-12-06');
+  assert.equal(C.endOfMonth('2026-02-10'), '2026-02-28');
+  assert.equal(C.addMonths('2026-12-10', 1), '2027-01-01');
+  assert.equal(C.fmtTime('13:05'), '1:05 PM');
+});
+
+test('client colours are stable and distinct', () => {
+  const a = C.clientColors(campaigns), b = C.clientColors(campaigns.slice().reverse());
+  assert.deepEqual(a, b);
+  assert.equal(new Set(Object.values(a)).size, Object.keys(a).length);
+});
+
+if (!IS_NODE) console.log('\n' + results.pass + ' passed, ' + results.fail + ' failed');

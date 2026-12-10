@@ -175,6 +175,39 @@ def _carry_forward_frozen(payload, frozen_ids: set, prev_js: str, today) -> list
     return report
 
 
+
+CONTENT_CALENDAR_PATH = REPO_ROOT / "config" / "content_calendar.json"
+
+
+def build_content_calendar(cfg: dict) -> dict:
+    """Snapshot of the Content Calendar for data.js.
+
+    `plan` is config/content_calendar.json verbatim (planned deliverables + their
+    per-platform publishing instances; edited from the dashboard via the `calendar`
+    Netlify function). `refs` lists each campaign's configured episodes so the
+    calendar can attach planned content to an EXISTING deliverable instead of
+    inventing a duplicate. Published posts are NOT copied here — the calendar reads
+    them from POSTS_BY_CAMPAIGN. The page re-fetches the live plan at runtime, so
+    this snapshot is only the first-paint / offline fallback.
+    """
+    import json as _json
+    plan = {"version": 1, "deliverables": []}
+    if CONTENT_CALENDAR_PATH.exists():
+        try:
+            loaded = _json.loads(CONTENT_CALENDAR_PATH.read_text())
+            if isinstance(loaded, dict) and isinstance(loaded.get("deliverables"), list):
+                plan = loaded
+        except Exception as e:  # a hand-edit typo must not take the whole dashboard down
+            print(f"  WARNING: content_calendar.json unreadable ({e}) — calendar plan skipped")
+    refs = {
+        c["id"]: {"episodes": [
+            {"id": e.get("id"), "n": e.get("n"), "title": e.get("title")}
+            for e in (c.get("episodes") or []) if e.get("id")
+        ]}
+        for c in cfg.get("campaigns", [])
+    }
+    return {"plan": plan, "refs": refs}
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Regenerate viewer/data.js from CSV exports.")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -1442,11 +1475,13 @@ def main() -> int:
         # MLB Minute first, then Off the Pitch, etc. (YAML order). Posts that
         # match no component sort last.
         ep_rank: dict[int, int] = {}
+        ep_id_of: dict[int, str] = {}     # post → matched episode/component id (Content Calendar deliverable link)
         if ep_defs_order:
             _rank_of = {e.id: i for i, e in enumerate(ep_defs_order)}
             for ep_id, ep_posts in attribute_posts_to_episodes(posts_list, ep_defs_order).items():
                 for p in ep_posts:
                     ep_rank[id(p)] = _rank_of.get(ep_id, 998)
+                    ep_id_of[id(p)] = ep_id
 
         rows = []
         for p in posts_list:
@@ -1545,6 +1580,9 @@ def main() -> int:
                 "videoViews3s":   int(p.video_views_3s_paid) if p.video_views_3s_paid is not None else None,
                 "url":      p.post_url,
                 "postedAt": p.posted_at.isoformat() if p.posted_at else None,
+                # Episode / component this post was attributed to (None when it matched none).
+                # Lets the Content Calendar group a post under its deliverable.
+                "epId":     ep_id_of.get(id(p)),
                 # Internal hints used only by the merge pass below; removed before emit.
                 "_source":  p.source.value,
                 "_plat_key": plat_key,
@@ -1854,6 +1892,7 @@ def main() -> int:
         payload, args.output, benchmarks=benchmarks_data,
         upload_targets=upload_targets, ms_groups=ms_groups,
         data_health=data_health,
+        content_calendar=build_content_calendar(cfg),
         pulse_state={"goalHit": [{"id": k, "date": v} for k, v in sorted(goal_hit_state.items())]},
     )
 

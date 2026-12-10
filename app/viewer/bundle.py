@@ -3,6 +3,7 @@
 Reads viewer/index.html and inlines:
   - viewer/styles.css         -> <style>
   - viewer/data.js            -> <script>
+  - other local viewer/*.js   -> <script>   (e.g. calendar-ops.js)
   - all viewer/*.jsx imports  -> <script type="text/babel">
 
 Writes viewer/Pulse_Dashboard_Standalone.html.
@@ -45,6 +46,17 @@ def build_standalone(index_path: Path, output_path: Path) -> None:
         lambda _m: f"<script>\n{data_js}\n</script>",
         html,
         count=1,
+    )
+
+    # Inline plain local scripts (e.g. calendar-ops.js — pure logic shared with the
+    # Netlify calendar function). External https:// scripts are left alone.
+    def _inline_plain_js(match: re.Match) -> str:
+        return f"<script>\n{_read(VIEWER_DIR / match.group(1))}\n</script>"
+
+    html = re.sub(
+        r'<script src="((?!https?:|//)[^"]+\.js)"></script>',
+        _inline_plain_js,
+        html,
     )
 
     # Inline every <script type="text/babel" src="X.jsx"></script>

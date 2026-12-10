@@ -35,7 +35,7 @@ window.fmt = {
 """.strip()
 
 
-def serialize(payload: PulsePayload, benchmarks: dict | None = None, upload_targets: dict | None = None, ms_groups: list | None = None, data_health: dict | None = None, pulse_state: dict | None = None) -> str:
+def serialize(payload: PulsePayload, benchmarks: dict | None = None, upload_targets: dict | None = None, ms_groups: list | None = None, data_health: dict | None = None, pulse_state: dict | None = None, content_calendar: dict | None = None) -> str:
     # ISO-8601 UTC timestamp the dashboard sidebar footer reads via
     # `window.LAST_REFRESHED`. Captured here (not in refresh.py) so any code
     # path that emits data.js gets a fresh timestamp — including CI auto-
@@ -73,6 +73,9 @@ def serialize(payload: PulsePayload, benchmarks: dict | None = None, upload_targ
         # Cross-refresh state (e.g. first-goal-hit dates) so time-boxed Pulse
         # Check signals survive between runs. Read back by the next refresh.
         _emit("PULSE_STATE", pulse_state or {}),
+        # Content Calendar: planned-content overlay + per-campaign episode refs.
+        # Published posts are read from POSTS_BY_CAMPAIGN, never duplicated here.
+        _emit("CONTENT_CALENDAR", content_calendar or {"plan": {"version": 1, "deliverables": []}, "refs": {}}),
         _emit("DATA_ARCHIVE", payload.data_archive),
         _emit("BENCHMARKS_DATA", benchmarks or {}),
         _emit("PORTFOLIO_CPM_BY_CHANNEL", payload.portfolio_cpm_by_channel),
@@ -108,11 +111,11 @@ def _brandx_benchmarks_payload() -> dict:
     }
 
 
-def write_data_js(payload: PulsePayload, target: Path | str, benchmarks: dict | None = None, upload_targets: dict | None = None, ms_groups: list | None = None, data_health: dict | None = None, pulse_state: dict | None = None) -> Path:
+def write_data_js(payload: PulsePayload, target: Path | str, benchmarks: dict | None = None, upload_targets: dict | None = None, ms_groups: list | None = None, data_health: dict | None = None, pulse_state: dict | None = None, content_calendar: dict | None = None) -> Path:
     p = Path(target)
     p.parent.mkdir(parents=True, exist_ok=True)
     tmp = p.with_suffix(p.suffix + ".tmp")
-    tmp.write_text(serialize(payload, benchmarks=benchmarks, upload_targets=upload_targets, ms_groups=ms_groups, data_health=data_health, pulse_state=pulse_state))
+    tmp.write_text(serialize(payload, benchmarks=benchmarks, upload_targets=upload_targets, ms_groups=ms_groups, data_health=data_health, pulse_state=pulse_state, content_calendar=content_calendar))
     tmp.replace(p)
     return p
 
@@ -123,6 +126,9 @@ def _emit(name: str, value: Any) -> str:
     # lookup on the JSX side, and converting `etrade_brandx` to `etradeBrandx`
     # breaks `(window.POSTS_BY_CAMPAIGN || {})[c.id]`.
     id_keyed = name in ("POSTS_BY_CAMPAIGN", "EPISODES_BY_CAMPAIGN", "UPLOAD_TARGETS")
+    if name == "CONTENT_CALENDAR":
+        # Already JS-shaped (camelCase plan fields, campaign-id keys) — emit verbatim.
+        return f"window.{name} = {json.dumps(value, indent=2, default=_fallback)};"
     return f"window.{name} = {json.dumps(to_js(value, preserve_top_keys=id_keyed), indent=2, default=_fallback)};"
 
 

@@ -244,6 +244,11 @@ function OverviewPage({ onOpenCampaign }) {
       );
       })()}
 
+      {/* CONTENT CALENDAR — planned + published content across every active client.
+          Wrapped in an error boundary (and a typeof guard) so it can never take the
+          rest of the Overview down. */}
+      {typeof ContentCalendarSection !== 'undefined' && <ContentCalendarSection onOpenCampaign={onOpenCampaign}/>}
+
       {/* CAMPAIGN GRID — active only. Wrapped campaigns live on their own
           "Wrapped" page (lighter Overview, fewer cards to load here). */}
       {(() => {
