@@ -175,6 +175,13 @@ campaigns:
       "Osborne_SocialCutdown1":     "2026779162187329718"
       "Patricof Cutdown 2":         "2024265914258948319"
       "AllysonFelix_Cutdown1":      "2041622050297516271"
+    # Manual Google Ads ↔ MS YouTube pairings (needle = substring of the GAds
+    # campaign name, value = YouTube video id). Needed when the MS post title
+    # doesn't name the guest, so the guest matcher can't pair it. Without this
+    # the in-feed ads row stays a SECOND "YouTube In-feed" row next to the MS
+    # post and double counts impressions + spend.
+    yt_ads_pairings:
+      "David Adelman (in-feed)": "E6GjGFJGKSg"   # Ep21 full ep "Inside the Business Behind the 76ers and NJ Devils"
     sources:
       youtube_paid:
         - etrade_yt_paid.csv
