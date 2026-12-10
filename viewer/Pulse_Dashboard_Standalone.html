@@ -732,7 +732,7 @@ a { color: inherit; }
 
 
 
-window.LAST_REFRESHED = "2026-12-10T15:28:49Z";
+window.LAST_REFRESHED = "2026-12-10T15:35:02Z";
 
 
 
@@ -61688,6 +61688,11 @@ window.OverviewPage = OverviewPage;
    Ic, PlatformPill, PageHead, MultiLineChart, Donut, BarChart, PaceBar */
 const { useState: useStateC } = React;
 
+// Whole-number "% to goal" that never rounds UP to 100: a card at 99.5% of goal
+// (e.g. 3,731,359 of 3,750,000) must read 99%, not "100%". Floors below 100;
+// at/over goal it rounds normally.
+const goalPct0 = (p) => (p >= 100 ? Math.round(p) : Math.floor(p));
+
 // "Last Updated" label for the campaign header — when this campaign's freshest
 // export was provided (c.lastUpdated, ISO UTC from the pipeline). Renders date
 // + time so the team can see data recency at a glance.
@@ -61918,8 +61923,8 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
         <div style={{display:'flex', flexDirection:'column', gap:18, marginTop:8}}>
           {[
             { lbl: 'Time elapsed', pct: elapsedPct, sub: `${c.daysLeft} days remaining`, color: 'var(--ink-3)' },
-            { lbl: c.goalMetric === 'views' ? 'Views delivered' : 'Impressions delivered', pct: impPct, sub: `${impPct.toFixed(0)}% of ${fmt.num(c.impressions.goal)} goal`, color: cardTone.bg === 'var(--liquorice)' ? 'var(--ink)' : cardTone.bg },
-            { lbl: 'Budget spent', pct: budPct, sub: `${budPct.toFixed(0)}% of ${fmt.money(c.budget.goal)}`, color: 'var(--pear)' },
+            { lbl: c.goalMetric === 'views' ? 'Views delivered' : 'Impressions delivered', pct: impPct, sub: `${goalPct0(impPct)}% of ${fmt.num(c.impressions.goal)} goal`, color: cardTone.bg === 'var(--liquorice)' ? 'var(--ink)' : cardTone.bg },
+            { lbl: 'Budget spent', pct: budPct, sub: `${goalPct0(budPct)}% of ${fmt.money(c.budget.goal)}`, color: 'var(--pear)' },
           ].map(row => (
             <div key={row.lbl} style={{display:'grid', gridTemplateColumns:'180px 1fr 220px', gap:16, alignItems:'center'}}>
               <div>
@@ -61934,7 +61939,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
                 )}
               </div>
               <div style={{textAlign:'right', fontFamily:'var(--serif)', fontSize:24, fontWeight:300, color:'var(--ink)'}}>
-                {row.pct.toFixed(0)}<span style={{fontSize:13, color:'var(--ink-3)'}}>%</span>
+                {goalPct0(row.pct)}<span style={{fontSize:13, color:'var(--ink-3)'}}>%</span>
               </div>
             </div>
           ))}
@@ -62131,7 +62136,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
                   <div style={{height:'100%', width: Math.min(100, pct) + '%', background: paceCol, borderRadius:999}}/>
                 </div>
                 <div style={{display:'flex', justifyContent:'space-between', alignItems:'center'}}>
-                  <span style={{fontSize:13, fontWeight:600, color:'var(--ink)'}}>{pct.toFixed(0)}%<span style={{fontSize:11, color:'var(--ink-3)', fontWeight:400}}> to goal</span></span>
+                  <span style={{fontSize:13, fontWeight:600, color:'var(--ink)'}}>{goalPct0(pct)}%<span style={{fontSize:11, color:'var(--ink-3)', fontWeight:400}}> to goal</span></span>
                   <span style={{fontFamily:'var(--mono)', fontSize:10, letterSpacing:'0.08em', fontWeight:600, color:tagColor, background:tagBg, padding:'3px 8px', borderRadius:4, textTransform:'uppercase'}}>{done ? '✓ ' : ''}{tag}</span>
                 </div>
               </>)}
@@ -62199,7 +62204,7 @@ function CampaignPage({ campaignId, onBack, backLabel = 'Overview' }) {
           const scored = items.filter(b => b.impressions.goal > 0);
           const d = scored.reduce((s,b)=>s+(b.impressions.delivered||0),0);
           const g = scored.reduce((s,b)=>s+(b.impressions.goal||0),0);
-          return `${fmt.num(d)} / ${fmt.num(g)} · ${g ? (d/g*100).toFixed(0) : 0}% to goal`;
+          return `${fmt.num(d)} / ${fmt.num(g)} · ${g ? goalPct0(d/g*100) : 0}% to goal`;
         };
         // Grouped campaigns (Microsoft Copilot): split into Impressions vs
         // Listens/Downloads/Streams. Otherwise one "Pacing by component" section.
