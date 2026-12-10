@@ -1,4 +1,230 @@
 {
   "version": 1,
-  "deliverables": []
+  "deliverables": [
+    {
+      "id": "d_seed1",
+      "campaignId": "spectrum_fueling_dreams",
+      "episodeId": null,
+      "title": "Spectrum video 2",
+      "format": "Video",
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed1",
+          "platform": null,
+          "date": "2026-12-10",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-10",
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d_seed2",
+      "campaignId": "spectrum_fueling_dreams",
+      "episodeId": null,
+      "title": "Spectrum video 3",
+      "format": "Video",
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed2",
+          "platform": null,
+          "date": "2026-12-16",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-16",
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d_seed3",
+      "campaignId": "huntington_bank_2026",
+      "episodeId": null,
+      "title": "Huntington Bank correspondent-led video",
+      "format": "Video",
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed3",
+          "platform": null,
+          "date": null,
+          "time": null,
+          "status": "tbd",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": null,
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d_seed4",
+      "campaignId": "state_street",
+      "episodeId": null,
+      "title": "From Here to There — Sandy Brondello cutdown 1",
+      "format": "Video",
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed4",
+          "platform": null,
+          "date": "2026-12-10",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-10",
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d_seed5",
+      "campaignId": "state_street",
+      "episodeId": null,
+      "title": "From Here to There — Sandy Brondello cutdown 2",
+      "format": "Video",
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed5",
+          "platform": null,
+          "date": "2026-12-11",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-11",
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d_seed6",
+      "campaignId": "microsoft_fos_engineered_26_27",
+      "episodeId": "ep1",
+      "title": "FOS Engineered — F1",
+      "format": null,
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed6",
+          "platform": null,
+          "date": "2026-12-10",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-10",
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d_seed7",
+      "campaignId": "microsoft_fos_engineered_26_27",
+      "episodeId": "ep2",
+      "title": "FOS Engineered — NFL",
+      "format": null,
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed7",
+          "platform": null,
+          "date": "2026-12-21",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-21",
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d_seed8",
+      "campaignId": "heinz_stadiumeats",
+      "episodeId": null,
+      "title": "Heinz LA video 1",
+      "format": "Video",
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed8",
+          "platform": null,
+          "date": null,
+          "time": null,
+          "status": "tbd",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "Targeting December — no date yet",
+          "originalDate": null,
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d_seed9",
+      "campaignId": "heinz_stadiumeats",
+      "episodeId": null,
+      "title": "Heinz LA video 2",
+      "format": "Video",
+      "note": "",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "instances": [
+        {
+          "id": "i_seed9",
+          "platform": null,
+          "date": null,
+          "time": null,
+          "status": "tbd",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "Targeting December — no date yet",
+          "originalDate": null,
+          "history": [],
+          "createdAt": "2026-12-10T12:00:00.000Z"
+        }
+      ]
+    }
+  ]
 }
