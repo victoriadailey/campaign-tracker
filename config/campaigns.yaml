@@ -2524,6 +2524,11 @@ campaigns:
       "Tuck Made for Social": x02RhKJvL8A   # "...biggest lessons going from the NFL to Wall Street"
       "Copeland Full Ep (in-feed)": _9Zmeg2-UBA   # "Inside Brandon Copeland's Post-NFL Money Playbook"
       "Copeland Cutdown 2": LLPBdubqPLA            # "Brandon Copeland shares what matters when everyone knows how…" (12/4 Short)
+      "Copeland Made for Social": gqfPZHbxwA8      # Made-for-social Short (12/6) — folds its paid row into the Short so it lands in the Made for Social card, not Ep 02
+    # X Ads campaigns carry no tweet URL, so pin the Copeland made-for-social ad
+    # to its tweet (12/7 "What's the one financial mistake young athletes make?").
+    x_ads_pairings:
+      "Copeland Made for Social": "2130075130013315365"
     sources:
       youtube_paid:
         - state_farm_football_q4_yt_paid.csv
@@ -2564,6 +2569,7 @@ campaigns:
           - "7715565602953268494"   # TikTok 12/6
           - "gqfPZHbxwA8"           # YouTube Short 12/6
           - "1671199151686335"      # Facebook 12/7
+          - "2130075130013315365"   # X 12/7 (made-for-social tweet; its X Ads row is paired to it via x_ads_pairings)
       - label: "Added Value — Kristyn Cook (Episode + Cutdown)"
         impression_goal: 3_000_000
         episode_ids: [cook_added]
