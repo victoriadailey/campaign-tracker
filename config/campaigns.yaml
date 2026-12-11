@@ -2224,7 +2224,7 @@ campaigns:
       # 14,346,300.
       - { group: impressions, label: "X",             impression_goal: 5_443_860 }
       - { group: impressions, label: "AudienceLift",  impression_goal: 5_000_000 }  # Preferred Apps + Web Player
-      - { group: impressions, label: "Spotify/Reddit/Overcast (Paid)", impression_goal: 2_000_000 }
+      - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 2_000_000 }
       - { group: impressions, label: "LinkedIn",      impression_goal: 250_000 }
       - { group: impressions, label: "Threads & Facebook", impression_goal: 700_000 }
       - { group: impressions, label: "Baker & Dan",   impression_goal: 200_000 }
@@ -2267,7 +2267,7 @@ campaigns:
         channels_label: "Spotify / Overcast / AudienceLift"
         metric: "Impression"
         count_mode: dynamic
-        channels: ["Spotify/Reddit/Overcast (Paid)", "AudienceLift"]
+        channels: ["Spotify/Overcast (Paid)", "AudienceLift"]
       - placement: "Podcast Distribution"
         channels_label: "Podcast Platforms / FOS Website"
         metric: "Impression"

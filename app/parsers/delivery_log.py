@@ -43,10 +43,12 @@ CHANNEL_ALIASES: dict[str, str] = {
     "audiencelift": "AudienceLift", "audiencelift - pref apps": "AudienceLift", "audiencelift pref apps": "AudienceLift", "pref apps": "AudienceLift",
     "fos app": "FOS App", "app": "FOS App", "fos app (now & listen)": "FOS App", "fos app (now&lstn)": "FOS App",
     "other": "Other", "other (spotify/overcast)": "Other",
-    # Copilot paid audio/display bucket (relabeled from "Other")
-    "spotify/reddit/overcast (paid)": "Spotify/Reddit/Overcast (Paid)",
-    "spotify/reddit/overcast": "Spotify/Reddit/Overcast (Paid)",
-    "spotify": "Spotify/Reddit/Overcast (Paid)", "overcast": "Spotify/Reddit/Overcast (Paid)", "reddit": "Spotify/Reddit/Overcast (Paid)",
+    # Copilot paid audio/display bucket (relabeled from "Other"). Reddit was
+    # dropped from the plan 12/11; old keys kept so stale uploads still route.
+    "spotify/overcast (paid)": "Spotify/Overcast (Paid)",
+    "spotify/reddit/overcast (paid)": "Spotify/Overcast (Paid)",
+    "spotify/reddit/overcast": "Spotify/Overcast (Paid)", "spotify/overcast": "Spotify/Overcast (Paid)",
+    "spotify": "Spotify/Overcast (Paid)", "overcast": "Spotify/Overcast (Paid)",
     # --- Listens group (downloads + streams) ---
     "megaphone listens": "Megaphone Listens", "organic (megaphone)": "Megaphone Listens",
     "megaphone downloads": "Megaphone Listens", "podcast downloads": "Megaphone Listens",
