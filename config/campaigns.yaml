@@ -2625,12 +2625,28 @@ campaigns:
     # in its component's `post_ids` once it's published).
     goal_metric: views
     views_goal: 8_144_330
-    goal_exclude_post_ids: []
+    goal_exclude_post_ids:
+      - "sOXZnvcOhBg"             # Ep 01 made-for-social — YouTube Short
+      - "4049378158389011494"     # Ep 01 made-for-social — Instagram
     budget_includes_added_value: true   # all spend (incl. the made-for-social boost) counts
     impression_goal: 0   # was 12,000,000 (impressions); not used while goal_metric is views
     budget_goal: 180000
     color: ft-11
     lead_format: Longform Video
+    # Google Ads Shorts campaign -> YouTube video id, so each paid row folds into
+    # its Measure Short (otherwise it stays a second row and double counts). The
+    # full-episode PRE-ROLL campaign has no Measure twin and stays its own paid row.
+    # NOTE Cutdown 1 vs 2 is assigned by posting order (the 2,000-person Short went
+    # out first); swap the two ids if the social team numbers them the other way.
+    yt_ads_pairings:
+      "F1 - Made For Social": sOXZnvcOhBg   # "Three things that fans don't know about the Mercedes-AMG PETRONAS F1 Team"
+      "F1 - Cutdown 1":       HPZ4gMZI9ZU   # "Mercedes-AMG PETRONAS F1 Team runs a 2,000-person operation…"
+      "F1 - Cutdown 2":       hVum5x-1jwU   # "Weeks of F1 Engineering Now Take Days"
+    sources:
+      measure_studio:
+        - microsoft_fos_engineered_26_27_ms.csv
+      youtube_paid:
+        - microsoft_fos_engineered_26_27_yt_paid.csv
     pacing_components:
       - label: "Ep 01 - Hero Video (Full Episode)"
         metric: views
@@ -2647,7 +2663,9 @@ campaigns:
       - label: "Ep 01 - Made for Social Video"
         metric: impressions          # the one component with an IMPRESSIONS goal
         impression_goal: 1_500_000
-        post_ids: []
+        post_ids:
+          - "sOXZnvcOhBg"           # YouTube Short 12/10
+          - "4049378158389011494"   # Instagram 12/10
       - label: "Ep 01 - Added Value Post"
         metric: views
         views_goal: 575_000
@@ -2692,6 +2710,15 @@ campaigns:
         date: 12/10
         match: [FOS Engineered, Formula 1]
         exclude: []
+        # The Measure titles/captions never say "FOS Engineered" or "Formula 1"
+        # (only the post group does), so pin Ep 01's posts by native id. The two
+        # made-for-social posts are NOT here — they go to their own card via post_ids.
+        manual_posts:
+          - "f7s5sVf25eA"           # YouTube hero: "The Technology powering Mercedes AMG-PETRONAS F1 Team"
+          - "HPZ4gMZI9ZU"           # YT Short cutdown ("2,000-person operation")
+          - "hVum5x-1jwU"           # YT Short cutdown ("Weeks of F1 Engineering Now Take Days")
+          - "4049373703325222779"   # Instagram cutdown ("2,000-person operation")
+          - "4049373713072777558"   # Instagram cutdown ("same engineering projects…")
       - id: ep2
         n: Ep 02
         title: "FOS Engineered - NFL"
