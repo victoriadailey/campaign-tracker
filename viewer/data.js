@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-11T18:36:57Z";
+window.LAST_REFRESHED = "2026-12-11T19:26:22Z";
 
 
 
@@ -8933,25 +8933,25 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 73552,
+      "delivered": 110973,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 3234.25,
+      "delivered": 3496.51,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 43.13,
-    "cpm": 14.0,
+    "er": 38.48,
+    "cpm": 13.51,
     "episodes": 1,
     "posts": 8,
     "blurb": "",
-    "views": 73552,
+    "views": 110973,
     "goalMetric": "views",
-    "totalImpressions": 231044,
-    "engagements": 99655,
+    "totalImpressions": 258819,
+    "engagements": 99595,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -9007,63 +9007,23 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 12381,
-        "eng": 60,
-        "er": 0.48,
-        "cpm": 8.16,
+        "impressions": 40156,
+        "eng": 0,
+        "er": 0.0,
+        "cpm": 9.05,
         "color": "#E4405F",
-        "delta": -85.4,
+        "delta": -100.0,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 6314
+        "views": 43735
       }
     ],
-    "topPosts": [
-      {
-        "id": "4049378158389011494",
-        "rank": 1,
-        "partner": "Microsoft",
-        "platform": "Instagram",
-        "format": "Feed video",
-        "quote": "Chief Information Officer, Michael Taylor, shares three things that fans don\u2019t know about the\u2026",
-        "er": 50.72,
-        "eng": 52,
-        "reach": 10252,
-        "organic": 0,
-        "metric": "er",
-        "insight": "",
-        "url": "https://www.instagram.com/p/DgyR_sEAKQm/",
-        "postedAt": "2026-12-10T16:58:00"
-      },
-      {
-        "id": "4049373713072777558",
-        "rank": 2,
-        "partner": "Microsoft",
-        "platform": "Instagram",
-        "format": "Feed video",
-        "quote": "\u201cThe same engineering projects that would historically take weeks or potentially even months, is\u2026",
-        "er": 49.72,
-        "eng": 7,
-        "reach": 1408,
-        "organic": 0,
-        "metric": "er",
-        "insight": "",
-        "url": "https://www.instagram.com/p/DgyQ_ACgelW/",
-        "postedAt": "2026-12-10T16:49:00"
-      }
-    ],
+    "topPosts": [],
     "topPostsOrganic": [],
     "callouts": [
-      {
-        "tag": "WIN",
-        "kind": "pos",
-        "headline": "Instagram post at 50.7% ER \u2014 15.3\u00d7 the benchmark.",
-        "body": "\"Chief Information Officer, Michael Taylor, shares three things that fans don\u2019t k\u2026\" \u2014 10K reach, 52 engagements (0% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
-        "meta": "Microsoft \u00b7 Instagram"
-      },
       {
         "tag": "WATCH",
         "kind": "warn",
@@ -9087,7 +9047,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 3751,
+          "delivered": 14146,
           "goal": 620000
         }
       },
@@ -9095,26 +9055,11 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Made for Social Video",
         "metric": "views",
         "impressions": {
-          "delivered": 8183,
+          "delivered": 35209,
           "goal": 575000
         },
         "posts": 2,
         "postRows": [
-          {
-            "title": "Chief Information Officer, Michael Taylor, shares three things that fans don\u2019t know about the Mercedes-AMG PETRONAS F1 T",
-            "platform": "Instagram",
-            "accountName": "Front Office Sports",
-            "distKind": "paid",
-            "impr": 10252,
-            "paidImpr": 10252,
-            "orgImpr": 0,
-            "views": 5231,
-            "eng": 52,
-            "er": 0.51,
-            "spend": 80.0,
-            "url": "https://www.instagram.com/p/DgyR_sEAKQm/",
-            "postedAt": "2026-12-10T16:58:00"
-          },
           {
             "title": "Three things that fans don\u2019t know about the Mercedes-AMG PETRONAS F1 Team",
             "platform": "YouTube Shorts",
@@ -9129,6 +9074,21 @@ window.CAMPAIGNS = [
             "spend": 296.98,
             "url": "https://www.youtube.com/shorts/sOXZnvcOhBg",
             "postedAt": "2026-12-10T17:38:00"
+          },
+          {
+            "title": "FOS Engineered - F1 - Made for Social",
+            "platform": "Instagram",
+            "accountName": null,
+            "distKind": "paid",
+            "impr": 30497,
+            "paidImpr": 30497,
+            "orgImpr": 0,
+            "views": 32257,
+            "eng": 0,
+            "er": 0.0,
+            "spend": 236.62,
+            "url": null,
+            "postedAt": null
           }
         ]
       },
@@ -9193,46 +9153,14 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-11T18:19:10Z"
+    "lastUpdatedExports": "2026-12-11T19:25:44Z"
   }
 ];
 
 window.TOP_POSTS = [
   {
-    "id": "4049378158389011494",
-    "rank": 1,
-    "partner": "Microsoft",
-    "platform": "Instagram",
-    "format": "Feed video",
-    "quote": "Chief Information Officer, Michael Taylor, shares three things that fans don\u2019t know about the\u2026",
-    "er": 50.72,
-    "eng": 52,
-    "reach": 10252,
-    "organic": 0,
-    "metric": "er",
-    "insight": "",
-    "url": "https://www.instagram.com/p/DgyR_sEAKQm/",
-    "postedAt": "2026-12-10T16:58:00"
-  },
-  {
-    "id": "4049373713072777558",
-    "rank": 2,
-    "partner": "Microsoft",
-    "platform": "Instagram",
-    "format": "Feed video",
-    "quote": "\u201cThe same engineering projects that would historically take weeks or potentially even months, is\u2026",
-    "er": 49.72,
-    "eng": 7,
-    "reach": 1408,
-    "organic": 0,
-    "metric": "er",
-    "insight": "",
-    "url": "https://www.instagram.com/p/DgyQ_ACgelW/",
-    "postedAt": "2026-12-10T16:49:00"
-  },
-  {
     "id": "Copilot x FOST - 12.8 (facebook)",
-    "rank": 3,
+    "rank": 1,
     "partner": "Microsoft Copilot",
     "platform": "Facebook",
     "format": "Feed video",
@@ -9248,7 +9176,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "Copilot x FOST - 12.7 (facebook)",
-    "rank": 4,
+    "rank": 2,
     "partner": "Microsoft Copilot",
     "platform": "Facebook",
     "format": "Feed video",
@@ -9264,7 +9192,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "4004367703129381758",
-    "rank": 5,
+    "rank": 3,
     "partner": "Accenture",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9280,7 +9208,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "AT&T_ShesConnected_SabrinaIonescu_Clicks",
-    "rank": 6,
+    "rank": 4,
     "partner": "AT&T",
     "platform": "Instagram",
     "format": "Feed video",
@@ -9296,7 +9224,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "4016628135160160413",
-    "rank": 7,
+    "rank": 5,
     "partner": "Just Ingredients",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9312,7 +9240,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "3999294042675348120",
-    "rank": 8,
+    "rank": 6,
     "partner": "Accenture",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9325,18 +9253,50 @@ window.TOP_POSTS = [
     "insight": "",
     "url": "https://www.instagram.com/p/DeAWL4eAAKY/",
     "postedAt": "2026-10-02T15:33:00"
+  },
+  {
+    "id": "Copilot x FOST - 12.1 - Threads (facebook)",
+    "rank": 7,
+    "partner": "Microsoft Copilot",
+    "platform": "Facebook",
+    "format": "Feed video",
+    "quote": "Copilot x FOST - 12.1 - Threads",
+    "er": 15.31,
+    "eng": 8214,
+    "reach": 39839,
+    "organic": 0,
+    "metric": "er",
+    "insight": "",
+    "url": null,
+    "postedAt": null
+  },
+  {
+    "id": "4009440799699985922",
+    "rank": 8,
+    "partner": "Accenture",
+    "platform": "Instagram",
+    "format": "Reels/Shorts",
+    "quote": "The NFL\u2019s most used stadium outside of America is a soccer cathedral 4,000 miles from Jacksonville.\u2026",
+    "er": 13.32,
+    "eng": 12708,
+    "reach": 95379,
+    "organic": 12,
+    "metric": "er",
+    "insight": "",
+    "url": "https://www.instagram.com/p/DekZSoWE2YC/",
+    "postedAt": "2026-10-16T15:33:00"
   }
 ];
 
 window.HERO_POST = {
-  "partner": "Microsoft",
-  "platform": "Instagram",
+  "partner": "Microsoft Copilot",
+  "platform": "Facebook",
   "format": "0% organic feed video",
-  "quote": "Chief Information Officer, Michael Taylor, shares three things that fans don\u2019t know about the\u2026",
-  "attribution": "Microsoft \u2014 top performer",
-  "er": "50.72%",
-  "eng": "52",
-  "reach": "10,252",
+  "quote": "Copilot x FOST - 12.8",
+  "attribution": "Microsoft Copilot \u2014 top performer",
+  "er": "28.25%",
+  "eng": "16,998",
+  "reach": "48,782",
   "organic": "0%"
 };
 
@@ -9463,8 +9423,8 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 44482805,
-    "eng": 829535,
+    "impressions": 44510580,
+    "eng": 829475,
     "er": 1.86,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -9474,7 +9434,7 @@ window.CHANNELS = [
       "cpm": 5.1
     },
     "organicImpressions": 431553,
-    "views": 40937533
+    "views": 40974954
   },
   {
     "name": "X",
@@ -9624,11 +9584,11 @@ window.SIGNALS = [
   {
     "tag": "WIN",
     "kind": "pos",
-    "headline": "Instagram post at 50.7% ER \u2014 15.3\u00d7 the benchmark.",
-    "body": "\"Chief Information Officer, Michael Taylor, shares three things that fans don\u2019t k\u2026\" \u2014 10K reach, 52 engagements (0% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
-    "meta": "Microsoft \u00b7 Instagram",
-    "campaignId": "microsoft_fos_engineered_26_27",
-    "campaignPartner": "Microsoft"
+    "headline": "Facebook at 12.4% ER \u2014 8.1\u00d7 the benchmark.",
+    "body": "349K impressions, 43K engagements at 12.4% ER vs. the 1.5% Facebook FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
+    "meta": "Microsoft Copilot \u00b7 Facebook",
+    "campaignId": "microsoft_copilot",
+    "campaignPartner": "Microsoft Copilot"
   }
 ];
 
@@ -28840,11 +28800,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 189520,
-        "views": 65369,
-        "er": 9.3,
-        "eng": 94519,
-        "spend": 2857.27
+        "impr": 197050,
+        "views": 75764,
+        "er": 8.21,
+        "eng": 94511,
+        "spend": 2962.91
       },
       "perChannel": [
         {
@@ -28880,16 +28840,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "paid",
-          "impr": 2129,
-          "paidImpr": 2129,
+          "impr": 9659,
+          "paidImpr": 9659,
           "orgImpr": 0,
-          "views": 1083,
-          "eng": 8,
-          "paidEng": 8,
+          "views": 11478,
+          "eng": 0,
+          "paidEng": 0,
           "orgEng": 0,
-          "er": 0.38,
-          "cpm": 9.86,
-          "spend": 21.0,
+          "er": 0.0,
+          "cpm": 13.11,
+          "spend": 126.64,
           "posts": 2
         }
       ],
@@ -28940,45 +28900,37 @@ window.EPISODES_BY_CAMPAIGN = {
           "postedAt": "2026-12-10T16:39:00"
         },
         {
-          "title": "\u201cThe same engineering projects that would historically take weeks or potentially even months, is being done in days.\u201d  M",
+          "title": "FOS Engineered - F1 - Cutdown 1",
           "platform": "Instagram",
-          "accountName": "Front Office Sports",
+          "accountName": null,
           "distKind": "paid",
-          "impr": 1408,
-          "paidImpr": 1408,
+          "impr": 7864,
+          "paidImpr": 7864,
           "orgImpr": 0,
-          "views": 689,
-          "eng": 7,
-          "er": 0.5,
-          "spend": 14.0,
-          "url": "https://www.instagram.com/p/DgyQ_ACgelW/",
-          "postedAt": "2026-12-10T16:49:00"
+          "views": 8724,
+          "eng": 0,
+          "er": 0.0,
+          "spend": 96.24,
+          "url": null,
+          "postedAt": null
         },
         {
-          "title": "Mercedes-AMG PETRONAS F1 Team runs a 2,000-person operation across two factory sites, and every part starts as a single ",
+          "title": "FOS Engineered - F1 - Cutdown 2",
           "platform": "Instagram",
-          "accountName": "Front Office Sports",
+          "accountName": null,
           "distKind": "paid",
-          "impr": 721,
-          "paidImpr": 721,
+          "impr": 1795,
+          "paidImpr": 1795,
           "orgImpr": 0,
-          "views": 394,
-          "eng": 1,
-          "er": 0.14,
-          "spend": 7.0,
-          "url": "https://www.instagram.com/p/DgyQ-29ggd7/",
-          "postedAt": "2026-12-10T16:49:00"
+          "views": 2754,
+          "eng": 0,
+          "er": 0.0,
+          "spend": 30.4,
+          "url": null,
+          "postedAt": null
         }
       ],
-      "topPosts": [
-        {
-          "quote": "\u201cThe same engineering projects that would historically take weeks or potentially even mont",
-          "platform": "Instagram",
-          "er": 49.72,
-          "reach": 1408,
-          "url": "https://www.instagram.com/p/DgyQ_ACgelW/"
-        }
-      ],
+      "topPosts": [],
       "callouts": []
     }
   ]
@@ -54709,51 +54661,75 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": "ep1"
     },
     {
-      "title": "\u201cThe same engineering projects that would historically take weeks or potentially even months, is being done in days.\u201d  M",
+      "title": "FOS Engineered - F1 - Made for Social",
       "platform": "Instagram",
-      "accountName": "Front Office Sports",
+      "accountName": null,
       "distKind": "paid",
-      "impr": 1408,
-      "paidImpr": 1408,
+      "impr": 30497,
+      "paidImpr": 30497,
       "orgImpr": 0,
-      "views": 689,
-      "reach": 1360,
-      "eng": 7,
-      "er": 0.5,
-      "spend": 14.0,
+      "views": 32257,
+      "reach": 29925,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 236.62,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": 0.14,
-      "cpc": 7.0,
-      "cpm": 9.94,
+      "ctr": null,
+      "cpc": null,
+      "cpm": 7.76,
       "videoViews100Pct": null,
       "videoViews3s": null,
-      "url": "https://www.instagram.com/p/DgyQ_ACgelW/",
-      "postedAt": "2026-12-10T16:49:00",
+      "url": null,
+      "postedAt": null,
       "epId": "ep1"
     },
     {
-      "title": "Mercedes-AMG PETRONAS F1 Team runs a 2,000-person operation across two factory sites, and every part starts as a single ",
+      "title": "FOS Engineered - F1 - Cutdown 1",
       "platform": "Instagram",
-      "accountName": "Front Office Sports",
+      "accountName": null,
       "distKind": "paid",
-      "impr": 721,
-      "paidImpr": 721,
+      "impr": 7864,
+      "paidImpr": 7864,
       "orgImpr": 0,
-      "views": 394,
-      "reach": 704,
-      "eng": 1,
-      "er": 0.14,
-      "spend": 7.0,
+      "views": 8724,
+      "reach": 7425,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 96.24,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": 0.0,
-      "cpc": 0.0,
-      "cpm": 9.71,
+      "ctr": null,
+      "cpc": null,
+      "cpm": 12.24,
       "videoViews100Pct": null,
       "videoViews3s": null,
-      "url": "https://www.instagram.com/p/DgyQ-29ggd7/",
-      "postedAt": "2026-12-10T16:49:00",
+      "url": null,
+      "postedAt": null,
+      "epId": "ep1"
+    },
+    {
+      "title": "FOS Engineered - F1 - Cutdown 2",
+      "platform": "Instagram",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 1795,
+      "paidImpr": 1795,
+      "orgImpr": 0,
+      "views": 2754,
+      "reach": 1770,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 30.4,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": 16.94,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null,
       "epId": "ep1"
     },
     {
@@ -54778,30 +54754,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://youtu.be/f7s5sVf25eA",
       "postedAt": "2026-12-10T16:35:00",
-      "epId": null
-    },
-    {
-      "title": "Chief Information Officer, Michael Taylor, shares three things that fans don\u2019t know about the Mercedes-AMG PETRONAS F1 T",
-      "platform": "Instagram",
-      "accountName": "Front Office Sports",
-      "distKind": "paid",
-      "impr": 10252,
-      "paidImpr": 10252,
-      "orgImpr": 0,
-      "views": 5231,
-      "reach": 10068,
-      "eng": 52,
-      "er": 0.51,
-      "spend": 80.0,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": 0.14,
-      "cpc": 5.71,
-      "cpm": 7.8,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.instagram.com/p/DgyR_sEAKQm/",
-      "postedAt": "2026-12-10T16:58:00",
       "epId": null
     },
     {
@@ -55291,6 +55243,10 @@ window.UPLOAD_TARGETS = {
     {
       "file": "microsoft_fos_engineered_26_27_yt_paid.csv",
       "label": "Google Ads"
+    },
+    {
+      "file": "microsoft_fos_engineered_26_27_meta_ads.csv",
+      "label": "Meta Ads"
     }
   ]
 };
@@ -57346,7 +57302,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 6.7,
     "lastModified": "2026-12-11",
     "exists": true,
-    "postsContributed": 7
+    "postsContributed": 4
   },
   {
     "campaignId": "microsoft_fos_engineered_26_27",
@@ -57358,6 +57314,17 @@ window.DATA_ARCHIVE = [
     "lastModified": "2026-12-11",
     "exists": true,
     "postsContributed": 1
+  },
+  {
+    "campaignId": "microsoft_fos_engineered_26_27",
+    "partner": "Microsoft",
+    "sourceKind": "meta_ads",
+    "sourceLabel": "Meta Ads",
+    "filename": "microsoft_fos_engineered_26_27_meta_ads.csv",
+    "fileSizeKb": 0.9,
+    "lastModified": "2026-12-11",
+    "exists": true,
+    "postsContributed": 3
   }
 ];
 
