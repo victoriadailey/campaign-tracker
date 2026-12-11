@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-11T18:33:49Z";
+window.LAST_REFRESHED = "2026-12-11T18:36:57Z";
 
 
 
@@ -8933,7 +8933,7 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 65369,
+      "delivered": 73552,
       "goal": 8144330
     },
     "budget": {
@@ -9096,7 +9096,7 @@ window.CAMPAIGNS = [
         "metric": "views",
         "impressions": {
           "delivered": 8183,
-          "goal": 1500000
+          "goal": 575000
         },
         "posts": 2,
         "postRows": [
@@ -9134,10 +9134,10 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Ep 01 - Added Value Post",
-        "metric": "views",
+        "metric": "impressions",
         "impressions": {
           "delivered": 0,
-          "goal": 575000
+          "goal": 1500000
         }
       },
       {
@@ -9166,18 +9166,18 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Ep 03 - Made for Social Video",
-        "metric": "impressions",
-        "impressions": {
-          "delivered": 0,
-          "goal": 1500000
-        }
-      },
-      {
-        "label": "Ep 03 - Added Value Post",
         "metric": "views",
         "impressions": {
           "delivered": 0,
           "goal": 575000
+        }
+      },
+      {
+        "label": "Ep 03 - Added Value Post",
+        "metric": "impressions",
+        "impressions": {
+          "delivered": 0,
+          "goal": 1500000
         }
       },
       {
