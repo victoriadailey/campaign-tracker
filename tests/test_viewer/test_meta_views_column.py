@@ -32,3 +32,15 @@ def test_rows_without_a_views_value_are_left_alone():
     before = [p.views_paid for p in rows]
     assert apply_meta_views_column(rows) == 0
     assert [p.views_paid for p in rows] == before
+
+
+def test_archived_cutdowns_file_is_one_instagram_row_with_known_totals():
+    arch = FIXTURE.with_name("microsoft_fos_engineered_26_27_meta_ads_archived_cutdowns.csv")
+    rows = parse(str(arch)).rows
+    assert len(rows) == 1
+    p = rows[0]
+    assert p.post_title == "Microsoft: FOS Engineered 1 (Formula 1) - Cutdowns"
+    assert p.platform.value == "instagram"
+    assert (p.impressions_paid, p.ad_spend) == (2133, 21.74)
+    apply_meta_views_column(rows)
+    assert p.views_paid == 2389

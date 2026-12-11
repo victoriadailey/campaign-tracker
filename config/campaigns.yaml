@@ -2659,8 +2659,18 @@ campaigns:
         - microsoft_fos_engineered_26_27_ms.csv    # legacy: YouTube post identity only (no longer being refreshed)
       meta_ads:
         - microsoft_fos_engineered_26_27_meta_ads.csv
+        # Archived: the original Instagram "Cutdowns" campaign, deleted a few minutes
+        # after launch, so it is missing from every new Meta export. Kept as its own
+        # file (uploads replace only the file above) and folded into the 2,000-person
+        # cutdown below, so its 2,133 impressions / $21.74 / 2,389 views stay counted.
+        - microsoft_fos_engineered_26_27_meta_ads_archived_cutdowns.csv
       youtube_paid:
         - microsoft_fos_engineered_26_27_yt_paid.csv
+    # Fold the archived (deleted) Instagram cutdowns campaign into the 2,000-person
+    # cutdown's Instagram row — stats are summed, identity comes from the first id.
+    # If the Meta export ever numbers that cutdown differently, swap the first id.
+    merge_posts:
+      - ids: ["FOS Engineered - F1 - Cutdown 2", "Microsoft: FOS Engineered 1 (Formula 1) - Cutdowns"]
     pacing_components:
       - label: "Ep 01 - Hero Video (Full Episode)"
         metric: views
