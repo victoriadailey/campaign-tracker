@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-11T07:55:06Z";
+window.LAST_REFRESHED = "2026-12-11T08:16:31Z";
 
 
 
@@ -7387,14 +7387,14 @@ window.CAMPAIGNS = [
       "goal": 14346300
     },
     "budget": {
-      "delivered": 14794.54,
+      "delivered": 14936.06,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "X",
     "er": 2.44,
-    "cpm": 3.33,
+    "cpm": 3.34,
     "episodes": 0,
     "posts": 78,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
@@ -7691,7 +7691,7 @@ window.CAMPAIGNS = [
         }
       },
       {
-        "label": "Spotify/Reddit/Overcast (Paid)",
+        "label": "Spotify/Overcast (Paid)",
         "group": "impressions",
         "card": null,
         "kpi": null,
