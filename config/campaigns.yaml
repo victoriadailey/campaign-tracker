@@ -2611,7 +2611,7 @@ campaigns:
     type: content
     benchmark_category: Branded Content
     lifecycle: active
-    flight_start: 2026-12-21
+    flight_start: 2026-12-10   # Ep 01 went live 12/10 (was 12/21)
     flight_end: 2027-06-30
     # Contracted on VIEWS (except Ep 1's made-for-social video, which has an
     # IMPRESSIONS goal). Headline goal / pace status / callouts all track views:
