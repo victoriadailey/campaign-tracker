@@ -2667,8 +2667,8 @@ campaigns:
       # Made-for-social and added-value posts aren't episode posts: pin each card's
       # posts by native id (`post_ids`) once they're published, same as State Farm.
       - label: "Ep 01 - Made for Social Video"
-        metric: impressions          # the one component with an IMPRESSIONS goal
-        impression_goal: 1_500_000
+        metric: views                # counted in VIEWS (was impressions)
+        views_goal: 1_500_000        # carried over from the old impressions goal — confirm
         post_ids:
           - "sOXZnvcOhBg"           # YouTube Short 12/10
           - "4049378158389011494"   # Instagram 12/10
