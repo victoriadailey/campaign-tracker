@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-11T20:19:47Z";
+window.LAST_REFRESHED = "2026-12-11T21:07:19Z";
 
 
 
@@ -3312,28 +3312,28 @@ window.CAMPAIGNS = [
     "flight": "Jun 26 \u2014 Dec 31, 2026",
     "elapsedPct": 89.4,
     "daysLeft": 20,
-    "status": "Behind Pace",
-    "statusKind": "danger",
+    "status": "At Risk",
+    "statusKind": "warn",
     "impressions": {
-      "delivered": 1687330,
+      "delivered": 1802834,
       "goal": 2222222
     },
     "budget": {
-      "delivered": 6470.19,
+      "delivered": 6877.98,
       "goal": 10000.0
     },
     "color": "ft-11",
     "leadFormat": "Paid Social",
     "topChannel": "Instagram",
-    "er": 2.13,
-    "cpm": 3.83,
+    "er": 2.26,
+    "cpm": 3.82,
     "episodes": 0,
     "posts": 10,
     "blurb": "AT&T performance-focused paid social (BrandX). Awareness primary; clicks secondary.",
-    "views": 1687330,
+    "views": 1802834,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 35975,
+    "engagements": 40701,
     "goalSplit": [],
     "benchmarkCategory": "Paid Social - Performance",
     "lifecycle": "active",
@@ -3341,18 +3341,18 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 1687330,
-        "eng": 35975,
-        "er": 2.13,
-        "cpm": 3.83,
+        "impressions": 1802834,
+        "eng": 40701,
+        "er": 2.26,
+        "cpm": 3.82,
         "color": "#E4405F",
-        "delta": -35.6,
+        "delta": -31.8,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 1687330
+        "views": 1802834
       }
     ],
     "topPosts": [
@@ -3395,9 +3395,9 @@ window.CAMPAIGNS = [
         "platform": "Instagram",
         "format": "Feed video",
         "quote": "AT&T_ShesConnected_KelleyO'Hara_Clicks",
-        "er": 8.04,
-        "eng": 6506,
-        "reach": 61146,
+        "er": 7.46,
+        "eng": 9180,
+        "reach": 90988,
         "organic": 0,
         "metric": "er",
         "insight": "",
@@ -3438,15 +3438,7 @@ window.CAMPAIGNS = [
       }
     ],
     "topPostsOrganic": [],
-    "callouts": [
-      {
-        "tag": "WATCH",
-        "kind": "warn",
-        "headline": "On pace for 85% of goal (1.9M of 2.2M) with 20 days left.",
-        "body": "At the current rate the campaign will fall ~335K impressions short of the 2.2M goal. Need to deliver 27K impr/day (2.7\u00d7 the current 10K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
-        "meta": "AT&T \u00b7 Pacing"
-      }
-    ],
+    "callouts": [],
     "brandxObjective": "impressions",
     "brandxSecondaryObjective": "clicks",
     "pacingComponents": [],
@@ -3454,7 +3446,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-04T19:19:09Z"
+    "lastUpdatedExports": "2026-12-11T21:06:40Z"
   },
   {
     "id": "ally_nwsl",
@@ -9423,18 +9415,18 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 44512837,
-    "eng": 829479,
-    "er": 1.86,
+    "impressions": 44628341,
+    "eng": 834205,
+    "er": 1.87,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -43.8,
+    "delta": -43.5,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
     "organicImpressions": 431677,
-    "views": 40977467
+    "views": 41092971
   },
   {
     "name": "X",
@@ -9562,15 +9554,6 @@ window.SIGNALS = [
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
-  },
-  {
-    "tag": "WATCH",
-    "kind": "warn",
-    "headline": "On pace for 85% of goal (1.9M of 2.2M) with 20 days left.",
-    "body": "At the current rate the campaign will fall ~335K impressions short of the 2.2M goal. Need to deliver 27K impr/day (2.7\u00d7 the current 10K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
-    "meta": "AT&T \u00b7 Pacing",
-    "campaignId": "att_brandx",
-    "campaignPartner": "AT&T"
   },
   {
     "tag": "WATCH",
@@ -46367,19 +46350,43 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 139680,
-      "paidImpr": 139680,
+      "impr": 213039,
+      "paidImpr": 213039,
       "orgImpr": 0,
-      "views": 139680,
-      "reach": 60343,
-      "eng": 497,
-      "er": 0.36,
-      "spend": 378.68,
+      "views": 213039,
+      "reach": 89306,
+      "eng": 2549,
+      "er": 1.2,
+      "spend": 538.14,
       "watchTimeMin": null,
-      "clicks": 79,
-      "ctr": 0.06,
-      "cpc": 4.79,
-      "cpm": 2.71,
+      "clicks": 144,
+      "ctr": 0.07,
+      "cpc": 3.74,
+      "cpm": 2.53,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null,
+      "epId": null
+    },
+    {
+      "title": "AT&T_ShesConnected_KelleyO'Hara_Clicks",
+      "platform": "Instagram",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 123085,
+      "paidImpr": 123085,
+      "orgImpr": 0,
+      "views": 123085,
+      "reach": 90988,
+      "eng": 9180,
+      "er": 7.46,
+      "spend": 829.2,
+      "watchTimeMin": null,
+      "clicks": 5081,
+      "ctr": 4.13,
+      "cpc": 0.16,
+      "cpm": 6.74,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -46452,30 +46459,6 @@ window.POSTS_BY_CAMPAIGN = {
       "ctr": 8.16,
       "cpc": 0.12,
       "cpm": 9.43,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
-      "epId": null
-    },
-    {
-      "title": "AT&T_ShesConnected_KelleyO'Hara_Clicks",
-      "platform": "Instagram",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 80940,
-      "paidImpr": 80940,
-      "orgImpr": 0,
-      "views": 80940,
-      "reach": 61146,
-      "eng": 6506,
-      "er": 8.04,
-      "spend": 580.87,
-      "watchTimeMin": null,
-      "clicks": 3596,
-      "ctr": 4.44,
-      "cpc": 0.16,
-      "cpm": 7.18,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
