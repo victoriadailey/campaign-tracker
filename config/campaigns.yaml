@@ -1903,7 +1903,10 @@ campaigns:
         date: "2026"
         # Nneka Ogwumike is the From Here to There subject; her cutdowns don't
         # all carry the series name in the caption, so match her by name too.
-        match: ["From Here to There", "Nneka Ogwumike", "Ogwumike"]
+        # Sandy Brondello (@SBrondello) is the second subject — her social posts
+        # don't say "From Here to There" either, so match her name and handle.
+        match: ["From Here to There", "Nneka Ogwumike", "Ogwumike",
+                "Sandy Brondello", "Brondello", "SBrondello"]
         exclude: []
         impression_goal: 23_500_000
       - id: come_up
