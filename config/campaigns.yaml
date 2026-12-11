@@ -2636,8 +2636,9 @@ campaigns:
     # Google Ads Shorts campaign -> YouTube video id, so each paid row folds into
     # its Measure Short (otherwise it stays a second row and double counts). The
     # full-episode PRE-ROLL campaign has no Measure twin and stays its own paid row.
-    # NOTE Cutdown 1 vs 2 is assigned by posting order (the 2,000-person Short went
-    # out first); swap the two ids if the social team numbers them the other way.
+    # Cutdown numbering (confirmed by the team) differs by platform: on YouTube,
+    # Cutdown 1 = the "2,000-person operation" Short; on Instagram (Meta Ads),
+    # Cutdown 2 = the 2,000-person video (see merge_posts below).
     # The full-episode video runs ONLY as a YouTube pre-roll (no in-feed campaign).
     # Measure's paid numbers on that video are the pre-roll's, so reduce Measure's
     # YouTube posts to their organic share — the pre-roll row from Google Ads is the
