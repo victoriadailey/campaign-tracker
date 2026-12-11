@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-11T18:31:21Z";
+window.LAST_REFRESHED = "2026-12-11T18:33:49Z";
 
 
 
@@ -9093,9 +9093,9 @@ window.CAMPAIGNS = [
       },
       {
         "label": "Ep 01 - Made for Social Video",
-        "metric": "impressions",
+        "metric": "views",
         "impressions": {
-          "delivered": 41524,
+          "delivered": 8183,
           "goal": 1500000
         },
         "posts": 2,
