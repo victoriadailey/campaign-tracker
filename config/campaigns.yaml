@@ -2720,7 +2720,10 @@ campaigns:
         # (only the post group does), so pin Ep 01's posts by native id. The two
         # made-for-social posts are NOT here — they go to their own card via post_ids.
         manual_posts:
-          - "f7s5sVf25eA"           # YouTube hero: "The Technology powering Mercedes AMG-PETRONAS F1 Team"
+          # Hero "The Technology powering Mercedes AMG-PETRONAS F1 Team" (YouTube f7s5sVf25eA)
+          # is deliberately NOT pinned: it runs as a pre-roll only (no in-feed placement), so
+          # its Measure row would just be an empty organic "In-feed" line. The pre-roll row
+          # from Google Ads carries the hero's paid delivery + views and attributes by keyword.
           - "HPZ4gMZI9ZU"           # YT Short cutdown ("2,000-person operation")
           - "hVum5x-1jwU"           # YT Short cutdown ("Weeks of F1 Engineering Now Take Days")
           - "4049373703325222779"   # Instagram cutdown ("2,000-person operation")
