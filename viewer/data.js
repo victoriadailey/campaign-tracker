@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-11T18:28:17Z";
+window.LAST_REFRESHED = "2026-12-11T18:31:21Z";
 
 
 
@@ -28891,39 +28891,9 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 9.86,
           "spend": 21.0,
           "posts": 2
-        },
-        {
-          "name": "YouTube In-feed",
-          "distKind": "organic",
-          "impr": 0,
-          "paidImpr": 0,
-          "orgImpr": 0,
-          "views": 0,
-          "eng": 0,
-          "paidEng": 0,
-          "orgEng": 0,
-          "er": 0.0,
-          "cpm": 0.0,
-          "spend": 0.0,
-          "posts": 1
         }
       ],
       "posts": [
-        {
-          "title": "The Technology powering Mercedes AMG-PETRONAS F1 Team",
-          "platform": "YouTube In-feed",
-          "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 0,
-          "paidImpr": 0,
-          "orgImpr": 0,
-          "views": 0,
-          "eng": 0,
-          "er": 0.0,
-          "spend": 0,
-          "url": "https://youtu.be/f7s5sVf25eA",
-          "postedAt": "2026-12-10T16:35:00"
-        },
         {
           "title": "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)",
           "platform": "YouTube Pre-roll",
@@ -54667,30 +54637,6 @@ window.POSTS_BY_CAMPAIGN = {
   ],
   "microsoft_fos_engineered_26_27": [
     {
-      "title": "The Technology powering Mercedes AMG-PETRONAS F1 Team",
-      "platform": "YouTube In-feed",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 0,
-      "paidImpr": 0,
-      "orgImpr": 0,
-      "views": 0,
-      "reach": 0,
-      "eng": 0,
-      "er": 0.0,
-      "spend": 0,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": 4.57,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://youtu.be/f7s5sVf25eA",
-      "postedAt": "2026-12-10T16:35:00",
-      "epId": "ep1"
-    },
-    {
       "title": "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)",
       "platform": "YouTube Pre-roll",
       "accountName": null,
@@ -54809,6 +54755,30 @@ window.POSTS_BY_CAMPAIGN = {
       "url": "https://www.instagram.com/p/DgyQ-29ggd7/",
       "postedAt": "2026-12-10T16:49:00",
       "epId": "ep1"
+    },
+    {
+      "title": "The Technology powering Mercedes AMG-PETRONAS F1 Team",
+      "platform": "YouTube In-feed",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 0,
+      "paidImpr": 0,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": 4.57,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://youtu.be/f7s5sVf25eA",
+      "postedAt": "2026-12-10T16:35:00",
+      "epId": null
     },
     {
       "title": "Chief Information Officer, Michael Taylor, shares three things that fans don\u2019t know about the Mercedes-AMG PETRONAS F1 T",
@@ -55802,44 +55772,6 @@ window.CONTENT_CALENDAR = {
         ]
       },
       {
-        "id": "d_seed6",
-        "campaignId": "microsoft_fos_engineered_26_27",
-        "episodeId": "ep1",
-        "title": "FOS Engineered \u2014 F1",
-        "format": null,
-        "note": "",
-        "createdAt": "2026-12-10T12:00:00.000Z",
-        "instances": [
-          {
-            "id": "i_seed6",
-            "platform": "YouTube",
-            "date": "2026-12-10",
-            "time": "18:00",
-            "status": "published",
-            "distribution": "paid",
-            "actualDate": "2026-12-11",
-            "postUrl": null,
-            "note": "",
-            "originalDate": "2026-12-10",
-            "history": [
-              {
-                "at": "2026-12-11T14:36:52.838Z",
-                "kind": "status",
-                "fromDate": "2026-12-10",
-                "toDate": "2026-12-10",
-                "fromTime": null,
-                "toTime": "18:00",
-                "fromStatus": "tentative",
-                "toStatus": "published",
-                "reason": null,
-                "note": null
-              }
-            ],
-            "createdAt": "2026-12-10T12:00:00.000Z"
-          }
-        ]
-      },
-      {
         "id": "d_seed7",
         "campaignId": "microsoft_fos_engineered_26_27",
         "episodeId": "ep2",
@@ -55924,71 +55856,6 @@ window.CONTENT_CALENDAR = {
             "originalDate": null,
             "history": [],
             "createdAt": "2026-12-10T12:00:00.000Z"
-          }
-        ]
-      },
-      {
-        "id": "d_mxhure343omo2",
-        "campaignId": "microsoft_fos_engineered_26_27",
-        "episodeId": null,
-        "title": "FOS Engineered Cutdowns",
-        "format": "Video",
-        "note": "",
-        "createdAt": "2026-12-10T17:50:18.853Z",
-        "instances": [
-          {
-            "id": "i_mxhure341gxfe",
-            "platform": "Instagram",
-            "date": "2026-12-10",
-            "time": null,
-            "status": "published",
-            "distribution": "paid",
-            "actualDate": "2026-12-10",
-            "postUrl": null,
-            "note": "",
-            "originalDate": "2026-12-10",
-            "history": [
-              {
-                "at": "2026-12-11T14:37:17.979Z",
-                "kind": "status",
-                "fromDate": "2026-12-10",
-                "toDate": "2026-12-10",
-                "fromTime": null,
-                "toTime": null,
-                "fromStatus": "tentative",
-                "toStatus": "published",
-                "reason": null,
-                "note": null
-              }
-            ],
-            "createdAt": "2026-12-10T17:50:18.853Z"
-          },
-          {
-            "id": "i_mxhure342xp2d",
-            "platform": "YouTube",
-            "date": "2026-12-10",
-            "time": null,
-            "status": "published",
-            "distribution": "paid",
-            "actualDate": "2026-12-10",
-            "postUrl": null,
-            "note": "",
-            "originalDate": "2026-12-10",
-            "history": [
-              {
-                "at": "2026-12-11T14:37:26.501Z",
-                "kind": "status",
-                "fromDate": "2026-12-10",
-                "toDate": "2026-12-10",
-                "fromTime": null,
-                "toTime": null,
-                "fromStatus": "tentative",
-                "toStatus": "published",
-                "reason": null,
-                "note": null
-              }
-            ],
-            "createdAt": "2026-12-10T17:50:18.853Z"
           }
         ]
       }
