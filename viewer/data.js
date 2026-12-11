@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-11T18:19:38Z";
+window.LAST_REFRESHED = "2026-12-11T18:26:22Z";
 
 
 
@@ -8927,10 +8927,10 @@ window.CAMPAIGNS = [
     "series": "FOS Engineered",
     "seriesItalic": "Engineered",
     "type": "content",
-    "flight": "Dec 21, 2026 \u2014 Jun 30, 2027",
-    "elapsedPct": 0.0,
+    "flight": "Dec 10, 2026 \u2014 Jun 30, 2027",
+    "elapsedPct": 0.5,
     "daysLeft": 201,
-    "status": "On Track",
+    "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
       "delivered": 65369,
