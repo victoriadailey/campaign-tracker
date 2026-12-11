@@ -38,7 +38,7 @@
         {
           "id": "i_seed2",
           "platform": null,
-          "date": "2026-12-16",
+          "date": "2026-12-23",
           "time": null,
           "status": "tentative",
           "distribution": null,
@@ -46,7 +46,20 @@
           "postUrl": null,
           "note": "",
           "originalDate": "2026-12-16",
-          "history": [],
+          "history": [
+            {
+              "at": "2026-12-11T14:36:32.301Z",
+              "kind": "date",
+              "fromDate": "2026-12-16",
+              "toDate": "2026-12-23",
+              "fromTime": null,
+              "toTime": null,
+              "fromStatus": "tentative",
+              "toStatus": "tentative",
+              "reason": null,
+              "note": null
+            }
+          ],
           "createdAt": "2026-12-10T12:00:00.000Z"
         }
       ]
