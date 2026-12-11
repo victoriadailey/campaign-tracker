@@ -2636,9 +2636,9 @@ campaigns:
     # Google Ads Shorts campaign -> YouTube video id, so each paid row folds into
     # its Measure Short (otherwise it stays a second row and double counts). The
     # full-episode PRE-ROLL campaign has no Measure twin and stays its own paid row.
-    # Cutdown numbering (confirmed by the team) differs by platform: on YouTube,
-    # Cutdown 1 = the "2,000-person operation" Short; on Instagram (Meta Ads),
-    # Cutdown 2 = the 2,000-person video (see merge_posts below).
+    # Cutdown numbering (confirmed by the team), same on every platform:
+    # Cutdown 1 = the "2,000-person operation" video; Cutdown 2 = "Weeks of F1
+    # Engineering Now Take Days".
     # The full-episode video runs ONLY as a YouTube pre-roll (no in-feed campaign).
     # Measure's paid numbers on that video are the pre-roll's, so reduce Measure's
     # YouTube posts to their organic share — the pre-roll row from Google Ads is the
@@ -2669,9 +2669,9 @@ campaigns:
         - microsoft_fos_engineered_26_27_yt_paid.csv
     # Fold the archived (deleted) Instagram cutdowns campaign into the 2,000-person
     # cutdown's Instagram row — stats are summed, identity comes from the first id.
-    # If the Meta export ever numbers that cutdown differently, swap the first id.
+    # (2,000-person = Cutdown 1.) If the Meta export ever renames that ad, update the first id.
     merge_posts:
-      - ids: ["FOS Engineered - F1 - Cutdown 2", "Microsoft: FOS Engineered 1 (Formula 1) - Cutdowns"]
+      - ids: ["FOS Engineered - F1 - Cutdown 1", "Microsoft: FOS Engineered 1 (Formula 1) - Cutdowns"]
     pacing_components:
       - label: "Ep 01 - Hero Video (Full Episode)"
         metric: views
