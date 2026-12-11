@@ -2648,9 +2648,17 @@ campaigns:
       "F1 - Made For Social": sOXZnvcOhBg   # "Three things that fans don't know about the Mercedes-AMG PETRONAS F1 Team"
       "F1 - Cutdown 1":       HPZ4gMZI9ZU   # "Mercedes-AMG PETRONAS F1 Team runs a 2,000-person operation…"
       "F1 - Cutdown 2":       hVum5x-1jwU   # "Weeks of F1 Engineering Now Take Days"
+    # Instagram is sourced from the Meta Ads export (spend / impressions / VIEWS from
+    # its own `Views` column), not Measure. Measure's dark Instagram rows are dropped
+    # so the same ads aren't counted twice. YouTube paid comes from Google Ads.
+    meta_ads_views_from_export: true
+    ms_exclude_dark_for:
+      - instagram
     sources:
       measure_studio:
-        - microsoft_fos_engineered_26_27_ms.csv
+        - microsoft_fos_engineered_26_27_ms.csv    # legacy: YouTube post identity only (no longer being refreshed)
+      meta_ads:
+        - microsoft_fos_engineered_26_27_meta_ads.csv
       youtube_paid:
         - microsoft_fos_engineered_26_27_yt_paid.csv
     pacing_components:
@@ -2671,7 +2679,7 @@ campaigns:
         views_goal: 575_000
         post_ids:
           - "sOXZnvcOhBg"           # YouTube Short 12/10
-          - "4049378158389011494"   # Instagram 12/10
+          - "FOS Engineered - F1 - Made for Social"   # Instagram (Meta Ads row)
       - label: "Ep 01 - Added Value Post"
         metric: impressions          # the one component with an IMPRESSIONS goal
         impression_goal: 1_500_000
@@ -2726,8 +2734,8 @@ campaigns:
           # from Google Ads carries the hero's paid delivery + views and attributes by keyword.
           - "HPZ4gMZI9ZU"           # YT Short cutdown ("2,000-person operation")
           - "hVum5x-1jwU"           # YT Short cutdown ("Weeks of F1 Engineering Now Take Days")
-          - "4049373703325222779"   # Instagram cutdown ("2,000-person operation")
-          - "4049373713072777558"   # Instagram cutdown ("same engineering projects…")
+          - "FOS Engineered - F1 - Cutdown 1"   # Instagram cutdown (Meta Ads row)
+          - "FOS Engineered - F1 - Cutdown 2"   # Instagram cutdown (Meta Ads row)
       - id: ep2
         n: Ep 02
         title: "FOS Engineered - NFL"

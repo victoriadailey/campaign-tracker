@@ -61,6 +61,30 @@ DEFAULT_CONFIG = REPO_ROOT / "config" / "campaigns.yaml"
 DEFAULT_OUTPUT = REPO_ROOT / "viewer" / "data.js"
 
 
+def apply_meta_views_column(rows) -> int:
+    """Use the Meta Ads export's own `Views` column as each row's views.
+
+    The parser defaults `views_paid` to impressions (older Meta exports carry no
+    views metric). Newer exports include a real `Views` column (plays, replays
+    included), so campaigns that opt in with `meta_ads_views_from_export: true`
+    take it instead. Rows without a usable `Views` value are left unchanged.
+    Returns how many rows were updated.
+    """
+    n = 0
+    for p in rows:
+        raw = p.raw if isinstance(p.raw, dict) else {}
+        v = raw.get("Views")
+        try:
+            v = int(float(str(v).replace(",", "")))
+        except (TypeError, ValueError):
+            continue
+        if v < 0:
+            continue
+        p.views_paid = v
+        n += 1
+    return n
+
+
 def _carry_forward_frozen(payload, frozen_ids: set, prev_js: str, today) -> list[dict]:
     """Replace each frozen campaign's rollup with its last-published blocks.
 
@@ -462,6 +486,8 @@ def main() -> int:
             if not result.ok:
                 parse_warnings.extend(f"[{c_id}] {path.name}: {e}" for e in result.errors)
                 continue
+            if c.get("meta_ads_views_from_export"):
+                apply_meta_views_column(result.rows)
             posts_by_campaign[c_id].extend(result.rows)
 
         # ---------- Manual rows (operator-entered performance) ----------
