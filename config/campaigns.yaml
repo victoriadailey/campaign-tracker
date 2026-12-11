@@ -2613,22 +2613,22 @@ campaigns:
     lifecycle: active
     flight_start: 2026-12-10   # Ep 01 went live 12/10 (was 12/21)
     flight_end: 2027-06-30
-    # Contracted on VIEWS (except Ep 1's made-for-social video, which has an
+    # Contracted on VIEWS (except each episode's added-value post, which has an
     # IMPRESSIONS goal). Headline goal / pace status / callouts all track views:
-    #   Ep 1 = hero 1,047,268 + 2 cutdowns 620,000 + added value 575,000 = 2,242,268
+    #   Ep 1 = hero 1,047,268 + 2 cutdowns 620,000 + made for social 575,000 = 2,242,268
     #   Ep 2 = hero + 2 cutdowns + added value                           = 1,829,897
     #   Ep 3 = same structure + goals as Ep 1 (2,242,268)
     #   Ep 4 = same structure + goals as Ep 2 (1,829,897)
     #   Headline views goal = 2 x 2,242,268 + 2 x 1,829,897 = 8,144,330
-    # The made-for-social video is tracked in its own card and kept OUT of the
-    # headline views goal via `goal_exclude_post_ids` (add its post id there and
-    # in its component's `post_ids` once it's published).
+    # The made-for-social video counts toward the headline views goal (its 575,000
+    # views are part of the total). The added-value post is IMPRESSIONS-based, so it
+    # is tracked in its own card and kept OUT of the headline views goal via
+    # `goal_exclude_post_ids` (add its post id there and in its component's
+    # `post_ids` once it's published).
     goal_metric: views
     views_goal: 8_144_330
-    goal_exclude_post_ids:
-      - "sOXZnvcOhBg"             # Ep 01 made-for-social — YouTube Short
-      - "4049378158389011494"     # Ep 01 made-for-social — Instagram
-    budget_includes_added_value: true   # all spend (incl. the made-for-social boost) counts
+    goal_exclude_post_ids: []
+    budget_includes_added_value: true   # all spend (incl. the added-value boost) counts
     impression_goal: 0   # was 12,000,000 (impressions); not used while goal_metric is views
     budget_goal: 180000
     color: ft-11
@@ -2667,14 +2667,14 @@ campaigns:
       # Made-for-social and added-value posts aren't episode posts: pin each card's
       # posts by native id (`post_ids`) once they're published, same as State Farm.
       - label: "Ep 01 - Made for Social Video"
-        metric: views                # counted in VIEWS (was impressions)
-        views_goal: 1_500_000        # carried over from the old impressions goal — confirm
+        metric: views
+        views_goal: 575_000
         post_ids:
           - "sOXZnvcOhBg"           # YouTube Short 12/10
           - "4049378158389011494"   # Instagram 12/10
       - label: "Ep 01 - Added Value Post"
-        metric: views
-        views_goal: 575_000
+        metric: impressions          # the one component with an IMPRESSIONS goal
+        impression_goal: 1_500_000
         post_ids: []
       # Ep 2's 1,829,897 views covers hero + 2 cutdowns + added value; the split
       # per piece isn't set yet, so it is one card. Added-value post: add its id
@@ -2696,12 +2696,12 @@ campaigns:
         episode_ids: [ep3]
         content: cutdowns
       - label: "Ep 03 - Made for Social Video"
-        metric: impressions
-        impression_goal: 1_500_000
-        post_ids: []
-      - label: "Ep 03 - Added Value Post"
         metric: views
         views_goal: 575_000
+        post_ids: []
+      - label: "Ep 03 - Added Value Post"
+        metric: impressions
+        impression_goal: 1_500_000
         post_ids: []
       # Ep 4 models Ep 2 (one combined card until the split is known).
       - label: "Ep 04 - Hero + 2 Cutdowns + Added Value"
