@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-11T20:19:11Z";
+window.LAST_REFRESHED = "2026-12-11T20:19:47Z";
 
 
 
@@ -8277,11 +8277,11 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2101060,
+      "delivered": 2101350,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 9796.85,
+      "delivered": 9796.62,
       "goal": 26000.0
     },
     "color": "ft-7",
@@ -8292,10 +8292,10 @@ window.CAMPAIGNS = [
     "episodes": 0,
     "posts": 3,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
-    "views": 2071569,
+    "views": 2105660,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 53181,
+    "engagements": 53192,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8303,8 +8303,8 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 956166,
-        "eng": 2317,
+        "impressions": 956282,
+        "eng": 2318,
         "er": 0.24,
         "cpm": 4.24,
         "color": "#1d1d1f",
@@ -8313,14 +8313,14 @@ window.CAMPAIGNS = [
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 11687,
-        "views": 678416
+        "organicImpressions": 11803,
+        "views": 678462
       },
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 810576,
-        "eng": 43351,
+        "impressions": 810626,
+        "eng": 43357,
         "er": 5.35,
         "cpm": 4.32,
         "color": "#FF0033",
@@ -8329,14 +8329,14 @@ window.CAMPAIGNS = [
           "er": 20.0,
           "cpm": 3.25
         },
-        "organicImpressions": 867,
-        "views": 1063827
+        "organicImpressions": 970,
+        "views": 1097748
       },
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 334318,
-        "eng": 7513,
+        "impressions": 334442,
+        "eng": 7517,
         "er": 2.25,
         "cpm": 7.05,
         "color": "#E4405F",
@@ -8345,8 +8345,8 @@ window.CAMPAIGNS = [
           "er": 3.31,
           "cpm": 5.1
         },
-        "organicImpressions": 8287,
-        "views": 329326
+        "organicImpressions": 8411,
+        "views": 329450
       }
     ],
     "topPosts": [
@@ -8358,8 +8358,8 @@ window.CAMPAIGNS = [
         "format": "Reels/Shorts",
         "quote": "We take a look inside one of the most popular vintage sports apparel shops @mr.throwback in NYC,\u2026",
         "er": 2.28,
-        "eng": 7513,
-        "reach": 329326,
+        "eng": 7517,
+        "reach": 329450,
         "organic": 3,
         "metric": "er",
         "insight": "",
@@ -8384,7 +8384,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-11T20:18:40Z"
+    "lastUpdatedExports": "2026-12-11T20:18:42Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9391,8 +9391,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 150672809,
-    "eng": 3724810,
+    "impressions": 150672859,
+    "eng": 3724816,
     "er": 2.47,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9401,8 +9401,8 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 67492,
-    "views": 31104360
+    "organicImpressions": 67595,
+    "views": 31138281
   },
   {
     "name": "TikTok",
@@ -9423,8 +9423,8 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 44512713,
-    "eng": 829475,
+    "impressions": 44512837,
+    "eng": 829479,
     "er": 1.86,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -9433,14 +9433,14 @@ window.CHANNELS = [
       "er": 3.31,
       "cpm": 5.1
     },
-    "organicImpressions": 431553,
-    "views": 40977343
+    "organicImpressions": 431677,
+    "views": 40977467
   },
   {
     "name": "X",
     "italic": "X",
-    "impressions": 35984553,
-    "eng": 717537,
+    "impressions": 35984669,
+    "eng": 717538,
     "er": 1.99,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9449,8 +9449,8 @@ window.CHANNELS = [
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 176769,
-    "views": 1038983
+    "organicImpressions": 176885,
+    "views": 1039029
   },
   {
     "name": "Facebook",
@@ -53773,12 +53773,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 956166,
+      "impr": 956282,
       "paidImpr": 944479,
-      "orgImpr": 11687,
-      "views": 678416,
+      "orgImpr": 11803,
+      "views": 678462,
       "reach": 0,
-      "eng": 2317,
+      "eng": 2318,
       "er": 0.24,
       "spend": 4000.0,
       "watchTimeMin": null,
@@ -53797,15 +53797,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 810576,
-      "paidImpr": 809709,
-      "orgImpr": 867,
-      "views": 1063827,
+      "impr": 810626,
+      "paidImpr": 809656,
+      "orgImpr": 970,
+      "views": 1097748,
       "reach": 0,
-      "eng": 43351,
+      "eng": 43357,
       "er": 5.35,
-      "spend": 3497.85,
-      "watchTimeMin": 88224.1,
+      "spend": 3497.62,
+      "watchTimeMin": 91352.0,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -53821,12 +53821,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 334318,
+      "impr": 334442,
       "paidImpr": 326031,
-      "orgImpr": 8287,
-      "views": 329326,
-      "reach": 210850,
-      "eng": 7513,
+      "orgImpr": 8411,
+      "views": 329450,
+      "reach": 210950,
+      "eng": 7517,
       "er": 2.25,
       "spend": 2299.0,
       "watchTimeMin": null,
