@@ -60,3 +60,18 @@ def test_views_column_is_summed_when_an_ad_spans_several_rows(tmp_path):
     assert by["Ad A"].views_paid == 1150
     assert by["Ad A"].impressions_paid == 150
     assert by["Ad B"].views_paid == 15
+
+
+def test_yt_public_views_opt_in():
+    from app.parsers.google_ads_campaign import parse as parse_gads
+    from app.viewer.refresh import apply_yt_public_views
+
+    sample = Path(__file__).resolve().parents[1] / "fixtures" / "gads_public_views_sample.csv"
+    rows = parse_gads(str(sample)).rows
+    by = {p.post_title: p for p in rows}
+    pre = by["Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)"]
+    assert pre.views_paid == 191615            # default: TrueView views
+    assert apply_yt_public_views(rows) == 5
+    assert pre.views_paid == 328483            # opt-in: YouTube public views
+    assert by["Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad"].views_paid == 21225
+    assert pre.impressions_paid == 399448      # delivery untouched

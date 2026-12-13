@@ -2658,6 +2658,9 @@ campaigns:
     # its own `Views` column), not Measure. Measure's dark Instagram rows are dropped
     # so the same ads aren't counted twice. YouTube paid comes from Google Ads.
     meta_ads_views_from_export: true
+    # YouTube views = Google Ads "YouTube public views" (total views the campaign drove),
+    # not "TrueView views" (billed paid views only). Needs that column in the GAds export.
+    yt_ads_use_public_views: true
     ms_exclude_dark_for:
       - instagram
     sources:

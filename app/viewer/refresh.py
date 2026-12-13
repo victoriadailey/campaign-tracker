@@ -61,6 +61,29 @@ DEFAULT_CONFIG = REPO_ROOT / "config" / "campaigns.yaml"
 DEFAULT_OUTPUT = REPO_ROOT / "viewer" / "data.js"
 
 
+def apply_yt_public_views(rows) -> int:
+    """Use the Google Ads "YouTube public views" column as each row's views.
+
+    The parser defaults `views_paid` to TrueView views (only the views Google bills as
+    paid). Campaigns that opt in with `yt_ads_use_public_views: true` take "YouTube
+    public views" instead — the better measure of total views the campaign drove. Rows
+    without that column / value keep their TrueView views. Returns rows updated.
+    """
+    n = 0
+    for p in rows:
+        raw = p.raw if isinstance(p.raw, dict) else {}
+        v = raw.get("YouTube public views")
+        try:
+            v = int(float(str(v).replace(",", "")))
+        except (TypeError, ValueError):
+            continue
+        if v < 0:
+            continue
+        p.views_paid = v
+        n += 1
+    return n
+
+
 def apply_meta_views_column(rows) -> int:
     """Use the Meta Ads export's own `Views` column as each row's views.
 
@@ -429,6 +452,8 @@ def main() -> int:
             result = parse_gads_campaign(str(path))
             if result.warnings:
                 parse_warnings.extend(f"[{c_id}] {path.name}: {w}" for w in result.warnings)
+            if c.get("yt_ads_use_public_views"):
+                apply_yt_public_views(result.rows)
             posts_by_campaign[c_id].extend(result.rows)
 
         # YouTube Studio content export — organic videos on a channel MS can't

@@ -1,0 +1,15 @@
+Campaign report
+"November 1, 2026 - December 13, 2026"
+Campaign status,Campaign,Budget,Budget name,Budget type,Currency code,Status,Status reasons,Campaign subtype,Campaign type,Bid strategy type,YouTube public views,TrueView views,TrueView avg. CPV,Impr.,Avg. CPM,Cost,Clicks,CTR,Optimization score
+Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad,2000.00, --,Campaign Total,USD,Eligible,,Video views,Video,Target CPV,"21,225","11,154",0.026,"25,324",11.62,294.32,87,0.34%,81.90
+Enabled,Microsoft: FOS Engineered - F1 - Made For Social (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"53,754","6,688",0.072,"48,102",9.96,479.08,0,0.00%,67.39
+Enabled,Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"51,705","3,608",0.103,"45,176",8.23,371.73,0,0.00%,67.48
+Enabled,Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"66,695","3,541",0.105,"60,909",6.10,371.34,0,0.00%,67.36
+Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),33000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"328,483","191,615",0.032,"399,448",15.43,6163.72,"1,816",0.45%,62.06
+Total: Campaigns, --, --, --, --,USD, --,,Standard, --, --,"521,862","216,606",0.035,"578,959",13.27,7680.19,"1,903",0.33%, --
+Total: Account,,,,,USD,,,,,,"9,104,891","768,705",0.082,"40,720,362",2.28,92705.43,"312,217",0.77%,
+Total: App,,,,,USD,,,,App,,0,200,0.076,"621,398",22.34,13883.91,"14,937",2.40%,
+Total: Display,,,,,USD,,,,Display,,0,0,0,0,0,0.00,0, --,
+Total: Video,,,,,USD,,,,Video,,"9,083,321","766,493",0.082,"33,848,986",1.86,62804.18,"15,190",0.04%,
+Total: Search,,,,,USD,,,,Search,,0,0,0,"6,077",174.08,1057.86,"1,098",18.07%,
+Total: Demand Gen,,,,,USD,,,,Demand Gen,,"21,570","2,012",0.112,"6,243,901",2.40,14959.48,"280,992",4.50%,
