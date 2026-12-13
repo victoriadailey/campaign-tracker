@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-13T16:17:10Z";
+window.LAST_REFRESHED = "2026-12-13T16:19:36Z";
 
 
 
@@ -8986,7 +8986,7 @@ window.CAMPAIGNS = [
     "er": 43.3,
     "cpm": 12.36,
     "episodes": 1,
-    "posts": 10,
+    "posts": 9,
     "blurb": "",
     "views": 353442,
     "goalMetric": "views",
@@ -8996,22 +8996,6 @@ window.CAMPAIGNS = [
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
     "channels": [
-      {
-        "name": "Instagram",
-        "italic": "gram",
-        "impressions": 138909,
-        "eng": 0,
-        "er": 0.0,
-        "cpm": 8.61,
-        "color": "#E4405F",
-        "delta": -100.0,
-        "bench": {
-          "er": 3.31,
-          "cpm": 5.1
-        },
-        "organicImpressions": 0,
-        "views": 151334
-      },
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
@@ -9464,7 +9448,7 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 44730570,
+    "impressions": 44591661,
     "eng": 834334,
     "er": 1.87,
     "cpm": 4.48,
@@ -9475,7 +9459,7 @@ window.CHANNELS = [
       "cpm": 5.1
     },
     "organicImpressions": 437285,
-    "views": 41203793
+    "views": 41052459
   },
   {
     "name": "X",
@@ -28952,21 +28936,6 @@ window.EPISODES_BY_CAMPAIGN = {
       },
       "perChannel": [
         {
-          "name": "Instagram",
-          "distKind": "paid",
-          "impr": 138909,
-          "paidImpr": 138909,
-          "orgImpr": 0,
-          "views": 151334,
-          "eng": 0,
-          "paidEng": 0,
-          "orgEng": 0,
-          "er": 0.0,
-          "cpm": 8.61,
-          "spend": 1195.74,
-          "posts": 4
-        },
-        {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
           "impr": 423206,
@@ -28979,7 +28948,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 67.44,
           "cpm": 15.2,
           "spend": 6432.03,
-          "posts": 2
+          "posts": 1
         },
         {
           "name": "Instagram",
@@ -29018,28 +28987,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 398042,
-          "paidImpr": 398042,
+          "impr": 423206,
+          "paidImpr": 423206,
           "orgImpr": 0,
-          "views": 190919,
-          "eng": 270504,
-          "er": 67.96,
-          "spend": 6139.86,
-          "url": null,
-          "postedAt": null
-        },
-        {
-          "title": "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad",
-          "platform": "YouTube Pre-roll",
-          "accountName": null,
-          "distKind": "paid",
-          "impr": 25164,
-          "paidImpr": 25164,
-          "orgImpr": 0,
-          "views": 11050,
-          "eng": 14919,
-          "er": 59.29,
-          "spend": 292.17,
+          "views": 201969,
+          "eng": 285423,
+          "er": 67.44,
+          "spend": 6432.03,
           "url": null,
           "postedAt": null
         },
@@ -54941,43 +54895,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 398042,
-      "paidImpr": 398042,
+      "impr": 423206,
+      "paidImpr": 423206,
       "orgImpr": 0,
-      "views": 190919,
+      "views": 201969,
       "reach": 0,
-      "eng": 270504,
-      "er": 67.96,
-      "spend": 6139.86,
+      "eng": 285423,
+      "er": 67.44,
+      "spend": 6432.03,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 15.43,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
-      "epId": "ep1"
-    },
-    {
-      "title": "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad",
-      "platform": "YouTube Pre-roll",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 25164,
-      "paidImpr": 25164,
-      "orgImpr": 0,
-      "views": 11050,
-      "reach": 0,
-      "eng": 14919,
-      "er": 59.29,
-      "spend": 292.17,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": 11.61,
+      "cpm": 15.2,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -55658,6 +55588,7 @@ window.DATA_HEALTH = {
   "msErrors": [],
   "orphanFiles": [
     "daktronics_stadiumstatus_yt_paid.csv",
+    "meta_ads_views_column_sample.csv",
     "microsoft_copilot_custom_report.csv",
     "microsoft_copilot_delivery_log.csv",
     "next_league_future_of_sports_meta_ads.csv",
@@ -57713,7 +57644,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 0.8,
     "lastModified": "2026-12-13",
     "exists": true,
-    "postsContributed": 2
+    "postsContributed": 1
   },
   {
     "campaignId": "microsoft_fos_engineered_26_27",
