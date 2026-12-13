@@ -4,7 +4,7 @@ from pathlib import Path
 from app.parsers.meta_ads import parse
 from app.viewer.refresh import apply_meta_views_column
 
-FIXTURE = Path(__file__).resolve().parents[1] / "fixtures" / "microsoft_fos_engineered_26_27_meta_ads.csv"
+FIXTURE = Path(__file__).resolve().parents[1] / "fixtures" / "meta_ads_views_column_sample.csv"   # frozen copy; the live campaign file gets replaced by uploads
 
 
 def test_default_parser_still_uses_impressions_as_views():

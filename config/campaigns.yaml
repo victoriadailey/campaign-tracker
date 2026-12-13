@@ -2676,6 +2676,10 @@ campaigns:
     # (2,000-person = Cutdown 1.) If the Meta export ever renames that ad, update the first id.
     merge_posts:
       - ids: ["FOS Engineered - F1 - Cutdown 1", "Microsoft: FOS Engineered 1 (Formula 1) - Cutdowns"]
+      # The hero's pre-roll runs as two Google Ads campaigns (same video, different
+      # targeting: the original and "- Broad"). Show them as one pre-roll row.
+      - ids: ["Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)", "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad"]
+        title: "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)"
     pacing_components:
       - label: "Ep 01 - Hero Video (Full Episode)"
         metric: views
