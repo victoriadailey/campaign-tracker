@@ -44,3 +44,19 @@ def test_archived_cutdowns_file_is_one_instagram_row_with_known_totals():
     assert (p.impressions_paid, p.ad_spend) == (2133, 21.74)
     apply_meta_views_column(rows)
     assert p.views_paid == 2389
+
+
+def test_views_column_is_summed_when_an_ad_spans_several_rows(tmp_path):
+    f = tmp_path / "ads.csv"
+    f.write_text(
+        "Reporting starts,Reporting ends,Ad name,Impressions,Reach,Amount spent (USD),Views\n"
+        "2026-11-01,2026-12-13,Ad A,100,90,10,120\n"
+        "2026-11-01,2026-12-13,Ad A,50,40,5,\"1,030\"\n"
+        "2026-11-01,2026-12-13,Ad B,10,9,1,15\n"
+    )
+    rows = parse(str(f)).rows
+    apply_meta_views_column(rows)
+    by = {p.post_title: p for p in rows}
+    assert by["Ad A"].views_paid == 1150
+    assert by["Ad A"].impressions_paid == 150
+    assert by["Ad B"].views_paid == 15

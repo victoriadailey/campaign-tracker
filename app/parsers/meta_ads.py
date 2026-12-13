@@ -205,6 +205,16 @@ def _consolidate_placements(rows: list[NormalizedPost]) -> list[NormalizedPost]:
         base.engagements_total = _sum("engagements_total")
         base.link_clicks_paid = _sum("link_clicks_paid")
         base.ad_spend = _sum("ad_spend")
+        # Keep the export's own `Views` column additive too (read later by
+        # refresh.apply_meta_views_column) — otherwise only the first row's views survive.
+        _vs = []
+        for g in grp:
+            try:
+                _vs.append(int(float(str((g.raw or {}).get("Views")).replace(",", ""))))
+            except (TypeError, ValueError):
+                pass
+        if _vs:
+            base.raw = {**(base.raw or {}), "Views": sum(_vs)}
         impr = base.impressions_paid
         eng = base.engagements_paid
         base.er = (eng / impr) if (eng is not None and impr) else None

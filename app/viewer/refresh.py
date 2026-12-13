@@ -3081,6 +3081,11 @@ def _merge_youtube_paid_spend_into_ms(
         # Don't overwrite ms_post.views_total — keep MS's number.
         if not ms_post.views_total:
             ms_post.views_total = gp_views + ms_org_views
+        elif ms_post.views_total <= ms_org_views:
+            # `ms_organic_only_for` already cut MS's total down to the organic share, so
+            # it holds none of the paid views — add Google Ads' paid views back
+            # (otherwise a Short with 1,488 paid views reads as 8).
+            ms_post.views_total = gp_views + ms_org_views
 
         if gp.er is not None:
             ms_post.er = gp.er
