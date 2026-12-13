@@ -2640,6 +2640,7 @@ campaigns:
     # Google Ads Shorts campaign -> YouTube video id, so each paid row folds into
     # its Measure Short (otherwise it stays a second row and double counts). The
     # full-episode PRE-ROLL campaign has no Measure twin and stays its own paid row.
+    # (Meta export: use the AD-level report — campaign-level rows break the cutdown folds below.)
     # Cutdown numbering (confirmed by the team), same on every platform:
     # Cutdown 1 = the "2,000-person operation" video; Cutdown 2 = "Weeks of F1
     # Engineering Now Take Days".
