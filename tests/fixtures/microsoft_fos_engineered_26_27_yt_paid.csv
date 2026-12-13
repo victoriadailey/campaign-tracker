@@ -1,8 +1,15 @@
-FOS Reporting
+Campaign report
 "November 1, 2026 - December 13, 2026"
-Campaign,Currency code,Budget,Campaign status,Campaign type,TrueView avg. CPV,TrueView views,Avg. CPM,Impr.,Cost,Engagements
-Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),USD,0,Eligible (Limited),Video,0.105,"3,530",6.09,"60,811",370.19,"7,133"
-Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),USD,0,Eligible (Limited),Video,0.103,"3,586",8.22,"45,014",370.17,"6,259"
-Microsoft: FOS Engineered - F1 - Made For Social (Shorts),USD,0,Eligible (Limited),Video,0.072,"6,679",9.96,"48,034",478.50,"11,188"
-Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),USD,0,Eligible (Limited),Video,0.032,"190,919",15.43,"398,042",6139.86,"270,504"
-Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad,USD,0,Eligible,Video,0.026,"11,050",11.61,"25,164",292.17,"14,919"
+Campaign status,Campaign,Budget,Budget name,Budget type,Currency code,Status,Status reasons,Campaign subtype,Campaign type,Bid strategy type,YouTube public views,TrueView views,TrueView avg. CPV,Impr.,Avg. CPM,Cost,Clicks,CTR,Optimization score,Engagements
+Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad,2000.00, --,Campaign Total,USD,Eligible,,Video views,Video,Target CPV,"21,258","11,186",0.026,"25,370",11.63,294.99,87,0.34%,81.90,"15,088"
+Enabled,Microsoft: FOS Engineered - F1 - Made For Social (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"53,800","6,695",0.072,"48,129",9.96,479.43,0,0.00%,67.39,"11,213"
+Enabled,Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"51,759","3,616",0.103,"45,215",8.24,372.42,0,0.00%,67.48,"6,307"
+Enabled,Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"66,732","3,541",0.105,"60,936",6.09,371.38,0,0.00%,67.36,"7,162"
+Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),33000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"328,787","191,773",0.032,"399,802",15.43,6169.05,"1,817",0.45%,62.06,"271,694"
+Total: Campaigns, --, --, --, --,USD, --,,Standard, --, --,"522,336","216,811",0.035,"579,452",13.27,7687.27,"1,904",0.33%, --,"311,464"
+Total: Account,,,,,USD,,,,,,"9,106,146","769,016",0.082,"40,728,050",2.28,92723.08,"312,264",0.77%,,"1,263,254"
+Total: Search,,,,,USD,,,,Search,,0,0,0,"6,077",174.08,1057.86,"1,098",18.07%,,0
+Total: App,,,,,USD,,,,App,,0,200,0.076,"621,448",22.34,13884.57,"14,938",2.40%,,381
+Total: Display,,,,,USD,,,,Display,,0,0,0,0,0,0.00,0, --,,0
+Total: Video,,,,,USD,,,,Video,,"9,084,576","766,804",0.082,"33,855,684",1.86,62819.08,"15,194",0.04%,,"1,257,683"
+Total: Demand Gen,,,,,USD,,,,Demand Gen,,"21,570","2,012",0.112,"6,244,841",2.40,14961.58,"281,034",4.50%,,"5,190"
