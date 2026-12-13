@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-13T16:42:27Z";
+window.LAST_REFRESHED = "2026-12-13T16:44:42Z";
 
 
 
@@ -8973,25 +8973,25 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 367613,
+      "delivered": 674185,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 8850.61,
+      "delivered": 8886.99,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 43.27,
-    "cpm": 12.35,
+    "er": 43.33,
+    "cpm": 12.36,
     "episodes": 1,
     "posts": 8,
     "blurb": "",
-    "views": 367613,
+    "views": 674185,
     "goalMetric": "views",
-    "totalImpressions": 716548,
-    "engagements": 310018,
+    "totalImpressions": 718935,
+    "engagements": 311479,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8999,9 +8999,9 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 423206,
-        "eng": 285423,
-        "er": 67.44,
+        "impressions": 425172,
+        "eng": 286782,
+        "er": 67.45,
         "cpm": 15.2,
         "color": "#B0061B",
         "delta": -6.3,
@@ -9010,7 +9010,7 @@ window.CAMPAIGNS = [
           "cpm": 14.0
         },
         "organicImpressions": 0,
-        "views": 201969
+        "views": 350045
       },
       {
         "name": "YouTube In-feed",
@@ -9031,18 +9031,18 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 153860,
-        "eng": 24595,
-        "er": 15.99,
-        "cpm": 7.92,
+        "impressions": 154281,
+        "eng": 24697,
+        "er": 16.01,
+        "cpm": 7.93,
         "color": "#FF0033",
-        "delta": -20.1,
+        "delta": -20.0,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
         },
         "organicImpressions": 1,
-        "views": 13816
+        "views": 172312
       },
       {
         "name": "Instagram",
@@ -9067,8 +9067,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "YouTube Shorts CPM at $7.92 \u2014 2.4\u00d7 the benchmark.",
-        "body": "$7.92 CPM vs. $3.25 FOS benchmark. At 2.4\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
+        "headline": "YouTube Shorts CPM at $7.93 \u2014 2.4\u00d7 the benchmark.",
+        "body": "$7.93 CPM vs. $3.25 FOS benchmark. At 2.4\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
         "meta": "Microsoft \u00b7 YouTube Shorts"
       }
     ],
@@ -9079,7 +9079,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 201969,
+          "delivered": 350045,
           "goal": 1047268
         }
       },
@@ -9087,7 +9087,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 64303,
+          "delivered": 175678,
           "goal": 620000
         }
       },
@@ -9095,7 +9095,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Made for Social Video",
         "metric": "views",
         "impressions": {
-          "delivered": 101223,
+          "delivered": 148344,
           "goal": 575000
         },
         "posts": 2,
@@ -9105,13 +9105,13 @@ window.CAMPAIGNS = [
             "platform": "YouTube Shorts",
             "accountName": "Front Office Sports",
             "distKind": "organic+boosted",
-            "impr": 48034,
-            "paidImpr": 48034,
+            "impr": 48129,
+            "paidImpr": 48129,
             "orgImpr": 0,
-            "views": 6686,
-            "eng": 11203,
-            "er": 23.32,
-            "spend": 478.5,
+            "views": 53807,
+            "eng": 11228,
+            "er": 23.33,
+            "spend": 479.43,
             "url": "https://www.youtube.com/shorts/sOXZnvcOhBg",
             "postedAt": "2026-12-10T17:38:00"
           },
@@ -9193,7 +9193,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-13T16:25:45Z"
+    "lastUpdatedExports": "2026-12-13T16:44:07Z"
   }
 ];
 
@@ -9431,8 +9431,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 151395197,
-    "eng": 3944785,
+    "impressions": 151397584,
+    "eng": 3946246,
     "er": 2.61,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9442,7 +9442,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 68440,
-    "views": 31534412
+    "views": 31840984
   },
   {
     "name": "TikTok",
@@ -28943,41 +28943,41 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 580570,
-        "views": 266272,
-        "er": 8.51,
-        "eng": 298815,
-        "spend": 7702.89
+        "impr": 582862,
+        "views": 525723,
+        "er": 8.54,
+        "eng": 300251,
+        "spend": 7738.34
       },
       "perChannel": [
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 423206,
-          "paidImpr": 423206,
+          "impr": 425172,
+          "paidImpr": 425172,
           "orgImpr": 0,
-          "views": 201969,
-          "eng": 285423,
-          "paidEng": 285423,
+          "views": 350045,
+          "eng": 286782,
+          "paidEng": 286782,
           "orgEng": 0,
-          "er": 67.44,
+          "er": 67.45,
           "cpm": 15.2,
-          "spend": 6432.03,
+          "spend": 6464.04,
           "posts": 1
         },
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 105826,
-          "paidImpr": 105825,
+          "impr": 106152,
+          "paidImpr": 106151,
           "orgImpr": 9,
-          "views": 7130,
-          "eng": 13392,
-          "paidEng": 13392,
+          "views": 118505,
+          "eng": 13469,
+          "paidEng": 13469,
           "orgEng": 0,
-          "er": 12.65,
-          "cpm": 7.0,
-          "spend": 740.36,
+          "er": 12.69,
+          "cpm": 7.01,
+          "spend": 743.8,
           "posts": 2
         },
         {
@@ -29002,13 +29002,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 423206,
-          "paidImpr": 423206,
+          "impr": 425172,
+          "paidImpr": 425172,
           "orgImpr": 0,
-          "views": 201969,
-          "eng": 285423,
-          "er": 67.44,
-          "spend": 6432.03,
+          "views": 350045,
+          "eng": 286782,
+          "er": 67.45,
+          "spend": 6464.04,
           "url": null,
           "postedAt": null
         },
@@ -29017,13 +29017,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 45015,
-          "paidImpr": 45014,
+          "impr": 45216,
+          "paidImpr": 45215,
           "orgImpr": 1,
-          "views": 3592,
-          "eng": 6259,
-          "er": 13.9,
-          "spend": 370.17,
+          "views": 51765,
+          "eng": 6307,
+          "er": 13.95,
+          "spend": 372.42,
           "url": "https://www.youtube.com/shorts/HPZ4gMZI9ZU",
           "postedAt": "2026-12-10T16:38:00"
         },
@@ -29032,13 +29032,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 60811,
-          "paidImpr": 60811,
+          "impr": 60936,
+          "paidImpr": 60936,
           "orgImpr": 0,
-          "views": 3538,
-          "eng": 7133,
-          "er": 11.73,
-          "spend": 370.19,
+          "views": 66740,
+          "eng": 7162,
+          "er": 11.75,
+          "spend": 371.38,
           "url": "https://www.youtube.com/shorts/hVum5x-1jwU",
           "postedAt": "2026-12-10T16:39:00"
         },
@@ -54880,14 +54880,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 423206,
-      "paidImpr": 423206,
+      "impr": 425172,
+      "paidImpr": 425172,
       "orgImpr": 0,
-      "views": 201969,
+      "views": 350045,
       "reach": 0,
-      "eng": 285423,
-      "er": 67.44,
-      "spend": 6432.03,
+      "eng": 286782,
+      "er": 67.45,
+      "spend": 6464.04,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
@@ -54904,19 +54904,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 45015,
-      "paidImpr": 45014,
+      "impr": 45216,
+      "paidImpr": 45215,
       "orgImpr": 1,
-      "views": 3592,
+      "views": 51765,
       "reach": 0,
-      "eng": 6259,
-      "er": 13.9,
-      "spend": 370.17,
+      "eng": 6307,
+      "er": 13.95,
+      "spend": 372.42,
       "watchTimeMin": 10.0,
       "clicks": null,
       "ctr": 0.0,
       "cpc": null,
-      "cpm": 8.22,
+      "cpm": 8.24,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/HPZ4gMZI9ZU",
@@ -54928,14 +54928,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 60811,
-      "paidImpr": 60811,
+      "impr": 60936,
+      "paidImpr": 60936,
       "orgImpr": 0,
-      "views": 3538,
+      "views": 66740,
       "reach": 0,
-      "eng": 7133,
-      "er": 11.73,
-      "spend": 370.19,
+      "eng": 7162,
+      "er": 11.75,
+      "spend": 371.38,
       "watchTimeMin": 16.0,
       "clicks": null,
       "ctr": 0.0,
@@ -55048,14 +55048,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 48034,
-      "paidImpr": 48034,
+      "impr": 48129,
+      "paidImpr": 48129,
       "orgImpr": 0,
-      "views": 6686,
+      "views": 53807,
       "reach": 0,
-      "eng": 11203,
-      "er": 23.32,
-      "spend": 478.5,
+      "eng": 11228,
+      "er": 23.33,
+      "spend": 479.43,
       "watchTimeMin": 2192.0,
       "clicks": null,
       "ctr": 0.0,
@@ -57603,7 +57603,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "youtube_paid",
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "microsoft_fos_engineered_26_27_yt_paid.csv",
-    "fileSizeKb": 0.8,
+    "fileSizeKb": 2.1,
     "lastModified": "2026-12-13",
     "exists": true,
     "postsContributed": 1
