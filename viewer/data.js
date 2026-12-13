@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-13T16:26:21Z";
+window.LAST_REFRESHED = "2026-12-13T16:29:46Z";
 
 
 
@@ -8421,7 +8421,7 @@ window.CAMPAIGNS = [
     "episodes": 2,
     "posts": 31,
     "blurb": "",
-    "views": 5833766,
+    "views": 5847843,
     "goalMetric": "impressions",
     "totalImpressions": null,
     "engagements": 394478,
@@ -8491,7 +8491,7 @@ window.CAMPAIGNS = [
           "cpm": 3.25
         },
         "organicImpressions": 3873,
-        "views": 1245295
+        "views": 1259372
       },
       {
         "name": "X",
@@ -8877,7 +8877,7 @@ window.CAMPAIGNS = [
             "impr": 256122,
             "paidImpr": 255654,
             "orgImpr": 468,
-            "views": 343,
+            "views": 12067,
             "eng": 16923,
             "er": 6.61,
             "spend": 718.21,
@@ -8973,7 +8973,7 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 318953,
+      "delivered": 367613,
       "goal": 8144330
     },
     "budget": {
@@ -8988,7 +8988,7 @@ window.CAMPAIGNS = [
     "episodes": 1,
     "posts": 8,
     "blurb": "",
-    "views": 318953,
+    "views": 367613,
     "goalMetric": "views",
     "totalImpressions": 716548,
     "engagements": 310018,
@@ -9042,7 +9042,7 @@ window.CAMPAIGNS = [
           "cpm": 3.25
         },
         "organicImpressions": 1,
-        "views": 21
+        "views": 13816
       },
       {
         "name": "Instagram",
@@ -9058,7 +9058,7 @@ window.CAMPAIGNS = [
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 116845
+        "views": 151710
       }
     ],
     "topPosts": [],
@@ -9087,7 +9087,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 22322,
+          "delivered": 64303,
           "goal": 620000
         }
       },
@@ -9095,7 +9095,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Made for Social Video",
         "metric": "views",
         "impressions": {
-          "delivered": 94544,
+          "delivered": 101223,
           "goal": 575000
         },
         "posts": 2,
@@ -9108,7 +9108,7 @@ window.CAMPAIGNS = [
             "impr": 48034,
             "paidImpr": 48034,
             "orgImpr": 0,
-            "views": 7,
+            "views": 6686,
             "eng": 11203,
             "er": 23.32,
             "spend": 478.5,
@@ -9442,7 +9442,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 68440,
-    "views": 31506540
+    "views": 31534412
   },
   {
     "name": "TikTok",
@@ -9474,7 +9474,7 @@ window.CHANNELS = [
       "cpm": 5.1
     },
     "organicImpressions": 437285,
-    "views": 41017970
+    "views": 41052835
   },
   {
     "name": "X",
@@ -28663,7 +28663,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "",
       "total": {
         "impr": 6089300,
-        "views": 1030504,
+        "views": 1032857,
         "er": 1.09,
         "eng": 105218,
         "spend": 7037.89
@@ -28705,7 +28705,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 410235,
           "paidImpr": 409533,
           "orgImpr": 702,
-          "views": 157549,
+          "views": 159902,
           "eng": 30114,
           "paidEng": 30019,
           "orgEng": 95,
@@ -28859,7 +28859,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 73098,
           "paidImpr": 72949,
           "orgImpr": 149,
-          "views": 1016,
+          "views": 3369,
           "eng": 5868,
           "er": 8.03,
           "spend": 375.09,
@@ -28944,7 +28944,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "12/10",
       "total": {
         "impr": 580570,
-        "views": 224291,
+        "views": 266272,
         "er": 8.51,
         "eng": 298815,
         "spend": 7702.89
@@ -28971,7 +28971,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 105826,
           "paidImpr": 105825,
           "orgImpr": 9,
-          "views": 14,
+          "views": 7130,
           "eng": 13392,
           "paidEng": 13392,
           "orgEng": 0,
@@ -28986,7 +28986,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 51538,
           "paidImpr": 51538,
           "orgImpr": 0,
-          "views": 22308,
+          "views": 57173,
           "eng": 0,
           "paidEng": 0,
           "orgEng": 0,
@@ -29020,7 +29020,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 45015,
           "paidImpr": 45014,
           "orgImpr": 1,
-          "views": 6,
+          "views": 3592,
           "eng": 6259,
           "er": 13.9,
           "spend": 370.17,
@@ -29035,7 +29035,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 60811,
           "paidImpr": 60811,
           "orgImpr": 0,
-          "views": 8,
+          "views": 3538,
           "eng": 7133,
           "er": 11.73,
           "spend": 370.19,
@@ -29050,7 +29050,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 47616,
           "paidImpr": 47616,
           "orgImpr": 0,
-          "views": 18218,
+          "views": 51144,
           "eng": 0,
           "er": 0.0,
           "spend": 449.06,
@@ -29065,7 +29065,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 3922,
           "paidImpr": 3922,
           "orgImpr": 0,
-          "views": 4090,
+          "views": 6029,
           "eng": 0,
           "er": 0.0,
           "spend": 81.44,
@@ -54641,7 +54641,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 256122,
       "paidImpr": 255654,
       "orgImpr": 468,
-      "views": 343,
+      "views": 12067,
       "reach": 0,
       "eng": 16923,
       "er": 6.61,
@@ -54785,7 +54785,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 73098,
       "paidImpr": 72949,
       "orgImpr": 149,
-      "views": 1016,
+      "views": 3369,
       "reach": 0,
       "eng": 5868,
       "er": 8.03,
@@ -54907,7 +54907,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 45015,
       "paidImpr": 45014,
       "orgImpr": 1,
-      "views": 6,
+      "views": 3592,
       "reach": 0,
       "eng": 6259,
       "er": 13.9,
@@ -54931,7 +54931,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 60811,
       "paidImpr": 60811,
       "orgImpr": 0,
-      "views": 8,
+      "views": 3538,
       "reach": 0,
       "eng": 7133,
       "er": 11.73,
@@ -54979,7 +54979,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 47616,
       "paidImpr": 47616,
       "orgImpr": 0,
-      "views": 18218,
+      "views": 51144,
       "reach": 43768,
       "eng": 0,
       "er": 0.0,
@@ -55003,7 +55003,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 3922,
       "paidImpr": 3922,
       "orgImpr": 0,
-      "views": 4090,
+      "views": 6029,
       "reach": 3861,
       "eng": 0,
       "er": 0.0,
@@ -55051,7 +55051,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 48034,
       "paidImpr": 48034,
       "orgImpr": 0,
-      "views": 7,
+      "views": 6686,
       "reach": 0,
       "eng": 11203,
       "er": 23.32,
