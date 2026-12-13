@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-13T16:29:46Z";
+window.LAST_REFRESHED = "2026-12-13T16:42:27Z";
 
 
 
@@ -55549,6 +55549,7 @@ window.DATA_HEALTH = {
   "msErrors": [],
   "orphanFiles": [
     "daktronics_stadiumstatus_yt_paid.csv",
+    "gads_public_views_sample.csv",
     "meta_ads_views_column_sample.csv",
     "microsoft_copilot_custom_report.csv",
     "microsoft_copilot_delivery_log.csv",
