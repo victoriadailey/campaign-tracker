@@ -217,13 +217,26 @@
           "platform": null,
           "date": null,
           "time": null,
-          "status": "tbd",
+          "status": "published",
           "distribution": null,
-          "actualDate": null,
+          "actualDate": "2026-12-10",
           "postUrl": null,
           "note": "Targeting December — no date yet",
           "originalDate": null,
-          "history": [],
+          "history": [
+            {
+              "at": "2026-12-14T15:47:30.198Z",
+              "kind": "status",
+              "fromDate": null,
+              "toDate": null,
+              "fromTime": null,
+              "toTime": null,
+              "fromStatus": "tbd",
+              "toStatus": "published",
+              "reason": null,
+              "note": null
+            }
+          ],
           "createdAt": "2026-12-10T12:00:00.000Z"
         }
       ]
