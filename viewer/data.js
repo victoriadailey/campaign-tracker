@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-14T22:17:23Z";
+window.LAST_REFRESHED = "2026-12-14T22:27:47Z";
 
 
 
@@ -6789,7 +6789,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-14T22:17:23Z",
+    "lastUpdatedMs": "2026-12-14T22:27:47Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -9076,7 +9076,7 @@ window.CAMPAIGNS = [
           "cpm": 0.55
         },
         "organicImpressions": 54,
-        "views": 0
+        "views": 939
       },
       {
         "name": "YouTube Shorts",
@@ -9129,7 +9129,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 486032,
+          "delivered": 486971,
           "goal": 1047268
         }
       },
@@ -9492,7 +9492,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 79240,
-    "views": 32932780
+    "views": 32933719
   },
   {
     "name": "TikTok",
@@ -29044,10 +29044,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 758081,
-        "views": 707955,
+        "impr": 758135,
+        "views": 708894,
         "er": 10.7,
-        "eng": 415328,
+        "eng": 415343,
         "spend": 11042.91
       },
       "perChannel": [
@@ -29095,9 +29095,39 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 10.55,
           "spend": 628.17,
           "posts": 2
+        },
+        {
+          "name": "YouTube In-feed",
+          "distKind": "organic",
+          "impr": 54,
+          "paidImpr": 0,
+          "orgImpr": 54,
+          "views": 939,
+          "eng": 15,
+          "paidEng": 0,
+          "orgEng": 15,
+          "er": 27.78,
+          "cpm": 0.0,
+          "spend": 0.0,
+          "posts": 1
         }
       ],
       "posts": [
+        {
+          "title": "The Technology powering Mercedes AMG-PETRONAS F1 Team",
+          "platform": "YouTube In-feed",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 54,
+          "paidImpr": 0,
+          "orgImpr": 54,
+          "views": 939,
+          "eng": 15,
+          "er": 27.78,
+          "spend": 0,
+          "url": "https://youtu.be/f7s5sVf25eA",
+          "postedAt": "2026-12-10T16:35:00"
+        },
         {
           "title": "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)",
           "platform": "YouTube Pre-roll",
@@ -55461,6 +55491,30 @@ window.POSTS_BY_CAMPAIGN = {
   ],
   "microsoft_fos_engineered_26_27": [
     {
+      "title": "The Technology powering Mercedes AMG-PETRONAS F1 Team",
+      "platform": "YouTube In-feed",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 54,
+      "paidImpr": 0,
+      "orgImpr": 54,
+      "views": 939,
+      "reach": 0,
+      "eng": 15,
+      "er": 27.78,
+      "spend": 0,
+      "watchTimeMin": 334615.8,
+      "clicks": null,
+      "ctr": 4.0,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://youtu.be/f7s5sVf25eA",
+      "postedAt": "2026-12-10T16:35:00",
+      "epId": "ep1"
+    },
+    {
       "title": "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)",
       "platform": "YouTube Pre-roll",
       "accountName": null,
@@ -55603,30 +55657,6 @@ window.POSTS_BY_CAMPAIGN = {
       "url": null,
       "postedAt": null,
       "epId": "ep1"
-    },
-    {
-      "title": "The Technology powering Mercedes AMG-PETRONAS F1 Team",
-      "platform": "YouTube In-feed",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 54,
-      "paidImpr": 0,
-      "orgImpr": 54,
-      "views": 939,
-      "reach": 0,
-      "eng": 15,
-      "er": 27.78,
-      "spend": 0,
-      "watchTimeMin": 334615.8,
-      "clicks": null,
-      "ctr": 4.0,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://youtu.be/f7s5sVf25eA",
-      "postedAt": "2026-12-10T16:35:00",
-      "epId": null
     },
     {
       "title": "Three things that fans don\u2019t know about the Mercedes-AMG PETRONAS F1 Team",
