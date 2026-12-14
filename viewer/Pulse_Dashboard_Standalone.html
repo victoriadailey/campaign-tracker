@@ -912,7 +912,7 @@ a { color: inherit; }
 
 
 
-window.LAST_REFRESHED = "2026-12-14T15:35:58Z";
+window.LAST_REFRESHED = "2026-12-14T20:13:01Z";
 
 
 
@@ -57224,7 +57224,7 @@ window.CONTENT_CALENDAR = {
           {
             "id": "i_seed7",
             "platform": "YouTube",
-            "date": "2026-12-24",
+            "date": "2026-12-21",
             "time": null,
             "status": "tentative",
             "distribution": "paid",
@@ -57238,6 +57238,18 @@ window.CONTENT_CALENDAR = {
                 "kind": "date",
                 "fromDate": "2026-12-21",
                 "toDate": "2026-12-24",
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tentative",
+                "toStatus": "tentative",
+                "reason": null,
+                "note": null
+              },
+              {
+                "at": "2026-12-14T19:55:40.457Z",
+                "kind": "date",
+                "fromDate": "2026-12-24",
+                "toDate": "2026-12-21",
                 "fromTime": null,
                 "toTime": null,
                 "fromStatus": "tentative",
@@ -57264,13 +57276,26 @@ window.CONTENT_CALENDAR = {
             "platform": null,
             "date": null,
             "time": null,
-            "status": "tbd",
+            "status": "published",
             "distribution": null,
-            "actualDate": null,
+            "actualDate": "2026-12-10",
             "postUrl": null,
             "note": "Targeting December \u2014 no date yet",
             "originalDate": null,
-            "history": [],
+            "history": [
+              {
+                "at": "2026-12-14T15:47:30.198Z",
+                "kind": "status",
+                "fromDate": null,
+                "toDate": null,
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tbd",
+                "toStatus": "published",
+                "reason": null,
+                "note": null
+              }
+            ],
             "createdAt": "2026-12-10T12:00:00.000Z"
           }
         ]
@@ -57287,16 +57312,96 @@ window.CONTENT_CALENDAR = {
           {
             "id": "i_seed9",
             "platform": null,
-            "date": null,
+            "date": "2026-12-17",
             "time": null,
-            "status": "tbd",
+            "status": "tentative",
             "distribution": null,
             "actualDate": null,
             "postUrl": null,
             "note": "Targeting December \u2014 no date yet",
-            "originalDate": null,
-            "history": [],
+            "originalDate": "2026-12-17",
+            "history": [
+              {
+                "at": "2026-12-14T19:56:01.405Z",
+                "kind": "date",
+                "fromDate": null,
+                "toDate": "2026-12-17",
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tbd",
+                "toStatus": "tentative",
+                "reason": null,
+                "note": null
+              }
+            ],
             "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_mxnp1i3k4nget",
+        "campaignId": "heinz_stadiumeats",
+        "episodeId": null,
+        "title": "Heinz x Rams",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-14T19:56:50.087Z",
+        "instances": [
+          {
+            "id": "i_mxnp1i3k0pceu",
+            "platform": "Instagram",
+            "date": "2026-12-19",
+            "time": null,
+            "status": "tentative",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-19",
+            "history": [],
+            "createdAt": "2026-12-14T19:56:50.087Z"
+          },
+          {
+            "id": "i_mxnp1i3k1dd7q",
+            "platform": "TikTok",
+            "date": "2026-12-19",
+            "time": null,
+            "status": "tentative",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-19",
+            "history": [],
+            "createdAt": "2026-12-14T19:56:50.087Z"
+          },
+          {
+            "id": "i_mxnp1i3k28dkp",
+            "platform": "X",
+            "date": "2026-12-19",
+            "time": null,
+            "status": "tentative",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-19",
+            "history": [],
+            "createdAt": "2026-12-14T19:56:50.087Z"
+          },
+          {
+            "id": "i_mxnp1i3k3gw7g",
+            "platform": "YouTube",
+            "date": "2026-12-19",
+            "time": null,
+            "status": "tentative",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-19",
+            "history": [],
+            "createdAt": "2026-12-14T19:56:50.087Z"
           }
         ]
       }
@@ -63273,8 +63378,12 @@ window.fmt = {
     const slots = [], byKey = new Map();
     for (const it of list) {
       const t = normTitle(it.title);
-      if (it.source !== 'measure' || !it.date || !t || /^\(untitled/.test(t)) { slots.push(it); continue; }
-      const k = it.campaignId + '|' + it.date + '|' + t;
+      // Planned instances of ONE deliverable on the same day (same status + time) also share a card — otherwise a
+      // 4-platform deliverable takes 4 slots on its date. Different status/time stay separate so nothing is hidden.
+      const planGroup = it.source === 'plan' && it.date && it.deliverableId && it.status !== 'canceled';
+      if (!planGroup && (it.source !== 'measure' || !it.date || !t || /^\(untitled/.test(t))) { slots.push(it); continue; }
+      const k = planGroup ? 'plan|' + it.deliverableId + '|' + it.date + '|' + it.status + '|' + (it.time || '')
+                          : it.campaignId + '|' + it.date + '|' + t;
       let g = byKey.get(k);
       if (!g) { g = []; byKey.set(k, g); slots.push(g); }
       g.push(it);
@@ -64987,7 +65096,7 @@ function CalMulti({ label, options, value, onChange }) {
 
 // ------------------------------------------------------------ chips
 function CalChip({ it, colors, today, showTime, dragging, onOpen, onDragStart, onDragEnd, week }) {
-  const canDrag = it.source === 'plan' && it.status !== 'published' && it.status !== 'canceled';
+  const canDrag = it.source === 'plan' && it.status !== 'published' && it.status !== 'canceled' && !(it.group && it.group.length > 1);   // a merged card spans several instances: open it to reschedule each
   const past = CalendarOps.isPastDue(it, today);
   return (
     <button

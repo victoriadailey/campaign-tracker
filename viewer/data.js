@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-14T15:35:58Z";
+window.LAST_REFRESHED = "2026-12-14T20:13:01Z";
 
 
 
@@ -56320,7 +56320,7 @@ window.CONTENT_CALENDAR = {
           {
             "id": "i_seed7",
             "platform": "YouTube",
-            "date": "2026-12-24",
+            "date": "2026-12-21",
             "time": null,
             "status": "tentative",
             "distribution": "paid",
@@ -56334,6 +56334,18 @@ window.CONTENT_CALENDAR = {
                 "kind": "date",
                 "fromDate": "2026-12-21",
                 "toDate": "2026-12-24",
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tentative",
+                "toStatus": "tentative",
+                "reason": null,
+                "note": null
+              },
+              {
+                "at": "2026-12-14T19:55:40.457Z",
+                "kind": "date",
+                "fromDate": "2026-12-24",
+                "toDate": "2026-12-21",
                 "fromTime": null,
                 "toTime": null,
                 "fromStatus": "tentative",
@@ -56360,13 +56372,26 @@ window.CONTENT_CALENDAR = {
             "platform": null,
             "date": null,
             "time": null,
-            "status": "tbd",
+            "status": "published",
             "distribution": null,
-            "actualDate": null,
+            "actualDate": "2026-12-10",
             "postUrl": null,
             "note": "Targeting December \u2014 no date yet",
             "originalDate": null,
-            "history": [],
+            "history": [
+              {
+                "at": "2026-12-14T15:47:30.198Z",
+                "kind": "status",
+                "fromDate": null,
+                "toDate": null,
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tbd",
+                "toStatus": "published",
+                "reason": null,
+                "note": null
+              }
+            ],
             "createdAt": "2026-12-10T12:00:00.000Z"
           }
         ]
@@ -56383,16 +56408,96 @@ window.CONTENT_CALENDAR = {
           {
             "id": "i_seed9",
             "platform": null,
-            "date": null,
+            "date": "2026-12-17",
             "time": null,
-            "status": "tbd",
+            "status": "tentative",
             "distribution": null,
             "actualDate": null,
             "postUrl": null,
             "note": "Targeting December \u2014 no date yet",
-            "originalDate": null,
-            "history": [],
+            "originalDate": "2026-12-17",
+            "history": [
+              {
+                "at": "2026-12-14T19:56:01.405Z",
+                "kind": "date",
+                "fromDate": null,
+                "toDate": "2026-12-17",
+                "fromTime": null,
+                "toTime": null,
+                "fromStatus": "tbd",
+                "toStatus": "tentative",
+                "reason": null,
+                "note": null
+              }
+            ],
             "createdAt": "2026-12-10T12:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "d_mxnp1i3k4nget",
+        "campaignId": "heinz_stadiumeats",
+        "episodeId": null,
+        "title": "Heinz x Rams",
+        "format": "Video",
+        "note": "",
+        "createdAt": "2026-12-14T19:56:50.087Z",
+        "instances": [
+          {
+            "id": "i_mxnp1i3k0pceu",
+            "platform": "Instagram",
+            "date": "2026-12-19",
+            "time": null,
+            "status": "tentative",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-19",
+            "history": [],
+            "createdAt": "2026-12-14T19:56:50.087Z"
+          },
+          {
+            "id": "i_mxnp1i3k1dd7q",
+            "platform": "TikTok",
+            "date": "2026-12-19",
+            "time": null,
+            "status": "tentative",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-19",
+            "history": [],
+            "createdAt": "2026-12-14T19:56:50.087Z"
+          },
+          {
+            "id": "i_mxnp1i3k28dkp",
+            "platform": "X",
+            "date": "2026-12-19",
+            "time": null,
+            "status": "tentative",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-19",
+            "history": [],
+            "createdAt": "2026-12-14T19:56:50.087Z"
+          },
+          {
+            "id": "i_mxnp1i3k3gw7g",
+            "platform": "YouTube",
+            "date": "2026-12-19",
+            "time": null,
+            "status": "tentative",
+            "distribution": "organic+boosted",
+            "actualDate": null,
+            "postUrl": null,
+            "note": "",
+            "originalDate": "2026-12-19",
+            "history": [],
+            "createdAt": "2026-12-14T19:56:50.087Z"
           }
         ]
       }
