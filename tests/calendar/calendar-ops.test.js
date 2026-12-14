@@ -217,10 +217,21 @@ test('cross-posts of one published post collapse into one card (display only); d
   assert.equal(C.metrics(items, '2026-12-01', '2026-12-31', '2026-12-10').published, 7);   // still per-platform
 });
 
-test('planned items are never merged (each can be moved on its own)', () => {
-  const p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'A', instances: [{ platform: 'X', date: '2026-12-20' }, { platform: 'TikTok', date: '2026-12-20' }] });
+test('planned instances of one deliverable on the same day merge into one card; instances stay separate', () => {
+  const p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'A', instances: [{ platform: 'X', date: '2026-12-20' }, { platform: 'TikTok', date: '2026-12-20' }, { platform: 'YouTube', date: '2026-12-20' }] });
   const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
-  assert.equal(C.groupDay(items).length, 2);
+  const cards = C.groupDay(items);
+  assert.equal(items.length, 3);                       // underlying instances untouched
+  assert.equal(cards.length, 1);
+  assert.deepEqual(cards[0].platforms, ['X', 'TikTok', 'YouTube']);
+  assert.equal(cards[0].group.length, 3);
+});
+
+test('planned instances do not merge across deliverables, days, statuses, times or when canceled', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', title: 'A', instances: [{ platform: 'X', date: '2026-12-20' }, { platform: 'TikTok', date: '2026-12-21' }, { platform: 'YouTube', date: '2026-12-20', status: 'confirmed' }, { platform: 'Instagram', date: '2026-12-20', time: '09:00' }] });
+  p = add(p, { type: 'addDeliverable', campaignId: 'ss', title: 'A', instances: [{ platform: 'X', date: '2026-12-20' }] });   // same title, different deliverable
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(C.groupDay(items).length, 5);
 });
 
 if (!IS_NODE) console.log('\n' + results.pass + ' passed, ' + results.fail + ' failed');

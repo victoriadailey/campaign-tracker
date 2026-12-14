@@ -182,7 +182,7 @@ function CalMulti({ label, options, value, onChange }) {
 
 // ------------------------------------------------------------ chips
 function CalChip({ it, colors, today, showTime, dragging, onOpen, onDragStart, onDragEnd, week }) {
-  const canDrag = it.source === 'plan' && it.status !== 'published' && it.status !== 'canceled';
+  const canDrag = it.source === 'plan' && it.status !== 'published' && it.status !== 'canceled' && !(it.group && it.group.length > 1);   // a merged card spans several instances: open it to reschedule each
   const past = CalendarOps.isPastDue(it, today);
   return (
     <button

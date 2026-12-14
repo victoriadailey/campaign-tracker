@@ -416,8 +416,12 @@
     const slots = [], byKey = new Map();
     for (const it of list) {
       const t = normTitle(it.title);
-      if (it.source !== 'measure' || !it.date || !t || /^\(untitled/.test(t)) { slots.push(it); continue; }
-      const k = it.campaignId + '|' + it.date + '|' + t;
+      // Planned instances of ONE deliverable on the same day (same status + time) also share a card — otherwise a
+      // 4-platform deliverable takes 4 slots on its date. Different status/time stay separate so nothing is hidden.
+      const planGroup = it.source === 'plan' && it.date && it.deliverableId && it.status !== 'canceled';
+      if (!planGroup && (it.source !== 'measure' || !it.date || !t || /^\(untitled/.test(t))) { slots.push(it); continue; }
+      const k = planGroup ? 'plan|' + it.deliverableId + '|' + it.date + '|' + it.status + '|' + (it.time || '')
+                          : it.campaignId + '|' + it.date + '|' + t;
       let g = byKey.get(k);
       if (!g) { g = []; byKey.set(k, g); slots.push(g); }
       g.push(it);
