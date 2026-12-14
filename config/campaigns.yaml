@@ -2693,8 +2693,9 @@ campaigns:
     merge_posts:
       - ids: ["FOS Engineered - F1 - Cutdown 1", "Microsoft: FOS Engineered 1 (Formula 1) - Cutdowns"]
       # The hero's pre-roll runs as two Google Ads campaigns (same video, different
-      # targeting: the original and "- Broad"). Show them as one pre-roll row.
-      - ids: ["Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)", "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad"]
+      # targeting: the original and "- Broad"), plus the hero's small organic In-feed
+      # share (Measure, YouTube f7s5sVf25eA). Show all three as one pre-roll row.
+      - ids: ["Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)", "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad", "f7s5sVf25eA"]
         title: "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)"
     pacing_components:
       - label: "Ep 01 - Hero Video (Full Episode)"
@@ -2764,12 +2765,9 @@ campaigns:
         # (only the post group does), so pin Ep 01's posts by native id. The two
         # made-for-social posts are NOT here — they go to their own card via post_ids.
         manual_posts:
-          # Hero "The Technology powering Mercedes AMG-PETRONAS F1 Team" (YouTube f7s5sVf25eA):
-          # runs as a pre-roll only, so this In-feed row is just its small organic share. It is
-          # pinned so those views land on Ep 01 / the Hero card (otherwise the card and the
-          # channel breakdown fall short of the headline). The pre-roll row from Google Ads
-          # carries the paid delivery + views and attributes by keyword.
-          - "f7s5sVf25eA"           # Hero (organic In-feed share)
+          # Hero "The Technology powering Mercedes AMG-PETRONAS F1 Team" (YouTube f7s5sVf25eA)
+          # runs as a pre-roll only; its small organic In-feed share is folded into the
+          # pre-roll row via merge_posts below, which attributes to Ep 01 by keyword.
           - "HPZ4gMZI9ZU"           # YT Short cutdown ("2,000-person operation")
           - "hVum5x-1jwU"           # YT Short cutdown ("Weeks of F1 Engineering Now Take Days")
           - "FOS Engineered - F1 - Cutdown 1"   # Instagram cutdown (Meta Ads row)

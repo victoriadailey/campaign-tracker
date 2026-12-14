@@ -906,7 +906,18 @@ def main() -> int:
                         v = getattr(p, attr)
                         if v is None and p.platform == Platform.FACEBOOK:
                             v = next((getattr(p, f) for f in _vf if getattr(p, f)), None)
+                        if v is None and attr == "impressions_total":
+                            # paid-only row (Google Ads): total = paid + organic
+                            v = (p.impressions_paid or 0) + (p.impressions_organic or 0)
                         vals.append(v or 0)
+                    return sum(vals) if any(vals) else None
+                if attr in ("engagements_total", "reach_total"):
+                    # A paid-only row (Google Ads) fills only the *_paid side. When folded in
+                    # with a row that has a total, fall back to its paid figure rather than
+                    # letting it vanish from the sum.
+                    _pf = attr.replace("_total", "_paid")
+                    vals = [(getattr(p, attr) if getattr(p, attr) is not None else (getattr(p, _pf) or 0))
+                            for p in bucket]
                     return sum(vals) if any(vals) else None
                 return sum(vals) if any(getattr(p, attr) is not None for p in bucket) else None
             for attr in ("impressions_total", "impressions_paid", "impressions_organic",
