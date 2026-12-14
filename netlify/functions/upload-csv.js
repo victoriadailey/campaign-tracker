@@ -246,12 +246,17 @@ exports.handler = async (event) => {
     // ---------- Auto-wire the upload into the campaign's sources ----------
     // A file that isn't referenced in config/campaigns.yaml is silently ignored
     // by the refresh — the #1 recurring failure. When this upload used a
-    // convention-named fixture (not an exact_target, which is already wired),
+    // convention-named fixture (not an exact_target, which is already wired, bar the Measure slot),
     // ensure the campaign's `sources:` references it. Best-effort: any failure
     // here does NOT fail the upload (the CSV is committed; the dashboard's Data
     // Health panel surfaces anything still unwired).
     let wired = null;
-    const wireKey = exact_target ? null : sourceKeyForFilename(finalName);
+    // Exception: the Measure slot (<id>_ms.csv) is offered on cards that still read the ended
+    // API (`measure_studio_group_ids`, no `measure_studio:` list), so it is exact_target yet
+    // NOT wired — without this the upload commits but the refresh never reads it.
+    // wireSourceIntoYaml is idempotent, so an already-wired slot is a no-op.
+    const _key = sourceKeyForFilename(finalName);
+    const wireKey = exact_target && _key !== 'measure_studio' ? null : _key;
     if (wireKey) {
       try {
         const yamlApi = `https://api.github.com/repos/${GITHUB_REPO}/contents/${YAML_PATH}`;
