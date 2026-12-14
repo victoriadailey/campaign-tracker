@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-14T08:13:14Z";
+window.LAST_REFRESHED = "2026-12-14T15:23:21Z";
 
 
 
@@ -7391,25 +7391,25 @@ window.CAMPAIGNS = [
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
-      "delivered": 6233130,
+      "delivered": 6475696,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 21319.86,
+      "delivered": 22219.86,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "Unknown",
-    "er": 1.91,
+    "er": 1.88,
     "cpm": 3.72,
     "episodes": 0,
-    "posts": 79,
+    "posts": 81,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 414752,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 118989,
+    "engagements": 121924,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7417,12 +7417,12 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 2405441,
-        "eng": 75014,
-        "er": 3.12,
-        "cpm": 1.4,
+        "impressions": 2648007,
+        "eng": 77949,
+        "er": 2.94,
+        "cpm": 1.63,
         "color": "#1d1d1f",
-        "delta": 239.0,
+        "delta": 220.0,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
@@ -7676,11 +7676,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 18,
+        "posts": 20,
         "lastUpdated": "2026-12-10",
         "staleDays": 4,
         "impressions": {
-          "delivered": 2405441,
+          "delivered": 2648007,
           "goal": 5443860
         }
       },
@@ -7844,11 +7844,11 @@ window.CAMPAIGNS = [
         "placement": "Podcast Promotion",
         "channelsLabel": "X / Threads / Facebook / LinkedIn / IG Stories / Host Promo",
         "metric": "Impression",
-        "count": 62,
+        "count": 64,
         "countMode": "posts",
-        "impressions": 2878520,
-        "engagements": 118989,
-        "er": 4.13
+        "impressions": 3121086,
+        "engagements": 121924,
+        "er": 3.91
       },
       {
         "placement": "Paid Podcast Promotion",
@@ -7891,10 +7891,10 @@ window.CAMPAIGNS = [
         "er": null
       }
     ],
-    "placements": 79,
+    "placements": 81,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-10T15:52:42Z"
+    "lastUpdatedExports": "2026-12-14T15:22:47Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -9479,12 +9479,12 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 35973999,
-    "eng": 746753,
-    "er": 2.08,
+    "impressions": 36216565,
+    "eng": 749688,
+    "er": 2.07,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 126.1,
+    "delta": 125.0,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
@@ -53341,6 +53341,54 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": null
     },
     {
+      "title": "Copilot x FOST - 12.11",
+      "platform": "X",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 147805,
+      "paidImpr": 147805,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 2799,
+      "er": 1.89,
+      "spend": 450.0,
+      "watchTimeMin": null,
+      "clicks": 603,
+      "ctr": 0.41,
+      "cpc": 0.75,
+      "cpm": 3.04,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://x.com/FOS/status/2131456484290781236",
+      "postedAt": null,
+      "epId": null
+    },
+    {
+      "title": "Copilot x FOST - 12.10",
+      "platform": "X",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 94761,
+      "paidImpr": 94761,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 136,
+      "er": 0.14,
+      "spend": 450.0,
+      "watchTimeMin": null,
+      "clicks": 35,
+      "ctr": 0.04,
+      "cpc": 12.86,
+      "cpm": 4.75,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://x.com/FOS/status/2131094094999146619",
+      "postedAt": null,
+      "epId": null
+    },
+    {
       "title": "Copilot x FOST - 12.7",
       "platform": "Facebook",
       "accountName": null,
@@ -57416,10 +57464,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "microsoft_copilot_x_ads.csv",
-    "fileSizeKb": 2.0,
+    "fileSizeKb": 2.4,
     "lastModified": "2026-12-14",
     "exists": true,
-    "postsContributed": 0
+    "postsContributed": 2
   },
   {
     "campaignId": "microsoft_copilot",
