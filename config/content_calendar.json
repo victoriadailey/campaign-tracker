@@ -177,7 +177,7 @@
         {
           "id": "i_seed7",
           "platform": "YouTube",
-          "date": "2026-12-24",
+          "date": "2026-12-21",
           "time": null,
           "status": "tentative",
           "distribution": "paid",
@@ -191,6 +191,18 @@
               "kind": "date",
               "fromDate": "2026-12-21",
               "toDate": "2026-12-24",
+              "fromTime": null,
+              "toTime": null,
+              "fromStatus": "tentative",
+              "toStatus": "tentative",
+              "reason": null,
+              "note": null
+            },
+            {
+              "at": "2026-12-14T19:55:40.457Z",
+              "kind": "date",
+              "fromDate": "2026-12-24",
+              "toDate": "2026-12-21",
               "fromTime": null,
               "toTime": null,
               "fromStatus": "tentative",
