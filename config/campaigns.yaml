@@ -2302,7 +2302,7 @@ campaigns:
       podcast_title: Front Office Sports Today
     sources:
       x_ads:
-        - microsoft_copilot_x_ads.csv   # each ad pairs to its Measure tweet by Post Link tweet id (organic + boosted in one row)
+        - microsoft_copilot_x_ads.csv   # each ad pairs to its Measure tweet by Post Link tweet id (organic + boosted in one row; upload this and the Measure export together)
       # (Measure also lists the Facebook placement of those same ads as dark
       # posts, so they're dropped below via ms_exclude_dark_for to avoid
       # double counting — the Meta export is the authoritative source.)
