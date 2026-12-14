@@ -1945,7 +1945,7 @@ campaigns:
     series_italic: Franchises
     type: social
     benchmark_category: "Multimedia Reporter-Led - Franchise"
-    lifecycle: active      # re-activated 2026-12-10 (was wrapped 12/9; The Come Up - Video is ~19K short of its goal)
+    lifecycle: wrapped     # wrapped via dashboard 2026-12-14
     flight_start: 2026-09-01
     flight_end: 2026-10-31
     impression_goal: 6300000
