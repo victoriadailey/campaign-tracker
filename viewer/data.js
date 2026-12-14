@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-14T20:25:48Z";
+window.LAST_REFRESHED = "2026-12-14T20:53:45Z";
 
 
 
@@ -6789,7 +6789,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-14T20:25:47Z",
+    "lastUpdatedMs": "2026-12-14T20:53:45Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -8426,25 +8426,25 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 20277615,
+      "delivered": 20764799,
       "goal": 30000000
     },
     "budget": {
-      "delivered": 26277.84,
+      "delivered": 27344.42,
       "goal": 40000.0
     },
     "color": "ft-1",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 1.95,
-    "cpm": 1.37,
+    "er": 1.94,
+    "cpm": 1.39,
     "episodes": 2,
     "posts": 31,
     "blurb": "",
-    "views": 5847843,
+    "views": 6251799,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 394478,
+    "engagements": 402784,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8516,18 +8516,18 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 1437596,
-        "eng": 50020,
-        "er": 3.48,
-        "cpm": 1.52,
+        "impressions": 1924780,
+        "eng": 58326,
+        "er": 3.03,
+        "cpm": 1.7,
         "color": "#1d1d1f",
-        "delta": 278.2,
+        "delta": 229.4,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 62876,
-        "views": 1252877
+        "views": 1656833
       },
       {
         "name": "Instagram",
@@ -8682,10 +8682,10 @@ window.CAMPAIGNS = [
         "platform": "X",
         "format": "Feed video",
         "quote": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at\u2026",
-        "er": 2.31,
-        "eng": 1725,
-        "reach": 60377,
-        "organic": 1,
+        "er": 2.38,
+        "eng": 5056,
+        "reach": 182291,
+        "organic": 0,
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2130407317883719858",
@@ -8706,6 +8706,22 @@ window.CAMPAIGNS = [
         "insight": "",
         "url": "https://www.instagram.com/p/DgLZFPasLx4/",
         "postedAt": "2026-11-25T14:33:00"
+      },
+      {
+        "id": "2130769705833218377",
+        "rank": 10,
+        "partner": "State Farm",
+        "platform": "X",
+        "format": "Feed video",
+        "quote": "Brandon Copeland shares what matters when everyone knows how much you make. \u201cIt takes reps with\u2026",
+        "er": 2.14,
+        "eng": 4535,
+        "reach": 175157,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": "https://twitter.com/FOS/status/2130769705833218377",
+        "postedAt": "2026-12-09T15:01:00"
       }
     ],
     "topPostsOrganic": [
@@ -8770,8 +8786,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WIN",
         "kind": "pos",
-        "headline": "X at 3.5% ER \u2014 3.8\u00d7 the benchmark.",
-        "body": "1.4M impressions, 50K engagements at 3.5% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
+        "headline": "X at 3.0% ER \u2014 3.3\u00d7 the benchmark.",
+        "body": "1.9M impressions, 58K engagements at 3.0% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
         "meta": "State Farm \u00b7 X"
       }
     ],
@@ -8790,7 +8806,7 @@ window.CAMPAIGNS = [
         "label": "Brandon Copeland \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 6089300,
+          "delivered": 6432490,
           "goal": 12000000
         }
       },
@@ -8884,7 +8900,7 @@ window.CAMPAIGNS = [
         "label": "Brandon Copeland \u2014 Made for Social Cut",
         "metric": "impressions",
         "impressions": {
-          "delivered": 466334,
+          "delivered": 610328,
           "goal": 1500000
         },
         "posts": 5,
@@ -8954,13 +8970,13 @@ window.CAMPAIGNS = [
             "platform": "X",
             "accountName": "Front Office Sports",
             "distKind": "organic+boosted",
-            "impr": 107525,
-            "paidImpr": 99487,
+            "impr": 251519,
+            "paidImpr": 243481,
             "orgImpr": 8038,
-            "views": 84187,
-            "eng": 607,
-            "er": 0.56,
-            "spend": 336.51,
+            "views": 191707,
+            "eng": 1050,
+            "er": 0.42,
+            "spend": 788.25,
             "url": "https://twitter.com/FOS/status/2130075130013315365",
             "postedAt": "2026-12-07T17:01:00"
           }
@@ -8979,7 +8995,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-11T22:07:31Z"
+    "lastUpdatedExports": "2026-12-14T20:53:12Z"
   },
   {
     "id": "microsoft_fos_engineered_26_27",
@@ -9499,18 +9515,18 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 36251665,
-    "eng": 749773,
-    "er": 2.07,
+    "impressions": 36738849,
+    "eng": 758079,
+    "er": 2.06,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 125.0,
+    "delta": 123.9,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
     "organicImpressions": 226461,
-    "views": 2158180
+    "views": 2562136
   },
   {
     "name": "Facebook",
@@ -28682,11 +28698,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Brandon Copeland",
       "date": "",
       "total": {
-        "impr": 6089300,
-        "views": 1032857,
-        "er": 1.09,
-        "eng": 105218,
-        "spend": 7037.89
+        "impr": 6432490,
+        "views": 1329293,
+        "er": 1.16,
+        "eng": 113081,
+        "spend": 7652.73
       },
       "perChannel": [
         {
@@ -28720,6 +28736,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "posts": 2
         },
         {
+          "name": "X",
+          "distKind": "organic+boosted",
+          "impr": 424435,
+          "paidImpr": 410846,
+          "orgImpr": 13589,
+          "views": 357448,
+          "eng": 9591,
+          "paidEng": 9584,
+          "orgEng": 7,
+          "er": 2.26,
+          "cpm": 1.78,
+          "spend": 730.97,
+          "posts": 2
+        },
+        {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
           "impr": 410235,
@@ -28747,21 +28778,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.54,
           "cpm": 4.99,
           "spend": 389.0,
-          "posts": 2
-        },
-        {
-          "name": "X",
-          "distKind": "organic+boosted",
-          "impr": 81245,
-          "paidImpr": 67656,
-          "orgImpr": 13589,
-          "views": 61012,
-          "eng": 1728,
-          "paidEng": 1721,
-          "orgEng": 7,
-          "er": 2.13,
-          "cpm": 1.72,
-          "spend": 116.13,
           "posts": 2
         },
         {
@@ -28891,13 +28907,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 74822,
-          "paidImpr": 67656,
+          "impr": 212394,
+          "paidImpr": 205228,
           "orgImpr": 7166,
-          "views": 60377,
-          "eng": 1725,
-          "er": 2.31,
-          "spend": 116.13,
+          "views": 182291,
+          "eng": 5056,
+          "er": 2.38,
+          "spend": 342.37,
           "url": "https://twitter.com/FOS/status/2130407317883719858",
           "postedAt": "2026-12-08T15:01:00"
         },
@@ -28920,14 +28936,14 @@ window.EPISODES_BY_CAMPAIGN = {
           "title": "Brandon Copeland shares what matters when everyone knows how much you make.  \u201cIt takes reps with your money. Providing m",
           "platform": "X",
           "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 6423,
-          "paidImpr": 0,
+          "distKind": "organic+boosted",
+          "impr": 212041,
+          "paidImpr": 205618,
           "orgImpr": 6423,
-          "views": 635,
-          "eng": 3,
-          "er": 0.05,
-          "spend": 0,
+          "views": 175157,
+          "eng": 4535,
+          "er": 2.14,
+          "spend": 388.6,
           "url": "https://twitter.com/FOS/status/2130769705833218377",
           "postedAt": "2026-12-09T15:01:00"
         }
@@ -55142,19 +55158,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 107525,
-      "paidImpr": 99487,
+      "impr": 251519,
+      "paidImpr": 243481,
       "orgImpr": 8038,
-      "views": 84187,
+      "views": 191707,
       "reach": 0,
-      "eng": 607,
-      "er": 0.56,
-      "spend": 336.51,
+      "eng": 1050,
+      "er": 0.42,
+      "spend": 788.25,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 3.38,
+      "cpm": 3.24,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130075130013315365",
@@ -55214,19 +55230,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 74822,
-      "paidImpr": 67656,
+      "impr": 212394,
+      "paidImpr": 205228,
       "orgImpr": 7166,
-      "views": 60377,
+      "views": 182291,
       "reach": 0,
-      "eng": 1725,
-      "er": 2.31,
-      "spend": 116.13,
+      "eng": 5056,
+      "er": 2.38,
+      "spend": 342.37,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 1.72,
+      "cpm": 1.67,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130407317883719858",
@@ -55261,20 +55277,20 @@ window.POSTS_BY_CAMPAIGN = {
       "title": "Brandon Copeland shares what matters when everyone knows how much you make.  \u201cIt takes reps with your money. Providing m",
       "platform": "X",
       "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 6423,
-      "paidImpr": 0,
+      "distKind": "organic+boosted",
+      "impr": 212041,
+      "paidImpr": 205618,
       "orgImpr": 6423,
-      "views": 635,
+      "views": 175157,
       "reach": 0,
-      "eng": 3,
-      "er": 0.05,
-      "spend": 0,
+      "eng": 4535,
+      "er": 2.14,
+      "spend": 388.6,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": null,
+      "cpm": 1.89,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130769705833218377",
