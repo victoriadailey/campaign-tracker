@@ -290,6 +290,73 @@
           "createdAt": "2026-12-10T12:00:00.000Z"
         }
       ]
+    },
+    {
+      "id": "d_mxnp1i3k4nget",
+      "campaignId": "heinz_stadiumeats",
+      "episodeId": null,
+      "title": "Rams",
+      "format": "Video",
+      "note": "",
+      "createdAt": "2026-12-14T19:56:50.087Z",
+      "instances": [
+        {
+          "id": "i_mxnp1i3k0pceu",
+          "platform": "Instagram",
+          "date": "2026-12-19",
+          "time": null,
+          "status": "tentative",
+          "distribution": "organic+boosted",
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-19",
+          "history": [],
+          "createdAt": "2026-12-14T19:56:50.087Z"
+        },
+        {
+          "id": "i_mxnp1i3k1dd7q",
+          "platform": "TikTok",
+          "date": "2026-12-19",
+          "time": null,
+          "status": "tentative",
+          "distribution": "organic+boosted",
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-19",
+          "history": [],
+          "createdAt": "2026-12-14T19:56:50.087Z"
+        },
+        {
+          "id": "i_mxnp1i3k28dkp",
+          "platform": "X",
+          "date": "2026-12-19",
+          "time": null,
+          "status": "tentative",
+          "distribution": "organic+boosted",
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-19",
+          "history": [],
+          "createdAt": "2026-12-14T19:56:50.087Z"
+        },
+        {
+          "id": "i_mxnp1i3k3gw7g",
+          "platform": "YouTube",
+          "date": "2026-12-19",
+          "time": null,
+          "status": "tentative",
+          "distribution": "organic+boosted",
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2026-12-19",
+          "history": [],
+          "createdAt": "2026-12-14T19:56:50.087Z"
+        }
+      ]
     }
   ]
 }
