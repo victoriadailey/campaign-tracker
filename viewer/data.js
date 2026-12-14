@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-14T15:24:05Z";
+window.LAST_REFRESHED = "2026-12-14T15:35:58Z";
 
 
 
@@ -53557,54 +53557,6 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": null
     },
     {
-      "title": "Copilot x FOST - 12.11",
-      "platform": "X",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 147805,
-      "paidImpr": 147805,
-      "orgImpr": 0,
-      "views": 0,
-      "reach": 0,
-      "eng": 2799,
-      "er": 1.89,
-      "spend": 450.0,
-      "watchTimeMin": null,
-      "clicks": 603,
-      "ctr": 0.41,
-      "cpc": 0.75,
-      "cpm": 3.04,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://x.com/FOS/status/2131456484290781236",
-      "postedAt": null,
-      "epId": null
-    },
-    {
-      "title": "Copilot x FOST - 12.10",
-      "platform": "X",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 94761,
-      "paidImpr": 94761,
-      "orgImpr": 0,
-      "views": 0,
-      "reach": 0,
-      "eng": 136,
-      "er": 0.14,
-      "spend": 450.0,
-      "watchTimeMin": null,
-      "clicks": 35,
-      "ctr": 0.04,
-      "cpc": 12.86,
-      "cpm": 4.75,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://x.com/FOS/status/2131094094999146619",
-      "postedAt": null,
-      "epId": null
-    },
-    {
       "title": "Copilot x FOST - 12.7",
       "platform": "Facebook",
       "accountName": null,
@@ -57755,7 +57707,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 2.4,
     "lastModified": "2026-12-14",
     "exists": true,
-    "postsContributed": 2
+    "postsContributed": 0
   },
   {
     "campaignId": "microsoft_copilot",
