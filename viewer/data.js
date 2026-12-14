@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-14T07:52:29Z";
+window.LAST_REFRESHED = "2026-12-14T08:13:14Z";
 
 
 
@@ -7709,7 +7709,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 987615,
-          "goal": 2000000
+          "goal": 2200000
         }
       },
       {
@@ -7737,7 +7737,7 @@ window.CAMPAIGNS = [
         "staleDays": 4,
         "impressions": {
           "delivered": 396483,
-          "goal": 700000
+          "goal": 900000
         }
       },
       {
@@ -7751,7 +7751,7 @@ window.CAMPAIGNS = [
         "staleDays": 7,
         "impressions": {
           "delivered": 34691,
-          "goal": 200000
+          "goal": 50000
         }
       },
       {
@@ -7779,7 +7779,7 @@ window.CAMPAIGNS = [
         "staleDays": 4,
         "impressions": {
           "delivered": 18268,
-          "goal": 100000
+          "goal": 25000
         }
       },
       {
@@ -7793,7 +7793,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 33379,
-          "goal": 125000
+          "goal": 50000
         }
       },
       {
@@ -7835,7 +7835,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 111043,
-          "goal": 300000
+          "goal": 200000
         }
       }
     ],
