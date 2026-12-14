@@ -108,6 +108,17 @@ def apply_meta_views_column(rows) -> int:
     return n
 
 
+def drop_meta_ads(rows, names) -> list:
+    """Drop Meta Ads rows whose ad name is in `names` (case-insensitive). Used by
+    `meta_ads_exclude_ads` for ads that must never count toward a campaign."""
+    drop = {str(x).strip().lower() for x in (names or []) if str(x).strip()}
+    if not drop:
+        return rows
+    return [r for r in rows
+            if str(r.post_title or "").strip().lower() not in drop
+            and str(r.post_id_native or "").strip().lower() not in drop]
+
+
 def apply_meta_interactions_column(rows) -> int:
     """Use the Meta Ads export's `Interactions` column as each row's engagements.
 
@@ -536,6 +547,7 @@ def main() -> int:
             if not result.ok:
                 parse_warnings.extend(f"[{c_id}] {path.name}: {e}" for e in result.errors)
                 continue
+            result.rows = drop_meta_ads(result.rows, c.get("meta_ads_exclude_ads") or [])
             if c.get("meta_ads_views_from_export"):
                 apply_meta_views_column(result.rows)
             if c.get("meta_ads_engagements_from_interactions"):
@@ -1189,7 +1201,8 @@ def main() -> int:
             summary.last_updated_ms = ms_ts
             summary.last_updated_exports = exports_ts
             # Attach per-campaign channels + top posts + auto-generated callouts
-            summary.channels = per_campaign_channels(posts)
+            summary.channels = per_campaign_channels(
+                posts, keep_small_infeed=str(c.get("goal_metric") or "").lower() == "views")
             partners_one = {cc.id: cc.partner}
             summary.top_posts = top_posts_by_er({cc.id: posts}, partners_one, n=10)
             summary.top_posts_organic = top_posts_by_organic_reach({cc.id: posts}, partners_one, n=10)

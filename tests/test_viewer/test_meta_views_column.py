@@ -95,3 +95,13 @@ def test_interactions_opt_in_sets_engagements_and_er_and_sums_multi_row_ads():
 def test_without_the_opt_in_interactions_are_ignored():
     rows = parse(str(INTERACTIONS)).rows
     assert all(not p.engagements_paid for p in rows)
+
+
+def test_meta_ads_exclude_ads_drops_named_ads_case_insensitively():
+    from app.viewer.refresh import drop_meta_ads
+    rows = parse(str(INTERACTIONS)).rows
+    assert len(rows) == 3
+    kept = drop_meta_ads(rows, ["fos engineered - f1 - cutdown 1"])
+    assert sorted(p.post_title for p in kept) == ["FOS Engineered - F1 - Cutdown 2", "FOS Engineered - F1 - Made for Social"]
+    assert drop_meta_ads(rows, []) is rows            # nothing configured -> untouched
+    assert drop_meta_ads(rows, ["no such ad"]) == rows

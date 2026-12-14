@@ -625,7 +625,7 @@ def top_posts_by_organic_reach(
     return out
 
 
-def per_campaign_channels(posts: list[NormalizedPost]) -> list[Channel]:
+def per_campaign_channels(posts: list[NormalizedPost], *, keep_small_infeed: bool = False) -> list[Channel]:
     """Per-campaign channel rollup with YouTube split into In-feed and Pre-roll.
 
     Uses Google Ads campaign-name subtype (`youtube_ad_subtype()`) to bucket YouTube
@@ -715,8 +715,13 @@ def per_campaign_channels(posts: list[NormalizedPost]) -> list[Channel]:
     # Pre-roll bucket views stay as Google Ads reports them.
     infeed = next((c for c in out if c.name == "YouTube In-feed"), None)
     preroll = next((c for c in out if c.name == "YouTube Pre-roll"), None)
+    # `keep_small_infeed` (opt-in, FOS Engineered): follow the same guard as
+    # _yt_preroll_views_to_subtract (campaign headline, per-post table, episodes) — only subtract
+    # when the in-feed side is at least as big as the pre-roll. Otherwise Measure can't be counting
+    # those plays, and flooring the bucket to 0 would make the channels sum fall short of the headline.
     if infeed is not None and preroll is not None and preroll.views:
-        infeed.views = max(0, (infeed.views or 0) - preroll.views)
+        if not keep_small_infeed or (infeed.views or 0) >= preroll.views:
+            infeed.views = max(0, (infeed.views or 0) - preroll.views)
 
     out.sort(key=lambda c: c.impressions, reverse=True)
 

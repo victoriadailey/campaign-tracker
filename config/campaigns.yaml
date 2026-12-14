@@ -2632,9 +2632,10 @@ campaigns:
     #   Headline views goal = 2 x 2,242,268 + 2 x 1,829,897 = 8,144,330
     # The made-for-social video counts toward the headline views goal (its 575,000
     # views are part of the total). The added-value post is IMPRESSIONS-based, so it
-    # is tracked in its own card and kept OUT of the headline views goal via
-    # `goal_exclude_post_ids` (add its post id there and in its component's
-    # `post_ids` once it's published).
+    # is tracked in its own card (pinned via that component's `post_ids`). Per the team
+    # (12/14) its views DO count in the headline, so the headline views always equal the
+    # sum of the table's rows; to keep them out instead, add its post id to
+    # `goal_exclude_post_ids` below.
     goal_metric: views
     views_goal: 8_144_330
     goal_exclude_post_ids: []
@@ -2665,6 +2666,10 @@ campaigns:
     # so the same ads aren't counted twice. YouTube paid comes from Google Ads.
     meta_ads_views_from_export: true
     meta_ads_engagements_from_interactions: true   # engagements = the export's "Interactions" column
+    # Ads in the Meta export that must never count toward this tab (matched by ad name,
+    # case-insensitive). The Branded Article ad is permanently out of scope.
+    meta_ads_exclude_ads:
+      - "Microsoft: Branded Article - F1 Engineered (1)"
     # YouTube views = Google Ads "YouTube public views" (total views the campaign drove),
     # not "TrueView views" (billed paid views only). Needs that column in the GAds export.
     yt_ads_use_public_views: true
@@ -2713,7 +2718,8 @@ campaigns:
       - label: "Ep 01 - Added Value Post"
         metric: impressions          # the one component with an IMPRESSIONS goal
         impression_goal: 1_500_000
-        post_ids: []
+        post_ids:
+          - "Microsoft - FOS Engineered 1 - AV"   # Meta Ads row (appears once it delivers)
       # Ep 2's 1,829,897 views covers hero + 2 cutdowns + added value; the split
       # per piece isn't set yet, so it is one card. Added-value post: add its id
       # to post_ids. Split into separate cards (as for Ep 1) once goals are known.
@@ -2758,10 +2764,12 @@ campaigns:
         # (only the post group does), so pin Ep 01's posts by native id. The two
         # made-for-social posts are NOT here — they go to their own card via post_ids.
         manual_posts:
-          # Hero "The Technology powering Mercedes AMG-PETRONAS F1 Team" (YouTube f7s5sVf25eA)
-          # is deliberately NOT pinned: it runs as a pre-roll only (no in-feed placement), so
-          # its Measure row would just be an empty organic "In-feed" line. The pre-roll row
-          # from Google Ads carries the hero's paid delivery + views and attributes by keyword.
+          # Hero "The Technology powering Mercedes AMG-PETRONAS F1 Team" (YouTube f7s5sVf25eA):
+          # runs as a pre-roll only, so this In-feed row is just its small organic share. It is
+          # pinned so those views land on Ep 01 / the Hero card (otherwise the card and the
+          # channel breakdown fall short of the headline). The pre-roll row from Google Ads
+          # carries the paid delivery + views and attributes by keyword.
+          - "f7s5sVf25eA"           # Hero (organic In-feed share)
           - "HPZ4gMZI9ZU"           # YT Short cutdown ("2,000-person operation")
           - "hVum5x-1jwU"           # YT Short cutdown ("Weeks of F1 Engineering Now Take Days")
           - "FOS Engineered - F1 - Cutdown 1"   # Instagram cutdown (Meta Ads row)
@@ -2769,7 +2777,7 @@ campaigns:
       - id: ep2
         n: Ep 02
         title: "FOS Engineered - NFL"
-        date: 12/24
+        date: 12/21
         match: [FOS Engineered, NFL]
         exclude: []
       - id: ep3
