@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-14T22:27:47Z";
+window.LAST_REFRESHED = "2026-12-14T22:30:25Z";
 
 
 
@@ -6789,7 +6789,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-14T22:27:47Z",
+    "lastUpdatedMs": "2026-12-14T22:30:24Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -9036,7 +9036,7 @@ window.CAMPAIGNS = [
     "er": 45.87,
     "cpm": 13.38,
     "episodes": 1,
-    "posts": 8,
+    "posts": 7,
     "blurb": "",
     "views": 907010,
     "goalMetric": "views",
@@ -9049,8 +9049,8 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 564718,
-        "eng": 394639,
+        "impressions": 564772,
+        "eng": 394654,
         "er": 69.88,
         "cpm": 16.5,
         "color": "#B0061B",
@@ -9059,24 +9059,8 @@ window.CAMPAIGNS = [
           "er": 72.0,
           "cpm": 14.0
         },
-        "organicImpressions": 0,
-        "views": 486032
-      },
-      {
-        "name": "YouTube In-feed",
-        "italic": "YouTube In-feed",
-        "impressions": 54,
-        "eng": 15,
-        "er": 27.78,
-        "cpm": 0.0,
-        "color": "#E00922",
-        "delta": 5455.6,
-        "bench": {
-          "er": 0.5,
-          "cpm": 0.55
-        },
         "organicImpressions": 54,
-        "views": 939
+        "views": 486971
       },
       {
         "name": "YouTube Shorts",
@@ -29053,14 +29037,14 @@ window.EPISODES_BY_CAMPAIGN = {
       "perChannel": [
         {
           "name": "YouTube Pre-roll",
-          "distKind": "paid",
-          "impr": 564718,
+          "distKind": "organic+boosted",
+          "impr": 564772,
           "paidImpr": 564718,
-          "orgImpr": 0,
-          "views": 486032,
-          "eng": 394639,
+          "orgImpr": 54,
+          "views": 486971,
+          "eng": 394654,
           "paidEng": 394639,
-          "orgEng": 0,
+          "orgEng": 15,
           "er": 69.88,
           "cpm": 16.5,
           "spend": 9316.89,
@@ -29095,53 +29079,23 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 10.55,
           "spend": 628.17,
           "posts": 2
-        },
-        {
-          "name": "YouTube In-feed",
-          "distKind": "organic",
-          "impr": 54,
-          "paidImpr": 0,
-          "orgImpr": 54,
-          "views": 939,
-          "eng": 15,
-          "paidEng": 0,
-          "orgEng": 15,
-          "er": 27.78,
-          "cpm": 0.0,
-          "spend": 0.0,
-          "posts": 1
         }
       ],
       "posts": [
         {
-          "title": "The Technology powering Mercedes AMG-PETRONAS F1 Team",
-          "platform": "YouTube In-feed",
-          "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 54,
-          "paidImpr": 0,
-          "orgImpr": 54,
-          "views": 939,
-          "eng": 15,
-          "er": 27.78,
-          "spend": 0,
-          "url": "https://youtu.be/f7s5sVf25eA",
-          "postedAt": "2026-12-10T16:35:00"
-        },
-        {
           "title": "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)",
           "platform": "YouTube Pre-roll",
           "accountName": null,
-          "distKind": "paid",
-          "impr": 564718,
+          "distKind": "organic+boosted",
+          "impr": 564772,
           "paidImpr": 564718,
-          "orgImpr": 0,
-          "views": 486032,
-          "eng": 394639,
+          "orgImpr": 54,
+          "views": 486971,
+          "eng": 394654,
           "er": 69.88,
           "spend": 9316.89,
           "url": null,
-          "postedAt": null
+          "postedAt": "2026-12-10T16:35:00"
         },
         {
           "title": "Mercedes-AMG PETRONAS F1 Team runs a 2,000-person operation across two factory sites",
@@ -55491,40 +55445,16 @@ window.POSTS_BY_CAMPAIGN = {
   ],
   "microsoft_fos_engineered_26_27": [
     {
-      "title": "The Technology powering Mercedes AMG-PETRONAS F1 Team",
-      "platform": "YouTube In-feed",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 54,
-      "paidImpr": 0,
-      "orgImpr": 54,
-      "views": 939,
-      "reach": 0,
-      "eng": 15,
-      "er": 27.78,
-      "spend": 0,
-      "watchTimeMin": 334615.8,
-      "clicks": null,
-      "ctr": 4.0,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://youtu.be/f7s5sVf25eA",
-      "postedAt": "2026-12-10T16:35:00",
-      "epId": "ep1"
-    },
-    {
       "title": "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)",
       "platform": "YouTube Pre-roll",
       "accountName": null,
-      "distKind": "paid",
-      "impr": 564718,
+      "distKind": "organic+boosted",
+      "impr": 564772,
       "paidImpr": 564718,
-      "orgImpr": 0,
-      "views": 486032,
+      "orgImpr": 54,
+      "views": 486971,
       "reach": 0,
-      "eng": 394639,
+      "eng": 394654,
       "er": 69.88,
       "spend": 9316.89,
       "watchTimeMin": null,
@@ -55535,7 +55465,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null,
+      "postedAt": "2026-12-10T16:35:00",
       "epId": "ep1"
     },
     {
@@ -58370,7 +58300,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 7.0,
     "lastModified": "2026-12-14",
     "exists": true,
-    "postsContributed": 4
+    "postsContributed": 3
   },
   {
     "campaignId": "microsoft_fos_engineered_26_27",
