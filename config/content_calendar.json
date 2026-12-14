@@ -265,15 +265,28 @@
         {
           "id": "i_seed9",
           "platform": null,
-          "date": null,
+          "date": "2026-12-17",
           "time": null,
-          "status": "tbd",
+          "status": "tentative",
           "distribution": null,
           "actualDate": null,
           "postUrl": null,
           "note": "Targeting December — no date yet",
-          "originalDate": null,
-          "history": [],
+          "originalDate": "2026-12-17",
+          "history": [
+            {
+              "at": "2026-12-14T19:56:01.405Z",
+              "kind": "date",
+              "fromDate": null,
+              "toDate": "2026-12-17",
+              "fromTime": null,
+              "toTime": null,
+              "fromStatus": "tbd",
+              "toStatus": "tentative",
+              "reason": null,
+              "note": null
+            }
+          ],
           "createdAt": "2026-12-10T12:00:00.000Z"
         }
       ]
