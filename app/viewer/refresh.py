@@ -108,6 +108,31 @@ def apply_meta_views_column(rows) -> int:
     return n
 
 
+def apply_meta_interactions_column(rows) -> int:
+    """Use the Meta Ads export's `Interactions` column as each row's engagements.
+
+    The parser reads only "Post engagements" / "Clicks (all)", so exports that
+    carry Meta's `Interactions` instead show 0 engagements. Campaigns that opt in
+    with `meta_ads_engagements_from_interactions: true` take it (ER = it / impressions).
+    Rows without a usable value are left unchanged. Returns how many rows were updated.
+    """
+    n = 0
+    for p in rows:
+        raw = p.raw if isinstance(p.raw, dict) else {}
+        try:
+            v = int(float(str(raw.get("Interactions")).replace(",", "")))
+        except (TypeError, ValueError):
+            continue
+        if v < 0:
+            continue
+        p.engagements_paid = v
+        p.engagements_total = v
+        impr = p.impressions_paid or p.impressions_total
+        p.er = (v / impr) if impr else None
+        n += 1
+    return n
+
+
 def _carry_forward_frozen(payload, frozen_ids: set, prev_js: str, today) -> list[dict]:
     """Replace each frozen campaign's rollup with its last-published blocks.
 
@@ -513,6 +538,8 @@ def main() -> int:
                 continue
             if c.get("meta_ads_views_from_export"):
                 apply_meta_views_column(result.rows)
+            if c.get("meta_ads_engagements_from_interactions"):
+                apply_meta_interactions_column(result.rows)
             posts_by_campaign[c_id].extend(result.rows)
 
         # ---------- Manual rows (operator-entered performance) ----------

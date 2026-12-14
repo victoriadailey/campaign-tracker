@@ -75,3 +75,23 @@ def test_yt_public_views_opt_in():
     assert pre.views_paid == 328483            # opt-in: YouTube public views
     assert by["Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad"].views_paid == 21225
     assert pre.impressions_paid == 399448      # delivery untouched
+
+
+INTERACTIONS = Path(__file__).resolve().parents[1] / "fixtures" / "meta_ads_interactions_sample.csv"   # frozen 12/14 ad-level export
+
+
+def test_interactions_opt_in_sets_engagements_and_er_and_sums_multi_row_ads():
+    from app.viewer.refresh import apply_meta_interactions_column
+    rows = parse(str(INTERACTIONS)).rows
+    by = {p.post_title: p for p in rows}
+    assert "Microsoft: Branded Article - F1 Engineered (1)" not in by      # not in this export
+    assert apply_meta_interactions_column(rows) == 3                       # the zero-delivery AV row is skipped by the parser
+    assert by["FOS Engineered - F1 - Made for Social"].engagements_paid == 628
+    assert by["FOS Engineered - F1 - Cutdown 1"].engagements_paid == 77     # 29 + 34 + 14 across 3 ad rows
+    assert by["FOS Engineered - F1 - Cutdown 2"].engagements_paid == 6      # blank counts as 0
+    assert round(by["FOS Engineered - F1 - Made for Social"].er, 4) == round(628 / 122499, 4)
+
+
+def test_without_the_opt_in_interactions_are_ignored():
+    rows = parse(str(INTERACTIONS)).rows
+    assert all(not p.engagements_paid for p in rows)
