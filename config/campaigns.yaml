@@ -2227,14 +2227,14 @@ campaigns:
       # 14,346,300.
       - { group: impressions, label: "X",             impression_goal: 5_443_860 }
       - { group: impressions, label: "AudienceLift",  impression_goal: 5_000_000 }  # Preferred Apps + Web Player
-      - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 2_000_000 }
+      - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 2_200_000 }
       - { group: impressions, label: "LinkedIn",      impression_goal: 250_000 }
-      - { group: impressions, label: "Threads & Facebook", impression_goal: 700_000 }
-      - { group: impressions, label: "Baker & Dan",   impression_goal: 200_000 }
+      - { group: impressions, label: "Threads & Facebook", impression_goal: 900_000 }
+      - { group: impressions, label: "Baker & Dan",   impression_goal: 50_000 }
       # .com homepage is a per-day placement (~2k/day, starting Fri Dec 4), not per-post.
       - { group: impressions, label: ".com homepage", impression_goal: 50_000 }
-      - { group: impressions, label: "IG Stories",    impression_goal: 100_000 }
-      - { group: impressions, label: "Spotify Discovery Events", impression_goal: 125_000 }
+      - { group: impressions, label: "IG Stories",    impression_goal: 25_000 }
+      - { group: impressions, label: "Spotify Discovery Events", impression_goal: 50_000 }
       # The Listens section rolls up into ONE display card via `card`:
       #   Megaphone = Megaphone Listens + Back Catalog (goal 177,440)
       # Megaphone's per-episode listens now INCLUDE the AudienceLift audio plays
@@ -2250,7 +2250,7 @@ campaigns:
       # Audio ads served *within* the show (DAI reads/spots). Shown on its own
       # Audio tile; given a 300k goal on Dec 8 so it scores as part of the plan
       # (its impressions still count toward the blended 14.3M total).
-      - { group: impressions, label: "In-Show Audio Ads", impression_goal: 300_000, kpi: "audio" }
+      - { group: impressions, label: "In-Show Audio Ads", impression_goal: 200_000, kpi: "audio" }
     # Client-reporting rollup — the AM's "Performance Summary" table. Groups the
     # channel_targets above into the 5 placement rows the client sees, so the
     # report is read-ready each week straight off live data. `channels` are the
