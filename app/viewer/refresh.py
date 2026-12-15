@@ -1556,7 +1556,7 @@ def main() -> int:
     from app.parsers.google_ads_campaign import youtube_subtype_from_post
     from app.parsers import Platform as _Plat, PostFormat as _PF, Source as _Src, Boosting as _Boost
 
-    def _post_rows_for(posts_list, ep_defs_order=None):
+    def _post_rows_for(posts_list, ep_defs_order=None, preroll_per_episode=False):
         """Build display rows for one campaign's posts.
 
         For social campaigns with both MS-organic and Google-Ads-paid coverage of
@@ -1729,28 +1729,33 @@ def main() -> int:
         # own line, so the in-feed row's view count needs the pre-roll subset
         # subtracted off — otherwise the per-post table double-counts plays.
         # Same logic that runs at the episode and campaign-channel aggregates.
-        preroll_views_total = sum(
-            r["views"] for r in rows if r.get("platform") == "YouTube Pre-roll"
-        )
-        # Only when the in-feed side is at least as big as the pre-roll —
-        # otherwise Measure's count can't include those plays (see
-        # rollup._yt_preroll_views_to_subtract) and the row would floor to 0.
-        if preroll_views_total and sum(
-            (r.get("views") or 0) for r in rows if r.get("platform") == "YouTube In-feed"
-        ) < preroll_views_total:
-            preroll_views_total = 0
-        if preroll_views_total:
-            infeed_rows = sorted(
-                (r for r in rows if r.get("platform") == "YouTube In-feed"),
-                key=lambda r: -(r.get("views") or 0),
-            )
-            remaining = preroll_views_total
-            for r in infeed_rows:
+        # With `yt_preroll_views_per_episode` (campaign key) each pre-roll comes off the
+        # in-feed row of its OWN episode. The default pools every pre-roll and takes it off
+        # the biggest in-feed row, which overstates one episode's row and understates (or
+        # zeroes) another's when a campaign has several episodes with their own pre-rolls.
+        def _subtract_preroll(preroll_rows, infeed_rows):
+            total = sum((r.get("views") or 0) for r in preroll_rows)
+            # Only when the in-feed side is at least as big as the pre-roll —
+            # otherwise Measure's count can't include those plays (see
+            # rollup._yt_preroll_views_to_subtract) and the row would floor to 0.
+            if not total or sum((r.get("views") or 0) for r in infeed_rows) < total:
+                return
+            remaining = total
+            for r in sorted(infeed_rows, key=lambda r: -(r.get("views") or 0)):
                 sub = min(remaining, r.get("views") or 0)
                 r["views"] = (r.get("views") or 0) - sub
                 remaining -= sub
                 if remaining <= 0:
                     break
+
+        _pre = [r for r in rows if r.get("platform") == "YouTube Pre-roll"]
+        _inf = [r for r in rows if r.get("platform") == "YouTube In-feed"]
+        if preroll_per_episode:
+            for _ep in {r.get("epId") for r in _pre}:
+                _subtract_preroll([r for r in _pre if r.get("epId") == _ep],
+                                  _inf if _ep is None else [r for r in _inf if r.get("epId") == _ep])
+        else:
+            _subtract_preroll(_pre, _inf)
 
         # YT In-feed + Pre-roll on top, then everything else by post date asc
         # (campaign rollout sequence). Mirrors the episode-level sort.
@@ -1788,7 +1793,8 @@ def main() -> int:
                 for e in (c.get("episodes") or [])
             ]
             posts_by_campaign_display[c["id"]] = _post_rows_for(
-                posts_by_campaign.get(c["id"], []), ep_defs_order=_ep_order or None)
+                posts_by_campaign.get(c["id"], []), ep_defs_order=_ep_order or None,
+                preroll_per_episode=bool(c.get("yt_preroll_views_per_episode", False)))
             # The YT Shorts MS + Google Ads merge forces "organic+boosted";
             # honour paid_only_post_ids so those rows read as paid only.
             _po_ids = [str(x) for x in (c.get("paid_only_post_ids") or [])]

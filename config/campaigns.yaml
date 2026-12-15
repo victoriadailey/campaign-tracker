@@ -2524,6 +2524,8 @@ campaigns:
     budget_goal: 40000
     color: ft-1
     lead_format: Longform Video
+    # Take each episode's pre-roll views off that episode's own in-feed row in the post table.
+    yt_preroll_views_per_episode: true
     # Google Ads campaign -> YouTube video ID. Without this the Cutdown 1 Short
     # got Measure's paid spend AND Google Ads' spend added together ($1,252 vs
     # the true $674).
@@ -2548,6 +2550,11 @@ campaigns:
       "Copeland Made for Social": "2130075130013315365"
       "Brandon Copeland Cutdown 1": "2130407317883719858"
       "Brandon Copeland Cutdown 2": "2130769705833218377"   # X 12/9 "Brandon Copeland shares what matters when everyone knows how much you make."
+      # Tuck's three X ads share the same pairing (X Ads' "Link" column isn't read by the
+      # parser, and the impression-count fallback only carried spend, not paid video views).
+      "Justin Tuck Cutdown 1": "2126058663513399654"
+      "Justin Tuck Cutdown 2": "2126364908371726396"
+      "Justin Tuck Made for Social": "2126443453202481432"
     sources:
       youtube_paid:
         - state_farm_football_q4_yt_paid.csv
