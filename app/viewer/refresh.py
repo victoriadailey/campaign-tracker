@@ -1806,6 +1806,21 @@ def main() -> int:
                         _r["orgImpr"] = 0
                         _r["impr"] = _r["paidImpr"]
 
+    # `yt_preroll_views_per_episode`: the table rows now take each episode's pre-roll off its
+    # own in-feed row, so make the campaign headline + In-feed channel views match the rows
+    # (the campaign rollup pools every episode's pre-roll, which can differ by an episode
+    # whose in-feed count is smaller than its pre-roll).
+    _per_ep_cfg = {c["id"] for c in cfg["campaigns"] if c.get("yt_preroll_views_per_episode")}
+    for _s in campaigns:
+        if _s.id not in _per_ep_cfg or _s.id not in posts_by_campaign_display:
+            continue
+        _rows = posts_by_campaign_display[_s.id]
+        _s.views = int(sum((r.get("views") or 0) for r in _rows))
+        for _ch in (_s.channels or []):
+            if _ch.name == "YouTube In-feed":
+                _ch.views = int(sum((r.get("views") or 0) for r in _rows
+                                    if r.get("platform") == "YouTube In-feed"))
+
     # Data archive manifest — one row per source file actually loaded, for the
     # Data Archive page. Audit trail of what's flowing into the dashboard.
     data_archive = _build_data_archive(cfg, exports_root, posts_by_campaign, today)
