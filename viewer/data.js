@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-15T19:33:35Z";
+window.LAST_REFRESHED = "2026-12-15T20:14:48Z";
 
 
 
@@ -385,25 +385,25 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 48307222,
+      "delivered": 48538719,
       "goal": 41700000
     },
     "budget": {
-      "delivered": 75740.56,
+      "delivered": 76043.9,
       "goal": 70000.0
     },
     "color": "ft-3",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 2.96,
-    "cpm": 1.91,
+    "er": 2.97,
+    "cpm": 1.9,
     "episodes": 22,
     "posts": 442,
     "blurb": "Sports ownership & investing series. Mark Cuban (Ep. 9) just launched \u2014 Cuban + Donovan upcoming will round out the season.",
-    "views": 13840689,
+    "views": 13806388,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 1430900,
+    "engagements": 1439423,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -411,34 +411,34 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 27665718,
-        "eng": 120311,
+        "impressions": 27888225,
+        "eng": 121117,
         "er": 0.43,
         "cpm": 0.61,
         "color": "#E00922",
-        "delta": -13.0,
+        "delta": -13.1,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
         },
         "organicImpressions": 2047622,
-        "views": 598498
+        "views": 557693
       },
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 945297,
-        "eng": 644594,
-        "er": 68.19,
-        "cpm": 11.68,
+        "impressions": 954287,
+        "eng": 652311,
+        "er": 68.36,
+        "cpm": 11.69,
         "color": "#B0061B",
-        "delta": -5.3,
+        "delta": -5.1,
         "bench": {
           "er": 72.0,
           "cpm": 14.0
         },
         "organicImpressions": 0,
-        "views": 486289
+        "views": 492793
       },
       {
         "name": "Instagram",
@@ -825,7 +825,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-10T18:45:59Z"
+    "lastUpdatedExports": "2026-12-15T20:14:19Z"
   },
   {
     "id": "spectrum",
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-15T19:33:34Z",
+    "lastUpdatedMs": "2026-12-15T20:14:47Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -9465,9 +9465,9 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 159730010,
-    "eng": 4222786,
-    "er": 2.64,
+    "impressions": 159961507,
+    "eng": 4231309,
+    "er": 2.65,
     "cpm": 1.13,
     "color": "#E00922",
     "delta": -86.8,
@@ -9476,7 +9476,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 80643,
-    "views": 33249587
+    "views": 33215286
   },
   {
     "name": "TikTok",
@@ -13980,7 +13980,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "date": "Apr 15",
       "total": {
         "impr": 1773739,
-        "views": 464273,
+        "views": 450488,
         "er": 2.56,
         "eng": 71506,
         "spend": 3218.1
@@ -13992,7 +13992,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1154780,
           "paidImpr": 1143447,
           "orgImpr": 11333,
-          "views": 17154,
+          "views": 3369,
           "eng": 3388,
           "paidEng": 3327,
           "orgEng": 61,
@@ -14116,7 +14116,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1154780,
           "paidImpr": 1143447,
           "orgImpr": 11333,
-          "views": 17154,
+          "views": 3369,
           "eng": 3388,
           "er": 0.29,
           "spend": 598.42,
@@ -14124,7 +14124,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "postedAt": "2026-04-07T09:00:00"
         },
         {
-          "title": "Portfolio Players S3 Ep 6: Allyson Felix (pre-roll)",
+          "title": "Portfolio Players S3 Ep 6: Allyson Felix (pre-roll) - REDO",
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
@@ -21400,26 +21400,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "David Adelman",
       "date": "Dec 1",
       "total": {
-        "impr": 1419042,
-        "views": 334301,
-        "er": 1.26,
-        "eng": 44673,
-        "spend": 2633.52
+        "impr": 1650539,
+        "views": 363559,
+        "er": 1.14,
+        "eng": 53196,
+        "spend": 2936.86
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 799825,
-          "paidImpr": 794903,
+          "impr": 1022332,
+          "paidImpr": 1017410,
           "orgImpr": 4922,
-          "views": 3814,
-          "eng": 3238,
-          "paidEng": 3210,
+          "views": 26568,
+          "eng": 4044,
+          "paidEng": 4016,
           "orgEng": 28,
           "er": 0.4,
-          "cpm": 0.77,
-          "spend": 609.85,
+          "cpm": 0.79,
+          "spend": 799.32,
           "posts": 1
         },
         {
@@ -21470,16 +21470,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 32193,
-          "paidImpr": 32193,
+          "impr": 41183,
+          "paidImpr": 41183,
           "orgImpr": 0,
-          "views": 22754,
-          "eng": 27148,
-          "paidEng": 27148,
+          "views": 29258,
+          "eng": 34865,
+          "paidEng": 34865,
           "orgEng": 0,
-          "er": 84.33,
-          "cpm": 11.96,
-          "spend": 384.93,
+          "er": 84.66,
+          "cpm": 12.11,
+          "spend": 498.8,
           "posts": 1
         },
         {
@@ -21519,13 +21519,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 799825,
-          "paidImpr": 794903,
+          "impr": 1022332,
+          "paidImpr": 1017410,
           "orgImpr": 4922,
-          "views": 3814,
-          "eng": 3238,
+          "views": 26568,
+          "eng": 4044,
           "er": 0.4,
-          "spend": 609.85,
+          "spend": 799.32,
           "url": "https://youtu.be/E6GjGFJGKSg",
           "postedAt": "2026-12-01T09:10:00"
         },
@@ -21534,13 +21534,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 32193,
-          "paidImpr": 32193,
+          "impr": 41183,
+          "paidImpr": 41183,
           "orgImpr": 0,
-          "views": 22754,
-          "eng": 27148,
-          "er": 84.33,
-          "spend": 384.93,
+          "views": 29258,
+          "eng": 34865,
+          "er": 84.66,
+          "spend": 498.8,
           "url": null,
           "postedAt": null
         },
@@ -32982,7 +32982,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1154780,
       "paidImpr": 1143447,
       "orgImpr": 11333,
-      "views": 37670,
+      "views": 3369,
       "reach": 0,
       "eng": 3388,
       "er": 0.29,
@@ -32991,7 +32991,7 @@ window.POSTS_BY_CAMPAIGN = {
       "clicks": null,
       "ctr": 0.23,
       "cpc": 4.02,
-      "cpm": 0.74,
+      "cpm": 0.52,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/dSVJU1eYBmI",
@@ -32999,7 +32999,7 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": "ep6"
     },
     {
-      "title": "Portfolio Players S3 Ep 6: Allyson Felix (pre-roll)",
+      "title": "Portfolio Players S3 Ep 6: Allyson Felix (pre-roll) - REDO",
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
@@ -34182,7 +34182,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1510473,
       "paidImpr": 1492287,
       "orgImpr": 18186,
-      "views": 6377,
+      "views": 0,
       "reach": 0,
       "eng": 10756,
       "er": 0.71,
@@ -40326,7 +40326,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1100173,
       "paidImpr": 1094152,
       "orgImpr": 6021,
-      "views": 46524,
+      "views": 46397,
       "reach": 0,
       "eng": 3019,
       "er": 0.27,
@@ -41139,19 +41139,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 799825,
-      "paidImpr": 794903,
+      "impr": 1022332,
+      "paidImpr": 1017410,
       "orgImpr": 4922,
       "views": 26568,
       "reach": 0,
-      "eng": 3238,
+      "eng": 4044,
       "er": 0.4,
-      "spend": 609.85,
+      "spend": 799.32,
       "watchTimeMin": 77462.3,
       "clicks": null,
       "ctr": 0.77,
       "cpc": 1.56,
-      "cpm": 0.77,
+      "cpm": 0.79,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/E6GjGFJGKSg",
@@ -41163,19 +41163,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 32193,
-      "paidImpr": 32193,
+      "impr": 41183,
+      "paidImpr": 41183,
       "orgImpr": 0,
-      "views": 22754,
+      "views": 29258,
       "reach": 0,
-      "eng": 27148,
-      "er": 84.33,
-      "spend": 384.93,
+      "eng": 34865,
+      "er": 84.66,
+      "spend": 498.8,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 11.96,
+      "cpm": 12.11,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -57469,7 +57469,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "youtube_paid",
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "etrade_yt_paid.csv",
-    "fileSizeKb": 11.2,
+    "fileSizeKb": 11.4,
     "lastModified": "2026-12-15",
     "exists": true,
     "postsContributed": 21
