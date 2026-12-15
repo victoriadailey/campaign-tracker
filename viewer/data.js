@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-15T19:22:40Z";
+window.LAST_REFRESHED = "2026-12-15T19:28:15Z";
 
 
 
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-15T19:22:40Z",
+    "lastUpdatedMs": "2026-12-15T19:28:14Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -54746,7 +54746,7 @@ window.POSTS_BY_CAMPAIGN = {
       "title": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen.",
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
-      "distKind": "organic+boosted",
+      "distKind": "paid",
       "impr": 857990,
       "paidImpr": 857990,
       "orgImpr": 0,
