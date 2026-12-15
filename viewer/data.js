@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-15T21:20:53Z";
+window.LAST_REFRESHED = "2026-12-15T21:29:12Z";
 
 
 
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-15T21:20:53Z",
+    "lastUpdatedMs": "2026-12-15T21:29:11Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -8458,7 +8458,7 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 27409843,
+      "delivered": 27377491,
       "goal": 30000000
     },
     "budget": {
@@ -8469,14 +8469,14 @@ window.CAMPAIGNS = [
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
     "er": 1.92,
-    "cpm": 1.38,
+    "cpm": 1.39,
     "episodes": 2,
-    "posts": 32,
+    "posts": 31,
     "blurb": "",
     "views": 7271732,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 525779,
+    "engagements": 525419,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8548,12 +8548,12 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 2033683,
-        "eng": 31124,
-        "er": 1.53,
-        "cpm": 1.67,
+        "impressions": 2001331,
+        "eng": 30764,
+        "er": 1.54,
+        "cpm": 1.7,
         "color": "#1d1d1f",
-        "delta": 66.4,
+        "delta": 67.1,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
@@ -8708,8 +8708,24 @@ window.CAMPAIGNS = [
         "postedAt": "2026-11-25T15:33:00"
       },
       {
-        "id": "2126364908371726396",
+        "id": "2130769705833218377",
         "rank": 8,
+        "partner": "State Farm",
+        "platform": "X",
+        "format": "Feed video",
+        "quote": "Brandon Copeland shares what matters when everyone knows how much you make. \u201cIt takes reps with\u2026",
+        "er": 2.14,
+        "eng": 4641,
+        "reach": 179347,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": "https://twitter.com/FOS/status/2130769705833218377",
+        "postedAt": "2026-12-09T16:01:00"
+      },
+      {
+        "id": "2126364908371726396",
+        "rank": 9,
         "partner": "State Farm",
         "platform": "X",
         "format": "Feed video",
@@ -8820,7 +8836,7 @@ window.CAMPAIGNS = [
         "label": "Brandon Copeland \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12012607,
+          "delivered": 11980255,
           "goal": 12000000
         }
       },
@@ -9513,8 +9529,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 37331853,
-    "eng": 736594,
+    "impressions": 37299501,
+    "eng": 736234,
     "er": 1.97,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -28754,10 +28770,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Brandon Copeland",
       "date": "",
       "total": {
-        "impr": 12012607,
+        "impr": 11980255,
         "views": 2757035,
         "er": 1.19,
-        "eng": 213293,
+        "eng": 212933,
         "spend": 13184.13
       },
       "perChannel": [
@@ -28809,17 +28825,17 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "X",
           "distKind": "organic+boosted",
-          "impr": 528734,
-          "paidImpr": 514153,
+          "impr": 496382,
+          "paidImpr": 481801,
           "orgImpr": 14581,
           "views": 420034,
-          "eng": 11631,
+          "eng": 11271,
           "paidEng": 11262,
           "orgEng": 9,
-          "er": 2.2,
-          "cpm": 1.66,
+          "er": 2.27,
+          "cpm": 1.77,
           "spend": 854.78,
-          "posts": 3
+          "posts": 2
         },
         {
           "name": "Instagram",
@@ -28993,30 +29009,15 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 38862,
-          "paidImpr": 32352,
+          "impr": 216998,
+          "paidImpr": 210488,
           "orgImpr": 6510,
-          "views": 645,
-          "eng": 363,
-          "er": 0.93,
-          "spend": 0,
+          "views": 179347,
+          "eng": 4641,
+          "er": 2.14,
+          "spend": 399.48,
           "url": "https://twitter.com/FOS/status/2130769705833218377",
           "postedAt": "2026-12-09T16:01:00"
-        },
-        {
-          "title": "State Farm: Brandon Copeland Cutdown 2",
-          "platform": "X",
-          "accountName": null,
-          "distKind": "paid",
-          "impr": 210488,
-          "paidImpr": 210488,
-          "orgImpr": 0,
-          "views": 178702,
-          "eng": 4638,
-          "er": 2.2,
-          "spend": 399.48,
-          "url": null,
-          "postedAt": null
         }
       ],
       "topPosts": [
@@ -55493,47 +55494,23 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 38862,
-      "paidImpr": 32352,
-      "orgImpr": 6510,
-      "views": 645,
-      "reach": 0,
-      "eng": 363,
-      "er": 0.93,
-      "spend": 0,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://twitter.com/FOS/status/2130769705833218377",
-      "postedAt": "2026-12-09T16:01:00",
-      "epId": "copeland_long"
-    },
-    {
-      "title": "State Farm: Brandon Copeland Cutdown 2",
-      "platform": "X",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 210488,
+      "impr": 216998,
       "paidImpr": 210488,
-      "orgImpr": 0,
-      "views": 178702,
+      "orgImpr": 6510,
+      "views": 179347,
       "reach": 0,
-      "eng": 4638,
-      "er": 2.2,
+      "eng": 4641,
+      "er": 2.14,
       "spend": 399.48,
       "watchTimeMin": null,
-      "clicks": 0,
+      "clicks": null,
       "ctr": null,
       "cpc": null,
       "cpm": 1.9,
       "videoViews100Pct": null,
       "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
+      "url": "https://twitter.com/FOS/status/2130769705833218377",
+      "postedAt": "2026-12-09T16:01:00",
       "epId": "copeland_long"
     }
   ],
@@ -58383,7 +58360,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 6.7,
     "lastModified": "2026-12-15",
     "exists": true,
-    "postsContributed": 1
+    "postsContributed": 0
   },
   {
     "campaignId": "microsoft_fos_engineered_26_27",
