@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-15T21:40:55Z";
+window.LAST_REFRESHED = "2026-12-15T21:50:56Z";
 
 
 
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-15T21:40:55Z",
+    "lastUpdatedMs": "2026-12-15T21:50:56Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -7427,25 +7427,25 @@ window.CAMPAIGNS = [
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
-      "delivered": 6701265,
+      "delivered": 6829468,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 22784.61,
+      "delivered": 23140.81,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "Unknown",
-    "er": 1.83,
-    "cpm": 3.7,
+    "er": 1.82,
+    "cpm": 3.69,
     "episodes": 0,
-    "posts": 91,
+    "posts": 92,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 605899,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 122719,
+    "engagements": 124285,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7453,12 +7453,12 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 2682270,
-        "eng": 78011,
-        "er": 2.91,
-        "cpm": 1.63,
+        "impressions": 2810473,
+        "eng": 79577,
+        "er": 2.83,
+        "cpm": 1.69,
         "color": "#1d1d1f",
-        "delta": 216.1,
+        "delta": 207.8,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
@@ -7604,8 +7604,8 @@ window.CAMPAIGNS = [
         "format": "Text post",
         "quote": "Bill Belichick's UNC buyout dropped from $10 million to just $1 million. Could he go back to the\u2026",
         "er": 4.18,
-        "eng": 22480,
-        "reach": 537157,
+        "eng": 22484,
+        "reach": 537354,
         "organic": 4,
         "metric": "er",
         "insight": "",
@@ -7712,11 +7712,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 22,
+        "posts": 23,
         "lastUpdated": "2026-12-14",
         "staleDays": 1,
         "impressions": {
-          "delivered": 2682270,
+          "delivered": 2810473,
           "goal": 5443860
         }
       },
@@ -7880,11 +7880,11 @@ window.CAMPAIGNS = [
         "placement": "Podcast Promotion",
         "channelsLabel": "X / Threads / Facebook / LinkedIn / IG Stories / Host Promo",
         "metric": "Impression",
-        "count": 74,
+        "count": 75,
         "countMode": "posts",
-        "impressions": 3346655,
-        "engagements": 122719,
-        "er": 3.67
+        "impressions": 3474858,
+        "engagements": 124285,
+        "er": 3.58
       },
       {
         "placement": "Paid Podcast Promotion",
@@ -7927,10 +7927,10 @@ window.CAMPAIGNS = [
         "er": null
       }
     ],
-    "placements": 91,
+    "placements": 92,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-14T15:22:50Z"
+    "lastUpdatedExports": "2026-12-15T21:50:14Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -9545,8 +9545,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 37299501,
-    "eng": 765484,
+    "impressions": 37427704,
+    "eng": 767050,
     "er": 2.05,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -53473,12 +53473,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 537157,
-      "paidImpr": 516857,
+      "impr": 537354,
+      "paidImpr": 517054,
       "orgImpr": 20300,
       "views": 0,
       "reach": 0,
-      "eng": 22480,
+      "eng": 22484,
       "er": 4.18,
       "spend": 450.0,
       "watchTimeMin": null,
@@ -53569,19 +53569,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 73239,
-      "paidImpr": 65228,
+      "impr": 128685,
+      "paidImpr": 120674,
       "orgImpr": 8011,
       "views": 0,
       "reach": 0,
-      "eng": 244,
-      "er": 0.33,
-      "spend": 295.98,
+      "eng": 443,
+      "er": 0.34,
+      "spend": 500.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 4.54,
+      "cpm": 4.14,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130731705044734406",
@@ -53826,6 +53826,30 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2132468151346508223",
       "postedAt": "2026-12-14T07:30:00",
+      "epId": null
+    },
+    {
+      "title": "Copilot x FOST - 12.14",
+      "platform": "X",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 72560,
+      "paidImpr": 72560,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 1363,
+      "er": 1.88,
+      "spend": 152.18,
+      "watchTimeMin": null,
+      "clicks": 99,
+      "ctr": 0.14,
+      "cpc": 1.54,
+      "cpm": 2.1,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://x.com/FOS/status/2132543644217286996",
+      "postedAt": null,
       "epId": null
     },
     {
@@ -58208,10 +58232,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "microsoft_copilot_x_ads.csv",
-    "fileSizeKb": 2.4,
+    "fileSizeKb": 2.7,
     "lastModified": "2026-12-15",
     "exists": true,
-    "postsContributed": 0
+    "postsContributed": 1
   },
   {
     "campaignId": "microsoft_copilot",
