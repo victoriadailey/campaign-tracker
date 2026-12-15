@@ -2547,6 +2547,7 @@ campaigns:
     x_ads_pairings:
       "Copeland Made for Social": "2130075130013315365"
       "Brandon Copeland Cutdown 1": "2130407317883719858"
+      "Brandon Copeland Cutdown 2": "2130769705833218377"   # X 12/9 "Brandon Copeland shares what matters when everyone knows how much you make."
     sources:
       youtube_paid:
         - state_farm_football_q4_yt_paid.csv
