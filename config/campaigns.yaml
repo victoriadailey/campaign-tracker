@@ -127,6 +127,8 @@ campaigns:
     # Card post count leaves out the 18 YouTube pre-roll rows (Google Ads
     # campaign lines, not posts). The table still lists them.
     posts_exclude_preroll: true
+    # Take each episode's pre-roll views off that episode's own in-feed row in the post table.
+    yt_preroll_views_per_episode: true
     type: content
     benchmark_category: "Original Content"
     lifecycle: active
