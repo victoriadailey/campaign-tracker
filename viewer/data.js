@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-15T21:39:17Z";
+window.LAST_REFRESHED = "2026-12-15T21:40:55Z";
 
 
 
@@ -400,7 +400,7 @@ window.CAMPAIGNS = [
     "episodes": 22,
     "posts": 441,
     "blurb": "Sports ownership & investing series. Mark Cuban (Ep. 9) just launched \u2014 Cuban + Donovan upcoming will round out the season.",
-    "views": 13943138,
+    "views": 13963654,
     "goalMetric": "impressions",
     "totalImpressions": null,
     "engagements": 1443816,
@@ -422,7 +422,7 @@ window.CAMPAIGNS = [
           "cpm": 0.55
         },
         "organicImpressions": 2049730,
-        "views": 574973
+        "views": 595489
       },
       {
         "name": "YouTube Pre-roll",
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-15T21:39:17Z",
+    "lastUpdatedMs": "2026-12-15T21:40:55Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -9508,7 +9508,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 86652,
-    "views": 33248611
+    "views": 33269127
   },
   {
     "name": "TikTok",
