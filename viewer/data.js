@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-15T21:29:12Z";
+window.LAST_REFRESHED = "2026-12-15T21:33:34Z";
 
 
 
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-15T21:29:11Z",
+    "lastUpdatedMs": "2026-12-15T21:33:34Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -8468,15 +8468,15 @@ window.CAMPAIGNS = [
     "color": "ft-1",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 1.92,
+    "er": 2.03,
     "cpm": 1.39,
     "episodes": 2,
     "posts": 31,
     "blurb": "",
-    "views": 7271732,
+    "views": 8373670,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 525419,
+    "engagements": 554669,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8549,17 +8549,17 @@ window.CAMPAIGNS = [
         "name": "X",
         "italic": "X",
         "impressions": 2001331,
-        "eng": 30764,
-        "er": 1.54,
+        "eng": 60014,
+        "er": 3.0,
         "cpm": 1.7,
         "color": "#1d1d1f",
-        "delta": 67.1,
+        "delta": 225.9,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 64023,
-        "views": 620757
+        "views": 1722695
       },
       {
         "name": "Instagram",
@@ -8644,8 +8644,24 @@ window.CAMPAIGNS = [
         "postedAt": "2026-12-08T16:01:00"
       },
       {
-        "id": "4046480168753899551",
+        "id": "2126364908371726396",
         "rank": 4,
+        "partner": "State Farm",
+        "platform": "X",
+        "format": "Feed video",
+        "quote": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild\u2026",
+        "er": 5.23,
+        "eng": 34289,
+        "reach": 616523,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": "https://twitter.com/FOS/status/2126364908371726396",
+        "postedAt": "2026-11-27T12:17:00"
+      },
+      {
+        "id": "4046480168753899551",
+        "rank": 5,
         "partner": "State Farm",
         "platform": "Instagram",
         "format": "Reels/Shorts",
@@ -8661,7 +8677,7 @@ window.CAMPAIGNS = [
       },
       {
         "id": "4041376464618937135",
-        "rank": 5,
+        "rank": 6,
         "partner": "State Farm",
         "platform": "Instagram",
         "format": "Reels/Shorts",
@@ -8676,8 +8692,24 @@ window.CAMPAIGNS = [
         "postedAt": "2026-11-29T17:03:00"
       },
       {
+        "id": "2126058663513399654",
+        "rank": 7,
+        "partner": "State Farm",
+        "platform": "X",
+        "format": "Feed video",
+        "quote": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the\u2026",
+        "er": 2.93,
+        "eng": 8862,
+        "reach": 250961,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": "https://twitter.com/FOS/status/2126058663513399654",
+        "postedAt": "2026-11-26T16:01:00"
+      },
+      {
         "id": "2130407317883719858",
-        "rank": 6,
+        "rank": 8,
         "partner": "State Farm",
         "platform": "X",
         "format": "Feed video",
@@ -8693,7 +8725,7 @@ window.CAMPAIGNS = [
       },
       {
         "id": "4038431802181860472",
-        "rank": 7,
+        "rank": 9,
         "partner": "State Farm",
         "platform": "Instagram",
         "format": "Reels/Shorts",
@@ -8709,7 +8741,7 @@ window.CAMPAIGNS = [
       },
       {
         "id": "2130769705833218377",
-        "rank": 8,
+        "rank": 10,
         "partner": "State Farm",
         "platform": "X",
         "format": "Feed video",
@@ -8722,22 +8754,6 @@ window.CAMPAIGNS = [
         "insight": "",
         "url": "https://twitter.com/FOS/status/2130769705833218377",
         "postedAt": "2026-12-09T16:01:00"
-      },
-      {
-        "id": "2126364908371726396",
-        "rank": 9,
-        "partner": "State Farm",
-        "platform": "X",
-        "format": "Feed video",
-        "quote": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild\u2026",
-        "er": 2.13,
-        "eng": 13943,
-        "reach": 2055,
-        "organic": 100,
-        "metric": "er",
-        "insight": "",
-        "url": "https://twitter.com/FOS/status/2126364908371726396",
-        "postedAt": "2026-11-27T12:17:00"
       }
     ],
     "topPostsOrganic": [
@@ -8816,8 +8832,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WIN",
         "kind": "pos",
-        "headline": "X post at 2.4% ER \u2014 2.6\u00d7 the benchmark.",
-        "body": "\"When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someon\u2026\" \u2014 241K reach, 7K engagements (0% organic). Strongest single asset on the campaign and well clear of the X benchmark. Feature it in the partner update.",
+        "headline": "X at 3.0% ER \u2014 3.3\u00d7 the benchmark.",
+        "body": "2.0M impressions, 60K engagements at 3.0% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
         "meta": "State Farm \u00b7 X"
       }
     ],
@@ -8828,7 +8844,7 @@ window.CAMPAIGNS = [
         "label": "Justin Tuck \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12158171,
+          "delivered": 12158210,
           "goal": 12000000
         }
       },
@@ -8844,7 +8860,7 @@ window.CAMPAIGNS = [
         "label": "Justin Tuck \u2014 Made for Social Cut",
         "metric": "impressions",
         "impressions": {
-          "delivered": 1566297,
+          "delivered": 1566258,
           "goal": 1500000
         },
         "posts": 5,
@@ -8869,12 +8885,12 @@ window.CAMPAIGNS = [
             "platform": "X",
             "accountName": "Front Office Sports",
             "distKind": "organic+boosted",
-            "impr": 282750,
-            "paidImpr": 274032,
+            "impr": 282711,
+            "paidImpr": 273993,
             "orgImpr": 8718,
-            "views": 1123,
-            "eng": 1656,
-            "er": 0.59,
+            "views": 238810,
+            "eng": 4513,
+            "er": 1.6,
             "spend": 805.0,
             "url": "https://twitter.com/FOS/status/2126443453202481432",
             "postedAt": "2026-11-27T17:30:00"
@@ -9530,17 +9546,17 @@ window.CHANNELS = [
     "name": "X",
     "italic": "X",
     "impressions": 37299501,
-    "eng": 736234,
-    "er": 1.97,
+    "eng": 765484,
+    "er": 2.05,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 114.1,
+    "delta": 122.8,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
     "organicImpressions": 204461,
-    "views": 1825057
+    "views": 2926995
   },
   {
     "name": "Facebook",
@@ -28476,10 +28492,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How Justin Tuck Went From the New York Giants to Goldman Sachs",
       "date": "Nov 25",
       "total": {
-        "impr": 12158171,
-        "views": 2794646,
-        "er": 1.2,
-        "eng": 192634,
+        "impr": 12158210,
+        "views": 3658897,
+        "er": 1.41,
+        "eng": 219027,
         "spend": 13052.85
       },
       "perChannel": [
@@ -28516,14 +28532,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "X",
           "distKind": "organic+boosted",
-          "impr": 966076,
-          "paidImpr": 933545,
+          "impr": 966115,
+          "paidImpr": 933584,
           "orgImpr": 32531,
-          "views": 4617,
-          "eng": 16779,
-          "paidEng": 0,
+          "views": 868868,
+          "eng": 43172,
+          "paidEng": 43124,
           "orgEng": 50,
-          "er": 1.74,
+          "er": 4.47,
           "cpm": 0.89,
           "spend": 834.68,
           "posts": 3
@@ -28673,9 +28689,9 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 302052,
           "paidImpr": 293102,
           "orgImpr": 8950,
-          "views": 1178,
-          "eng": 2815,
-          "er": 0.93,
+          "views": 250961,
+          "eng": 8862,
+          "er": 2.93,
           "spend": 374.74,
           "url": "https://twitter.com/FOS/status/2126058663513399654",
           "postedAt": "2026-11-26T16:01:00"
@@ -28685,12 +28701,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 656109,
-          "paidImpr": 640443,
+          "impr": 656148,
+          "paidImpr": 640482,
           "orgImpr": 15666,
-          "views": 2055,
-          "eng": 13943,
-          "er": 2.13,
+          "views": 616523,
+          "eng": 34289,
+          "er": 5.23,
           "spend": 459.94,
           "url": "https://twitter.com/FOS/status/2126364908371726396",
           "postedAt": "2026-11-27T12:17:00"
@@ -28750,17 +28766,17 @@ window.EPISODES_BY_CAMPAIGN = {
           "url": "https://www.instagram.com/p/DgQmHkwhf46/"
         },
         {
-          "quote": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal w",
-          "platform": "Instagram",
-          "er": 2.29,
-          "reach": 165888,
-          "url": "https://www.instagram.com/p/DgLZFPasLx4/"
+          "quote": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild r",
+          "platform": "X",
+          "er": 5.23,
+          "reach": 616523,
+          "url": "https://twitter.com/FOS/status/2126364908371726396"
         }
       ],
       "callouts": [
         {
           "kind": "pos",
-          "text": "Instagram leading with 4.4% ER on 321.0K impr."
+          "text": "X leading with 4.5% ER on 966.1K impr."
         }
       ],
       "impressionGoal": 12000000
@@ -54777,7 +54793,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 8581950,
       "paidImpr": 8570837,
       "orgImpr": 11113,
-      "views": 103624,
+      "views": 63810,
       "reach": 0,
       "eng": 75332,
       "er": 0.88,
@@ -54921,10 +54937,10 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 302052,
       "paidImpr": 293102,
       "orgImpr": 8950,
-      "views": 1178,
+      "views": 250961,
       "reach": 0,
-      "eng": 2815,
-      "er": 0.93,
+      "eng": 8862,
+      "er": 2.93,
       "spend": 374.74,
       "watchTimeMin": null,
       "clicks": null,
@@ -54942,13 +54958,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 656109,
-      "paidImpr": 640443,
+      "impr": 656148,
+      "paidImpr": 640482,
       "orgImpr": 15666,
-      "views": 2055,
+      "views": 616523,
       "reach": 0,
-      "eng": 13943,
-      "er": 2.13,
+      "eng": 34289,
+      "er": 5.23,
       "spend": 459.94,
       "watchTimeMin": null,
       "clicks": null,
@@ -55038,13 +55054,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 282750,
-      "paidImpr": 274032,
+      "impr": 282711,
+      "paidImpr": 273993,
       "orgImpr": 8718,
-      "views": 1123,
+      "views": 238810,
       "reach": 0,
-      "eng": 1656,
-      "er": 0.59,
+      "eng": 4513,
+      "er": 1.6,
       "spend": 805.0,
       "watchTimeMin": null,
       "clicks": null,
@@ -55161,7 +55177,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 9237082,
       "paidImpr": 9231578,
       "orgImpr": 5504,
-      "views": 13669,
+      "views": 53483,
       "reach": 0,
       "eng": 73332,
       "er": 0.79,
