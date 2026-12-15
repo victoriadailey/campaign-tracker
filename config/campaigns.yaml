@@ -2502,6 +2502,9 @@ campaigns:
     # 10:55 on 11/25); the X Ads boost is tied to the 10:55 post. Show it as one row.
     merge_posts:
       - ids: [2125634504765415473, 2125620634185314522]
+    # Shows as "organic+boosted" only because of token organic noise; label it paid only.
+    paid_only_post_ids:
+      - "JZa6JyeqVZY"   # YT Short 12/14 — "Running a dedicated women's sports bar takes more than just putting games on a screen."
 
   - id: state_farm_football_q4
     partner: State Farm
