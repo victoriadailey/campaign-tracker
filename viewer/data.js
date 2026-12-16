@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-16T20:12:24Z";
+window.LAST_REFRESHED = "2026-12-16T21:28:23Z";
 
 
 
@@ -6867,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-16T20:12:24Z",
+    "lastUpdatedMs": "2026-12-16T21:28:22Z",
     "lastUpdatedExports": "2026-12-16T17:47:40Z"
   },
   {
@@ -6903,7 +6903,7 @@ window.CAMPAIGNS = [
     "engagements": 129652,
     "goalSplit": [],
     "benchmarkCategory": "Custom Multimedia Reporter-Led - Non-Franchise (Tentpole Event, Custom Series, etc.)",
-    "lifecycle": "active",
+    "lifecycle": "wrapped",
     "channels": [
       {
         "name": "YouTube Shorts",
@@ -7069,7 +7069,8 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-07T18:02:38Z"
+    "lastUpdatedExports": "2026-12-07T18:02:38Z",
+    "measureFrozenAsOf": "2026-12-16"
   },
   {
     "id": "zoom_fosexplains_mlb",
@@ -56677,6 +56678,12 @@ window.DATA_HEALTH = {
       "id": "jlab_thecomeup",
       "partner": "JLab",
       "asOf": "2026-11-16",
+      "wrapped": true
+    },
+    {
+      "id": "pwc_formula1",
+      "partner": "PwC",
+      "asOf": "2026-12-16",
       "wrapped": true
     },
     {
