@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-16T14:40:17Z";
+window.LAST_REFRESHED = "2026-12-16T14:51:16Z";
 
 
 
@@ -385,7 +385,7 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 48814456,
+      "delivered": 48818891,
       "goal": 41700000
     },
     "budget": {
@@ -399,11 +399,11 @@ window.CAMPAIGNS = [
     "cpm": 1.91,
     "episodes": 22,
     "posts": 441,
-    "blurb": "Sports ownership & investing series. Mark Cuban (Ep. 9) just launched \u2014 Cuban + Donovan upcoming will round out the season.",
-    "views": 13989958,
+    "blurb": "Sports ownership & investing series. The Season 3 finale (Ep. 21, David Adelman) has launched and the season has ended.",
+    "views": 13994393,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 1444706,
+    "engagements": 1444715,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -459,8 +459,8 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 6055420,
-        "eng": 31046,
+        "impressions": 6059855,
+        "eng": 31055,
         "er": 0.51,
         "cpm": 1.52,
         "color": "#1d1d1f",
@@ -469,8 +469,8 @@ window.CAMPAIGNS = [
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 1834684,
-        "views": 441788
+        "organicImpressions": 1839119,
+        "views": 446223
       },
       {
         "name": "YouTube Shorts",
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-16T14:40:17Z",
+    "lastUpdatedMs": "2026-12-16T14:51:16Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -9465,8 +9465,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 37450672,
-    "eng": 767179,
+    "impressions": 37455107,
+    "eng": 767188,
     "er": 2.05,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9475,8 +9475,8 @@ window.CHANNELS = [
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 221166,
-    "views": 2928983
+    "organicImpressions": 225601,
+    "views": 2933418
   },
   {
     "name": "Facebook",
@@ -11716,10 +11716,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Mike Repole on Sports Ownership",
       "date": "Feb 3",
       "total": {
-        "impr": 2259589,
-        "views": 899060,
+        "impr": 2264024,
+        "views": 903495,
         "er": 2.4,
-        "eng": 82909,
+        "eng": 82918,
         "spend": 3366.67
       },
       "perChannel": [
@@ -11756,13 +11756,13 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "X",
           "distKind": "organic+boosted",
-          "impr": 300534,
+          "impr": 304969,
           "paidImpr": 188875,
-          "orgImpr": 111659,
-          "views": 45294,
-          "eng": 897,
+          "orgImpr": 116094,
+          "views": 49729,
+          "eng": 906,
           "paidEng": 652,
-          "orgEng": 244,
+          "orgEng": 253,
           "er": 0.3,
           "cpm": 1.01,
           "spend": 190.0,
@@ -12000,12 +12000,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "X",
           "accountName": "Front Office Sports Tonight",
           "distKind": "organic",
-          "impr": 0,
+          "impr": 4435,
           "paidImpr": 0,
-          "orgImpr": 0,
-          "views": 0,
-          "eng": 0,
-          "er": 0.0,
+          "orgImpr": 4435,
+          "views": 4435,
+          "eng": 9,
+          "er": 0.2,
           "spend": 0,
           "url": "https://twitter.com/FOS_News_/status/2017024966185865251",
           "postedAt": "2026-01-29T19:00:00"
@@ -21352,11 +21352,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "David Adelman",
       "date": "Dec 1",
       "total": {
-        "impr": 1917434,
-        "views": 470063,
-        "er": 1.23,
-        "eng": 57989,
-        "spend": 3660.17
+        "impr": 1944149,
+        "views": 493811,
+        "er": 1.28,
+        "eng": 59260,
+        "spend": 3760.19
       },
       "perChannel": [
         {
@@ -21407,17 +21407,17 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 77372,
-          "paidImpr": 72271,
-          "orgImpr": 5101,
-          "views": 46606,
-          "eng": 2258,
-          "paidEng": 2224,
-          "orgEng": 34,
-          "er": 2.92,
-          "cpm": 2.76,
-          "spend": 199.82,
-          "posts": 2
+          "impr": 104087,
+          "paidImpr": 96330,
+          "orgImpr": 7757,
+          "views": 70354,
+          "eng": 3529,
+          "paidEng": 3471,
+          "orgEng": 58,
+          "er": 3.39,
+          "cpm": 3.11,
+          "spend": 299.84,
+          "posts": 3
         },
         {
           "name": "YouTube Pre-roll",
@@ -21675,6 +21675,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2130757734752735418",
           "postedAt": "2026-12-09T15:13:00"
+        },
+        {
+          "title": "76ers owner explains why there should be NIL caps in college sports",
+          "platform": "YouTube Shorts",
+          "accountName": "Front Office Sports",
+          "distKind": "organic+boosted",
+          "impr": 26715,
+          "paidImpr": 24059,
+          "orgImpr": 2656,
+          "views": 23748,
+          "eng": 1271,
+          "er": 4.76,
+          "spend": 100.02,
+          "url": "https://www.youtube.com/shorts/kY_M43eCi68",
+          "postedAt": "2026-12-09T16:30:00"
         },
         {
           "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\"  Ph",
@@ -30780,13 +30795,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports Tonight",
       "distKind": "organic",
-      "impr": 0,
+      "impr": 4435,
       "paidImpr": 0,
-      "orgImpr": 0,
-      "views": 0,
+      "orgImpr": 4435,
+      "views": 4435,
       "reach": 0,
-      "eng": 0,
-      "er": 0.0,
+      "eng": 9,
+      "er": 0.2,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -41408,6 +41423,30 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": "ep21"
     },
     {
+      "title": "76ers owner explains why there should be NIL caps in college sports",
+      "platform": "YouTube Shorts",
+      "accountName": "Front Office Sports",
+      "distKind": "organic+boosted",
+      "impr": 26715,
+      "paidImpr": 24059,
+      "orgImpr": 2656,
+      "views": 23748,
+      "reach": 0,
+      "eng": 1271,
+      "er": 4.76,
+      "spend": 100.02,
+      "watchTimeMin": 3117.3,
+      "clicks": null,
+      "ctr": 0.0,
+      "cpc": 0.0,
+      "cpm": 4.16,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.youtube.com/shorts/kY_M43eCi68",
+      "postedAt": "2026-12-09T16:30:00",
+      "epId": "ep21"
+    },
+    {
       "title": "\"That was the beauty of college sports... Anybody could win. Recruiting was a real talent, it wasn\u2019t just on money.\"  Ph",
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
@@ -41478,30 +41517,6 @@ window.POSTS_BY_CAMPAIGN = {
       "url": "https://www.instagram.com/p/Dgvminbp2tZ/",
       "postedAt": "2026-12-09T17:03:00",
       "epId": "ep21"
-    },
-    {
-      "title": "76ers owner explains why there should be NIL caps in college sports",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic+boosted",
-      "impr": 26715,
-      "paidImpr": 24059,
-      "orgImpr": 2656,
-      "views": 23748,
-      "reach": 0,
-      "eng": 1271,
-      "er": 4.76,
-      "spend": 100.02,
-      "watchTimeMin": 3117.3,
-      "clicks": null,
-      "ctr": 0.0,
-      "cpc": 0.0,
-      "cpm": 4.16,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/kY_M43eCi68",
-      "postedAt": "2026-12-09T16:30:00",
-      "epId": null
     }
   ],
   "spectrum": [
