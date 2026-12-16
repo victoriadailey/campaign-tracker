@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-16T17:07:39Z";
+window.LAST_REFRESHED = "2026-12-16T17:32:32Z";
 
 
 
@@ -6846,7 +6846,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-16T17:07:38Z",
+    "lastUpdatedMs": "2026-12-16T17:32:31Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -54117,30 +54117,6 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": null
     },
     {
-      "title": "Copilot x FOST - 12.15",
-      "platform": "X",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 74168,
-      "paidImpr": 74168,
-      "orgImpr": 0,
-      "views": 0,
-      "reach": 0,
-      "eng": 358,
-      "er": 0.48,
-      "spend": 322.91,
-      "watchTimeMin": null,
-      "clicks": 36,
-      "ctr": 0.05,
-      "cpc": 8.97,
-      "cpm": 4.35,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://x.com/FOS/status/2132945030222430524",
-      "postedAt": null,
-      "epId": null
-    },
-    {
       "title": "Copilot x FOST - 12.11",
       "platform": "Facebook",
       "accountName": null,
@@ -56494,6 +56470,7 @@ window.DATA_HEALTH = {
   "orphanFiles": [
     "daktronics_stadiumstatus_yt_paid.csv",
     "gads_public_views_sample.csv",
+    "heinz_stadiumeats_x_ads.csv",
     "meta_ads_interactions_sample.csv",
     "meta_ads_views_column_sample.csv",
     "microsoft_copilot_custom_report.csv",
@@ -58523,7 +58500,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 2.8,
     "lastModified": "2026-12-16",
     "exists": true,
-    "postsContributed": 1
+    "postsContributed": 0
   },
   {
     "campaignId": "microsoft_copilot",
