@@ -139,7 +139,7 @@ campaigns:
     budget_goal: 70_000
     color: ft-3
     lead_format: Longform Video
-    blurb: "Sports ownership & investing series. Mark Cuban (Ep. 9) just launched — Cuban + Donovan upcoming will round out the season."
+    blurb: "Sports ownership & investing series. The Season 3 finale (Ep. 21, David Adelman) has launched and the season has ended."
     # E*TRADE forbids paid boosting on TikTok — all TT delivery is organic
     # by contract. Suppress the "TikTok resonating" OPPORTUNITY callout so
     # it doesn't read as an algorithmic signal when it's actually a
@@ -182,6 +182,10 @@ campaigns:
     # doesn't name the guest, so the guest matcher can't pair it. Without this
     # the in-feed ads row stays a SECOND "YouTube In-feed" row next to the MS
     # post and double counts impressions + spend.
+    # 1/29 X post ("[Tom Brady] ran a faster 40…") was published from the FOS Tonight account, so
+    # Measure returns no metrics for it. Numbers supplied by the team (12/16).
+    post_metric_fills:
+      "2017024966185865251": {impressions: 4435, views: 4435, engagements: 9}
     yt_ads_pairings:
       "David Adelman (in-feed)": "E6GjGFJGKSg"   # Ep21 full ep "Inside the Business Behind the 76ers and NJ Devils"
     sources:
@@ -477,6 +481,7 @@ campaigns:
         # names him, so pin by video id (posted 16:30 with the other 12/2 posts).
         manual_posts:
           - "zvlTJfZO-iQ"   # YT Short — "How sports teams are building entire experiences around games"
+          - "kY_M43eCi68"   # YT Short 12/9 — "76ers owner explains why there should be NIL caps…" (Adelman Cutdown 3)
 
   - id: spectrum
     partner: Spectrum

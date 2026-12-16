@@ -991,6 +991,27 @@ def main() -> int:
                 if _an in _acct_overrides:
                     _p.account_name = _acct_overrides[_an]
 
+        # Metric fills: a post whose Measure row came back with no metrics (e.g. one
+        # published from a secondary account Measure can't read) gets organic numbers
+        # from the config: `post_metric_fills: {<post id>: {impressions, views, engagements}}`.
+        for _pid, _vals in (c.get("post_metric_fills") or {}).items():
+            _hit = [_p for _p in posts_by_campaign[c_id]
+                    if str(_p.post_id_native or "") == str(_pid)]
+            if not _hit:
+                parse_warnings.append(f"[{c_id}] post_metric_fills: post {_pid} not found")
+                continue
+            _impr = int(_vals.get("impressions") or 0)
+            _views = _vals.get("views")
+            _eng = _vals.get("engagements")
+            for _p in _hit:
+                _p.impressions_total = _p.impressions_organic = _impr or None
+                _p.impressions_paid = None
+                if _views is not None:
+                    _p.views_total = _p.views_organic = int(_views)
+                if _eng is not None:
+                    _p.engagements_total = _p.engagements_organic = int(_eng)
+                _p.er = (int(_eng) / _impr) if _impr and _eng is not None else None
+
         x_pairings = c.get("x_ads_pairings") or {}
         posts_by_campaign[c_id] = _merge_x_ads_spend_into_ms(
             posts_by_campaign[c_id], manual_pairings=x_pairings,
