@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-16T14:30:58Z";
+window.LAST_REFRESHED = "2026-12-16T14:40:17Z";
 
 
 
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-16T14:30:58Z",
+    "lastUpdatedMs": "2026-12-16T14:40:17Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -28704,7 +28704,7 @@ window.EPISODES_BY_CAMPAIGN = {
     {
       "n": "Ep 02",
       "title": "Brandon Copeland",
-      "date": "",
+      "date": "Dec 4",
       "total": {
         "impr": 12236042,
         "views": 3015685,
