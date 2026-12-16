@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-16T17:48:21Z";
+window.LAST_REFRESHED = "2026-12-16T17:48:59Z";
 
 
 
@@ -6702,25 +6702,25 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 2989660,
+      "delivered": 2993082,
       "goal": 8500000
     },
     "budget": {
-      "delivered": 5423.4,
+      "delivered": 5435.19,
       "goal": 16008.0
     },
     "color": "ft-6",
     "leadFormat": "Social Video",
     "topChannel": "TikTok",
     "er": 0.92,
-    "cpm": 2.63,
+    "cpm": 2.64,
     "episodes": 0,
     "posts": 8,
     "blurb": "Four (4) short-form Stadium Eats videos traveling to an NFL stadium, sampling iconic game day foods and naturally integrating Heinz within the experience",
-    "views": 2854596,
+    "views": 2856974,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 27613,
+    "engagements": 27635,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -6776,18 +6776,18 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 235265,
-        "eng": 3128,
-        "er": 1.33,
+        "impressions": 238687,
+        "eng": 3150,
+        "er": 1.32,
         "cpm": 3.43,
         "color": "#1d1d1f",
-        "delta": 44.5,
+        "delta": 43.4,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 1289,
-        "views": 178163
+        "views": 180541
       }
     ],
     "topPosts": [
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DgyGjh7S_8B/",
-        "postedAt": "2026-12-10T15:19:00"
+        "postedAt": "2026-12-10T16:19:00"
       }
     ],
     "topPostsOrganic": [
@@ -6867,8 +6867,8 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-16T17:48:20Z",
-    "lastUpdatedExports": "2026-12-16T17:47:37Z"
+    "lastUpdatedMs": "2026-12-16T17:48:58Z",
+    "lastUpdatedExports": "2026-12-16T17:47:40Z"
   },
   {
     "id": "pwc_formula1",
@@ -9292,7 +9292,7 @@ window.TOP_POSTS = [
     "metric": "er",
     "insight": "",
     "url": "https://www.instagram.com/p/DgyGjh7S_8B/",
-    "postedAt": "2026-12-10T15:19:00"
+    "postedAt": "2026-12-10T16:19:00"
   },
   {
     "id": "4016628135160160413",
@@ -9527,8 +9527,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 37996797,
-    "eng": 780561,
+    "impressions": 38000219,
+    "eng": 780583,
     "er": 2.05,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9538,7 +9538,7 @@ window.CHANNELS = [
       "cpm": 1.1
     },
     "organicImpressions": 241468,
-    "views": 3111192
+    "views": 3113570
   },
   {
     "name": "Facebook",
@@ -51444,7 +51444,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/9C7b4KPo3lA",
-      "postedAt": "2026-10-18T11:00:00",
+      "postedAt": "2026-10-18T12:00:00",
       "epId": null
     },
     {
@@ -51468,7 +51468,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/stadium_eats_/status/2111849796311167337",
-      "postedAt": "2026-10-18T11:00:00",
+      "postedAt": "2026-10-18T12:00:00",
       "epId": null
     },
     {
@@ -51492,7 +51492,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DepEAN5jwbG/",
-      "postedAt": "2026-10-18T11:03:00",
+      "postedAt": "2026-10-18T12:03:00",
       "epId": null
     },
     {
@@ -51516,7 +51516,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@stadium.eats/video/7698381610483191054",
-      "postedAt": "2026-10-19T09:13:00",
+      "postedAt": "2026-10-19T10:13:00",
       "epId": null
     },
     {
@@ -51540,7 +51540,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgyGjh7S_8B/",
-      "postedAt": "2026-12-10T15:19:00",
+      "postedAt": "2026-12-10T16:19:00",
       "epId": null
     },
     {
@@ -51564,7 +51564,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@stadium.eats/video/7717788506805882126",
-      "postedAt": "2026-12-10T15:21:00",
+      "postedAt": "2026-12-10T16:21:00",
       "epId": null
     },
     {
@@ -51588,7 +51588,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/iVR7eoyqxWc",
-      "postedAt": "2026-12-10T15:22:00",
+      "postedAt": "2026-12-10T16:22:00",
       "epId": null
     },
     {
@@ -51596,14 +51596,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 234813,
-      "paidImpr": 233976,
+      "impr": 238235,
+      "paidImpr": 237398,
       "orgImpr": 837,
-      "views": 178074,
+      "views": 180452,
       "reach": 0,
-      "eng": 3123,
-      "er": 1.33,
-      "spend": 801.98,
+      "eng": 3145,
+      "er": 1.32,
+      "spend": 813.77,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
@@ -51612,7 +51612,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/stadium_eats_/status/2131411258830360975",
-      "postedAt": "2026-12-11T09:30:00",
+      "postedAt": "2026-12-11T10:30:00",
       "epId": null
     }
   ],
@@ -58422,7 +58422,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "heinz_stadiumeats_x_ads.csv",
-    "fileSizeKb": 0.4,
+    "fileSizeKb": 5.8,
     "lastModified": "2026-12-16",
     "exists": true,
     "postsContributed": 0
