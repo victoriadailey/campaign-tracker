@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-16T14:21:13Z";
+window.LAST_REFRESHED = "2026-12-16T14:23:49Z";
 
 
 
@@ -6805,7 +6805,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-16T14:21:13Z",
+    "lastUpdatedMs": "2026-12-16T14:23:49Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -8441,7 +8441,7 @@ window.CAMPAIGNS = [
         "er": 5.92,
         "cpm": 3.27,
         "color": "#FF0033",
-        "delta": -70.3,
+        "delta": -70.4,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
