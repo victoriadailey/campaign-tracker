@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-16T14:53:52Z";
+window.LAST_REFRESHED = "2026-12-16T14:59:31Z";
 
 
 
@@ -1094,25 +1094,25 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 4015704,
+      "delivered": 4113477,
       "goal": 3400000
     },
     "budget": {
-      "delivered": 11153.21,
+      "delivered": 11353.21,
       "goal": 30000.0
     },
     "color": "ft-3",
     "leadFormat": "Paid Social",
     "topChannel": "Instagram",
-    "er": 0.14,
-    "cpm": 2.78,
+    "er": 10.13,
+    "cpm": 2.76,
     "episodes": 0,
     "posts": 2,
     "blurb": "Performance-focused paid social with E*TRADE. Awareness primary; clicks secondary.",
-    "views": 4015704,
+    "views": 4113477,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 5546,
+    "engagements": 416771,
     "goalSplit": [],
     "benchmarkCategory": "Paid Social - Performance",
     "lifecycle": "active",
@@ -1120,23 +1120,64 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 4015704,
-        "eng": 5546,
-        "er": 0.14,
-        "cpm": 2.78,
+        "impressions": 4113477,
+        "eng": 416771,
+        "er": 10.13,
+        "cpm": 2.76,
         "color": "#E4405F",
-        "delta": -95.8,
+        "delta": 206.1,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 4015704
+        "views": 4113477
       }
     ],
-    "topPosts": [],
+    "topPosts": [
+      {
+        "id": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
+        "rank": 1,
+        "partner": "E*TRADE",
+        "platform": "Instagram",
+        "format": "Feed video",
+        "quote": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
+        "er": 11.72,
+        "eng": 60972,
+        "reach": 201378,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": null,
+        "postedAt": null
+      },
+      {
+        "id": "E*Trade: Portfolio Players S3 - BrandX",
+        "rank": 2,
+        "partner": "E*TRADE",
+        "platform": "Instagram",
+        "format": "Feed video",
+        "quote": "E*Trade: Portfolio Players S3 - BrandX",
+        "er": 9.9,
+        "eng": 355799,
+        "reach": 1299484,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": null,
+        "postedAt": null
+      }
+    ],
     "topPostsOrganic": [],
-    "callouts": [],
+    "callouts": [
+      {
+        "tag": "WIN",
+        "kind": "pos",
+        "headline": "Instagram at 10.1% ER \u2014 3.1\u00d7 the benchmark.",
+        "body": "4.1M impressions, 417K engagements at 10.1% ER vs. the 3.3% Instagram FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
+        "meta": "E*TRADE \u00b7 Instagram"
+      }
+    ],
     "brandxObjective": "impressions",
     "brandxSecondaryObjective": "clicks",
     "pacingComponents": [],
@@ -1144,7 +1185,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-11-25T16:45:54Z"
+    "lastUpdatedExports": "2026-12-16T14:58:55Z"
   },
   {
     "id": "mm",
@@ -6805,7 +6846,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-16T14:53:52Z",
+    "lastUpdatedMs": "2026-12-16T14:59:31Z",
     "lastUpdatedExports": "2026-12-14T20:12:18Z"
   },
   {
@@ -9297,20 +9338,20 @@ window.TOP_POSTS = [
     "postedAt": null
   },
   {
-    "id": "3994220467938265641",
+    "id": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
     "rank": 8,
-    "partner": "Accenture",
+    "partner": "E*TRADE",
     "platform": "Instagram",
-    "format": "Reels/Shorts",
-    "quote": "Brazil's iconic Maracan\u00e3 Stadium is hosting its first NFL game for Ravens-Cowboys in Week 3. Here's\u2026",
-    "er": 11.32,
-    "eng": 9512,
-    "reach": 84003,
-    "organic": 22,
+    "format": "Feed video",
+    "quote": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
+    "er": 11.72,
+    "eng": 60972,
+    "reach": 201378,
+    "organic": 0,
     "metric": "er",
     "insight": "",
-    "url": "https://www.instagram.com/p/DduUlpyDgop/",
-    "postedAt": "2026-09-25T15:33:00"
+    "url": null,
+    "postedAt": null
   }
 ];
 
@@ -9449,18 +9490,18 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 45222655,
-    "eng": 853669,
-    "er": 1.89,
+    "impressions": 45320428,
+    "eng": 1264894,
+    "er": 2.79,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -42.9,
+    "delta": -15.7,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
     "organicImpressions": 467989,
-    "views": 41643461
+    "views": 41741234
   },
   {
     "name": "X",
@@ -42015,8 +42056,8 @@ window.POSTS_BY_CAMPAIGN = {
       "orgImpr": 0,
       "views": 3593306,
       "reach": 1299484,
-      "eng": 4650,
-      "er": 0.13,
+      "eng": 355799,
+      "er": 9.9,
       "spend": 10053.23,
       "watchTimeMin": null,
       "clicks": 1489,
@@ -42034,19 +42075,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 422398,
-      "paidImpr": 422398,
+      "impr": 520171,
+      "paidImpr": 520171,
       "orgImpr": 0,
-      "views": 422398,
-      "reach": 165467,
-      "eng": 896,
-      "er": 0.21,
-      "spend": 1099.98,
+      "views": 520171,
+      "reach": 201378,
+      "eng": 60972,
+      "er": 11.72,
+      "spend": 1299.98,
       "watchTimeMin": null,
-      "clicks": 193,
-      "ctr": 0.05,
-      "cpc": 5.7,
-      "cpm": 2.6,
+      "clicks": 230,
+      "ctr": 0.04,
+      "cpc": 5.65,
+      "cpm": 2.5,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -57644,7 +57685,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "meta_ads",
     "sourceLabel": "Meta Ads",
     "filename": "etrade_brandx_meta_ads.csv",
-    "fileSizeKb": 1.0,
+    "fileSizeKb": 1.2,
     "lastModified": "2026-12-16",
     "exists": true,
     "postsContributed": 2
