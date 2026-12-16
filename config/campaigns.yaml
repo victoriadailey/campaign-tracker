@@ -2061,6 +2061,8 @@ campaigns:
     yt_ads_pairings:
       "Video 1": 9C7b4KPo3lA   # Storehouse (NYC) Short, 10/18
     sources:
+      x_ads:
+        - heinz_stadiumeats_x_ads.csv
       youtube_paid:
         - heinz_stadiumeats_yt_paid.csv
       measure_studio:
