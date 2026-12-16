@@ -2622,6 +2622,7 @@ campaigns:
       - id: copeland_long
         n: Ep 02
         title: Brandon Copeland
+        date: Dec 4   # full episode went up on YouTube 12/4
         match: [Brandon Copeland]
         exclude: []
         impression_goal: 12_000_000
