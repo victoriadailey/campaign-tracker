@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-17T09:51:15Z";
+window.LAST_REFRESHED = "2026-12-17T12:35:18Z";
 
 
 
@@ -6867,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-17T09:51:15Z",
+    "lastUpdatedMs": "2026-12-17T12:35:18Z",
     "lastUpdatedExports": "2026-12-16T17:47:40Z"
   },
   {
@@ -7490,7 +7490,7 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 8453318,
+      "delivered": 8480502,
       "goal": 14346300
     },
     "budget": {
@@ -7500,8 +7500,8 @@ window.CAMPAIGNS = [
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "Unknown",
-    "er": 1.13,
-    "cpm": 3.8,
+    "er": 1.12,
+    "cpm": 3.79,
     "episodes": 0,
     "posts": 107,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
@@ -7713,7 +7713,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-17",
         "staleDays": 0,
         "impressions": {
-          "delivered": 2746097,
+          "delivered": 2773281,
           "goal": 5000000
         }
       },
@@ -7875,7 +7875,7 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 4064257,
+        "impressions": 4091441,
         "engagements": null,
         "er": null
       },
