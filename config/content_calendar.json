@@ -399,6 +399,73 @@
           "createdAt": "2026-12-14T19:56:50.087Z"
         }
       ]
+    },
+    {
+      "id": "d_mxs262gj4vgzo",
+      "campaignId": null,
+      "episodeId": null,
+      "title": "US Bank - NFL Money, Explained 1",
+      "format": "Short-form video",
+      "note": "",
+      "createdAt": "2026-12-17T21:15:22.661Z",
+      "instances": [
+        {
+          "id": "i_mxs262gj0zhsv",
+          "platform": "Instagram",
+          "date": "2027-01-31",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2027-01-31",
+          "history": [],
+          "createdAt": "2026-12-17T21:15:22.661Z"
+        },
+        {
+          "id": "i_mxs262gj1q08t",
+          "platform": "TikTok",
+          "date": "2027-01-31",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2027-01-31",
+          "history": [],
+          "createdAt": "2026-12-17T21:15:22.661Z"
+        },
+        {
+          "id": "i_mxs262gj216tf",
+          "platform": "LinkedIn",
+          "date": "2027-01-31",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2027-01-31",
+          "history": [],
+          "createdAt": "2026-12-17T21:15:22.661Z"
+        },
+        {
+          "id": "i_mxs262gj3fu6x",
+          "platform": "YouTube",
+          "date": "2027-01-31",
+          "time": null,
+          "status": "tentative",
+          "distribution": null,
+          "actualDate": null,
+          "postUrl": null,
+          "note": "",
+          "originalDate": "2027-01-31",
+          "history": [],
+          "createdAt": "2026-12-17T21:15:22.661Z"
+        }
+      ]
     }
   ]
 }
