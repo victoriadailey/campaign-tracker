@@ -234,4 +234,47 @@ test('planned instances do not merge across deliverables, days, statuses, times 
   assert.equal(C.groupDay(items).length, 5);
 });
 
+test('a tentative card needs no campaign: it is stored, shown under Unassigned and queued/scheduled like any other', () => {
+  const p = add(C.emptyPlan(), { type: 'addDeliverable', title: 'Mystery clip', campaignId: null,
+    instances: [{ platform: 'X', date: '2026-12-22', status: 'tentative' }, { platform: 'Instagram' }] });
+  assert.equal(p.deliverables[0].campaignId, null);
+  const items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(items.length, 2);
+  for (const it of items) { assert.equal(it.client, C.UNASSIGNED_CLIENT); assert.equal(it.campaignId, C.UNASSIGNED_ID); }
+  assert.equal(items.filter(C.isQueued).length, 1);                       // the undated Instagram one
+  assert.equal(items.find(i => i.platform === 'X').status, 'tentative');
+  // the placeholder is not counted as a real client / campaign in the header metrics
+  const m = C.metrics(items, '2026-12-01', '2026-12-31', '2026-12-17');
+  assert.equal(m.tentative, 1); assert.equal(m.clients, 0); assert.equal(m.campaigns, 0);
+  // omitting campaignId entirely works too, and an empty title is still rejected
+  add(C.emptyPlan(), { type: 'addDeliverable', title: 'No key at all', instances: [] });
+  assert.throws(() => add(C.emptyPlan(), { type: 'addDeliverable', title: '   ' }), /title/i);
+});
+
+test('a campaign can be assigned (or changed / cleared) later; changing it drops the episode link', () => {
+  let p = add(C.emptyPlan(), { type: 'addDeliverable', title: 'Later', instances: [{ platform: 'X' }] });
+  const id = p.deliverables[0].id;
+  p = add(p, { type: 'updateDeliverable', id, patch: { campaignId: 'ss' } });
+  let items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(items[0].client, 'State Street'); assert.equal(items[0].campaignId, 'ss');
+  assert.equal(C.queueTree(items)['State Street'].ss.campaign, 'From Here to There');
+  // episode-linked deliverable moved to another campaign → episode cleared
+  p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', episodeId: 'ep1', title: 'Olivia', instances: [{ platform: 'X' }] });
+  p = add(p, { type: 'updateDeliverable', id: p.deliverables[0].id, patch: { campaignId: 'ji' } });
+  assert.equal(p.deliverables[0].campaignId, 'ji'); assert.equal(p.deliverables[0].episodeId, null);
+  // same campaign re-sent: episode untouched
+  p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'ss', episodeId: 'ep1', title: 'Olivia', instances: [{ platform: 'X' }] });
+  p = add(p, { type: 'updateDeliverable', id: p.deliverables[0].id, patch: { campaignId: 'ss' } });
+  assert.equal(p.deliverables[0].episodeId, 'ep1');
+  // clearing goes back to Unassigned
+  p = add(p, { type: 'updateDeliverable', id: p.deliverables[0].id, patch: { campaignId: '' } });
+  items = C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs });
+  assert.equal(items[0].client, C.UNASSIGNED_CLIENT);
+});
+
+test('a deliverable pointing at a campaign that left the config is still skipped (unchanged)', () => {
+  const p = add(C.emptyPlan(), { type: 'addDeliverable', campaignId: 'gone', title: 'Orphan', instances: [{ platform: 'X' }] });
+  assert.equal(C.buildItems({ campaigns, postsByCampaign: {}, plan: p, refs }).length, 0);
+});
+
 if (!IS_NODE) console.log('\n' + results.pass + ' passed, ' + results.fail + ' failed');

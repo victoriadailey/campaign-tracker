@@ -10,6 +10,9 @@ A live planning + publishing calendar across every **active** client/campaign.
 | Deliverable | a configured `episodes:` entry (`episodeId`) **or** a standalone planned deliverable |
 | Publishing instance | one platform's slot: platform, date, time, **status**, paid / organic+boosted, actual publication date, history |
 
+
+> A deliverable's campaign is **optional**. Content added before anyone knows the client (`campaignId: null`) shows under a grey placeholder client, **Unassigned › No campaign yet**, on the calendar, queue and filters. Open its card and pick a client · campaign to assign it later (changing the campaign unlinks any episode). The placeholder isn't counted in the "clients / campaigns active" header tiles.
+
 * **Published posts are never copied.** They are read from `POSTS_BY_CAMPAIGN` (the same data the campaign pages use) and grouped under their deliverable via `epId`, so reporting and calendar can't drift. YouTube pre-roll rows (Google Ads lines, not posts) are skipped.
 * **Only the plan is stored**: `config/content_calendar.json` — planned deliverables and their instances. Edit it from the dashboard; hand-edits are fine too (it is plain JSON).
 * **Date and status are separate fields.** Statuses: TBD · Tentative · Confirmed · Published · On hold (+ Canceled, hidden by default). TBD never has a date; clearing a date on a Tentative/Confirmed item sends it back to TBD; assigning a date never confirms or publishes anything. Content dated in the past but not marked published is flagged *"past date, unconfirmed"* — never counted as published.

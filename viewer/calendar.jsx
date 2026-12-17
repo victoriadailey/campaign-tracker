@@ -255,10 +255,12 @@ function CalQueue({ items, colors, dragging, over, setOver, onOpen, onDragStart,
 }
 
 // ------------------------------------------------------------ detail drawer
-function CalDetail({ item, group, allItems, colors, today, onClose, onOpenCampaign, onSelect }) {
+function CalDetail({ item, group, allItems, campaigns, colors, today, onClose, onOpenCampaign, onSelect }) {
   const CO = CalendarOps;
   const isPlan = item.source === 'plan';
+  const unassigned = item.campaignId === CO.UNASSIGNED_ID;
   const initial = () => ({
+    campaignId: unassigned ? '' : item.campaignId,
     title: item.title, format: item.format || '', dNote: item.deliverableNote || '',
     platform: item.platform || '', distribution: item.distribution || '', status: item.status,
     date: item.scheduledDate || '', time: item.time || '', actualDate: item.actualDate || '',
@@ -267,7 +269,7 @@ function CalDetail({ item, group, allItems, colors, today, onClose, onOpenCampai
   const [d, setD] = React.useState(initial);
   const [err, setErr] = React.useState('');
   const [newPlat, setNewPlat] = React.useState('');
-  const sig = item.key + '|' + item.status + '|' + item.scheduledDate + '|' + item.time + '|' + item.actualDate + '|' + item.title + '|' + item.platform + '|' + (item.history || []).length;
+  const sig = item.key + '|' + item.campaignId + '|' + item.status + '|' + item.scheduledDate + '|' + item.time + '|' + item.actualDate + '|' + item.title + '|' + item.platform + '|' + (item.history || []).length;
   React.useEffect(() => { setD(initial()); setErr(''); }, [sig]);
 
   const upd = (patch) => setD(prev => {
@@ -291,8 +293,8 @@ function CalDetail({ item, group, allItems, colors, today, onClose, onOpenCampai
   const dateChanged = (d.date || '') !== (item.scheduledDate || '');
   const hadDate = !!item.scheduledDate;
   const needDate = (d.status === 'tentative' || d.status === 'confirmed') && !d.date;
-  const dirty = isPlan && (['title', 'format', 'dNote', 'platform', 'distribution', 'status', 'date', 'time', 'actualDate', 'postUrl', 'note'].some(k => {
-    const base = { title: item.title, format: item.format || '', dNote: item.deliverableNote || '', platform: item.platform || '', distribution: item.distribution || '', status: item.status, date: item.scheduledDate || '', time: item.time || '', actualDate: item.actualDate || '', postUrl: item.postUrl || '', note: item.note || '' };
+  const dirty = isPlan && (['campaignId', 'title', 'format', 'dNote', 'platform', 'distribution', 'status', 'date', 'time', 'actualDate', 'postUrl', 'note'].some(k => {
+    const base = { campaignId: unassigned ? '' : item.campaignId, title: item.title, format: item.format || '', dNote: item.deliverableNote || '', platform: item.platform || '', distribution: item.distribution || '', status: item.status, date: item.scheduledDate || '', time: item.time || '', actualDate: item.actualDate || '', postUrl: item.postUrl || '', note: item.note || '' };
     return d[k] !== base[k];
   }));
 
@@ -301,6 +303,7 @@ function CalDetail({ item, group, allItems, colors, today, onClose, onOpenCampai
     if (d.status === 'published' && !d.actualDate) { setErr('Published content needs an actual publication date.'); return; }
     const ops = [];
     const dp = {};
+    if (d.campaignId !== (unassigned ? '' : item.campaignId)) dp.campaignId = d.campaignId || null;
     if (d.title !== item.title) dp.title = d.title;
     if (d.format !== (item.format || '')) dp.format = d.format;
     if (d.dNote !== (item.deliverableNote || '')) dp.note = d.dNote;
@@ -336,6 +339,8 @@ function CalDetail({ item, group, allItems, colors, today, onClose, onOpenCampai
 
   const hist = (item.history || []).slice().reverse();
   const crumbStyle = calStyle(colors, item.client);
+  const campByClient = {};
+  (campaigns || []).forEach(c => { (campByClient[c.partner] = campByClient[c.partner] || []).push(c); });
 
   return (
     <>
@@ -381,6 +386,15 @@ function CalDetail({ item, group, allItems, colors, today, onClose, onOpenCampai
 
           {isPlan && (
             <>
+              <div className="cal-f"><label>Client · campaign</label>
+                <select value={d.campaignId} onChange={e => upd({ campaignId: e.target.value })}>
+                  <option value="">No campaign yet — assign later</option>
+                  {Object.keys(campByClient).sort().map(cl => <optgroup key={cl} label={cl}>{campByClient[cl].map(c => <option key={c.id} value={c.id}>{c.series}</option>)}</optgroup>)}
+                  {d.campaignId && !(campaigns || []).some(c => c.id === d.campaignId) && <option value={d.campaignId}>{item.campaign}</option>}
+                </select>
+                {item.episodeId && d.campaignId !== item.campaignId && <div style={{ fontSize: 11.5, color: 'var(--warning)' }}>Changing the campaign unlinks this from its episode / component.</div>}
+                {unassigned && !d.campaignId && <div style={{ fontSize: 11.5, color: 'var(--ink-3)' }}>Not tied to a client yet — it still appears on the calendar under “Unassigned”.</div>}
+              </div>
               <div className="cal-f"><label>Deliverable</label>
                 <input value={d.title} onChange={e => upd({ title: e.target.value })}/>
                 <div className="cal-row2" style={{ marginTop: 4 }}>
@@ -503,7 +517,6 @@ function CalAdd({ campaigns, plan, refs, defaultDate, onClose, onDone }) {
   const setDateAndStatus = (v) => { setDate(v); setStatus(v ? (status === 'tbd' ? 'tentative' : status) : (status === 'tentative' || status === 'confirmed' ? 'tbd' : status)); };
 
   const create = () => {
-    if (!campaignId) { setErr('Choose a client / campaign.'); return; }
     let deliverableTitle = title.trim();
     let episodeId = null, existingId = null;
     if (target.startsWith('ep:')) {
@@ -521,7 +534,7 @@ function CalAdd({ campaigns, plan, refs, defaultDate, onClose, onDone }) {
     const instances = list.map(p => ({ id: CO.newId('i'), platform: p || null, distribution: dist || null, date: date || null, status, note: note || '' }));
     const ops = existingId
       ? instances.map(i => ({ type: 'addInstance', deliverableId: existingId, instance: i }))
-      : [{ type: 'addDeliverable', id: CO.newId('d'), campaignId, episodeId, title: deliverableTitle, format: format || null, instances }];
+      : [{ type: 'addDeliverable', id: CO.newId('d'), campaignId: campaignId || null, episodeId, title: deliverableTitle, format: format || null, instances }];
     const r = CalStore.dispatch(ops);
     if (!r.ok) { setErr(r.error); return; }
     onDone(instances.length + ' publishing instance' + (instances.length === 1 ? '' : 's') + ' added' + (date ? '' : ' to the unscheduled queue'));
@@ -532,11 +545,12 @@ function CalAdd({ campaigns, plan, refs, defaultDate, onClose, onDone }) {
       <div className="cal-scrim" onClick={onClose}/>
       <div className="cal-modal" role="dialog" aria-label="Add content">
         <h3>Add <em>content</em></h3>
-        <div className="cal-f"><label>Client · campaign</label>
+        <div className="cal-f"><label>Client · campaign (optional)</label>
           <select value={campaignId} onChange={e => { setCampaignId(e.target.value); setTarget('new'); }}>
-            <option value="">Choose…</option>
+            <option value="">No campaign yet — assign later</option>
             {Object.keys(byClient).sort().map(cl => <optgroup key={cl} label={cl}>{byClient[cl].map(c => <option key={c.id} value={c.id}>{c.series}</option>)}</optgroup>)}
-          </select></div>
+          </select>
+          {!campaignId && <div style={{ fontSize: 11.5, color: 'var(--ink-3)' }}>Shows under “Unassigned” until you pick a client — open the card any time to assign one.</div>}</div>
         {campaignId && (
           <div className="cal-f"><label>Deliverable</label>
             <select value={target} onChange={e => setTarget(e.target.value)}>
@@ -643,8 +657,12 @@ function ContentCalendar({ onOpenCampaign }) {
 
   // ---- filter options
   const clientsAll = Array.from(new Set(activeCampaigns.map(c => c.partner))).sort((a, b) => a.localeCompare(b));
-  const optClients = clientsAll.map(c => ({ value: c, label: c, color: colors[c] }));
-  const optCampaigns = activeCampaigns.slice().sort((a, b) => a.partner.localeCompare(b.partner) || a.series.localeCompare(b.series)).map(c => ({ value: c.id, label: c.series, group: c.partner }));
+  // Content added before a campaign is known sits under a placeholder "Unassigned" client — offered in the filters only when some exists.
+  const hasUnassigned = allItems.some(i => i.campaignId === CO.UNASSIGNED_ID);
+  const clientsShown = hasUnassigned ? clientsAll.concat(CO.UNASSIGNED_CLIENT) : clientsAll;
+  const optClients = clientsShown.map(c => ({ value: c, label: c, color: colors[c] }));
+  const optCampaigns = activeCampaigns.slice().sort((a, b) => a.partner.localeCompare(b.partner) || a.series.localeCompare(b.series)).map(c => ({ value: c.id, label: c.series, group: c.partner }))
+    .concat(hasUnassigned ? [{ value: CO.UNASSIGNED_ID, label: CO.UNASSIGNED_CAMPAIGN, group: CO.UNASSIGNED_CLIENT }] : []);
   const seenPlats = Array.from(new Set(allItems.map(i => i.platform).filter(Boolean)));
   const optPlats = Array.from(new Set(CO.PLATFORMS.slice(0, 6).concat(seenPlats))).map(p => ({ value: p, label: p }));
   const seenFormats = Array.from(new Set(allItems.map(i => i.format).filter(Boolean)));
@@ -655,7 +673,7 @@ function ContentCalendar({ onOpenCampaign }) {
   const filtered = CO.hasFilters(filters);
 
   // ---- legend counts (dated, in range, after all filters)
-  const legend = clientsAll.map(c => ({
+  const legend = clientsShown.map(c => ({
     client: c,
     n: items.filter(i => i.client === c && i.date && i.date >= rangeStart && i.date <= rangeEnd && i.status !== 'canceled').length,
   })).sort((a, b) => b.n - a.n || a.client.localeCompare(b.client));
@@ -891,7 +909,7 @@ function ContentCalendar({ onOpenCampaign }) {
         </>
       )}
 
-      {sel && <CalDetail item={sel} group={groupByKey[sel.key]} allItems={allItems} colors={colors} today={today} onClose={() => setSelKey(null)} onOpenCampaign={onOpenCampaign} onSelect={(s) => setSelKey(s.key)}/>}
+      {sel && <CalDetail item={sel} group={groupByKey[sel.key]} allItems={allItems} campaigns={activeCampaigns} colors={colors} today={today} onClose={() => setSelKey(null)} onOpenCampaign={onOpenCampaign} onSelect={(s) => setSelKey(s.key)}/>}
       {adding && <CalAdd campaigns={activeCampaigns} plan={store.plan} refs={refs} defaultDate={adding.date} onClose={() => setAdding(null)} onDone={(m) => { setAdding(null); say(m); }}/>}
       {move && <CalMoveDialog move={move} onCancel={() => setMove(null)} onConfirm={(r, n) => { const m = move; setMove(null); commitMove(m.item, m.toDate, r, n); }}/>}
       {toast && <div className={'cal-toast' + (toast.kind === 'err' ? ' err' : '')} role="status">{toast.msg}<button onClick={() => setToast(null)}>OK</button></div>}

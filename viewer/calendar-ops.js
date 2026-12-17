@@ -81,6 +81,13 @@
   let _seq = 0;
   const newId = (prefix) => `${prefix}_${Date.now().toString(36)}${(_seq++).toString(36)}${Math.random().toString(36).slice(2, 6)}`;
 
+  // A deliverable doesn't have to belong to a campaign yet: planned content is often
+  // added before anyone knows which client it's for. Those items live under this
+  // placeholder client/campaign until one is assigned (updateDeliverable → campaignId).
+  const UNASSIGNED_ID = '__none';
+  const UNASSIGNED_CLIENT = 'Unassigned';
+  const UNASSIGNED_CAMPAIGN = 'No campaign yet';
+
   // ---------------------------------------------------------- plan normalising
   const emptyPlan = () => ({ version: 1, deliverables: [] });
 
@@ -167,11 +174,10 @@
 
     switch (op.type) {
       case 'addDeliverable': {
-        need(clean(op.campaignId, 80), 'campaignId is required');
         need(clean(op.title, 200), 'A title is required');
         const d = {
           id: op.id || newId('d'),
-          campaignId: clean(op.campaignId, 80),
+          campaignId: clean(op.campaignId, 80) || null,      // optional — can be assigned later
           episodeId: clean(op.episodeId, 80) || null,
           title: clean(op.title, 200),
           format: clean(op.format, 60) || null,
@@ -191,6 +197,10 @@
         if ('title' in p) { need(clean(p.title, 200), 'Title cannot be empty'); d.title = clean(p.title, 200); }
         if ('format' in p) d.format = clean(p.format, 60) || null;
         if ('note' in p) d.note = clean(p.note, 1000);
+        if ('campaignId' in p) {                                 // assign / change / clear the campaign
+          const next = clean(p.campaignId, 80) || null;
+          if (next !== (d.campaignId || null)) { d.campaignId = next; d.episodeId = null; }   // an episode belongs to its old campaign
+        }
         return plan;
       }
       case 'deleteDeliverable': {
@@ -276,6 +286,7 @@
       const lig = [46, 40, 52][idx % 3];
       out[n] = `hsl(${hue} ${sat}% ${lig}%)`;
     });
+    out[UNASSIGNED_CLIENT] = 'hsl(30 6% 46%)';              // neutral grey for content with no campaign yet
     return out;
   }
 
@@ -300,15 +311,18 @@
 
     // 1. planned instances (editable)
     for (const d of (plan && plan.deliverables) || []) {
-      const c = camp[d.campaignId];
-      if (!c) continue;                                    // campaign gone from config → skip, never crash
+      // No campaign yet → shown under a placeholder client until one is assigned.
+      // A campaign id that's gone from config is still skipped (never crash).
+      const c = d.campaignId ? camp[d.campaignId] : { id: UNASSIGNED_ID, partner: UNASSIGNED_CLIENT, series: UNASSIGNED_CAMPAIGN, lifecycle: 'active' };
+      if (!c) continue;
+      const cid = d.campaignId || UNASSIGNED_ID;
       for (const i of d.instances || []) {
         if (i.postUrl) linkedUrls.add(i.postUrl);
         const published = i.status === 'published';
         items.push({
           key: `plan:${i.id}`, source: 'plan', instanceId: i.id, deliverableId: d.id,
-          deliverableKey: delivKey(d.campaignId, d.episodeId, d.id),
-          campaignId: d.campaignId, client: c.partner, campaign: c.series, campaignActive: isActive(d.campaignId),
+          deliverableKey: delivKey(cid, d.episodeId, d.id),
+          campaignId: cid, client: c.partner, campaign: c.series, campaignActive: d.campaignId ? isActive(d.campaignId) : true,
           title: d.title, episodeId: d.episodeId || null, episodeLabel: d.episodeId ? epLabel(d.campaignId, d.episodeId) : null,
           format: d.format || null, deliverableNote: d.note || '', platform: i.platform || null, placement: null,
           status: i.status, distribution: i.distribution || null,
@@ -383,7 +397,7 @@
       if (it.status === 'canceled') continue;
       if (it.status === 'tbd' || (!it.date && it.status !== 'published')) { m.unscheduled++; continue; }
       if (!inRange(it.date)) continue;
-      m.clients.add(it.client); m.campaigns.add(it.campaignId);
+      if (it.campaignId !== UNASSIGNED_ID) { m.clients.add(it.client); m.campaigns.add(it.campaignId); }   // placeholder isn't a real client/campaign
       if (it.status === 'published') { m.published++; continue; }
       if (it.status === 'on_hold') { m.onHold++; continue; }
       if (it.status === 'confirmed') m.confirmed++;
@@ -449,6 +463,7 @@
   }
 
   return {
+    UNASSIGNED_ID, UNASSIGNED_CLIENT, UNASSIGNED_CAMPAIGN,
     STATUSES, STATUS_LABEL, STATUS_HELP, PLATFORMS, DISTRIBUTIONS, DIST_LABEL, FORMATS, REASONS, REASON_LABEL, MONTHS,
     isDate, isTime, toISO, addDays, addMonths, startOfWeek, startOfMonth, endOfMonth, weekday, todayISO, cmpDate,
     fmtShort, fmtLong, fmtTime, newId,
