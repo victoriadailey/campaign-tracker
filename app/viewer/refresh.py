@@ -1590,7 +1590,7 @@ def main() -> int:
     from app.parsers.google_ads_campaign import youtube_subtype_from_post
     from app.parsers import Platform as _Plat, PostFormat as _PF, Source as _Src, Boosting as _Boost
 
-    def _post_rows_for(posts_list, ep_defs_order=None, preroll_per_episode=False):
+    def _post_rows_for(posts_list, ep_defs_order=None, preroll_per_episode=False, preroll_pairings=None):
         """Build display rows for one campaign's posts.
 
         For social campaigns with both MS-organic and Google-Ads-paid coverage of
@@ -1784,6 +1784,20 @@ def main() -> int:
 
         _pre = [r for r in rows if r.get("platform") == "YouTube Pre-roll"]
         _inf = [r for r in rows if r.get("platform") == "YouTube In-feed"]
+        # `yt_preroll_pairings: {<needle in the pre-roll campaign name>: <YouTube video id>}`
+        # pins a pre-roll to ITS video's in-feed row, so two episodes in the same series
+        # each lose only their own pre-roll plays. Pairs that can't be honoured (video
+        # not found, or its in-feed count is smaller than the pre-roll) fall through
+        # to the pooled / per-episode logic below.
+        _pairs = {str(k).lower(): str(v) for k, v in (preroll_pairings or {}).items()}
+        if _pairs:
+            for _pr in list(_pre):
+                _t = (_pr.get("title") or "").lower()
+                _vid = next((v for k, v in _pairs.items() if k in _t), None)
+                _tgt = next((r for r in _inf if _vid and _vid in (r.get("url") or "")), None)
+                if _tgt is not None and (_tgt.get("views") or 0) >= (_pr.get("views") or 0):
+                    _tgt["views"] = (_tgt.get("views") or 0) - (_pr.get("views") or 0)
+                    _pre.remove(_pr)
         if preroll_per_episode:
             for _ep in {r.get("epId") for r in _pre}:
                 _subtract_preroll([r for r in _pre if r.get("epId") == _ep],
@@ -1828,7 +1842,8 @@ def main() -> int:
             ]
             posts_by_campaign_display[c["id"]] = _post_rows_for(
                 posts_by_campaign.get(c["id"], []), ep_defs_order=_ep_order or None,
-                preroll_per_episode=bool(c.get("yt_preroll_views_per_episode", False)))
+                preroll_per_episode=bool(c.get("yt_preroll_views_per_episode", False)),
+                preroll_pairings=c.get("yt_preroll_pairings") or None)
             # The YT Shorts MS + Google Ads merge forces "organic+boosted";
             # honour paid_only_post_ids so those rows read as paid only.
             _po_ids = [str(x) for x in (c.get("paid_only_post_ids") or [])]
