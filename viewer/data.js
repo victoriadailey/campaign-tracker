@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-18T16:46:41Z";
+window.LAST_REFRESHED = "2026-12-18T16:47:24Z";
 
 
 
@@ -6716,25 +6716,25 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 3087460,
+      "delivered": 3567799,
       "goal": 8500000
     },
     "budget": {
-      "delivered": 5813.16,
+      "delivered": 7312.39,
       "goal": 16008.0
     },
     "color": "ft-6",
     "leadFormat": "Social Video",
     "topChannel": "TikTok",
-    "er": 1.05,
-    "cpm": 2.7,
+    "er": 1.03,
+    "cpm": 2.77,
     "episodes": 0,
     "posts": 8,
     "blurb": "Four (4) short-form Stadium Eats videos traveling to an NFL stadium, sampling iconic game day foods and naturally integrating Heinz within the experience",
-    "views": 2856974,
+    "views": 3405423,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 32424,
+    "engagements": 36644,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -6742,18 +6742,18 @@ window.CAMPAIGNS = [
       {
         "name": "TikTok",
         "italic": "Tok",
-        "impressions": 2099135,
-        "eng": 758,
-        "er": 0.04,
-        "cpm": 1.69,
+        "impressions": 2346954,
+        "eng": 819,
+        "er": 0.03,
+        "cpm": 1.77,
         "color": "#000000",
-        "delta": -98.2,
+        "delta": -98.3,
         "bench": {
           "er": 2.03,
           "cpm": 2.4
         },
-        "organicImpressions": 921171,
-        "views": 2076474
+        "organicImpressions": 920764,
+        "views": 2320716
       },
       {
         "name": "YouTube Shorts",
@@ -6774,34 +6774,50 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 333047,
-        "eng": 3613,
-        "er": 1.08,
-        "cpm": 3.9,
+        "impressions": 436327,
+        "eng": 6965,
+        "er": 1.6,
+        "cpm": 4.11,
         "color": "#E4405F",
-        "delta": -67.2,
+        "delta": -51.8,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
-        "organicImpressions": 6397,
-        "views": 327548
+        "organicImpressions": 6459,
+        "views": 423071
+      },
+      {
+        "name": "YouTube Shorts",
+        "italic": "YouTube Shorts",
+        "impressions": 416782,
+        "eng": 24924,
+        "er": 5.98,
+        "cpm": 4.18,
+        "color": "#FF0033",
+        "delta": -70.1,
+        "bench": {
+          "er": 20.0,
+          "cpm": 3.25
+        },
+        "organicImpressions": 1985,
+        "views": 394379
       },
       {
         "name": "X",
         "italic": "X",
-        "impressions": 238687,
-        "eng": 3150,
-        "er": 1.32,
-        "cpm": 3.43,
+        "impressions": 367736,
+        "eng": 3936,
+        "er": 1.07,
+        "cpm": 3.51,
         "color": "#1d1d1f",
-        "delta": 43.4,
+        "delta": 16.3,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 1289,
-        "views": 180541
+        "organicImpressions": 2872,
+        "views": 267257
       }
     ],
     "topPosts": [
@@ -6812,14 +6828,14 @@ window.CAMPAIGNS = [
         "platform": "Instagram",
         "format": "Reels/Shorts",
         "quote": "Next stop on our gameday menu tour? Burger Bar Chicago. The menu goes big: a half-pound burger,\u2026",
-        "er": 17.34,
-        "eng": 3399,
-        "reach": 19598,
-        "organic": 14,
+        "er": 5.86,
+        "eng": 6751,
+        "reach": 115116,
+        "organic": 3,
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DgyGjh7S_8B/",
-        "postedAt": "2026-12-10T16:19:00"
+        "postedAt": "2026-12-10T15:19:00"
       }
     ],
     "topPostsOrganic": [
@@ -6830,8 +6846,8 @@ window.CAMPAIGNS = [
         "platform": "TikTok",
         "format": "Reels/Shorts",
         "quote": "We hit up Storehouse in NYC to try their gameday menu \ud83c\udfc8 We're talking a thick cut burger, panko\u2026",
-        "organicReach": 764450,
-        "totalReach": 1653246,
+        "organicReach": 764457,
+        "totalReach": 1653253,
         "organicPct": 46.2,
         "er": 0.04,
         "insight": "",
@@ -6844,9 +6860,9 @@ window.CAMPAIGNS = [
         "platform": "TikTok",
         "format": "Reels/Shorts",
         "quote": "Next stop on our gameday menu tour? Burger Bar Chicago. The menu goes big: a half-pound burger,\u2026",
-        "organicReach": 156721,
-        "totalReach": 423228,
-        "organicPct": 37.0,
+        "organicReach": 156307,
+        "totalReach": 667463,
+        "organicPct": 23.4,
         "er": 0.03,
         "insight": "",
         "url": "https://tiktok.com/@stadium.eats/video/7717788506805882126"
@@ -6856,8 +6872,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 42% of goal (3.6M of 8.5M) with 13 days left.",
-        "body": "At the current rate the campaign will fall ~4.9M impressions short of the 8.5M goal. Need to deliver 416K impr/day (10.5\u00d7 the current 40K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 49% of goal (4.2M of 8.5M) with 13 days left.",
+        "body": "At the current rate the campaign will fall ~4.3M impressions short of the 8.5M goal. Need to deliver 379K impr/day (8.3\u00d7 the current 46K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Heinz \u00b7 Pacing"
       }
     ],
@@ -6867,8 +6883,8 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-18T16:46:41Z",
-    "lastUpdatedExports": "2026-12-18T16:46:06Z"
+    "lastUpdatedMs": "2026-12-18T16:47:23Z",
+    "lastUpdatedExports": "2026-12-18T16:46:09Z"
   },
   {
     "id": "pwc_formula1",
@@ -9298,24 +9314,8 @@ window.TOP_POSTS = [
     "postedAt": null
   },
   {
-    "id": "4049327844848566017",
-    "rank": 3,
-    "partner": "Heinz",
-    "platform": "Instagram",
-    "format": "Reels/Shorts",
-    "quote": "Next stop on our gameday menu tour? Burger Bar Chicago. The menu goes big: a half-pound burger,\u2026",
-    "er": 17.34,
-    "eng": 3399,
-    "reach": 19598,
-    "organic": 14,
-    "metric": "er",
-    "insight": "",
-    "url": "https://www.instagram.com/p/DgyGjh7S_8B/",
-    "postedAt": "2026-12-10T16:19:00"
-  },
-  {
     "id": "4016628135160160413",
-    "rank": 4,
+    "rank": 3,
     "partner": "Just Ingredients",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9331,7 +9331,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "3999294042675348120",
-    "rank": 5,
+    "rank": 4,
     "partner": "Accenture",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9347,7 +9347,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "4009440799699985922",
-    "rank": 6,
+    "rank": 5,
     "partner": "Accenture",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9363,7 +9363,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "4018213916626610652",
-    "rank": 7,
+    "rank": 6,
     "partner": "E*TRADE",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9379,7 +9379,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "AT&T_ShesConnected_JewellLoyd_Clicks - Copy",
-    "rank": 8,
+    "rank": 7,
     "partner": "AT&T",
     "platform": "Instagram",
     "format": "Feed video",
@@ -9387,6 +9387,22 @@ window.TOP_POSTS = [
     "er": 12.17,
     "eng": 9997,
     "reach": 47118,
+    "organic": 0,
+    "metric": "er",
+    "insight": "",
+    "url": null,
+    "postedAt": null
+  },
+  {
+    "id": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
+    "rank": 8,
+    "partner": "E*TRADE",
+    "platform": "Instagram",
+    "format": "Feed video",
+    "quote": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
+    "er": 11.72,
+    "eng": 60972,
+    "reach": 201378,
     "organic": 0,
     "metric": "er",
     "insight": "",
@@ -9443,8 +9459,8 @@ window.TOP_POSTS_ORGANIC = [
     "platform": "TikTok",
     "format": "Reels/Shorts",
     "quote": "We hit up Storehouse in NYC to try their gameday menu \ud83c\udfc8 We're talking a thick cut burger, panko\u2026",
-    "organicReach": 764450,
-    "totalReach": 1653246,
+    "organicReach": 764457,
+    "totalReach": 1653253,
     "organicPct": 46.2,
     "er": 0.04,
     "insight": "",
@@ -9498,8 +9514,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 164716454,
-    "eng": 4668680,
+    "impressions": 164716645,
+    "eng": 4668701,
     "er": 2.83,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9508,30 +9524,30 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 89097,
-    "views": 34057890
+    "organicImpressions": 89288,
+    "views": 34179858
   },
   {
     "name": "TikTok",
     "italic": "Tok",
-    "impressions": 50227047,
-    "eng": 82926,
-    "er": 0.17,
+    "impressions": 50474866,
+    "eng": 82987,
+    "er": 0.16,
     "cpm": 1.97,
     "color": "#000000",
-    "delta": -91.6,
+    "delta": -92.1,
     "bench": {
       "er": 2.03,
       "cpm": 2.4
     },
-    "organicImpressions": 3006071,
-    "views": 49615696
+    "organicImpressions": 3005664,
+    "views": 49859938
   },
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 45883635,
-    "eng": 1276082,
+    "impressions": 45986915,
+    "eng": 1279434,
     "er": 2.78,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -9540,14 +9556,14 @@ window.CHANNELS = [
       "er": 3.31,
       "cpm": 5.1
     },
-    "organicImpressions": 469852,
-    "views": 42236910
+    "organicImpressions": 469914,
+    "views": 42332433
   },
   {
     "name": "X",
     "italic": "X",
-    "impressions": 38173797,
-    "eng": 782636,
+    "impressions": 38302846,
+    "eng": 783422,
     "er": 2.05,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9556,8 +9572,8 @@ window.CHANNELS = [
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 241530,
-    "views": 3253753
+    "organicImpressions": 243113,
+    "views": 3340469
   },
   {
     "name": "Facebook",
@@ -9664,8 +9680,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 42% of goal (3.6M of 8.5M) with 13 days left.",
-    "body": "At the current rate the campaign will fall ~4.9M impressions short of the 8.5M goal. Need to deliver 416K impr/day (10.5\u00d7 the current 40K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 49% of goal (4.2M of 8.5M) with 13 days left.",
+    "body": "At the current rate the campaign will fall ~4.3M impressions short of the 8.5M goal. Need to deliver 379K impr/day (8.3\u00d7 the current 46K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Heinz \u00b7 Pacing",
     "campaignId": "heinz_stadiumeats",
     "campaignPartner": "Heinz"
@@ -51447,10 +51463,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 241858,
+      "impr": 241870,
       "paidImpr": 241370,
-      "orgImpr": 488,
-      "views": 240259,
+      "orgImpr": 500,
+      "views": 240260,
       "reach": 0,
       "eng": 16159,
       "er": 6.68,
@@ -51463,7 +51479,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/9C7b4KPo3lA",
-      "postedAt": "2026-10-18T12:00:00",
+      "postedAt": "2026-10-18T11:00:00",
       "epId": null
     },
     {
@@ -51487,7 +51503,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/stadium_eats_/status/2111849796311167337",
-      "postedAt": "2026-10-18T12:00:00",
+      "postedAt": "2026-10-18T11:00:00",
       "epId": null
     },
     {
@@ -51495,11 +51511,11 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 312487,
+      "impr": 312492,
       "paidImpr": 308927,
-      "orgImpr": 3560,
-      "views": 307950,
-      "reach": 256386,
+      "orgImpr": 3565,
+      "views": 307955,
+      "reach": 256393,
       "eng": 214,
       "er": 0.07,
       "spend": 1099.0,
@@ -51511,7 +51527,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DepEAN5jwbG/",
-      "postedAt": "2026-10-18T12:03:00",
+      "postedAt": "2026-10-18T11:03:00",
       "epId": null
     },
     {
@@ -51519,15 +51535,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 1672666,
+      "impr": 1672673,
       "paidImpr": 908216,
-      "orgImpr": 764450,
-      "views": 1653246,
+      "orgImpr": 764457,
+      "views": 1653253,
       "reach": 860914,
       "eng": 632,
       "er": 0.04,
       "spend": 1489.0,
-      "watchTimeMin": 37556.8,
+      "watchTimeMin": 37559.8,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -51535,7 +51551,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@stadium.eats/video/7698381610483191054",
-      "postedAt": "2026-10-19T10:13:00",
+      "postedAt": "2026-10-19T09:13:00",
       "epId": null
     },
     {
@@ -51543,23 +51559,23 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 20560,
-      "paidImpr": 17723,
-      "orgImpr": 2837,
-      "views": 19598,
-      "reach": 17649,
-      "eng": 3399,
-      "er": 16.53,
-      "spend": 174.0,
+      "impr": 123835,
+      "paidImpr": 120941,
+      "orgImpr": 2894,
+      "views": 115116,
+      "reach": 97846,
+      "eng": 6751,
+      "er": 5.45,
+      "spend": 666.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": 0.17,
-      "cpc": 5.8,
-      "cpm": 9.82,
+      "ctr": 0.08,
+      "cpc": 7.01,
+      "cpm": 5.51,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgyGjh7S_8B/",
-      "postedAt": "2026-12-10T16:19:00",
+      "postedAt": "2026-12-10T15:19:00",
       "epId": null
     },
     {
@@ -51567,23 +51583,23 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "TikTok",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 426469,
-      "paidImpr": 269748,
-      "orgImpr": 156721,
-      "views": 423228,
-      "reach": 7613,
-      "eng": 126,
+      "impr": 674281,
+      "paidImpr": 517974,
+      "orgImpr": 156307,
+      "views": 667463,
+      "reach": 362081,
+      "eng": 187,
       "er": 0.03,
-      "spend": 503.0,
-      "watchTimeMin": 5708.9,
+      "spend": 1042.0,
+      "watchTimeMin": 9789.8,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 1.86,
+      "cpm": 2.01,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@stadium.eats/video/7717788506805882126",
-      "postedAt": "2026-12-10T16:21:00",
+      "postedAt": "2026-12-10T15:21:00",
       "epId": null
     },
     {
@@ -51591,15 +51607,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 174733,
+      "impr": 174912,
       "paidImpr": 173427,
-      "orgImpr": 1306,
-      "views": 32152,
+      "orgImpr": 1485,
+      "views": 154119,
       "reach": 0,
-      "eng": 8744,
-      "er": 5.0,
+      "eng": 8765,
+      "er": 5.01,
       "spend": 756.39,
-      "watchTimeMin": 1899.4,
+      "watchTimeMin": 10254.1,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -51607,7 +51623,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/iVR7eoyqxWc",
-      "postedAt": "2026-12-10T16:22:00",
+      "postedAt": "2026-12-10T15:22:00",
       "epId": null
     },
     {
@@ -51615,23 +51631,23 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 238235,
-      "paidImpr": 237398,
-      "orgImpr": 837,
-      "views": 180452,
+      "impr": 367284,
+      "paidImpr": 364864,
+      "orgImpr": 2420,
+      "views": 267168,
       "reach": 0,
-      "eng": 3145,
-      "er": 1.32,
-      "spend": 813.77,
+      "eng": 3931,
+      "er": 1.07,
+      "spend": 1282.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 3.43,
+      "cpm": 3.51,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/stadium_eats_/status/2131411258830360975",
-      "postedAt": "2026-12-11T10:30:00",
+      "postedAt": "2026-12-11T09:30:00",
       "epId": null
     }
   ],
@@ -58576,7 +58592,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "heinz_stadiumeats_x_ads.csv",
-    "fileSizeKb": 5.8,
+    "fileSizeKb": 0.4,
     "lastModified": "2026-12-18",
     "exists": true,
     "postsContributed": 0
