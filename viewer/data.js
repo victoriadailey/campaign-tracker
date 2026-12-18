@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-18T17:11:22Z";
+window.LAST_REFRESHED = "2026-12-18T19:33:43Z";
 
 
 
@@ -6867,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-18T17:11:22Z",
+    "lastUpdatedMs": "2026-12-18T19:33:43Z",
     "lastUpdatedExports": "2026-12-18T16:46:09Z"
   },
   {
@@ -8317,9 +8317,9 @@ window.CAMPAIGNS = [
     "er": 2.78,
     "cpm": 4.64,
     "episodes": 0,
-    "posts": 8,
+    "posts": 7,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
-    "views": 2754749,
+    "views": 2934977,
     "goalMetric": "impressions",
     "totalImpressions": null,
     "engagements": 95076,
@@ -8357,7 +8357,7 @@ window.CAMPAIGNS = [
           "cpm": 3.25
         },
         "organicImpressions": 1271,
-        "views": 1174936
+        "views": 1355164
       },
       {
         "name": "Instagram",
@@ -9532,7 +9532,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 87540,
-    "views": 33916297
+    "views": 34096525
   },
   {
     "name": "TikTok",
@@ -55019,14 +55019,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 357937,
-      "paidImpr": 356666,
+      "impr": 859250,
+      "paidImpr": 857979,
       "orgImpr": 1271,
       "views": 1160610,
       "reach": 0,
-      "eng": 69468,
-      "er": 19.41,
-      "spend": 5337.27,
+      "eng": 45781,
+      "er": 5.33,
+      "spend": 3699.64,
       "watchTimeMin": 98077.0,
       "clicks": null,
       "ctr": null,
@@ -55091,14 +55091,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 31241,
-      "paidImpr": 31241,
+      "impr": 387907,
+      "paidImpr": 387907,
       "orgImpr": 0,
-      "views": 3891,
+      "views": 194554,
       "reach": 0,
-      "eng": 6964,
-      "er": 22.29,
-      "spend": 281.66,
+      "eng": 30651,
+      "er": 7.9,
+      "spend": 1919.29,
       "watchTimeMin": 15553.0,
       "clicks": null,
       "ctr": 0.0,
@@ -58857,7 +58857,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 0.5,
     "lastModified": "2026-12-18",
     "exists": true,
-    "postsContributed": 1
+    "postsContributed": 0
   },
   {
     "campaignId": "spectrum_fueling_dreams",
