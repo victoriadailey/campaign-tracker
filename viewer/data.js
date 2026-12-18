@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-18T16:34:31Z";
+window.LAST_REFRESHED = "2026-12-18T16:46:41Z";
 
 
 
@@ -6716,25 +6716,25 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 2993082,
+      "delivered": 3087460,
       "goal": 8500000
     },
     "budget": {
-      "delivered": 5435.19,
+      "delivered": 5813.16,
       "goal": 16008.0
     },
     "color": "ft-6",
     "leadFormat": "Social Video",
     "topChannel": "TikTok",
-    "er": 0.92,
-    "cpm": 2.64,
+    "er": 1.05,
+    "cpm": 2.7,
     "episodes": 0,
     "posts": 8,
     "blurb": "Four (4) short-form Stadium Eats videos traveling to an NFL stadium, sampling iconic game day foods and naturally integrating Heinz within the experience",
     "views": 2856974,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 27635,
+    "engagements": 32424,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -6756,6 +6756,22 @@ window.CAMPAIGNS = [
         "views": 2076474
       },
       {
+        "name": "YouTube Shorts",
+        "italic": "YouTube Shorts",
+        "impressions": 416591,
+        "eng": 24903,
+        "er": 5.98,
+        "cpm": 4.18,
+        "color": "#FF0033",
+        "delta": -70.1,
+        "bench": {
+          "er": 20.0,
+          "cpm": 3.25
+        },
+        "organicImpressions": 1794,
+        "views": 272411
+      },
+      {
         "name": "Instagram",
         "italic": "gram",
         "impressions": 333047,
@@ -6770,22 +6786,6 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 6397,
         "views": 327548
-      },
-      {
-        "name": "YouTube Shorts",
-        "italic": "YouTube Shorts",
-        "impressions": 322213,
-        "eng": 20114,
-        "er": 6.24,
-        "cpm": 4.23,
-        "color": "#FF0033",
-        "delta": -68.8,
-        "bench": {
-          "er": 20.0,
-          "cpm": 3.25
-        },
-        "organicImpressions": 1794,
-        "views": 272411
       },
       {
         "name": "X",
@@ -6856,16 +6856,9 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 41% of goal (3.5M of 8.5M) with 13 days left.",
-        "body": "At the current rate the campaign will fall ~5.0M impressions short of the 8.5M goal. Need to deliver 424K impr/day (11.0\u00d7 the current 38K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 42% of goal (3.6M of 8.5M) with 13 days left.",
+        "body": "At the current rate the campaign will fall ~4.9M impressions short of the 8.5M goal. Need to deliver 416K impr/day (10.5\u00d7 the current 40K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Heinz \u00b7 Pacing"
-      },
-      {
-        "tag": "WATCH",
-        "kind": "warn",
-        "headline": "Campaign averaging 0.92% ER \u2014 below the 1% floor.",
-        "body": "0.92% engagement rate across 3.0M impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
-        "meta": "Heinz \u00b7 Engagement"
       }
     ],
     "brandxObjective": "",
@@ -6874,8 +6867,8 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-18T16:34:30Z",
-    "lastUpdatedExports": "2026-12-16T17:47:40Z"
+    "lastUpdatedMs": "2026-12-18T16:46:41Z",
+    "lastUpdatedExports": "2026-12-18T16:46:06Z"
   },
   {
     "id": "pwc_formula1",
@@ -9505,8 +9498,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 164622076,
-    "eng": 4663891,
+    "impressions": 164716454,
+    "eng": 4668680,
     "er": 2.83,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9662,20 +9655,20 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 41% of goal (3.5M of 8.5M) with 13 days left.",
-    "body": "At the current rate the campaign will fall ~5.0M impressions short of the 8.5M goal. Need to deliver 424K impr/day (11.0\u00d7 the current 38K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
-    "meta": "Heinz \u00b7 Pacing",
-    "campaignId": "heinz_stadiumeats",
-    "campaignPartner": "Heinz"
-  },
-  {
-    "tag": "WATCH",
-    "kind": "warn",
     "headline": "On pace for 41% of goal (4.6M of 11.4M) with 13 days left.",
     "body": "At the current rate the campaign will fall ~6.8M impressions short of the 11.4M goal. Need to deliver 648K impr/day (5.0\u00d7 the current 129K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
+  },
+  {
+    "tag": "WATCH",
+    "kind": "warn",
+    "headline": "On pace for 42% of goal (3.6M of 8.5M) with 13 days left.",
+    "body": "At the current rate the campaign will fall ~4.9M impressions short of the 8.5M goal. Need to deliver 416K impr/day (10.5\u00d7 the current 40K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "meta": "Heinz \u00b7 Pacing",
+    "campaignId": "heinz_stadiumeats",
+    "campaignPartner": "Heinz"
   },
   {
     "tag": "WATCH",
@@ -51598,19 +51591,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 80355,
-      "paidImpr": 79049,
+      "impr": 174733,
+      "paidImpr": 173427,
       "orgImpr": 1306,
       "views": 32152,
       "reach": 0,
-      "eng": 3955,
-      "er": 4.92,
-      "spend": 378.42,
+      "eng": 8744,
+      "er": 5.0,
+      "spend": 756.39,
       "watchTimeMin": 1899.4,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 4.79,
+      "cpm": 4.36,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/iVR7eoyqxWc",
