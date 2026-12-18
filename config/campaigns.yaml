@@ -2528,6 +2528,9 @@ campaigns:
     # Shows as "organic+boosted" only because of token organic noise; label it paid only.
     paid_only_post_ids:
       - "JZa6JyeqVZY"   # YT Short 12/14 — "Running a dedicated women's sports bar takes more than just putting games on a screen."
+    # Keep Measure's public YT view count on that paid-only Short (194K) instead of Google Ads'
+    # TrueView figure (14K), so it matches the Mr Throwback Short (1.16M), which isn't paid-only.
+    paid_only_keep_yt_views: true
 
   - id: state_farm_football_q4
     partner: State Farm

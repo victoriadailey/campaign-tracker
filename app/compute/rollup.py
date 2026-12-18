@@ -128,6 +128,10 @@ class CampaignConfig:
     # Spectrum uses this for two Vintage Flying Museum FB Reels where MS
     # reports org=2 and org=5 against ~300K paid impressions.
     paid_only_post_ids: list[str] = field(default_factory=list)
+    # Opt-in: when a YouTube post is forced paid-only, keep Measure's public view
+    # count instead of pulling it down to Google Ads' (much smaller) TrueView
+    # figure, so it reads on the same basis as sibling Shorts that aren't forced.
+    paid_only_keep_yt_views: bool = False
     # New / pending campaigns where flight + goals are still being negotiated.
     # When True, the dashboard renders "TBD" in place of flight dates,
     # impression %, budget %, and elapsed time — the campaign still shows up
@@ -245,7 +249,11 @@ def rollup_campaign(
             p.impressions_total = p.impressions_paid
         if p.engagements_paid is not None:
             p.engagements_total = p.engagements_paid
-        if p.views_paid is not None:
+        # `paid_only_keep_yt_views` (opt-in): Measure's YouTube views_total is the
+        # video's public play count; the Google Ads TrueView figure is far smaller.
+        if p.views_paid is not None and not (
+                config.paid_only_keep_yt_views
+                and p.platform is Platform.YOUTUBE and (p.views_total or 0) > p.views_paid):
             p.views_total = p.views_paid
         if p.reach_paid is not None:
             p.reach_total = p.reach_paid

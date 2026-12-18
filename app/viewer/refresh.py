@@ -1214,6 +1214,7 @@ def main() -> int:
             brandx_secondary_objective=c.get("brandx_secondary_objective", ""),
             paid_only=bool(c.get("paid_only", False)),
             paid_only_post_ids=[str(x) for x in (c.get("paid_only_post_ids") or [])],
+            paid_only_keep_yt_views=bool(c.get("paid_only_keep_yt_views", False)),
             flight_tbd=bool(c.get("flight_tbd", False)),
             pace_override=str(c.get("pace_override", "") or ""),
             goal_metric=str(c.get("goal_metric", "impressions") or "impressions"),
@@ -3258,17 +3259,33 @@ def _merge_youtube_paid_spend_into_ms(
             ms_post.er = (ms_post.engagements_total or 0) / ms_post.impressions_total
 
     # Pass 0 — manual pairings (YAML override).
+    # A video can be promoted by several Google Ads campaigns (e.g. "Blazers
+    # (Shorts) - Views" + "Blazers (Shorts)"). The first row absorbs onto the
+    # video; any further row for the SAME pairing folds in additively instead
+    # of falling through to the heuristic passes (where it landed on the other
+    # video and overwrote its numbers).
+    _manual_target: dict[str, object] = {}
     for gp in gads_yt:
         gname = (gp.post_title or "").lower()
         for needle, vid in (manual_pairings or {}).items():
             if needle.lower() not in gname:
                 continue
+            if str(vid) in _manual_target:
+                _tgt = _manual_target[str(vid)]
+                _keep_views = _tgt.views_total or 0
+                _add_gads(_tgt, gp)
+                # views_total is the video's public view count from Measure —
+                # _add_gads would reset it to paid + organic, so keep the larger.
+                _tgt.views_total = max(_keep_views, _tgt.views_total or 0)
+                drop_ids.add(id(gp))
+                break
             targets = [m for m in ms_yt
                        if str(m.post_id_native) == str(vid)
                        and id(m) not in matched_ms_ids]
             if targets:
                 _absorb_gads(targets[0], gp)
                 matched_ms_ids.add(id(targets[0]))
+                _manual_target[str(vid)] = targets[0]
                 drop_ids.add(id(gp))
             break
 
