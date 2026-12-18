@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-18T15:56:48Z";
+window.LAST_REFRESHED = "2026-12-18T16:08:30Z";
 
 
 
@@ -6874,7 +6874,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-18T15:56:47Z",
+    "lastUpdatedMs": "2026-12-18T16:08:30Z",
     "lastUpdatedExports": "2026-12-16T17:47:40Z"
   },
   {
@@ -9045,7 +9045,7 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 2157921,
+      "delivered": 2156306,
       "goal": 8144330
     },
     "budget": {
@@ -9060,9 +9060,9 @@ window.CAMPAIGNS = [
     "episodes": 1,
     "posts": 8,
     "blurb": "",
-    "views": 2157921,
+    "views": 2156306,
     "goalMetric": "views",
-    "totalImpressions": 2193143,
+    "totalImpressions": 2193017,
     "engagements": 740982,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
@@ -9087,9 +9087,9 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 911173,
+        "impressions": 911067,
         "eng": 666455,
-        "er": 73.14,
+        "er": 73.15,
         "cpm": 17.9,
         "color": "#B0061B",
         "delta": 1.6,
@@ -9097,13 +9097,13 @@ window.CAMPAIGNS = [
           "er": 72.0,
           "cpm": 14.0
         },
-        "organicImpressions": 106,
-        "views": 770235
+        "organicImpressions": 0,
+        "views": 768689
       },
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 297435,
+        "impressions": 297415,
         "eng": 73087,
         "er": 24.57,
         "cpm": 11.52,
@@ -9113,8 +9113,8 @@ window.CAMPAIGNS = [
           "er": 20.0,
           "cpm": 3.25
         },
-        "organicImpressions": 20,
-        "views": 354743
+        "organicImpressions": 0,
+        "views": 354674
       }
     ],
     "topPosts": [],
@@ -9135,7 +9135,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 770235,
+          "delivered": 768689,
           "goal": 1047268
         }
       },
@@ -9143,7 +9143,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 372086,
+          "delivered": 372039,
           "goal": 620000
         }
       },
@@ -9151,7 +9151,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Made for Social Video",
         "metric": "views",
         "impressions": {
-          "delivered": 375794,
+          "delivered": 375772,
           "goal": 575000
         },
         "posts": 2,
@@ -9161,10 +9161,10 @@ window.CAMPAIGNS = [
             "platform": "YouTube Shorts",
             "accountName": "Front Office Sports",
             "distKind": "organic+boosted",
-            "impr": 101176,
+            "impr": 101173,
             "paidImpr": 101173,
-            "orgImpr": 3,
-            "views": 116552,
+            "orgImpr": 0,
+            "views": 116530,
             "eng": 34142,
             "er": 33.75,
             "spend": 1180.19,
@@ -9505,7 +9505,7 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 163187362,
+    "impressions": 163187236,
     "eng": 4607138,
     "er": 2.82,
     "cpm": 1.13,
@@ -9515,8 +9515,8 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 88840,
-    "views": 34059904
+    "organicImpressions": 88714,
+    "views": 34058289
   },
   {
     "name": "TikTok",
@@ -29090,8 +29090,8 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 1226608,
-        "views": 1142321,
+        "impr": 1226485,
+        "views": 1140728,
         "er": 12.4,
         "eng": 705568,
         "spend": 19882.17
@@ -29100,14 +29100,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Pre-roll",
           "distKind": "organic+boosted",
-          "impr": 911173,
+          "impr": 911067,
           "paidImpr": 911067,
-          "orgImpr": 106,
-          "views": 770235,
+          "orgImpr": 0,
+          "views": 768689,
           "eng": 666455,
           "paidEng": 666426,
           "orgEng": 29,
-          "er": 73.14,
+          "er": 73.15,
           "cpm": 17.9,
           "spend": 16312.5,
           "posts": 1
@@ -29115,14 +29115,14 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 196259,
+          "impr": 196242,
           "paidImpr": 196242,
-          "orgImpr": 17,
-          "views": 238191,
+          "orgImpr": 0,
+          "views": 238144,
           "eng": 38945,
           "paidEng": 38464,
           "orgEng": 481,
-          "er": 19.84,
+          "er": 19.85,
           "cpm": 11.45,
           "spend": 2247.07,
           "posts": 2
@@ -29149,12 +29149,12 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "organic+boosted",
-          "impr": 911173,
+          "impr": 911067,
           "paidImpr": 911067,
-          "orgImpr": 106,
-          "views": 770235,
+          "orgImpr": 0,
+          "views": 768689,
           "eng": 666455,
-          "er": 73.14,
+          "er": 73.15,
           "spend": 16312.5,
           "url": null,
           "postedAt": "2026-12-10T16:35:00"
@@ -29164,10 +29164,10 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 88653,
+          "impr": 88643,
           "paidImpr": 88643,
-          "orgImpr": 10,
-          "views": 109023,
+          "orgImpr": 0,
+          "views": 109010,
           "eng": 19592,
           "er": 22.1,
           "spend": 1124.76,
@@ -29179,10 +29179,10 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 107606,
+          "impr": 107599,
           "paidImpr": 107599,
-          "orgImpr": 7,
-          "views": 129168,
+          "orgImpr": 0,
+          "views": 129134,
           "eng": 19353,
           "er": 17.99,
           "spend": 1122.31,
@@ -55871,13 +55871,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "organic+boosted",
-      "impr": 911173,
+      "impr": 911067,
       "paidImpr": 911067,
-      "orgImpr": 106,
-      "views": 770235,
+      "orgImpr": 0,
+      "views": 768689,
       "reach": 0,
       "eng": 666455,
-      "er": 73.14,
+      "er": 73.15,
       "spend": 16312.5,
       "watchTimeMin": null,
       "clicks": null,
@@ -55895,10 +55895,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 88653,
+      "impr": 88643,
       "paidImpr": 88643,
-      "orgImpr": 10,
-      "views": 109023,
+      "orgImpr": 0,
+      "views": 109010,
       "reach": 0,
       "eng": 19592,
       "er": 22.1,
@@ -55919,10 +55919,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 107606,
+      "impr": 107599,
       "paidImpr": 107599,
-      "orgImpr": 7,
-      "views": 129168,
+      "orgImpr": 0,
+      "views": 129134,
       "reach": 0,
       "eng": 19353,
       "er": 17.99,
@@ -56039,10 +56039,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 101176,
+      "impr": 101173,
       "paidImpr": 101173,
-      "orgImpr": 3,
-      "views": 116552,
+      "orgImpr": 0,
+      "views": 116530,
       "reach": 0,
       "eng": 34142,
       "er": 33.75,
