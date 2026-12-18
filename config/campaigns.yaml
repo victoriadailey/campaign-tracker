@@ -2700,8 +2700,8 @@ campaigns:
     # not "TrueView views" (billed paid views only). Needs that column in the GAds export.
     yt_ads_use_public_views: true
     # Every YouTube post here ran as a dark ad (Measure just labels them "Boosted" and
-    # reports a few organic views). Google Ads public views are the whole story, so
-    # drop Measure's organic views / impressions on YouTube.
+    # reports a few organic views). Google Ads is the whole story, so drop Measure's
+    # organic views / impressions / engagements on YouTube.
     ms_zero_organic_for:
       - youtube
     ms_exclude_dark_for:
