@@ -2180,11 +2180,43 @@ campaigns:
     lifecycle: active
     flight_start: 2026-09-01
     flight_end: 2026-12-31
-    impression_goal: 2000000
+    # Two components: FOST Coverage (2M / $8k) + Correspondent-led Social (2M / $2k,
+    # went live 12/18 with the Birds of Prey video on Instagram + YouTube).
+    impression_goal: 4000000
     budget_goal: 10000
     color: ft-11
     lead_format: Social Video
-    blurb: Stifel x FOS Tonight native social coverage
+    blurb: Stifel x FOS Tonight native social coverage — FOST Coverage plus Correspondent-led Social
+    pacing_components:
+      - label: "FOST Coverage"
+        impression_goal: 2000000
+        episode_ids: [fost_coverage]
+      - label: "Correspondent-led Social"
+        impression_goal: 2000000
+        episode_ids: [correspondent_led]
+    episodes:
+      - id: fost_coverage
+        n: "Component 1"
+        title: "FOST Coverage"
+        date: "Sep — Dec 2026"
+        # Everything covering the Stifel / US Ski Team / Shiffrin / Charity Classic stories.
+        # Correspondent-led posts also carry "Stifel" boilerplate, but their group name and
+        # the longer "Birds of Prey" keyword route them to the other component first.
+        match: ["Stifel", "Shiffrin", "Vonn", "Kruszewski", "Charity Classic", "Killington"]
+        exclude: []
+        impression_goal: 2000000
+        budget_goal: 8000
+      - id: correspondent_led
+        n: "Component 2"
+        title: "Correspondent-led Social"
+        date: "Dec 2026"
+        # Posts are tagged to this Measure group (CSV exports carry the group NAME);
+        # "Birds of Prey" (the 12/18 launch video) is the keyword fallback.
+        group_names: ["Stifel - Correspondent-led"]
+        match: ["Birds of Prey", "Correspondent-led"]
+        exclude: []
+        impression_goal: 2000000
+        budget_goal: 2000
     sources:
       # No paid YouTube on this campaign. The FOS Tonight YouTube channel is now
       # connected to Measure Studio, so the Measure export carries its Stifel

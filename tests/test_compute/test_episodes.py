@@ -101,3 +101,21 @@ def test_episode_rollup_computes_totals():
 def test_episode_rollup_returns_none_for_empty():
     ep = EpisodeDef(id="ep1", n="01", title="Test", date="", match=[], exclude=[])
     assert rollup_episode(ep, []) is None
+
+
+def test_group_names_route_csv_posts_before_keywords():
+    """CSV exports carry post-group NAMES; an episode can claim posts by `group_names`,
+    and that beats a keyword match on another episode (Stifel correspondent-led posts
+    sit in both groups and carry the "Stifel" boilerplate)."""
+    eps = [
+        EpisodeDef(id="fost", n="1", title="FOST", date="", match=["Stifel"], exclude=[]),
+        EpisodeDef(id="corr", n="2", title="Correspondent", date="", match=[], exclude=[],
+                   group_names=["Stifel - Correspondent-led"]),
+    ]
+    corr = _post("Presented by Stifel — step inside the course")
+    corr.post_groups = ["Stifel - Correspondent-led", "Stifel - FOS Tonight"]
+    fost = _post("Stifel CEO on the Charity Classic")
+    fost.post_groups = ["Stifel - FOS Tonight"]
+    out = attribute_posts_to_episodes([corr, fost], eps)
+    assert out["corr"] == [corr]
+    assert out["fost"] == [fost]

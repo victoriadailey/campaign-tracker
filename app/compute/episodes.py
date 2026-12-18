@@ -45,6 +45,9 @@ class EpisodeDef:
     # campaign is split into sub-groups in Measure Studio, e.g. Morgan &
     # Morgan: 7176 = original / 7711 = Case Study Redo). `match` keywords still
     # serve as a fallback for posts with no group (e.g. unmerged ad rows).
+    # ↑ Same idea for CSV-mode exports, which carry post-group NAMES (no ids):
+    # `group_names` lists exact Measure group names (e.g. "Stifel - Correspondent-led").
+    group_names: list[str] = field(default_factory=list)
     impression_goal: int | None = None   # optional per-episode pacing target
     budget_goal: float | None = None     # optional per-episode budget
     manual_posts: list[str] = field(default_factory=list)
@@ -110,6 +113,8 @@ def attribute_posts_to_episodes(
     for ep in episodes:
         for gid in ep.group_ids:
             group_index[str(gid)] = ep.id
+        for gname in ep.group_names:
+            group_index[str(gname).strip()] = ep.id
 
     for p in posts:
         # Manual override wins

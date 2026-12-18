@@ -1320,6 +1320,7 @@ def main() -> int:
                 match=e.get("match", []), exclude=e.get("exclude", []),
                 all_match=e.get("all_match", False),
                 group_ids=[int(g) for g in (e.get("group_ids") or [])],
+                group_names=[str(g) for g in (e.get("group_names") or [])],
                 impression_goal=e.get("impression_goal"),
                 budget_goal=e.get("budget_goal"),
                 manual_posts=[str(p) for p in (e.get("manual_posts") or [])],
@@ -1837,6 +1838,7 @@ def main() -> int:
                     match=e.get("match", []), exclude=e.get("exclude", []),
                     all_match=e.get("all_match", False),
                     group_ids=[int(g) for g in (e.get("group_ids") or [])],
+                    group_names=[str(g) for g in (e.get("group_names") or [])],
                     manual_posts=[str(x) for x in (e.get("manual_posts") or [])],
                 )
                 for e in (c.get("episodes") or [])
@@ -2128,6 +2130,7 @@ def main() -> int:
                 # build — without this, group-attributed posts false-flag as
                 # unattributed (e.g. Sport Clips' no-text TikTok dark posts).
                 group_ids=[int(g) for g in (e.get("group_ids") or [])],
+                group_names=[str(g) for g in (e.get("group_names") or [])],
                 manual_posts=[str(x) for x in (e.get("manual_posts") or [])],
             )
             for e in c["episodes"]
