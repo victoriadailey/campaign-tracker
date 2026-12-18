@@ -1,15 +1,15 @@
 Campaign report
-"August 1, 2026 - December 15, 2026"
+"December 1, 2026 - December 18, 2026"
 Campaign status,Campaign,Budget,Budget name,Budget type,Currency code,Status,Status reasons,Campaign subtype,Campaign type,Bid strategy type,YouTube public views,TrueView views,TrueView avg. CPV,Impr.,Avg. CPM,Cost,Clicks,CTR,Optimization score,Engagements
-Enabled,Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"87,856","8,235",0.096,"72,182",10.91,787.42,0,0.00%,67.43,"13,815"
-Paused,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad,2000.00, --,Campaign Total,USD,Paused,campaign paused; limited by budget,Video views,Video,Target CPV,"34,527","19,865",0.024,"40,355",11.89,479.86,129,0.32%, --,"26,217"
-Enabled,Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"107,053","7,845",0.101,"91,186",8.69,792.08,0,0.00%,67.38,"14,335"
-Enabled,Microsoft: FOS Engineered - F1 - Made For Social (Shorts),2000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"86,005","13,161",0.066,"75,569",11.45,865.55,0,0.00%,67.39,"21,616"
-Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),33000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"599,323","364,944",0.034,"697,888",17.79,12412.79,"2,090",0.30%,61.85,"504,382"
-Total: Campaigns, --, --, --, --,USD, --,,Standard, --, --,"914,764","414,050",0.037,"977,180",15.70,15337.70,"2,219",0.23%, --,"580,365"
-Total: Account,,,,,USD,,,,,,"21,573,229","1,977,702",0.067,"96,847,733",2.12,205134.10,"948,292",0.98%,,"3,306,178"
-Total: Video,,,,,USD,,,,Video,,"21,538,737","1,973,706",0.067,"73,663,706",1.78,131363.30,"26,642",0.04%,,"3,259,825"
+Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),20000.00, --,Campaign Total,USD,Eligible (Limited),limited by budget,Video views,Video,Target CPV,"734,205","466,931",0.034,"870,745",18.18,15833.50,"2,218",0.25%,61.69,"640,252"
+Enabled,Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),2000.00, --,Campaign Total,USD,Eligible,,Video views,Video,Target CPV,"129,134","11,077",0.101,"107,599",10.43,1122.31,0,0.00%,87.57,"19,135"
+Enabled,Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),2000.00, --,Campaign Total,USD,Eligible,,Video views,Video,Target CPV,"109,010","11,832",0.095,"88,643",12.69,1124.76,0,0.00%,87.57,"19,329"
+Enabled,Microsoft: FOS Engineered - F1 - Made For Social (Shorts),2000.00, --,Campaign Total,USD,Eligible,,Video views,Video,Target CPV,"116,530","21,178",0.056,"101,173",11.67,1180.19,0,0.00%,87.57,"34,013"
+Paused,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad,2000.00, --,Campaign Total,USD,Paused,campaign paused,Video views,Video,Target CPV,"34,484","19,828",0.024,"40,322",11.88,479.00,129,0.32%, --,"26,174"
+Total: Campaigns, --, --, --, --,USD, --,,Standard, --, --,"1,123,363","530,846",0.037,"1,208,482",16.33,19739.77,"2,347",0.19%, --,"738,903"
+Total: Account,,,,,USD,,,,,,"6,465,968","936,403",0.062,"31,047,455",2.27,70466.53,"160,017",0.52%,,"1,405,106"
+Total: Video,,,,,USD,,,,Video,,"6,444,024","934,870",0.062,"27,608,682",2.11,58293.61,"11,316",0.04%,,"1,399,834"
 Total: Display,,,,,USD,,,,Display,,0,0,0,0,0,0.00,0, --,,0
-Total: Search,,,,,USD,,,,Search,,0,0,0,"24,386",180.30,4396.88,"3,930",16.12%,,0
-Total: Demand Gen,,,,,USD,,,,Demand Gen,,"34,492","3,474",0.124,"21,967,663",1.80,39597.93,"866,427",3.94%,,"12,411"
-Total: App,,,,,USD,,,,App,,0,522,0.100,"1,191,978",24.98,29776.00,"51,293",4.30%,,"33,942"
+Total: App,,,,,USD,,,,App,,0,23,0.110,"127,475",26.85,3422.62,"4,176",3.28%,,146
+Total: Demand Gen,,,,,USD,,,,Demand Gen,,"21,944","1,510",0.136,"3,308,744",2.51,8302.26,"144,246",4.36%,,"5,126"
+Total: Search,,,,,USD,,,,Search,,0,0,0,"2,554",175.43,448.04,279,10.92%,,0
