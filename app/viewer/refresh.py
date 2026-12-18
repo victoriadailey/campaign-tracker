@@ -863,6 +863,18 @@ def main() -> int:
         # then drop the ad row. Posts show as a single row in the per-episode
         # table using MS's descriptive title. Unmatched ad rows (true dark
         # posts MS can't see) stay as their own row.
+        # `ms_zero_organic_for: [youtube]` — every post on these platforms was run as a
+        # dark ad, so Measure's "organic" views / impressions on them are not real
+        # organic (they'd be added on top of the ad platform's own public views).
+        # Keep the Measure rows for identity (title / url / date) but zero that share.
+        _zero_org = {str(k).lower() for k in (c.get("ms_zero_organic_for") or [])}
+        if _zero_org:
+            for _p in posts_by_campaign[c_id]:
+                if _p.source is Source.MEASURE_STUDIO and _p.platform.value in _zero_org:
+                    for _f in ("views_total", "views_organic", "impressions_total", "impressions_organic"):
+                        if getattr(_p, _f, None):
+                            setattr(_p, _f, 0)
+
         # ---------- Operator-defined post merges ----------
         # `merge_posts` combines several MS posts into one display post — e.g.
         # Sport Clips runs the same dark TikTok creative as 3 ad variants that
