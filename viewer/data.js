@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-18T16:47:24Z";
+window.LAST_REFRESHED = "2026-12-18T17:10:23Z";
 
 
 
@@ -6756,22 +6756,6 @@ window.CAMPAIGNS = [
         "views": 2320716
       },
       {
-        "name": "YouTube Shorts",
-        "italic": "YouTube Shorts",
-        "impressions": 416591,
-        "eng": 24903,
-        "er": 5.98,
-        "cpm": 4.18,
-        "color": "#FF0033",
-        "delta": -70.1,
-        "bench": {
-          "er": 20.0,
-          "cpm": 3.25
-        },
-        "organicImpressions": 1794,
-        "views": 272411
-      },
-      {
         "name": "Instagram",
         "italic": "gram",
         "impressions": 436327,
@@ -6883,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-18T16:47:23Z",
+    "lastUpdatedMs": "2026-12-18T17:10:23Z",
     "lastUpdatedExports": "2026-12-18T16:46:09Z"
   },
   {
@@ -8320,25 +8304,25 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 2970364,
+      "delivered": 3087095,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 13627.31,
+      "delivered": 14167.95,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "X",
-    "er": 2.54,
+    "er": 2.47,
     "cpm": 4.62,
     "episodes": 0,
     "posts": 6,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
-    "views": 2623373,
+    "views": 2713736,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 75327,
+    "engagements": 76282,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8346,18 +8330,18 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 1498925,
-        "eng": 9843,
-        "er": 0.66,
-        "cpm": 4.22,
+        "impressions": 1615656,
+        "eng": 10798,
+        "er": 0.67,
+        "cpm": 4.25,
         "color": "#1d1d1f",
-        "delta": -28.6,
+        "delta": -27.4,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 11803,
-        "views": 1117387
+        "views": 1207750
       },
       {
         "name": "YouTube Shorts",
@@ -8431,8 +8415,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 41% of goal (4.6M of 11.4M) with 13 days left.",
-        "body": "At the current rate the campaign will fall ~6.8M impressions short of the 11.4M goal. Need to deliver 648K impr/day (5.0\u00d7 the current 129K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 42% of goal (4.8M of 11.4M) with 13 days left.",
+        "body": "At the current rate the campaign will fall ~6.6M impressions short of the 11.4M goal. Need to deliver 639K impr/day (4.8\u00d7 the current 134K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Spectrum \u00b7 Pacing"
       }
     ],
@@ -8443,7 +8427,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-16T20:11:15Z"
+    "lastUpdatedExports": "2026-12-18T17:09:41Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9514,8 +9498,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 164716645,
-    "eng": 4668701,
+    "impressions": 164300054,
+    "eng": 4643798,
     "er": 2.83,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9524,8 +9508,8 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 89288,
-    "views": 34179858
+    "organicImpressions": 87494,
+    "views": 33907447
   },
   {
     "name": "TikTok",
@@ -9562,18 +9546,18 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 38302846,
-    "eng": 783422,
-    "er": 2.05,
+    "impressions": 38419577,
+    "eng": 784377,
+    "er": 2.04,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 122.8,
+    "delta": 121.7,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
     "organicImpressions": 243113,
-    "views": 3340469
+    "views": 3430832
   },
   {
     "name": "Facebook",
@@ -9671,8 +9655,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 41% of goal (4.6M of 11.4M) with 13 days left.",
-    "body": "At the current rate the campaign will fall ~6.8M impressions short of the 11.4M goal. Need to deliver 648K impr/day (5.0\u00d7 the current 129K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 42% of goal (4.8M of 11.4M) with 13 days left.",
+    "body": "At the current rate the campaign will fall ~6.6M impressions short of the 11.4M goal. Need to deliver 639K impr/day (4.8\u00d7 the current 134K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
@@ -55108,19 +55092,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": null,
       "distKind": "paid",
-      "impr": 458201,
-      "paidImpr": 458201,
+      "impr": 574932,
+      "paidImpr": 574932,
       "orgImpr": 0,
-      "views": 378178,
+      "views": 468541,
       "reach": 0,
-      "eng": 7329,
-      "er": 1.6,
-      "spend": 1780.4,
+      "eng": 8284,
+      "er": 1.44,
+      "spend": 2321.04,
       "watchTimeMin": null,
-      "clicks": 0,
-      "ctr": null,
-      "cpc": null,
-      "cpm": 3.89,
+      "clicks": 1,
+      "ctr": 0.0,
+      "cpc": 2321.04,
+      "cpm": 4.04,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "Paid only",
