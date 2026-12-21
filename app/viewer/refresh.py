@@ -764,6 +764,11 @@ def main() -> int:
             if dl is None:
                 dl = _DeliveryLogResult(rows=[])
                 delivery_by_campaign[c_id] = dl
+            # These rows come straight from the uploaded report, so "last updated" = its upload date.
+            _cr_date = _source_kind_dates({"sources": {"x": [cr_file]}}, exports_root).get("x", "")
+            for r in cr_rows:
+                if _cr_date and not r.updated_at:
+                    r.updated_at = _cr_date
             dl.rows = [r for r in dl.rows
                        if r.channel not in ("Megaphone Listens", "Back Catalog")] + cr_rows
             from app.parsers.base import Boosting as _CB
@@ -1440,6 +1445,7 @@ def main() -> int:
             eng_by_channel: dict[str, int] = {}     # engagements per channel (for the report rollup)
             count_by_channel: dict[str, int] = {}   # placements (posts) / episodes per channel
             updated_by_channel: dict[str, str] = {}  # latest refresh date (ISO) per channel
+            _kind_dates = _source_kind_dates(c, exports_root)
             tagged = total = 0
             if dl is not None:
                 for r in dl.tagged_rows:
@@ -1501,6 +1507,12 @@ def main() -> int:
                 _pdate = str(getattr(p, "posted_at", "") or "")[:10]
                 if _pdate and _pdate > updated_by_channel.get(ch, ""):
                     updated_by_channel[ch] = _pdate
+                # The data is as fresh as its newest export, not its newest post: a Measure /
+                # ad-platform upload re-pulls every post's numbers even when nothing new posted.
+                for _k in ("measure_studio",) + _PLATFORM_SOURCE_KINDS.get(p.platform, ()):
+                    _fd = _kind_dates.get(_k, "")
+                    if _fd and _fd > updated_by_channel.get(ch, ""):
+                        updated_by_channel[ch] = _fd
                 tagged += 1
                 total += 1
             buckets = [{
@@ -3497,6 +3509,42 @@ def _git_commit_time(path: Path) -> "datetime | None":
         return None
 
 
+def _source_kind_dates(c: dict, exports_root: Path) -> dict[str, str]:
+    """Latest upload date (UTC, YYYY-MM-DD) per source kind for a campaign — the git
+    COMMIT time of its newest file of that kind (file mtime when there's no git history).
+    Used so a channel's "Updated" note reflects when its export was last refreshed,
+    not just the date of its newest post."""
+    from datetime import datetime as _dt, timezone as _tz
+    out: dict[str, str] = {}
+    for kind, files in (c.get("sources", {}) or {}).items():
+        if not isinstance(files, list):
+            continue
+        best = ""
+        for fname in files:
+            path = exports_root / str(fname)
+            if not path.exists():
+                continue
+            ts = _git_commit_time(path) or _dt.fromtimestamp(path.stat().st_mtime, tz=_tz.utc)
+            d = ts.strftime("%Y-%m-%d")
+            if d > best:
+                best = d
+        if best:
+            out[kind] = best
+    return out
+
+
+# Which uploaded source kinds can carry a post on a given platform (besides Measure).
+_PLATFORM_SOURCE_KINDS = {
+    Platform.X: ("x_ads",),
+    Platform.LINKEDIN: ("linkedin_ads",),
+    Platform.FACEBOOK: ("meta_ads",),
+    Platform.THREADS: ("meta_ads",),
+    Platform.INSTAGRAM: ("meta_ads",),
+    Platform.TIKTOK: ("tiktok_ads",),
+    Platform.YOUTUBE: ("youtube_paid", "google_ads_campaign", "youtube_organic"),
+}
+
+
 def _campaign_last_updated(c: dict, exports_root: Path) -> tuple[str, str]:
     """Two freshness timestamps for a campaign, as ISO 8601 UTC strings:
 
@@ -3523,6 +3571,7 @@ def _campaign_last_updated(c: dict, exports_root: Path) -> tuple[str, str]:
     file_kinds = (
         "measure_studio", "google_ads_campaign", "youtube_paid", "youtube_organic",
         "x_ads", "meta_ads", "tiktok_ads", "linkedin_ads",
+        "delivery_log", "megaphone_custom_report",
     )
     times: list[_dt] = []
     for kind in file_kinds:
@@ -3588,8 +3637,11 @@ def _build_data_archive(cfg: dict, exports_root: Path, posts_by_campaign: dict,
                 size_kb = round(path.stat().st_size / 1024, 1) if exists else None
                 mtime = ""
                 if exists:
-                    from datetime import datetime as _dt
-                    mtime = _dt.fromtimestamp(path.stat().st_mtime).strftime("%Y-%m-%d")
+                    from datetime import datetime as _dt, timezone as _tz
+                    # Git commit time = when it was actually uploaded. File mtime is the
+                    # checkout time on CI, so every file would read as "today".
+                    _ts = _git_commit_time(path) or _dt.fromtimestamp(path.stat().st_mtime, tz=_tz.utc)
+                    mtime = _ts.strftime("%Y-%m-%d")
                 # Count posts that came from this kind of source for this campaign
                 # (we don't track per-file origin on the post, so this is a
                 # per-source-kind count — close enough for audit purposes).

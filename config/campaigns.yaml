@@ -2257,6 +2257,11 @@ campaigns:
     color: ft-copilot  # Microsoft blue hero (pulled from the Copilot logo)
     lead_format: Presenting Partner
     ms_exclude_dark_for: ["facebook"]   # Facebook dark ads come from the Meta Ads export (same ads) — don't double count
+    # The 12/17 Facebook post was an in-feed BOOSTED post, so Measure lists it as "Boosted"
+    # (not dark) and its row already carries the paid delivery (48,544 impr / $103). The Meta
+    # export's Facebook placement of "Copilot x FOST - 12.17" is that same boost — drop it so
+    # it isn't counted twice. (Its Threads placement stays: Measure doesn't carry that one.)
+    meta_ads_exclude_ads: ["Copilot x FOST - 12.17 (facebook)"]
     # Facebook rows are the Facebook placements of the Threads ads (Meta Ads
     # export), and the organic Threads posts sit alongside them, so both
     # platforms feed one combined "Threads & Facebook" goal card.
