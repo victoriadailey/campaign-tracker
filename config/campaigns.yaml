@@ -2553,6 +2553,20 @@ campaigns:
         - spectrum_fueling_dreams_ms.csv
       x_ads:
         - spectrum_fueling_dreams_x_ads.csv
+      meta_ads:
+        - spectrum_fueling_dreams_meta_ads.csv   # Ads Manager ad-level export (5 Instagram video ads)
+    # Meta Ads is the authoritative source for the Instagram paid side (Measure under-reports the
+    # Blazers ads and is a snapshot). Blazers: Measure's two dark IG posts are dropped and the two
+    # Blazers Meta ads show as their own rows. Mr Throwback: the boosted 11/25 IG post keeps its
+    # organic side from Measure and is topped up to the Meta totals for its three ads (never lowered).
+    ms_exclude_dark_for: [instagram]
+    meta_ads_top_up_map:
+      "4038356688935246208":            # IG 11/25 Mr Throwback (boosted)
+        - "Video 1"                      # (Interactions) + (Impressions)
+        - "Mr Throwback (Thru plays)"
+    # The export has no Interactions column; "Post engagements" counts video plays on video ads
+    # (ER ~10%), so use reactions + comments + shares + saves instead.
+    meta_ads_engagements_from_reactions: true
     # The same X video (video 13_2125615681852895232) was posted twice (10:00 and
     # 10:55 on 11/25); the X Ads boost is tied to the 10:55 post. Show it as one row.
     merge_posts:

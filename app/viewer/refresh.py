@@ -119,6 +119,35 @@ def drop_meta_ads(rows, names) -> list:
             and str(r.post_id_native or "").strip().lower() not in drop]
 
 
+def apply_meta_reactions_engagements(rows) -> int:
+    """Engagements = post reactions + comments + shares + saves (Meta Ads export columns).
+
+    Ad-level exports without an `Interactions` column only carry "Post engagements",
+    which counts video plays on video ads (a 793K-impression ad reads 82K "engagements",
+    ER ~10%). Campaigns that opt in with `meta_ads_engagements_from_reactions: true`
+    take the social interactions instead. Rows with none of those columns are unchanged.
+    Returns how many rows were updated.
+    """
+    cols = ("Post reactions", "Post comments", "Post shares", "Post saves")
+    n = 0
+    for p in rows:
+        raw = p.raw if isinstance(p.raw, dict) else {}
+        vals = []
+        for col in cols:
+            try:
+                vals.append(int(float(str(raw.get(col)).replace(",", ""))))
+            except (TypeError, ValueError):
+                pass
+        if not vals:
+            continue
+        eng = sum(vals)
+        p.engagements_paid = p.engagements_total = eng
+        impr = p.impressions_paid or p.impressions_total
+        p.er = (eng / impr) if impr else None
+        n += 1
+    return n
+
+
 def apply_meta_interactions_column(rows) -> int:
     """Use the Meta Ads export's `Interactions` column as each row's engagements.
 
@@ -552,6 +581,8 @@ def main() -> int:
                 apply_meta_views_column(result.rows)
             if c.get("meta_ads_engagements_from_interactions"):
                 apply_meta_interactions_column(result.rows)
+            if c.get("meta_ads_engagements_from_reactions"):
+                apply_meta_reactions_engagements(result.rows)
             posts_by_campaign[c_id].extend(result.rows)
 
         # ---------- Manual rows (operator-entered performance) ----------
@@ -962,15 +993,26 @@ def main() -> int:
         # Messenger, …). Rather than show the Meta row as its own post (double
         # count), lift that post's paid spend / impressions / reach up to Meta's
         # totals. Never lowers a number: Meta only adds what Measure is missing.
-        _topup_id = c.get("meta_ads_top_up")
-        if _topup_id:
-            _meta_rows = [p for p in posts_by_campaign[c_id] if p.source == Source.META_ADS]
+        # `meta_ads_top_up_map: {<post id>: [ad-name needle, ...]}` does the same for several
+        # posts: each post is topped up from only the Meta rows whose ad name contains one of
+        # its needles (case-insensitive); the matched rows are folded in, not shown separately.
+        # Meta rows matching no needle stay as their own rows.
+        _topup_jobs = []
+        if c.get("meta_ads_top_up"):
+            _topup_jobs.append((c.get("meta_ads_top_up"), None))
+        for _tid, _needles in (c.get("meta_ads_top_up_map") or {}).items():
+            _topup_jobs.append((_tid, [str(n).lower() for n in (_needles or [])]))
+        for _topup_id, _needles in _topup_jobs:
+            _meta_rows = [p for p in posts_by_campaign[c_id] if p.source == Source.META_ADS
+                          and (_needles is None
+                               or any(n in str(p.post_title or "").lower() for n in _needles))]
             _tgt = next((p for p in posts_by_campaign[c_id]
                          if str(p.post_id_native) == str(_topup_id)
                          and p.source != Source.META_ADS), None)
             if _meta_rows and _tgt is not None:
+                _fold = {id(r) for r in _meta_rows}
                 posts_by_campaign[c_id] = [p for p in posts_by_campaign[c_id]
-                                           if p.source != Source.META_ADS]
+                                           if id(p) not in _fold]
                 def _msum(attr):
                     return sum(getattr(r, attr) or 0 for r in _meta_rows)
                 _d_spend = _msum("ad_spend") - (_tgt.ad_spend or 0)
