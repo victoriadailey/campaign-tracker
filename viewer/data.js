@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-21T20:10:09Z";
+window.LAST_REFRESHED = "2026-12-21T20:14:44Z";
 
 
 
@@ -6810,7 +6810,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-21T20:10:08Z",
+    "lastUpdatedMs": "2026-12-21T20:14:42Z",
     "lastUpdatedExports": "2026-12-21T17:32:40Z"
   },
   {
@@ -27582,21 +27582,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "spend": 624.62,
           "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
           "postedAt": "2026-10-09T13:30:00"
-        },
-        {
-          "title": "Is Cheryl Reeve the greatest to ever do it?",
-          "platform": "YouTube Shorts",
-          "accountName": "Front Office Sports",
-          "distKind": "organic+boosted",
-          "impr": 147416,
-          "paidImpr": 146398,
-          "orgImpr": 1018,
-          "views": 660163,
-          "eng": 5243,
-          "er": 3.56,
-          "spend": 624.62,
-          "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
-          "postedAt": "2026-10-09T12:30:00"
         },
         {
           "title": "Minnesota Lynx head coach Cheryl Reeve just won her fifth State Street Investment Management SPY WNBA Coach of the Year ",
@@ -51479,30 +51464,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
       "postedAt": "2026-10-09T13:30:00",
-      "epId": "coach_of_the_year"
-    },
-    {
-      "title": "Is Cheryl Reeve the greatest to ever do it?",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic+boosted",
-      "impr": 147416,
-      "paidImpr": 146398,
-      "orgImpr": 1018,
-      "views": 660163,
-      "reach": 0,
-      "eng": 5243,
-      "er": 3.56,
-      "spend": 624.62,
-      "watchTimeMin": 63578.7,
-      "clicks": null,
-      "ctr": 0.01,
-      "cpc": 599.18,
-      "cpm": 4.27,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
-      "postedAt": "2026-10-09T12:30:00",
       "epId": "coach_of_the_year"
     },
     {
