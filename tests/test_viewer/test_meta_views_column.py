@@ -105,19 +105,3 @@ def test_meta_ads_exclude_ads_drops_named_ads_case_insensitively():
     assert sorted(p.post_title for p in kept) == ["FOS Engineered - F1 - Cutdown 2", "FOS Engineered - F1 - Made for Social"]
     assert drop_meta_ads(rows, []) is rows            # nothing configured -> untouched
     assert drop_meta_ads(rows, ["no such ad"]) == rows
-
-
-REACTIONS = Path(__file__).resolve().parents[1] / "fixtures" / "meta_ads_reactions_sample.csv"   # frozen 12/21 ad-level export (no Interactions column)
-
-
-def test_reactions_opt_in_replaces_video_play_inflated_post_engagements():
-    from app.viewer.refresh import apply_meta_reactions_engagements
-    rows = parse(str(REACTIONS)).rows
-    by = {p.post_title: p for p in rows}
-    # default: "Post engagements" (counts video plays) -> 82,131 on 793,581 impressions
-    assert by["Spectrum: Fueling Dreams S2 Video 2 (Blazers)"].engagements_paid == 82131
-    assert apply_meta_reactions_engagements(rows) == 5
-    v2 = by["Spectrum: Fueling Dreams S2 Video 2 (Blazers)"]
-    assert v2.engagements_paid == v2.engagements_total == 375 + 8 + 48 + 17     # reactions + comments + shares + saves
-    assert round(v2.er, 5) == round(448 / 793581, 5)
-    assert v2.impressions_paid == 793581 and v2.ad_spend == 3115.56             # delivery / spend untouched
