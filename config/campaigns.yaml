@@ -2276,33 +2276,33 @@ campaigns:
     # common aliases). "AudienceLift" is an impressions channel (web player);
     # its audio listens are folded into the Megaphone listens count.
     channel_targets:
-      # Dec 21 reallocation: with 10 days left, goals reset to each channel's
-      # realistic 12/31 finish so the plan paces green across the board instead of
-      # overperforming on a few and missing others — contracted total held at
-      # 14,346,300 (net-neutral). Moves: LinkedIn 250k→35k (abandoned, ~24k
-      # delivered) and Spotify/Overcast 2.2M→1.85M (Spotify budget caps ~646k at
-      # its true ~$8 CPM) freed ~565k; AudienceLift 5.0M→5.4M (controllable,
-      # overdelivering on Preferred Apps), Threads&FB 900k→1.0M, IG 25k→37k,
-      # Discovery 50k→62k, Megaphone 177,440→190k, Audio 200k→210k, Baker 50k→45k
-      # absorb it; X is the balancer at 5,467,300 (≈ unchanged — stale data
-      # understates it and the boosted PM posts are the swing to goal).
-      - { group: impressions, label: "X",             impression_goal: 5_467_300 }
-      - { group: impressions, label: "AudienceLift",  impression_goal: 5_400_000 }  # Preferred Apps + Web Player
-      - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 1_850_000 }
-      - { group: impressions, label: "LinkedIn",      impression_goal: 35_000 }
-      - { group: impressions, label: "Threads & Facebook", impression_goal: 1_000_000 }
-      - { group: impressions, label: "Baker & Dan",   impression_goal: 45_000 }
+      # Dec 21 reallocation (v2, post-social refresh): a LinkedIn post went viral
+      # (527,960 impr vs the 35k set hours earlier) and X caught up to 4.0M once
+      # Erin refreshed social. Campaign is now ~78% delivered at 68% elapsed —
+      # ahead. Goals reset to each channel's projected 12/31 finish, scaled so they
+      # sum to the contracted 14,346,300 and every channel paces uniformly to a
+      # slight over-finish. Because LinkedIn backfilled ~500k, the other channels
+      # no longer need to stretch — AudienceLift eases 5.4M→4.98M (less spend
+      # needed), Paid 1.85M→1.76M, Audio 210k→198k, Megaphone 190k→182k, .com
+      # 50k→48k. LinkedIn 35k→517k, Threads&FB→1.054M, IG→38k, Discovery→59k.
+      # X is the balancer at 5,466,300. Sum = 14,346,300.
+      - { group: impressions, label: "X",             impression_goal: 5_466_300 }
+      - { group: impressions, label: "AudienceLift",  impression_goal: 4_980_000 }  # Preferred Apps + Web Player
+      - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 1_760_000 }
+      - { group: impressions, label: "LinkedIn",      impression_goal: 517_000 }
+      - { group: impressions, label: "Threads & Facebook", impression_goal: 1_054_000 }
+      - { group: impressions, label: "Baker & Dan",   impression_goal: 44_000 }
       # .com homepage is a per-day placement (~2k/day, starting Fri Dec 4), not per-post.
-      - { group: impressions, label: ".com homepage", impression_goal: 50_000 }
-      - { group: impressions, label: "IG Stories",    impression_goal: 37_000 }
-      - { group: impressions, label: "Spotify Discovery Events", impression_goal: 62_000 }
+      - { group: impressions, label: ".com homepage", impression_goal: 48_000 }
+      - { group: impressions, label: "IG Stories",    impression_goal: 38_000 }
+      - { group: impressions, label: "Spotify Discovery Events", impression_goal: 59_000 }
       # The Listens section rolls up into ONE display card via `card`:
       #   Megaphone = Megaphone Listens + Back Catalog (goal 177,440)
       # Megaphone's per-episode listens now INCLUDE the AudienceLift audio plays
       # AND the paid :30-spot promo plays (the DAI report folds them all in), so
       # neither is a separate listens bucket anymore. App listens are tracked
       # elsewhere (too small to move the needle) and dropped from this section.
-      - { group: listens, label: "Megaphone Listens",  impression_goal: 190_000,  card: "Megaphone" }
+      - { group: listens, label: "Megaphone Listens",  impression_goal: 182_000,  card: "Megaphone" }
       # Back-catalog listens (pre-flight episodes still carrying the DAI read).
       # Tracked separately with no contracted goal — it still counts toward the
       # overall 14.3M total, but is excluded from the Megaphone card's % to goal
@@ -2311,7 +2311,7 @@ campaigns:
       # Audio ads served *within* the show (DAI reads/spots). Shown on its own
       # Audio tile; given a 300k goal on Dec 8 so it scores as part of the plan
       # (its impressions still count toward the blended 14.3M total).
-      - { group: impressions, label: "In-Show Audio Ads", impression_goal: 210_000, kpi: "audio" }
+      - { group: impressions, label: "In-Show Audio Ads", impression_goal: 198_000, kpi: "audio" }
     # Client-reporting rollup — the AM's "Performance Summary" table. Groups the
     # channel_targets above into the 5 placement rows the client sees, so the
     # report is read-ready each week straight off live data. `channels` are the
