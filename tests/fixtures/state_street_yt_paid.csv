@@ -1,18 +1,14 @@
 FOS Reporting
-"September 1, 2026 - December 18, 2026"
+"May 1, 2026 - December 21, 2026"
 Campaign,Currency code,Budget,Campaign status,Campaign type,TrueView avg. CPV,TrueView views,Avg. CPM,Impr.,Cost,Engagements
-SSIM From Here to There Nneka Cutdown 2 (Shorts),USD,0,Ended,Video,0.185,"3,368",3.84,"162,142",622.59,"7,466"
-SSIM From Here to There Sandy Full Ep (in-feed),USD,0,Eligible,Video,0.256,"22,163",0.93,"6,078,430",5679.52,"35,475"
-State Street: Coach of the Year (Shorts),USD,0,Paused,Video,0.111,"21,646",3.58,"668,818",2396.74,"45,134"
-SSIM From Here to There Sandy Cutdown 1 (Shorts),USD,0,Ended,Video,0.256,"2,442",4.27,"146,418",624.69,"5,104"
-SSIM The Come Up - Chiney Ogwumike (shorts),USD,0,Ended,Video,0.151,"10,667",4.58,"351,843",1609.92,"28,581"
-SSIM From Here to There Sandy Full Ep (pre-roll),USD,0,Eligible,Video,0.019,"53,247",10.24,"100,551",1030.09,"71,113"
-SSIM The Come Up - Erica Wheeler (shorts),USD,0,Ended,Video,0.136,"11,843",4.59,"351,167",1610.24,"28,450"
-SSIM From Here to There Sandy Cutdown 2 (Shorts),USD,0,Eligible,Video,0.153,"3,215",4.86,"101,311",492.67,"6,091"
-SSIM The Come Up Olivia Miles (Shorts),USD,0,Ended,Video,0.075,"21,313",3.53,"455,671",1607.61,"61,683"
-SSIM From Here to There Nneka Full Ep (in-feed),USD,0,Ended,Video,0.222,"32,132",0.72,"9,873,782",7143.73,"53,763"
-SSIM: Event - Video 2 (shorts),USD,0,Ended,Video,0,0,0,0,0.00,0
-SSIM: Event - Video 3 (shorts),USD,0,Ended,Video,0,0,0,0,0.00,0
-SSIM From Here to There Nneka Cutdown 1 (Shorts),USD,0,Ended,Video,0.200,"3,125",3.86,"161,847",624.43,"6,293"
 SSIM From Here to There Nneka Full Ep (pre-roll),USD,0,Ended,Video,0.019,"61,517",9.08,"128,615",1167.22,"87,318"
-SSIM Event: Nneka Ogwumike - Video 1 (Shorts),USD,0,Ended,Video,0,0,0,0,0.00,0
+SSIM From Here to There Nneka Full Ep (in-feed),USD,0,Ended,Video,0.222,"32,132",0.72,"9,873,782",7143.73,"53,763"
+SSIM The Come Up Olivia Miles (Shorts),USD,0,Ended,Video,0.075,"21,313",3.53,"455,671",1607.61,"61,683"
+SSIM From Here to There Nneka Cutdown 1 (Shorts),USD,0,Ended,Video,0.200,"3,125",3.86,"161,847",624.43,"6,293"
+SSIM From Here to There Nneka Cutdown 2 (Shorts),USD,0,Ended,Video,0.185,"3,368",3.84,"162,142",622.59,"7,466"
+SSIM The Come Up - Erica Wheeler (shorts),USD,0,Ended,Video,0.136,"11,843",4.59,"351,167",1610.24,"28,450"
+SSIM The Come Up - Chiney Ogwumike (shorts),USD,0,Ended,Video,0.151,"10,667",4.58,"351,843",1609.92,"28,581"
+SSIM From Here to There Sandy Full Ep (in-feed),USD,0,Eligible,Video,0.261,"30,039",0.92,"8,505,957",7851.75,"48,038"
+SSIM From Here to There Sandy Full Ep (pre-roll),USD,0,Eligible,Video,0.019,"75,060",10.23,"139,285",1424.79,"98,994"
+SSIM From Here to There Sandy Cutdown 1 (Shorts),USD,0,Ended,Video,0.256,"2,441",4.27,"146,398",624.62,"5,103"
+SSIM From Here to There Sandy Cutdown 2 (Shorts),USD,0,Ended,Video,0.153,"4,066",4.70,"132,766",623.68,"7,779"
