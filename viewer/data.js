@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-21T20:21:40Z";
+window.LAST_REFRESHED = "2026-12-21T21:37:24Z";
 
 
 
@@ -6810,7 +6810,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-21T20:21:39Z",
+    "lastUpdatedMs": "2026-12-21T21:37:23Z",
     "lastUpdatedExports": "2026-12-21T17:32:40Z"
   },
   {
@@ -7270,7 +7270,7 @@ window.CAMPAIGNS = [
     "er": 0.37,
     "cpm": 3.56,
     "episodes": 2,
-    "posts": 34,
+    "posts": 33,
     "blurb": "Stifel x FOS Tonight native social coverage \u2014 FOST Coverage plus Correspondent-led Social",
     "views": 673354,
     "goalMetric": "impressions",
@@ -7283,34 +7283,18 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 667922,
-        "eng": 2584,
-        "er": 0.39,
-        "cpm": 3.6,
+        "impressions": 717678,
+        "eng": 2614,
+        "er": 0.36,
+        "cpm": 3.56,
         "color": "#E4405F",
-        "delta": -88.3,
+        "delta": -89.0,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 113088,
-        "views": 611029
-      },
-      {
-        "name": "Facebook",
-        "italic": "book",
-        "impressions": 50629,
-        "eng": 42,
-        "er": 0.08,
-        "cpm": 3.05,
-        "color": "#1877F2",
-        "delta": -94.6,
-        "bench": {
-          "er": 1.53,
-          "cpm": 4.8
-        },
-        "organicImpressions": 873,
-        "views": 50365
+        "views": 660521
       },
       {
         "name": "X",
@@ -7361,6 +7345,22 @@ window.CAMPAIGNS = [
         "views": 1377
       },
       {
+        "name": "Facebook",
+        "italic": "book",
+        "impressions": 873,
+        "eng": 12,
+        "er": 1.37,
+        "cpm": 0.0,
+        "color": "#1877F2",
+        "delta": -10.2,
+        "bench": {
+          "er": 1.53,
+          "cpm": 4.8
+        },
+        "organicImpressions": 873,
+        "views": 873
+      },
+      {
         "name": "TikTok",
         "italic": "Tok",
         "impressions": 869,
@@ -7379,24 +7379,8 @@ window.CAMPAIGNS = [
     ],
     "topPosts": [
       {
-        "id": "1673470464274047",
-        "rank": 1,
-        "partner": "Stifel",
-        "platform": "Facebook",
-        "format": "Feed video",
-        "quote": "Mikaela Shiffrin shares her thoughts with FOS\u2019s Olivia Arciniega on the financial future of women\u2019s\u2026",
-        "er": 6.03,
-        "eng": 30,
-        "reach": 49756,
-        "organic": 0,
-        "metric": "er",
-        "insight": "",
-        "url": "https://www.facebook.com/1673470464274047/",
-        "postedAt": "2026-12-18T15:56:00"
-      },
-      {
         "id": "4004237387415204868",
-        "rank": 2,
+        "rank": 1,
         "partner": "Stifel",
         "platform": "Instagram",
         "format": "Reels/Shorts",
@@ -7412,7 +7396,7 @@ window.CAMPAIGNS = [
       },
       {
         "id": "4055073963547742625",
-        "rank": 3,
+        "rank": 2,
         "partner": "Stifel",
         "platform": "Instagram",
         "format": "Reels/Shorts",
@@ -7425,33 +7409,10 @@ window.CAMPAIGNS = [
         "insight": "",
         "url": "https://www.instagram.com/p/DhGhEj_MtGh/",
         "postedAt": "2026-12-18T13:38:00"
-      },
-      {
-        "id": "4053539950755946421",
-        "rank": 4,
-        "partner": "Stifel",
-        "platform": "Instagram",
-        "format": "Reels/Shorts",
-        "quote": "Mikaela Shiffrin shares her thoughts with FOS\u2019s Olivia Arciniega on the financial future of women\u2019s\u2026",
-        "er": 2.78,
-        "eng": 39,
-        "reach": 1404,
-        "organic": 86,
-        "metric": "er",
-        "insight": "",
-        "url": "https://www.instagram.com/p/DhBERvPqZ-1/",
-        "postedAt": "2026-12-16T10:53:00"
       }
     ],
     "topPostsOrganic": [],
     "callouts": [
-      {
-        "tag": "WIN",
-        "kind": "pos",
-        "headline": "Facebook post at 6.0% ER \u2014 3.9\u00d7 the benchmark.",
-        "body": "\"Mikaela Shiffrin shares her thoughts with FOS\u2019s Olivia Arciniega on the financia\u2026\" \u2014 50K reach, 30 engagements (0% organic). Strongest single asset on the campaign and well clear of the Facebook benchmark. Feature it in the partner update.",
-        "meta": "Stifel \u00b7 Facebook"
-      },
       {
         "tag": "WATCH",
         "kind": "warn",
@@ -9615,8 +9576,8 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 47783996,
-    "eng": 1244616,
+    "impressions": 47833752,
+    "eng": 1244646,
     "er": 2.6,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -9626,7 +9587,7 @@ window.CHANNELS = [
       "cpm": 5.1
     },
     "organicImpressions": 576207,
-    "views": 43522344
+    "views": 43571836
   },
   {
     "name": "X",
@@ -9647,8 +9608,8 @@ window.CHANNELS = [
   {
     "name": "Facebook",
     "italic": "book",
-    "impressions": 11914338,
-    "eng": 33593,
+    "impressions": 11864582,
+    "eng": 33563,
     "er": 0.28,
     "cpm": 3.71,
     "color": "#1877F2",
@@ -9658,7 +9619,7 @@ window.CHANNELS = [
       "cpm": 4.8
     },
     "organicImpressions": 10395,
-    "views": 6452409
+    "views": 6402917
   },
   {
     "name": "LinkedIn",
@@ -28378,32 +28339,17 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 598900,
-          "paidImpr": 554834,
+          "impr": 648656,
+          "paidImpr": 604590,
           "orgImpr": 44066,
-          "views": 542007,
-          "eng": 1061,
-          "paidEng": 96,
+          "views": 591499,
+          "eng": 1091,
+          "paidEng": 126,
           "orgEng": 922,
-          "er": 0.18,
-          "cpm": 3.6,
-          "spend": 1999.79,
+          "er": 0.17,
+          "cpm": 3.56,
+          "spend": 2151.79,
           "posts": 7
-        },
-        {
-          "name": "Facebook",
-          "distKind": "organic+boosted",
-          "impr": 50629,
-          "paidImpr": 49756,
-          "orgImpr": 873,
-          "views": 50365,
-          "eng": 42,
-          "paidEng": 30,
-          "orgEng": 12,
-          "er": 0.08,
-          "cpm": 3.05,
-          "spend": 152.0,
-          "posts": 5
         },
         {
           "name": "X",
@@ -28449,6 +28395,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 0.0,
           "spend": 0.0,
           "posts": 3
+        },
+        {
+          "name": "Facebook",
+          "distKind": "organic",
+          "impr": 873,
+          "paidImpr": 0,
+          "orgImpr": 873,
+          "views": 873,
+          "eng": 12,
+          "paidEng": 0,
+          "orgEng": 12,
+          "er": 1.37,
+          "cpm": 0.0,
+          "spend": 0.0,
+          "posts": 4
         },
         {
           "name": "TikTok",
@@ -28862,13 +28823,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "Instagram",
           "accountName": "Front Office Sports Tonight",
           "distKind": "organic+boosted",
-          "impr": 1436,
-          "paidImpr": 235,
+          "impr": 51192,
+          "paidImpr": 49991,
           "orgImpr": 1201,
-          "views": 1404,
-          "eng": 39,
-          "er": 2.72,
-          "spend": 0,
+          "views": 50896,
+          "eng": 69,
+          "er": 0.13,
+          "spend": 152.0,
           "url": "https://www.instagram.com/p/DhBERvPqZ-1/",
           "postedAt": "2026-12-16T10:53:00"
         },
@@ -28901,31 +28862,9 @@ window.EPISODES_BY_CAMPAIGN = {
           "spend": 0,
           "url": "https://twitter.com/FOSTonight/status/2133246470585253990",
           "postedAt": "2026-12-16T11:02:00"
-        },
-        {
-          "title": "Mikaela Shiffrin shares her thoughts with FOS\u2019s Olivia Arciniega on the financial future of women\u2019s skiing.",
-          "platform": "Facebook",
-          "accountName": "Front Office Sports",
-          "distKind": "paid",
-          "impr": 49756,
-          "paidImpr": 49756,
-          "orgImpr": 0,
-          "views": 49492,
-          "eng": 30,
-          "er": 0.06,
-          "spend": 152.0,
-          "url": "https://www.facebook.com/1673470464274047/",
-          "postedAt": "2026-12-18T15:56:00"
         }
       ],
       "topPosts": [
-        {
-          "quote": "Mikaela Shiffrin shares her thoughts with FOS\u2019s Olivia Arciniega on the financial future o",
-          "platform": "Facebook",
-          "er": 6.03,
-          "reach": 49756,
-          "url": "https://www.facebook.com/1673470464274047/"
-        },
         {
           "quote": "Lindsey Vonn shares the incredible news that she is back on the Stifel US Ski Team\u2019s World",
           "platform": "Instagram",
@@ -53776,19 +53715,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports Tonight",
       "distKind": "organic+boosted",
-      "impr": 1436,
-      "paidImpr": 235,
+      "impr": 51192,
+      "paidImpr": 49991,
       "orgImpr": 1201,
-      "views": 1404,
+      "views": 50896,
       "reach": 953,
-      "eng": 39,
-      "er": 2.72,
-      "spend": 0,
+      "eng": 69,
+      "er": 0.13,
+      "spend": 152.0,
       "watchTimeMin": null,
-      "clicks": null,
+      "clicks": 0,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 0.0,
+      "cpm": 3.04,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DhBERvPqZ-1/",
@@ -53841,30 +53780,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://twitter.com/FOSTonight/status/2133246470585253990",
       "postedAt": "2026-12-16T11:02:00",
-      "epId": "fost_coverage"
-    },
-    {
-      "title": "Mikaela Shiffrin shares her thoughts with FOS\u2019s Olivia Arciniega on the financial future of women\u2019s skiing.",
-      "platform": "Facebook",
-      "accountName": "Front Office Sports",
-      "distKind": "paid",
-      "impr": 49756,
-      "paidImpr": 49756,
-      "orgImpr": 0,
-      "views": 49492,
-      "reach": 0,
-      "eng": 30,
-      "er": 0.06,
-      "spend": 152.0,
-      "watchTimeMin": null,
-      "clicks": 0,
-      "ctr": 0.37,
-      "cpc": 0.84,
-      "cpm": 3.07,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.facebook.com/1673470464274047/",
-      "postedAt": "2026-12-18T15:56:00",
       "epId": "fost_coverage"
     },
     {
@@ -60304,7 +60219,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 21.9,
     "lastModified": "2026-12-21",
     "exists": true,
-    "postsContributed": 34
+    "postsContributed": 33
   },
   {
     "campaignId": "stifel_fostonight",
