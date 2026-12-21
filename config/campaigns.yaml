@@ -2211,9 +2211,11 @@ campaigns:
         title: "Correspondent-led Social"
         date: "Dec 2026"
         # Posts are tagged to this Measure group (CSV exports carry the group NAME);
-        # "Birds of Prey" (the 12/18 launch video) is the keyword fallback.
+        # "Birds of Prey" (the 12/18 launch video) and "craziest expense" (12/20
+        # pro-skiing-expenses video, still tagged to the FOS Tonight group) are
+        # keyword fallbacks.
         group_names: ["Stifel - Correspondent-led"]
-        match: ["Birds of Prey", "Correspondent-led"]
+        match: ["Birds of Prey", "craziest expense", "Correspondent-led"]
         exclude: []
         impression_goal: 2000000
         budget_goal: 2000
