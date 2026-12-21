@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-21T15:16:51Z";
+window.LAST_REFRESHED = "2026-12-21T15:23:40Z";
 
 
 
@@ -6867,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-21T15:16:49Z",
+    "lastUpdatedMs": "2026-12-21T15:23:38Z",
     "lastUpdatedExports": "2026-12-18T16:46:09Z"
   },
   {
@@ -7764,7 +7764,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 4015711,
-          "goal": 5443860
+          "goal": 5467300
         }
       },
       {
@@ -7778,7 +7778,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 3636529,
-          "goal": 5000000
+          "goal": 5400000
         }
       },
       {
@@ -7792,7 +7792,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 1561753,
-          "goal": 2200000
+          "goal": 1850000
         }
       },
       {
@@ -7806,7 +7806,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 527960,
-          "goal": 250000
+          "goal": 35000
         }
       },
       {
@@ -7820,7 +7820,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 982147,
-          "goal": 900000
+          "goal": 1000000
         }
       },
       {
@@ -7834,7 +7834,7 @@ window.CAMPAIGNS = [
         "staleDays": 14,
         "impressions": {
           "delivered": 34691,
-          "goal": 50000
+          "goal": 45000
         }
       },
       {
@@ -7862,7 +7862,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 34421,
-          "goal": 25000
+          "goal": 37000
         }
       },
       {
@@ -7876,7 +7876,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 51867,
-          "goal": 50000
+          "goal": 62000
         }
       },
       {
@@ -7890,7 +7890,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 143315,
-          "goal": 177440
+          "goal": 190000
         }
       },
       {
@@ -7918,7 +7918,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 153260,
-          "goal": 200000
+          "goal": 210000
         }
       }
     ],
