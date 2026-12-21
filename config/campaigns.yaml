@@ -1893,6 +1893,10 @@ campaigns:
       "Olivia Miles": sVQtENkIWko         # The Come Up 10/14 Short
       "Erica Wheeler": aHspbIlCADk        # The Come Up 12/2 Short
       "Chiney Ogwumike": lJktEZl5DuQ      # The Come Up 12/3 Short
+      # Unpinned, Sandy's Cutdown 1 ad was paired onto Cheryl Reeve's Short, replacing
+      # Reeve's own 668,818 impr / $2,396.73 with 146,398 / $624.62.
+      "Sandy Cutdown 1": 0wnIEKLyES0      # 12/10 Short
+      "Sandy Cutdown 2": sCtrBfC2bZo      # 12/11 Short
     # Measure's in-feed view count for each full episode includes that episode's own
     # pre-roll plays — take each pre-roll off ITS video (not pooled off the biggest row).
     yt_preroll_pairings:
