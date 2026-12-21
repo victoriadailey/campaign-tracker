@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-21T16:03:18Z";
+window.LAST_REFRESHED = "2026-12-21T16:17:01Z";
 
 
 
@@ -6867,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-21T16:03:16Z",
+    "lastUpdatedMs": "2026-12-21T16:16:59Z",
     "lastUpdatedExports": "2026-12-18T16:46:09Z"
   },
   {
@@ -8368,25 +8368,25 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 3416820,
+      "delivered": 4136878,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 15768.97,
+      "delivered": 19522.97,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "X",
-    "er": 2.78,
-    "cpm": 4.64,
+    "er": 2.33,
+    "cpm": 4.74,
     "episodes": 0,
     "posts": 7,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
-    "views": 2934977,
+    "views": 3717972,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 95076,
+    "engagements": 96248,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8408,10 +8408,26 @@ window.CAMPAIGNS = [
         "views": 1207750
       },
       {
+        "name": "Instagram",
+        "italic": "gram",
+        "impressions": 1273988,
+        "eng": 9019,
+        "er": 0.71,
+        "cpm": 5.6,
+        "color": "#E4405F",
+        "delta": -78.6,
+        "bench": {
+          "er": 3.31,
+          "cpm": 5.1
+        },
+        "organicImpressions": 8428,
+        "views": 537218
+      },
+      {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1247157,
-        "eng": 76432,
+        "impressions": 1247234,
+        "eng": 76431,
         "er": 6.13,
         "cpm": 4.51,
         "color": "#FF0033",
@@ -8420,24 +8436,8 @@ window.CAMPAIGNS = [
           "er": 20.0,
           "cpm": 3.25
         },
-        "organicImpressions": 1271,
-        "views": 1355164
-      },
-      {
-        "name": "Instagram",
-        "italic": "gram",
-        "impressions": 554007,
-        "eng": 7846,
-        "er": 1.42,
-        "cpm": 6.1,
-        "color": "#E4405F",
-        "delta": -57.2,
-        "bench": {
-          "er": 3.31,
-          "cpm": 5.1
-        },
-        "organicImpressions": 8422,
-        "views": 372063
+        "organicImpressions": 1348,
+        "views": 1973004
       }
     ],
     "topPosts": [
@@ -8448,9 +8448,9 @@ window.CAMPAIGNS = [
         "platform": "Instagram",
         "format": "Feed video",
         "quote": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how\u2026",
-        "er": 52.63,
-        "eng": 137,
-        "reach": 26033,
+        "er": 50.5,
+        "eng": 752,
+        "reach": 148919,
         "organic": 0,
         "metric": "er",
         "insight": "",
@@ -8464,9 +8464,9 @@ window.CAMPAIGNS = [
         "platform": "Instagram",
         "format": "Feed video",
         "quote": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how\u2026",
-        "er": 4.9,
-        "eng": 89,
-        "reach": 181803,
+        "er": 4.6,
+        "eng": 337,
+        "reach": 732780,
         "organic": 0,
         "metric": "er",
         "insight": "",
@@ -8480,9 +8480,9 @@ window.CAMPAIGNS = [
         "platform": "Instagram",
         "format": "Reels/Shorts",
         "quote": "We take a look inside one of the most popular vintage sports apparel shops @mr.throwback in NYC,\u2026",
-        "er": 2.24,
-        "eng": 7620,
-        "reach": 340816,
+        "er": 2.06,
+        "eng": 7930,
+        "reach": 384248,
         "organic": 2,
         "metric": "er",
         "insight": "",
@@ -8495,15 +8495,15 @@ window.CAMPAIGNS = [
       {
         "tag": "WIN",
         "kind": "pos",
-        "headline": "Instagram post at 52.6% ER \u2014 15.9\u00d7 the benchmark.",
-        "body": "\"Running a dedicated women\u2019s sports bar takes more than just putting games on a s\u2026\" \u2014 26K reach, 137 engagements (0% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
+        "headline": "Instagram post at 50.5% ER \u2014 15.3\u00d7 the benchmark.",
+        "body": "\"Running a dedicated women\u2019s sports bar takes more than just putting games on a s\u2026\" \u2014 149K reach, 752 engagements (0% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
         "meta": "Spectrum \u00b7 Instagram"
       },
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 42% of goal (4.7M of 11.4M) with 10 days left.",
-        "body": "At the current rate the campaign will fall ~6.7M impressions short of the 11.4M goal. Need to deliver 798K impr/day (6.1\u00d7 the current 132K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 50% of goal (5.7M of 11.4M) with 10 days left.",
+        "body": "At the current rate the campaign will fall ~5.7M impressions short of the 11.4M goal. Need to deliver 726K impr/day (4.6\u00d7 the current 159K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Spectrum \u00b7 Pacing"
       }
     ],
@@ -8514,7 +8514,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-18T17:09:44Z"
+    "lastUpdatedExports": "2026-12-21T16:16:20Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9359,9 +9359,9 @@ window.TOP_POSTS = [
     "platform": "Instagram",
     "format": "Feed video",
     "quote": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how\u2026",
-    "er": 52.63,
-    "eng": 137,
-    "reach": 26033,
+    "er": 50.5,
+    "eng": 752,
+    "reach": 148919,
     "organic": 0,
     "metric": "er",
     "insight": "",
@@ -9488,9 +9488,9 @@ window.HERO_POST = {
   "format": "0% organic feed video",
   "quote": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how\u2026",
   "attribution": "Spectrum \u2014 top performer",
-  "er": "52.63%",
-  "eng": "137",
-  "reach": "26,033",
+  "er": "50.50%",
+  "eng": "752",
+  "reach": "148,919",
   "organic": "0%"
 };
 
@@ -9585,8 +9585,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 164508798,
-    "eng": 4662347,
+    "impressions": 164508875,
+    "eng": 4662346,
     "er": 2.83,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9595,8 +9595,8 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 90072,
-    "views": 34096862
+    "organicImpressions": 90149,
+    "views": 34714702
   },
   {
     "name": "TikTok",
@@ -9617,18 +9617,18 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 46144278,
-    "eng": 1280410,
-    "er": 2.77,
+    "impressions": 46864259,
+    "eng": 1281583,
+    "er": 2.73,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -16.3,
+    "delta": -17.5,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
-    "organicImpressions": 503765,
-    "views": 42398446
+    "organicImpressions": 503771,
+    "views": 42563601
   },
   {
     "name": "X",
@@ -9742,20 +9742,20 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 42% of goal (4.7M of 11.4M) with 10 days left.",
-    "body": "At the current rate the campaign will fall ~6.7M impressions short of the 11.4M goal. Need to deliver 798K impr/day (6.1\u00d7 the current 132K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
-    "meta": "Spectrum \u00b7 Pacing",
-    "campaignId": "spectrum_fueling_dreams",
-    "campaignPartner": "Spectrum"
-  },
-  {
-    "tag": "WATCH",
-    "kind": "warn",
     "headline": "On pace for 47% of goal (4.0M of 8.5M) with 10 days left.",
     "body": "At the current rate the campaign will fall ~4.5M impressions short of the 8.5M goal. Need to deliver 493K impr/day (11.2\u00d7 the current 44K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Heinz \u00b7 Pacing",
     "campaignId": "heinz_stadiumeats",
     "campaignPartner": "Heinz"
+  },
+  {
+    "tag": "WATCH",
+    "kind": "warn",
+    "headline": "On pace for 50% of goal (5.7M of 11.4M) with 10 days left.",
+    "body": "At the current rate the campaign will fall ~5.7M impressions short of the 11.4M goal. Need to deliver 726K impr/day (4.6\u00d7 the current 159K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "meta": "Spectrum \u00b7 Pacing",
+    "campaignId": "spectrum_fueling_dreams",
+    "campaignPartner": "Spectrum"
   },
   {
     "tag": "WATCH",
@@ -9769,8 +9769,8 @@ window.SIGNALS = [
   {
     "tag": "WIN",
     "kind": "pos",
-    "headline": "Instagram post at 52.6% ER \u2014 15.9\u00d7 the benchmark.",
-    "body": "\"Running a dedicated women\u2019s sports bar takes more than just putting games on a s\u2026\" \u2014 26K reach, 137 engagements (0% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
+    "headline": "Instagram post at 50.5% ER \u2014 15.3\u00d7 the benchmark.",
+    "body": "\"Running a dedicated women\u2019s sports bar takes more than just putting games on a s\u2026\" \u2014 149K reach, 752 engagements (0% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
     "meta": "Spectrum \u00b7 Instagram",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
@@ -56374,15 +56374,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 859250,
+      "impr": 859327,
       "paidImpr": 857979,
-      "orgImpr": 1271,
-      "views": 1160610,
+      "orgImpr": 1348,
+      "views": 1160617,
       "reach": 0,
-      "eng": 45781,
+      "eng": 45780,
       "er": 5.33,
       "spend": 3699.64,
-      "watchTimeMin": 98077.0,
+      "watchTimeMin": 98077.4,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -56398,19 +56398,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 346171,
-      "paidImpr": 337749,
-      "orgImpr": 8422,
-      "views": 340816,
-      "reach": 224147,
-      "eng": 7620,
-      "er": 2.2,
-      "spend": 2406.0,
+      "impr": 392289,
+      "paidImpr": 383861,
+      "orgImpr": 8428,
+      "views": 384248,
+      "reach": 259657,
+      "eng": 7930,
+      "er": 2.02,
+      "spend": 2846.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": 0.06,
-      "cpc": 11.68,
-      "cpm": 7.12,
+      "ctr": 0.08,
+      "cpc": 9.49,
+      "cpm": 7.41,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLIAMwTtmA/",
@@ -56422,19 +56422,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 181803,
-      "paidImpr": 181803,
+      "impr": 732780,
+      "paidImpr": 732780,
       "orgImpr": 0,
-      "views": 16391,
-      "reach": 162817,
-      "eng": 89,
+      "views": 75293,
+      "reach": 632164,
+      "eng": 337,
       "er": 0.05,
-      "spend": 697.0,
+      "spend": 2882.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": 0.03,
-      "cpc": 11.43,
-      "cpm": 3.83,
+      "ctr": 0.04,
+      "cpc": 10.29,
+      "cpm": 3.93,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dg8dapWgouz/",
@@ -56449,12 +56449,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 387907,
       "paidImpr": 387907,
       "orgImpr": 0,
-      "views": 194554,
+      "views": 812387,
       "reach": 0,
       "eng": 30651,
       "er": 7.9,
       "spend": 1919.29,
-      "watchTimeMin": 15553.0,
+      "watchTimeMin": 91809.5,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -56470,19 +56470,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 26033,
-      "paidImpr": 26033,
+      "impr": 148919,
+      "paidImpr": 148919,
       "orgImpr": 0,
-      "views": 14856,
-      "reach": 25244,
-      "eng": 137,
-      "er": 0.53,
-      "spend": 226.0,
+      "views": 77677,
+      "reach": 142762,
+      "eng": 752,
+      "er": 0.5,
+      "spend": 1355.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": 0.29,
-      "cpc": 3.01,
-      "cpm": 8.68,
+      "ctr": 0.22,
+      "cpc": 4.22,
+      "cpm": 9.1,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dg-4y4HALjj/",
@@ -60210,7 +60210,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "spectrum_fueling_dreams_ms.csv",
     "fileSizeKb": 6.7,
-    "lastModified": "2026-12-18",
+    "lastModified": "2026-12-21",
     "exists": true,
     "postsContributed": 6
   },
