@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-21T16:39:50Z";
+window.LAST_REFRESHED = "2026-12-21T17:05:12Z";
 
 
 
@@ -6867,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-21T16:39:48Z",
+    "lastUpdatedMs": "2026-12-21T17:05:10Z",
     "lastUpdatedExports": "2026-12-18T16:46:09Z"
   },
   {
@@ -9125,25 +9125,25 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 2156306,
+      "delivered": 2849215,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 25158.05,
+      "delivered": 28453.4,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
-    "topChannel": "YouTube",
-    "er": 33.76,
-    "cpm": 11.47,
+    "topChannel": "Instagram",
+    "er": 26.04,
+    "cpm": 10.0,
     "episodes": 1,
     "posts": 8,
     "blurb": "",
-    "views": 2156306,
+    "views": 2849215,
     "goalMetric": "views",
-    "totalImpressions": 2193017,
-    "engagements": 740343,
+    "totalImpressions": 2844981,
+    "engagements": 740931,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -9151,18 +9151,18 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 984535,
-        "eng": 1440,
-        "er": 0.15,
-        "cpm": 5.5,
+        "impressions": 1636499,
+        "eng": 2028,
+        "er": 0.12,
+        "cpm": 5.32,
         "color": "#E4405F",
-        "delta": -95.6,
+        "delta": -96.3,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 1032943
+        "views": 1725852
       },
       {
         "name": "YouTube Pre-roll",
@@ -9223,7 +9223,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 372039,
+          "delivered": 466618,
           "goal": 620000
         }
       },
@@ -9231,7 +9231,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Made for Social Video",
         "metric": "views",
         "impressions": {
-          "delivered": 375772,
+          "delivered": 472544,
           "goal": 575000
         },
         "posts": 2,
@@ -9256,13 +9256,13 @@ window.CAMPAIGNS = [
             "platform": "Instagram",
             "accountName": null,
             "distKind": "paid",
-            "impr": 244534,
-            "paidImpr": 244534,
+            "impr": 333898,
+            "paidImpr": 333898,
             "orgImpr": 0,
-            "views": 259242,
-            "eng": 1144,
-            "er": 0.47,
-            "spend": 1847.79,
+            "views": 356014,
+            "eng": 1539,
+            "er": 0.46,
+            "spend": 2554.33,
             "url": null,
             "postedAt": null
           }
@@ -9272,7 +9272,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Added Value Post",
         "metric": "impressions",
         "impressions": {
-          "delivered": 620825,
+          "delivered": 1098986,
           "goal": 1500000
         },
         "posts": 1,
@@ -9282,13 +9282,13 @@ window.CAMPAIGNS = [
             "platform": "Instagram",
             "accountName": null,
             "distKind": "paid",
-            "impr": 620825,
-            "paidImpr": 620825,
+            "impr": 1098986,
+            "paidImpr": 1098986,
             "orgImpr": 0,
-            "views": 639806,
-            "eng": 128,
+            "views": 1141364,
+            "eng": 210,
             "er": 0.02,
-            "spend": 2247.9,
+            "spend": 3967.03,
             "url": null,
             "postedAt": null
           }
@@ -9347,7 +9347,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-18T15:55:31Z"
+    "lastUpdatedExports": "2026-12-21T17:04:26Z"
   }
 ];
 
@@ -9617,18 +9617,18 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 46864259,
-    "eng": 1281583,
-    "er": 2.73,
+    "impressions": 47516223,
+    "eng": 1282171,
+    "er": 2.7,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -17.5,
+    "delta": -18.4,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
     "organicImpressions": 503771,
-    "views": 42563601
+    "views": 43256510
   },
   {
     "name": "X",
@@ -29813,11 +29813,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 1226485,
-        "views": 1140728,
-        "er": 12.25,
-        "eng": 705058,
-        "spend": 19882.17
+        "impr": 1310924,
+        "views": 1235307,
+        "er": 9.69,
+        "eng": 705169,
+        "spend": 20751.85
       },
       "perChannel": [
         {
@@ -29836,6 +29836,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "posts": 1
         },
         {
+          "name": "Instagram",
+          "distKind": "paid",
+          "impr": 203615,
+          "paidImpr": 203615,
+          "orgImpr": 0,
+          "views": 228474,
+          "eng": 279,
+          "paidEng": 279,
+          "orgEng": 0,
+          "er": 0.14,
+          "cpm": 10.77,
+          "spend": 2192.28,
+          "posts": 2
+        },
+        {
           "name": "YouTube Shorts",
           "distKind": "paid",
           "impr": 196242,
@@ -29848,21 +29863,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 19.6,
           "cpm": 11.45,
           "spend": 2247.07,
-          "posts": 2
-        },
-        {
-          "name": "Instagram",
-          "distKind": "paid",
-          "impr": 119176,
-          "paidImpr": 119176,
-          "orgImpr": 0,
-          "views": 133895,
-          "eng": 168,
-          "paidEng": 168,
-          "orgEng": 0,
-          "er": 0.14,
-          "cpm": 11.1,
-          "spend": 1322.6,
           "posts": 2
         }
       ],
@@ -29917,13 +29917,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "Instagram",
           "accountName": null,
           "distKind": "paid",
-          "impr": 101642,
-          "paidImpr": 101642,
+          "impr": 170613,
+          "paidImpr": 170613,
           "orgImpr": 0,
-          "views": 110906,
-          "eng": 147,
+          "views": 186675,
+          "eng": 241,
           "er": 0.14,
-          "spend": 1063.82,
+          "spend": 1764.5,
           "url": null,
           "postedAt": null
         },
@@ -29932,13 +29932,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "Instagram",
           "accountName": null,
           "distKind": "paid",
-          "impr": 17534,
-          "paidImpr": 17534,
+          "impr": 33002,
+          "paidImpr": 33002,
           "orgImpr": 0,
-          "views": 22989,
-          "eng": 21,
+          "views": 41799,
+          "eng": 38,
           "er": 0.12,
-          "spend": 258.78,
+          "spend": 427.78,
           "url": null,
           "postedAt": null
         }
@@ -57338,19 +57338,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 620825,
-      "paidImpr": 620825,
+      "impr": 1098986,
+      "paidImpr": 1098986,
       "orgImpr": 0,
-      "views": 639806,
-      "reach": 339760,
-      "eng": 128,
+      "views": 1141364,
+      "reach": 452634,
+      "eng": 210,
       "er": 0.02,
-      "spend": 2247.9,
+      "spend": 3967.03,
       "watchTimeMin": null,
-      "clicks": 372,
+      "clicks": 659,
       "ctr": 0.06,
-      "cpc": 6.04,
-      "cpm": 3.62,
+      "cpc": 6.02,
+      "cpm": 3.61,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -57362,19 +57362,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 244534,
-      "paidImpr": 244534,
+      "impr": 333898,
+      "paidImpr": 333898,
       "orgImpr": 0,
-      "views": 259242,
-      "reach": 202150,
-      "eng": 1144,
-      "er": 0.47,
-      "spend": 1847.79,
+      "views": 356014,
+      "reach": 268113,
+      "eng": 1539,
+      "er": 0.46,
+      "spend": 2554.33,
       "watchTimeMin": null,
-      "clicks": 93,
+      "clicks": 137,
       "ctr": 0.04,
-      "cpc": 19.87,
-      "cpm": 7.56,
+      "cpc": 18.64,
+      "cpm": 7.65,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -57386,19 +57386,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 101642,
-      "paidImpr": 101642,
+      "impr": 170613,
+      "paidImpr": 170613,
       "orgImpr": 0,
-      "views": 110906,
-      "reach": 92122,
-      "eng": 147,
+      "views": 186675,
+      "reach": 150083,
+      "eng": 241,
       "er": 0.14,
-      "spend": 1063.82,
+      "spend": 1764.5,
       "watchTimeMin": null,
-      "clicks": 45,
+      "clicks": 68,
       "ctr": 0.04,
-      "cpc": 23.64,
-      "cpm": 10.47,
+      "cpc": 25.95,
+      "cpm": 10.34,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -57410,19 +57410,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 17534,
-      "paidImpr": 17534,
+      "impr": 33002,
+      "paidImpr": 33002,
       "orgImpr": 0,
-      "views": 22989,
-      "reach": 16656,
-      "eng": 21,
+      "views": 41799,
+      "reach": 29267,
+      "eng": 38,
       "er": 0.12,
-      "spend": 258.78,
+      "spend": 427.78,
       "watchTimeMin": null,
-      "clicks": 7,
-      "ctr": 0.04,
-      "cpc": 36.97,
-      "cpm": 14.76,
+      "clicks": 9,
+      "ctr": 0.03,
+      "cpc": 47.53,
+      "cpm": 12.96,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -60297,8 +60297,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "meta_ads",
     "sourceLabel": "Meta Ads",
     "filename": "microsoft_fos_engineered_26_27_meta_ads.csv",
-    "fileSizeKb": 2.5,
-    "lastModified": "2026-12-18",
+    "fileSizeKb": 2.9,
+    "lastModified": "2026-12-21",
     "exists": true,
     "postsContributed": 4
   },
