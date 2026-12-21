@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-21T16:28:31Z";
+window.LAST_REFRESHED = "2026-12-21T16:39:50Z";
 
 
 
@@ -6867,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-21T16:28:29Z",
+    "lastUpdatedMs": "2026-12-21T16:39:48Z",
     "lastUpdatedExports": "2026-12-18T16:46:09Z"
   },
   {
@@ -8368,25 +8368,25 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 4607513,
+      "delivered": 4512677,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 22380.69,
+      "delivered": 21819.93,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "YouTube",
-    "er": 3.11,
-    "cpm": 4.88,
+    "er": 3.17,
+    "cpm": 4.86,
     "episodes": 0,
     "posts": 7,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
-    "views": 4527185,
+    "views": 3717972,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 143141,
+    "engagements": 142854,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8426,28 +8426,84 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 1368824,
-        "eng": 9306,
-        "er": 0.68,
-        "cpm": 5.62,
+        "impressions": 1273988,
+        "eng": 9019,
+        "er": 0.71,
+        "cpm": 5.6,
         "color": "#E4405F",
-        "delta": -79.5,
+        "delta": -78.6,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 8428,
-        "views": 1346431
+        "views": 537218
       }
     ],
-    "topPosts": [],
+    "topPosts": [
+      {
+        "id": "4052926501505513699",
+        "rank": 1,
+        "partner": "Spectrum",
+        "platform": "Instagram",
+        "format": "Feed video",
+        "quote": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how\u2026",
+        "er": 50.5,
+        "eng": 752,
+        "reach": 148919,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": "https://www.instagram.com/p/Dg-4y4HALjj/",
+        "postedAt": "2026-12-15T14:28:00"
+      },
+      {
+        "id": "4052243139182889907",
+        "rank": 2,
+        "partner": "Spectrum",
+        "platform": "Instagram",
+        "format": "Feed video",
+        "quote": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how\u2026",
+        "er": 4.6,
+        "eng": 337,
+        "reach": 732780,
+        "organic": 0,
+        "metric": "er",
+        "insight": "",
+        "url": "https://www.instagram.com/p/Dg8dapWgouz/",
+        "postedAt": "2026-12-14T15:50:00"
+      },
+      {
+        "id": "4038356688935246208",
+        "rank": 3,
+        "partner": "Spectrum",
+        "platform": "Instagram",
+        "format": "Reels/Shorts",
+        "quote": "We take a look inside one of the most popular vintage sports apparel shops @mr.throwback in NYC,\u2026",
+        "er": 2.06,
+        "eng": 7930,
+        "reach": 384248,
+        "organic": 2,
+        "metric": "er",
+        "insight": "",
+        "url": "https://www.instagram.com/p/DgLIAMwTtmA/",
+        "postedAt": "2026-11-25T12:03:00"
+      }
+    ],
     "topPostsOrganic": [],
     "callouts": [
       {
+        "tag": "WIN",
+        "kind": "pos",
+        "headline": "Instagram post at 50.5% ER \u2014 15.3\u00d7 the benchmark.",
+        "body": "\"Running a dedicated women\u2019s sports bar takes more than just putting games on a s\u2026\" \u2014 149K reach, 752 engagements (0% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
+        "meta": "Spectrum \u00b7 Instagram"
+      },
+      {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 56% of goal (6.4M of 11.4M) with 10 days left.",
-        "body": "At the current rate the campaign will fall ~5.0M impressions short of the 11.4M goal. Need to deliver 679K impr/day (3.8\u00d7 the current 177K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 55% of goal (6.3M of 11.4M) with 10 days left.",
+        "body": "At the current rate the campaign will fall ~5.1M impressions short of the 11.4M goal. Need to deliver 689K impr/day (4.0\u00d7 the current 174K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Spectrum \u00b7 Pacing"
       }
     ],
@@ -8458,7 +8514,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-21T16:27:44Z"
+    "lastUpdatedExports": "2026-12-21T16:16:21Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9297,8 +9353,24 @@ window.CAMPAIGNS = [
 
 window.TOP_POSTS = [
   {
-    "id": "4004367703129381758",
+    "id": "4052926501505513699",
     "rank": 1,
+    "partner": "Spectrum",
+    "platform": "Instagram",
+    "format": "Feed video",
+    "quote": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how\u2026",
+    "er": 50.5,
+    "eng": 752,
+    "reach": 148919,
+    "organic": 0,
+    "metric": "er",
+    "insight": "",
+    "url": "https://www.instagram.com/p/Dg-4y4HALjj/",
+    "postedAt": "2026-12-15T14:28:00"
+  },
+  {
+    "id": "4004367703129381758",
+    "rank": 2,
     "partner": "Accenture",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9314,7 +9386,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "AT&T_ShesConnected_SabrinaIonescu_Clicks",
-    "rank": 2,
+    "rank": 3,
     "partner": "AT&T",
     "platform": "Instagram",
     "format": "Feed video",
@@ -9330,7 +9402,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "4016628135160160413",
-    "rank": 3,
+    "rank": 4,
     "partner": "Just Ingredients",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9346,7 +9418,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "3999294042675348120",
-    "rank": 4,
+    "rank": 5,
     "partner": "Accenture",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9362,7 +9434,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "4009440799699985922",
-    "rank": 5,
+    "rank": 6,
     "partner": "Accenture",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9378,7 +9450,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "4018213916626610652",
-    "rank": 6,
+    "rank": 7,
     "partner": "E*TRADE",
     "platform": "Instagram",
     "format": "Reels/Shorts",
@@ -9394,7 +9466,7 @@ window.TOP_POSTS = [
   },
   {
     "id": "AT&T_ShesConnected_JewellLoyd_Clicks - Copy",
-    "rank": 7,
+    "rank": 8,
     "partner": "AT&T",
     "platform": "Instagram",
     "format": "Feed video",
@@ -9407,35 +9479,19 @@ window.TOP_POSTS = [
     "insight": "",
     "url": null,
     "postedAt": null
-  },
-  {
-    "id": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
-    "rank": 8,
-    "partner": "E*TRADE",
-    "platform": "Instagram",
-    "format": "Feed video",
-    "quote": "E*Trade: Portfolio Players S3 Ep 9-20 - BrandX",
-    "er": 11.72,
-    "eng": 60972,
-    "reach": 201378,
-    "organic": 0,
-    "metric": "er",
-    "insight": "",
-    "url": null,
-    "postedAt": null
   }
 ];
 
 window.HERO_POST = {
-  "partner": "Accenture",
+  "partner": "Spectrum",
   "platform": "Instagram",
-  "format": "50% organic reels/shorts",
-  "quote": "The Jaguars have built a second home across the pond, but why London? It all started with owner\u2026",
-  "attribution": "Accenture \u2014 top performer",
-  "er": "19.95%",
-  "eng": "37,757",
-  "reach": "189,281",
-  "organic": "50%"
+  "format": "0% organic feed video",
+  "quote": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how\u2026",
+  "attribution": "Spectrum \u2014 top performer",
+  "er": "50.50%",
+  "eng": "752",
+  "reach": "148,919",
+  "organic": "0%"
 };
 
 window.TOP_POSTS_ORGANIC = [
@@ -9561,8 +9617,8 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 46959095,
-    "eng": 1281870,
+    "impressions": 46864259,
+    "eng": 1281583,
     "er": 2.73,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -9572,7 +9628,7 @@ window.CHANNELS = [
       "cpm": 5.1
     },
     "organicImpressions": 503771,
-    "views": 43372814
+    "views": 42563601
   },
   {
     "name": "X",
@@ -9695,8 +9751,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 56% of goal (6.4M of 11.4M) with 10 days left.",
-    "body": "At the current rate the campaign will fall ~5.0M impressions short of the 11.4M goal. Need to deliver 679K impr/day (3.8\u00d7 the current 177K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 55% of goal (6.3M of 11.4M) with 10 days left.",
+    "body": "At the current rate the campaign will fall ~5.1M impressions short of the 11.4M goal. Need to deliver 689K impr/day (4.0\u00d7 the current 174K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
@@ -9713,11 +9769,11 @@ window.SIGNALS = [
   {
     "tag": "WIN",
     "kind": "pos",
-    "headline": "X post at 4.1% ER \u2014 4.4\u00d7 the benchmark.",
-    "body": "\"The Bears are giving Chicago 30 days to come up with a concrete stadium plan. If\u2026\" \u2014 233K reach, 9K engagements (5% organic). Strongest single asset on the campaign and well clear of the X benchmark. Feature it in the partner update.",
-    "meta": "Microsoft Copilot \u00b7 X",
-    "campaignId": "microsoft_copilot",
-    "campaignPartner": "Microsoft Copilot"
+    "headline": "Instagram post at 50.5% ER \u2014 15.3\u00d7 the benchmark.",
+    "body": "\"Running a dedicated women\u2019s sports bar takes more than just putting games on a s\u2026\" \u2014 149K reach, 752 engagements (0% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
+    "meta": "Spectrum \u00b7 Instagram",
+    "campaignId": "spectrum_fueling_dreams",
+    "campaignPartner": "Spectrum"
   }
 ];
 
@@ -56342,23 +56398,47 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 406641,
-      "paidImpr": 398213,
+      "impr": 392289,
+      "paidImpr": 383861,
       "orgImpr": 8428,
       "views": 384248,
       "reach": 259657,
       "eng": 7930,
-      "er": 1.95,
-      "spend": 2976.79,
+      "er": 2.02,
+      "spend": 2846.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": 0.08,
       "cpc": 9.49,
-      "cpm": 7.48,
+      "cpm": 7.41,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLIAMwTtmA/",
       "postedAt": "2026-11-25T12:03:00",
+      "epId": null
+    },
+    {
+      "title": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen. Here\u2019s how Blazers in NYC makes i",
+      "platform": "Instagram",
+      "accountName": "Front Office Sports",
+      "distKind": "paid",
+      "impr": 732780,
+      "paidImpr": 732780,
+      "orgImpr": 0,
+      "views": 75293,
+      "reach": 632164,
+      "eng": 337,
+      "er": 0.05,
+      "spend": 2882.0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": 0.04,
+      "cpc": 10.29,
+      "cpm": 3.93,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.instagram.com/p/Dg8dapWgouz/",
+      "postedAt": "2026-12-14T15:50:00",
       "epId": null
     },
     {
@@ -56386,27 +56466,27 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": null
     },
     {
-      "title": "Spectrum: Fueling Dreams S2 Video 2 (Blazers)",
+      "title": "Running a dedicated women\u2019s sports bar takes more than just putting games on a screen.  Here\u2019s how Blazers in NYC makes ",
       "platform": "Instagram",
-      "accountName": null,
+      "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 793581,
-      "paidImpr": 793581,
+      "impr": 148919,
+      "paidImpr": 148919,
       "orgImpr": 0,
-      "views": 793581,
-      "reach": 395333,
-      "eng": 448,
-      "er": 0.06,
-      "spend": 3115.56,
+      "views": 77677,
+      "reach": 142762,
+      "eng": 752,
+      "er": 0.5,
+      "spend": 1355.0,
       "watchTimeMin": null,
       "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": 3.93,
+      "ctr": 0.22,
+      "cpc": 4.22,
+      "cpm": 9.1,
       "videoViews100Pct": null,
       "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
+      "url": "https://www.instagram.com/p/Dg-4y4HALjj/",
+      "postedAt": "2026-12-15T14:28:00",
       "epId": null
     },
     {
@@ -56430,30 +56510,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "Paid only",
-      "postedAt": null,
-      "epId": null
-    },
-    {
-      "title": "Blazers (Thru plays)",
-      "platform": "Instagram",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 168602,
-      "paidImpr": 168602,
-      "orgImpr": 0,
-      "views": 168602,
-      "reach": 143777,
-      "eng": 928,
-      "er": 0.55,
-      "spend": 1551.41,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": 9.2,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
       "postedAt": null,
       "epId": null
     }
@@ -57840,10 +57896,6 @@ window.UPLOAD_TARGETS = {
     {
       "file": "spectrum_fueling_dreams_x_ads.csv",
       "label": "X Ads"
-    },
-    {
-      "file": "spectrum_fueling_dreams_meta_ads.csv",
-      "label": "Meta Ads"
     }
   ],
   "state_farm_football_q4": [
@@ -57889,7 +57941,6 @@ window.DATA_HEALTH = {
     "daktronics_stadiumstatus_yt_paid.csv",
     "gads_public_views_sample.csv",
     "meta_ads_interactions_sample.csv",
-    "meta_ads_reactions_sample.csv",
     "meta_ads_views_column_sample.csv",
     "microsoft_copilot_custom_report.csv",
     "microsoft_copilot_delivery_log.csv",
@@ -60161,7 +60212,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 6.7,
     "lastModified": "2026-12-21",
     "exists": true,
-    "postsContributed": 4
+    "postsContributed": 6
   },
   {
     "campaignId": "spectrum_fueling_dreams",
@@ -60184,17 +60235,6 @@ window.DATA_ARCHIVE = [
     "lastModified": "2026-12-18",
     "exists": true,
     "postsContributed": 1
-  },
-  {
-    "campaignId": "spectrum_fueling_dreams",
-    "partner": "Spectrum",
-    "sourceKind": "meta_ads",
-    "sourceLabel": "Meta Ads",
-    "filename": "spectrum_fueling_dreams_meta_ads.csv",
-    "fileSizeKb": 2.3,
-    "lastModified": "2026-12-21",
-    "exists": true,
-    "postsContributed": 2
   },
   {
     "campaignId": "state_farm_football_q4",
