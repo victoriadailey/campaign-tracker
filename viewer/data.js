@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-21T17:06:01Z";
+window.LAST_REFRESHED = "2026-12-21T17:08:33Z";
 
 
 
@@ -6867,7 +6867,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-21T17:05:59Z",
+    "lastUpdatedMs": "2026-12-21T17:08:31Z",
     "lastUpdatedExports": "2026-12-18T16:46:09Z"
   },
   {
@@ -29834,21 +29834,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 18.03,
           "spend": 18267.67,
           "posts": 1
-        },
-        {
-          "name": "Instagram",
-          "distKind": "paid",
-          "impr": 203615,
-          "paidImpr": 203615,
-          "orgImpr": 0,
-          "views": 228474,
-          "eng": 279,
-          "paidEng": 279,
-          "orgEng": 0,
-          "er": 0.14,
-          "cpm": 10.77,
-          "spend": 2192.28,
-          "posts": 2
         },
         {
           "name": "YouTube Shorts",
