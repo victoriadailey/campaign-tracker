@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-21T20:15:40Z";
+window.LAST_REFRESHED = "2026-12-21T20:21:40Z";
 
 
 
@@ -5750,25 +5750,25 @@ window.CAMPAIGNS = [
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
-      "delivered": 35376252,
+      "delivered": 35912263,
       "goal": 35000000
     },
     "budget": {
-      "delivered": 53130.86,
+      "delivered": 54903.71,
       "goal": 60000.0
     },
     "color": "ft-2",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 1.48,
-    "cpm": 1.72,
+    "er": 1.56,
+    "cpm": 1.75,
     "episodes": 3,
     "posts": 35,
     "blurb": "State Street brand campaign \u2014 From Here to There (2 longform episodes + cutdowns), The Come Up (3 videos), and Coach of the Year (static + video).",
     "views": 16874671,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 522403,
+    "engagements": 559757,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -5840,12 +5840,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1905985,
-        "eng": 154139,
-        "er": 8.09,
-        "cpm": 4.19,
+        "impressions": 2441996,
+        "eng": 191493,
+        "er": 7.84,
+        "cpm": 4.0,
         "color": "#FF0033",
-        "delta": -59.6,
+        "delta": -60.8,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -6116,7 +6116,7 @@ window.CAMPAIGNS = [
         "label": "From Here to There",
         "metric": "impressions",
         "impressions": {
-          "delivered": 23090791,
+          "delivered": 23104382,
           "goal": 23500000
         }
       },
@@ -6132,7 +6132,7 @@ window.CAMPAIGNS = [
         "label": "Coach of the Year",
         "metric": "impressions",
         "impressions": {
-          "delivered": 5332614,
+          "delivered": 5855034,
           "goal": 5000000
         }
       }
@@ -6810,7 +6810,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-21T20:15:38Z",
+    "lastUpdatedMs": "2026-12-21T20:21:39Z",
     "lastUpdatedExports": "2026-12-21T17:32:40Z"
   },
   {
@@ -9583,9 +9583,9 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 167073796,
-    "eng": 4828936,
-    "er": 2.89,
+    "impressions": 167609807,
+    "eng": 4866290,
+    "er": 2.9,
     "cpm": 1.13,
     "color": "#E00922",
     "delta": -85.5,
@@ -26761,11 +26761,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "From Here to There",
       "date": "2026",
       "total": {
-        "impr": 23090791,
+        "impr": 23104382,
         "views": 4612297,
-        "er": 0.66,
-        "eng": 336958,
-        "spend": 30286.07
+        "er": 0.65,
+        "eng": 334281,
+        "spend": 30286.81
       },
       "perChannel": [
         {
@@ -26831,16 +26831,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 594766,
-          "paidImpr": 589562,
+          "impr": 608357,
+          "paidImpr": 603153,
           "orgImpr": 5204,
           "views": 666810,
-          "eng": 29612,
-          "paidEng": 29318,
+          "eng": 26935,
+          "paidEng": 26641,
           "orgEng": 294,
-          "er": 4.98,
-          "cpm": 4.23,
-          "spend": 2494.58,
+          "er": 4.43,
+          "cpm": 4.14,
+          "spend": 2495.32,
           "posts": 4
         },
         {
@@ -27105,13 +27105,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 134185,
-          "paidImpr": 132766,
+          "impr": 147817,
+          "paidImpr": 146398,
           "orgImpr": 1419,
           "views": 186071,
-          "eng": 7828,
-          "er": 5.83,
-          "spend": 623.68,
+          "eng": 5152,
+          "er": 3.49,
+          "spend": 624.62,
           "url": "https://www.youtube.com/shorts/0wnIEKLyES0",
           "postedAt": "2026-12-10T15:30:00"
         },
@@ -27150,13 +27150,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 134057,
-          "paidImpr": 132807,
+          "impr": 134016,
+          "paidImpr": 132766,
           "orgImpr": 1250,
           "views": 158528,
-          "eng": 7836,
+          "eng": 7835,
           "er": 5.85,
-          "spend": 623.88,
+          "spend": 623.68,
           "url": "https://www.youtube.com/shorts/sCtrBfC2bZo",
           "postedAt": "2026-12-11T15:30:00"
         },
@@ -27424,11 +27424,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Coach of the Year",
       "date": "2026",
       "total": {
-        "impr": 5332614,
+        "impr": 5855034,
         "views": 5093712,
-        "er": 0.33,
-        "eng": 17755,
-        "spend": 8687.02
+        "er": 0.99,
+        "eng": 57786,
+        "spend": 10459.13
       },
       "perChannel": [
         {
@@ -27444,6 +27444,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.07,
           "cpm": 1.42,
           "spend": 3747.0,
+          "posts": 1
+        },
+        {
+          "name": "YouTube Shorts",
+          "distKind": "organic+boosted",
+          "impr": 669839,
+          "paidImpr": 668818,
+          "orgImpr": 1021,
+          "views": 660164,
+          "eng": 45274,
+          "paidEng": 45134,
+          "orgEng": 140,
+          "er": 6.76,
+          "cpm": 3.58,
+          "spend": 2396.73,
           "posts": 1
         },
         {
@@ -27474,21 +27489,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.23,
           "cpm": 4.31,
           "spend": 1308.4,
-          "posts": 1
-        },
-        {
-          "name": "YouTube Shorts",
-          "distKind": "organic+boosted",
-          "impr": 147419,
-          "paidImpr": 146398,
-          "orgImpr": 1021,
-          "views": 660164,
-          "eng": 5243,
-          "paidEng": 5103,
-          "orgEng": 140,
-          "er": 3.56,
-          "cpm": 4.27,
-          "spend": 624.62,
           "posts": 1
         },
         {
@@ -27539,6 +27539,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "postedAt": "2026-10-09T13:30:00"
         },
         {
+          "title": "Is Cheryl Reeve the greatest to ever do it?",
+          "platform": "YouTube Shorts",
+          "accountName": "Front Office Sports",
+          "distKind": "organic+boosted",
+          "impr": 669839,
+          "paidImpr": 668818,
+          "orgImpr": 1021,
+          "views": 660164,
+          "eng": 45274,
+          "er": 6.76,
+          "spend": 2396.73,
+          "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
+          "postedAt": "2026-10-09T13:30:00"
+        },
+        {
           "title": "Cheryl Reeve just won her fifth @statestreetim_us SPY WNBA Coach of the Year Award. The WNBA says it\u2019s the most by any c",
           "platform": "Instagram",
           "accountName": "Front Office Sports",
@@ -27566,21 +27581,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.23,
           "spend": 1308.4,
           "url": "https://twitter.com/FOS/status/2108610946516099461",
-          "postedAt": "2026-10-09T13:30:00"
-        },
-        {
-          "title": "Is Cheryl Reeve the greatest to ever do it?",
-          "platform": "YouTube Shorts",
-          "accountName": "Front Office Sports",
-          "distKind": "organic+boosted",
-          "impr": 147419,
-          "paidImpr": 146398,
-          "orgImpr": 1021,
-          "views": 660164,
-          "eng": 5243,
-          "er": 3.56,
-          "spend": 624.62,
-          "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
           "postedAt": "2026-10-09T13:30:00"
         },
         {
@@ -51039,19 +51039,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 134185,
-      "paidImpr": 132766,
+      "impr": 147817,
+      "paidImpr": 146398,
       "orgImpr": 1419,
       "views": 186071,
       "reach": 0,
-      "eng": 7828,
-      "er": 5.83,
-      "spend": 623.68,
+      "eng": 5152,
+      "er": 3.49,
+      "spend": 624.62,
       "watchTimeMin": 9601.8,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 4.7,
+      "cpm": 4.27,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/0wnIEKLyES0",
@@ -51111,14 +51111,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 134057,
-      "paidImpr": 132807,
+      "impr": 134016,
+      "paidImpr": 132766,
       "orgImpr": 1250,
       "views": 158528,
       "reach": 0,
-      "eng": 7836,
+      "eng": 7835,
       "er": 5.85,
-      "spend": 623.88,
+      "spend": 623.68,
       "watchTimeMin": 11368.8,
       "clicks": null,
       "ctr": 0.0,
@@ -51395,6 +51395,30 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": "coach_of_the_year"
     },
     {
+      "title": "Is Cheryl Reeve the greatest to ever do it?",
+      "platform": "YouTube Shorts",
+      "accountName": "Front Office Sports",
+      "distKind": "organic+boosted",
+      "impr": 669839,
+      "paidImpr": 668818,
+      "orgImpr": 1021,
+      "views": 660164,
+      "reach": 0,
+      "eng": 45274,
+      "er": 6.76,
+      "spend": 2396.73,
+      "watchTimeMin": 63578.7,
+      "clicks": null,
+      "ctr": 0.01,
+      "cpc": 599.18,
+      "cpm": 3.58,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
+      "postedAt": "2026-10-09T13:30:00",
+      "epId": "coach_of_the_year"
+    },
+    {
       "title": "Cheryl Reeve just won her fifth @statestreetim_us SPY WNBA Coach of the Year Award. The WNBA says it\u2019s the most by any c",
       "platform": "Instagram",
       "accountName": "Front Office Sports",
@@ -51439,30 +51463,6 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2108610946516099461",
-      "postedAt": "2026-10-09T13:30:00",
-      "epId": "coach_of_the_year"
-    },
-    {
-      "title": "Is Cheryl Reeve the greatest to ever do it?",
-      "platform": "YouTube Shorts",
-      "accountName": "Front Office Sports",
-      "distKind": "organic+boosted",
-      "impr": 147419,
-      "paidImpr": 146398,
-      "orgImpr": 1021,
-      "views": 660164,
-      "reach": 0,
-      "eng": 5243,
-      "er": 3.56,
-      "spend": 624.62,
-      "watchTimeMin": 63578.7,
-      "clicks": null,
-      "ctr": 0.01,
-      "cpc": 599.18,
-      "cpm": 4.27,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.youtube.com/shorts/V8krVEQFQfc",
       "postedAt": "2026-10-09T13:30:00",
       "epId": "coach_of_the_year"
     },
