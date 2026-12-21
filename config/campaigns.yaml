@@ -2215,7 +2215,7 @@ campaigns:
         # pro-skiing-expenses video, still tagged to the FOS Tonight group) are
         # keyword fallbacks.
         group_names: ["Stifel - Correspondent-led"]
-        match: ["Birds of Prey", "craziest expense", "Correspondent-led"]
+        match: ["Birds of Prey", "craziest expense", "What team would Mikaela Shiffrin invest in outside of skiing", "Correspondent-led"]
         exclude: []
         impression_goal: 2000000
         budget_goal: 2000
