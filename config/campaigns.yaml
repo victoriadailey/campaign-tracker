@@ -2227,6 +2227,8 @@ campaigns:
         impression_goal: 2000000
         budget_goal: 2000
     sources:
+      youtube_paid:
+        - stifel_fostonight_yt_paid.csv
       # No paid YouTube on this campaign. The FOS Tonight YouTube channel is now
       # connected to Measure Studio, so the Measure export carries its Stifel
       # videos (views / engagements / thumbnail impressions = organic impressions).
