@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-22T21:32:40Z";
+window.LAST_REFRESHED = "2026-12-22T21:37:07Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-22T21:32:38Z",
+    "lastUpdatedMs": "2026-12-22T21:37:05Z",
     "lastUpdatedExports": "2026-12-22T19:48:24Z"
   },
   {
@@ -7294,25 +7294,25 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 932509,
+      "delivered": 900425,
       "goal": 4000000
     },
     "budget": {
-      "delivered": 2832.71,
+      "delivered": 2630.35,
       "goal": 10000.0
     },
     "color": "ft-11",
     "leadFormat": "Social Video",
     "topChannel": "Instagram",
-    "er": 1.56,
-    "cpm": 3.9,
+    "er": 1.23,
+    "cpm": 3.79,
     "episodes": 2,
-    "posts": 36,
+    "posts": 35,
     "blurb": "Stifel x FOS Tonight native social coverage \u2014 FOST Coverage plus Correspondent-led Social",
     "views": 749637,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 14592,
+    "engagements": 11050,
     "goalSplit": [],
     "benchmarkCategory": "Social Coverage Partner",
     "lifecycle": "active",
@@ -7336,12 +7336,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 95713,
-        "eng": 10161,
-        "er": 10.62,
-        "cpm": 6.34,
+        "impressions": 63629,
+        "eng": 6619,
+        "er": 10.4,
+        "cpm": 6.35,
         "color": "#FF0033",
-        "delta": -46.9,
+        "delta": -48.0,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -7453,8 +7453,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 25% of goal (1.0M of 4.0M) with 9 days left.",
-        "body": "At the current rate the campaign will fall ~3.0M impressions short of the 4.0M goal. Need to deliver 341K impr/day (41.2\u00d7 the current 8K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 24% of goal (972K of 4.0M) with 9 days left.",
+        "body": "At the current rate the campaign will fall ~3.0M impressions short of the 4.0M goal. Need to deliver 344K impr/day (43.1\u00d7 the current 8K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Stifel \u00b7 Pacing"
       }
     ],
@@ -7465,7 +7465,7 @@ window.CAMPAIGNS = [
         "label": "FOST Coverage",
         "metric": "impressions",
         "impressions": {
-          "delivered": 726769,
+          "delivered": 719336,
           "goal": 2000000
         }
       },
@@ -7473,7 +7473,7 @@ window.CAMPAIGNS = [
         "label": "Correspondent-led Social",
         "metric": "impressions",
         "impressions": {
-          "delivered": 205740,
+          "delivered": 181089,
           "goal": 2000000
         }
       }
@@ -9621,8 +9621,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 167837438,
-    "eng": 4914255,
+    "impressions": 167805354,
+    "eng": 4910713,
     "er": 2.93,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9769,8 +9769,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 25% of goal (1.0M of 4.0M) with 9 days left.",
-    "body": "At the current rate the campaign will fall ~3.0M impressions short of the 4.0M goal. Need to deliver 341K impr/day (41.2\u00d7 the current 8K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 24% of goal (972K of 4.0M) with 9 days left.",
+    "body": "At the current rate the campaign will fall ~3.0M impressions short of the 4.0M goal. Need to deliver 344K impr/day (43.1\u00d7 the current 8K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Stifel \u00b7 Pacing",
     "campaignId": "stifel_fostonight",
     "campaignPartner": "Stifel"
@@ -28406,27 +28406,27 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOST Coverage",
       "date": "Sep \u2014 Dec 2026",
       "total": {
-        "impr": 726769,
-        "views": 632813,
-        "er": 0.2,
-        "eng": 1440,
+        "impr": 719336,
+        "views": 625380,
+        "er": 0.18,
+        "eng": 1294,
         "spend": 2214.79
       },
       "perChannel": [
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 677590,
+          "impr": 670157,
           "paidImpr": 625971,
-          "orgImpr": 51619,
-          "views": 620331,
-          "eng": 1253,
+          "orgImpr": 44186,
+          "views": 612898,
+          "eng": 1107,
           "paidEng": 138,
-          "orgEng": 1072,
-          "er": 0.18,
+          "orgEng": 926,
+          "er": 0.17,
           "cpm": 3.54,
           "spend": 2214.79,
-          "posts": 8
+          "posts": 7
         },
         {
           "name": "X",
@@ -28939,21 +28939,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "spend": 0,
           "url": "https://twitter.com/FOSTonight/status/2133246470585253990",
           "postedAt": "2026-12-16T11:02:00"
-        },
-        {
-          "title": "What team would @mikaelashiffrin invest in outside of skiing? \ud83d\udc40\u2060 \u2060 Presented by @stifelfinancial",
-          "platform": "Instagram",
-          "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 7433,
-          "paidImpr": 0,
-          "orgImpr": 7433,
-          "views": 7433,
-          "eng": 146,
-          "er": 1.96,
-          "spend": 0,
-          "url": "https://www.instagram.com/p/DhO7hEahoyQ/",
-          "postedAt": "2026-12-21T20:03:00"
         }
       ],
       "topPosts": [
@@ -28983,42 +28968,42 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Correspondent-led Social",
       "date": "Dec 2026",
       "total": {
-        "impr": 205740,
-        "views": 116824,
-        "er": 6.39,
-        "eng": 13152,
-        "spend": 617.92
+        "impr": 181089,
+        "views": 124257,
+        "er": 5.39,
+        "eng": 9756,
+        "spend": 415.56
       },
       "perChannel": [
         {
           "name": "Instagram",
           "distKind": "organic+boosted",
-          "impr": 111147,
+          "impr": 118580,
           "paidImpr": 8366,
-          "orgImpr": 102781,
-          "views": 111053,
-          "eng": 2999,
+          "orgImpr": 110214,
+          "views": 118486,
+          "eng": 3145,
           "paidEng": 0,
-          "orgEng": 2133,
-          "er": 2.7,
+          "orgEng": 2279,
+          "er": 2.65,
           "cpm": 4.3,
           "spend": 36.0,
-          "posts": 2
+          "posts": 3
         },
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 94593,
-          "paidImpr": 91854,
+          "impr": 62509,
+          "paidImpr": 59770,
           "orgImpr": 2739,
           "views": 5771,
-          "eng": 10153,
-          "paidEng": 10133,
+          "eng": 6611,
+          "paidEng": 6591,
           "orgEng": 20,
-          "er": 10.73,
-          "cpm": 6.34,
-          "spend": 581.92,
-          "posts": 4
+          "er": 10.58,
+          "cpm": 6.35,
+          "spend": 379.56,
+          "posts": 3
         }
       ],
       "posts": [
@@ -29027,13 +29012,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 33849,
-          "paidImpr": 32084,
+          "impr": 61535,
+          "paidImpr": 59770,
           "orgImpr": 1765,
-          "views": 909,
-          "eng": 3546,
-          "er": 10.48,
-          "spend": 202.36,
+          "views": 3837,
+          "eng": 6595,
+          "er": 10.72,
+          "spend": 379.56,
           "url": "https://www.youtube.com/shorts/oMeH6HEiehw",
           "postedAt": "2026-12-18T13:30:00"
         },
@@ -29098,19 +29083,19 @@ window.EPISODES_BY_CAMPAIGN = {
           "postedAt": "2026-12-21T17:30:00"
         },
         {
-          "title": "Stifel: Birds of Prey DITL (Shorts)",
-          "platform": "YouTube Shorts",
-          "accountName": null,
-          "distKind": "paid",
-          "impr": 59770,
-          "paidImpr": 59770,
-          "orgImpr": 0,
-          "views": 2928,
-          "eng": 6591,
-          "er": 11.03,
-          "spend": 379.56,
-          "url": null,
-          "postedAt": null
+          "title": "What team would @mikaelashiffrin invest in outside of skiing? \ud83d\udc40\u2060 \u2060 Presented by @stifelfinancial",
+          "platform": "Instagram",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 7433,
+          "paidImpr": 0,
+          "orgImpr": 7433,
+          "views": 7433,
+          "eng": 146,
+          "er": 1.96,
+          "spend": 0,
+          "url": "https://www.instagram.com/p/DhO7hEahoyQ/",
+          "postedAt": "2026-12-21T20:03:00"
         }
       ],
       "topPosts": [
@@ -29125,7 +29110,7 @@ window.EPISODES_BY_CAMPAIGN = {
       "callouts": [
         {
           "kind": "pos",
-          "text": "Instagram leading with 2.7% ER on 111.1K impr."
+          "text": "Instagram leading with 2.6% ER on 118.6K impr."
         }
       ],
       "impressionGoal": 2000000,
@@ -53906,30 +53891,6 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": "fost_coverage"
     },
     {
-      "title": "What team would @mikaelashiffrin invest in outside of skiing? \ud83d\udc40\u2060 \u2060 Presented by @stifelfinancial",
-      "platform": "Instagram",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 7433,
-      "paidImpr": 0,
-      "orgImpr": 7433,
-      "views": 7433,
-      "reach": 5866,
-      "eng": 146,
-      "er": 1.96,
-      "spend": 0,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://www.instagram.com/p/DhO7hEahoyQ/",
-      "postedAt": "2026-12-21T20:03:00",
-      "epId": "fost_coverage"
-    },
-    {
       "title": "Step inside Birds of Prey, home to one of the toughest courses on the Ski World Cup circuit.",
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
@@ -53937,16 +53898,16 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 61535,
       "paidImpr": 59770,
       "orgImpr": 1765,
-      "views": 909,
+      "views": 3837,
       "reach": 0,
-      "eng": 10137,
-      "er": 16.47,
-      "spend": 581.92,
+      "eng": 6595,
+      "er": 10.72,
+      "spend": 379.56,
       "watchTimeMin": 227.8,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 6.31,
+      "cpm": 6.35,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/oMeH6HEiehw",
@@ -54047,6 +54008,30 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/OuoI9EL6v0U",
       "postedAt": "2026-12-21T17:30:00",
+      "epId": "correspondent_led"
+    },
+    {
+      "title": "What team would @mikaelashiffrin invest in outside of skiing? \ud83d\udc40\u2060 \u2060 Presented by @stifelfinancial",
+      "platform": "Instagram",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 7433,
+      "paidImpr": 0,
+      "orgImpr": 7433,
+      "views": 7433,
+      "reach": 5866,
+      "eng": 146,
+      "er": 1.96,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.instagram.com/p/DhO7hEahoyQ/",
+      "postedAt": "2026-12-21T20:03:00",
       "epId": "correspondent_led"
     }
   ],
@@ -58269,8 +58254,7 @@ window.DATA_HEALTH = {
     "microsoft_copilot_delivery_log.csv",
     "next_league_future_of_sports_meta_ads.csv",
     "portfolio_players_yt_paid.csv",
-    "stifel_fostonight_yt_organic.csv",
-    "stifel_fostonight_yt_paid.csv"
+    "stifel_fostonight_yt_organic.csv"
   ],
   "potentialDuplicates": [],
   "frozenMs": [
@@ -60437,7 +60421,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 0.3,
     "lastModified": "2026-12-22",
     "exists": true,
-    "postsContributed": 1
+    "postsContributed": 0
   },
   {
     "campaignId": "stifel_fostonight",
