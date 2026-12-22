@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-22T15:42:03Z";
+window.LAST_REFRESHED = "2026-12-22T19:43:01Z";
 
 
 
@@ -6810,7 +6810,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-22T15:42:02Z",
+    "lastUpdatedMs": "2026-12-22T19:42:59Z",
     "lastUpdatedExports": "2026-12-21T17:32:40Z"
   },
   {
@@ -9307,6 +9307,53 @@ window.CAMPAIGNS = [
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
     "lastUpdatedExports": "2026-12-22T15:40:30Z"
+  },
+  {
+    "id": "prudential_fos_news_interviews",
+    "partner": "Prudential",
+    "series": "FOS News Interviews",
+    "seriesItalic": "Interviews",
+    "type": "content",
+    "flight": "Dec 15, 2026 \u2014 Jan 15, 2027",
+    "elapsedPct": 22.6,
+    "daysLeft": 24,
+    "status": "Behind Pace",
+    "statusKind": "danger",
+    "impressions": {
+      "delivered": 0,
+      "goal": 13500000
+    },
+    "budget": {
+      "delivered": 0,
+      "goal": 22500.0
+    },
+    "color": "ft-6",
+    "leadFormat": "Longform Video",
+    "topChannel": "Unknown",
+    "er": 0.0,
+    "cpm": 0.0,
+    "episodes": 0,
+    "posts": 0,
+    "blurb": "Five FOS News interviews with football talent built around the Rose Bowl and CFP window, plus podcast distribution, social cutdowns",
+    "views": 0,
+    "goalMetric": "impressions",
+    "totalImpressions": null,
+    "engagements": 0,
+    "goalSplit": [],
+    "benchmarkCategory": "Original Content",
+    "lifecycle": "active",
+    "channels": [],
+    "topPosts": [],
+    "topPostsOrganic": [],
+    "callouts": [],
+    "brandxObjective": "",
+    "brandxSecondaryObjective": "",
+    "pacingComponents": [],
+    "reportPlacements": [],
+    "placements": 0,
+    "tagCompliancePct": null,
+    "lastUpdatedMs": "",
+    "lastUpdatedExports": ""
   }
 ];
 
@@ -29948,7 +29995,8 @@ window.EPISODES_BY_CAMPAIGN = {
       "topPosts": [],
       "callouts": []
     }
-  ]
+  ],
+  "prudential_fos_news_interviews": []
 };
 
 window.POSTS_BY_CAMPAIGN = {
@@ -57599,7 +57647,8 @@ window.POSTS_BY_CAMPAIGN = {
       "postedAt": "2026-12-10T17:38:00",
       "epId": null
     }
-  ]
+  ],
+  "prudential_fos_news_interviews": []
 };
 
 window.UPLOAD_TARGETS = {
@@ -58075,7 +58124,8 @@ window.UPLOAD_TARGETS = {
       "file": "microsoft_fos_engineered_26_27_meta_ads_archived_cutdowns.csv",
       "label": "Meta Ads"
     }
-  ]
+  ],
+  "prudential_fos_news_interviews": []
 };
 
 window.MS_GROUPS = [];
@@ -59400,6 +59450,35 @@ window.CONTENT_CALENDAR = {
           "id": "ep4",
           "n": "Ep 04",
           "title": "FOS Engineered - Premier League"
+        }
+      ]
+    },
+    "prudential_fos_news_interviews": {
+      "episodes": [
+        {
+          "id": "ep1",
+          "n": "Ep 01",
+          "title": "Antonio Pierce"
+        },
+        {
+          "id": "ep2",
+          "n": "Ep 02",
+          "title": "TBD Interview"
+        },
+        {
+          "id": "ep3",
+          "n": "Ep 03",
+          "title": "TBD Interview"
+        },
+        {
+          "id": "ep4",
+          "n": "Ep 04",
+          "title": "TBD Interview"
+        },
+        {
+          "id": "ep5",
+          "n": "Ep 05",
+          "title": "TBD Interview"
         }
       ]
     }
