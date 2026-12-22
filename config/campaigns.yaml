@@ -2920,6 +2920,18 @@ campaigns:
     color: ft-6
     lead_format: Longform Video
     blurb: "Five FOS News interviews with football talent built around the Rose Bowl and CFP window, plus podcast distribution, social cutdowns"
+    # 5 full interviews (10.5M) + 2 cutdowns each, 10 total (3M) = 13.5M.
+    # `content` splits each episode's posts: the long-form video and its
+    # in-feed / pre-roll ads (or anything titled "Full Ep") vs everything else.
+    pacing_components:
+      - label: "Full Interviews (5)"
+        impression_goal: 10_500_000
+        content: full_episode
+        episode_ids: [ep1, ep2, ep3, ep4, ep5]
+      - label: "Cutdowns (10)"
+        impression_goal: 3_000_000
+        content: cutdowns
+        episode_ids: [ep1, ep2, ep3, ep4, ep5]
     episodes:
       - id: ep1
         n: Ep 01
