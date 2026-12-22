@@ -2301,8 +2301,17 @@ campaigns:
       # boosting; coasts on organic + light paid), AudienceLift 4,980,000→5,746,300
       # (full-send target — Preferred Apps to ~$15k cap + aggressive episode-promo
       # web players). Sum still 14,346,300.
-      - { group: impressions, label: "X",             impression_goal: 4_700_000 }
-      - { group: impressions, label: "AudienceLift",  impression_goal: 5_746_300 }  # Preferred Apps + Web Player
+      #
+      # Dec 22 v2 — ALL-IN on AudienceLift: no X boosting; the full ~$12.4k of free
+      # budget goes to AudienceLift episode-promo web players to maximize pod
+      # listens/downloads (the client's real KPI). AudienceLift → 6,000,000 (its
+      # budget-funded ceiling: PA to $15k cap ~3.0M + ~$12.4k of web players ~3.0M).
+      # X → 4,446,300 (coasts on organic, ~4.1M finish; carries the residual).
+      # Net-neutral: X+AL still 10,446,300; sum still 14,346,300. Trade-off: all-in
+      # AL projects the campaign at ~14.05M (~98% of contract) — the ~300k given up
+      # is X reach that wasn't converting to listens.
+      - { group: impressions, label: "X",             impression_goal: 4_446_300 }
+      - { group: impressions, label: "AudienceLift",  impression_goal: 6_000_000 }  # Preferred Apps + Web Player
       - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 1_760_000 }
       - { group: impressions, label: "LinkedIn",      impression_goal: 517_000 }
       - { group: impressions, label: "Threads & Facebook", impression_goal: 1_054_000 }
