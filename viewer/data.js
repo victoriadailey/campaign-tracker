@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-22T08:52:52Z";
+window.LAST_REFRESHED = "2026-12-22T08:56:39Z";
 
 
 
@@ -6810,7 +6810,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-22T08:52:50Z",
+    "lastUpdatedMs": "2026-12-22T08:56:37Z",
     "lastUpdatedExports": "2026-12-21T17:32:40Z"
   },
   {
@@ -7466,18 +7466,18 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 11177542,
+      "delivered": 11357638,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 38234.22,
+      "delivered": 39221.22,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "Unknown",
-    "er": 1.13,
-    "cpm": 3.86,
+    "er": 1.11,
+    "cpm": 3.89,
     "episodes": 0,
     "posts": 127,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
@@ -7733,10 +7733,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 2,
-        "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-22",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 3636529,
+          "delivered": 3782917,
           "goal": 5746300
         }
       },
@@ -7747,10 +7747,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 2,
-        "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-22",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 1561753,
+          "delivered": 1595461,
           "goal": 1760000
         }
       },
@@ -7898,7 +7898,7 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 5198282,
+        "impressions": 5378378,
         "engagements": null,
         "er": null
       },
@@ -7936,7 +7936,7 @@ window.CAMPAIGNS = [
     "placements": 127,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-21T14:57:53Z"
+    "lastUpdatedExports": "2026-12-22T08:55:56Z"
   },
   {
     "id": "nylim_fosexplains",
