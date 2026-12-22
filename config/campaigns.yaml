@@ -2896,3 +2896,45 @@ campaigns:
         date: TBD
         match: [FOS Engineered, Premier League]
         exclude: []
+
+  - id: prudential_fos_news_interviews
+    partner: Prudential
+    series: FOS News Interviews
+    series_italic: Interviews
+    type: content
+    benchmark_category: Original Content
+    lifecycle: active
+    flight_start: 2026-12-15
+    flight_end: 2027-01-15
+    impression_goal: 13500000
+    budget_goal: 22500
+    color: ft-6
+    lead_format: Longform Video
+    blurb: "Five FOS News interviews with football talent built around the Rose Bowl and CFP window, plus podcast distribution, social cutdowns"
+    episodes:
+      - id: ep1
+        n: Ep 01
+        title: Antonio Pierce
+        date: TBD
+        match: [Antonio Pierce Interview]
+        exclude: []
+      - id: ep2
+        n: Ep 02
+        title: TBD Interview
+        date: TBD
+        exclude: []
+      - id: ep3
+        n: Ep 03
+        title: TBD Interview
+        date: TBD
+        exclude: []
+      - id: ep4
+        n: Ep 04
+        title: TBD Interview
+        date: TBD
+        exclude: []
+      - id: ep5
+        n: Ep 05
+        title: TBD Interview
+        date: TBD
+        exclude: []
