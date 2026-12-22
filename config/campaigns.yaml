@@ -2590,6 +2590,8 @@ campaigns:
     # 10:55 on 11/25); the X Ads boost is tied to the 10:55 post. Show it as one row.
     merge_posts:
       - ids: [2125634504765415473, 2125620634185314522]
+      # Two separate Instagram boosts of the same Blazers video (12/14 and 12/15).
+      - ids: [4052243139182889907, 4052926501505513699]
     # Google Ads campaign name -> YouTube video ID. Without it the two Shorts' Google Ads rows
     # came out swapped (and Measure's spend was added on top).
     yt_ads_pairings:
