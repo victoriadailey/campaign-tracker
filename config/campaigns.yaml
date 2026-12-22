@@ -2073,6 +2073,9 @@ campaigns:
     # without this the Google Ads row stays separate and its spend counts twice).
     yt_ads_pairings:
       "Video 1": 9C7b4KPo3lA   # Storehouse (NYC) Short, 10/18
+      # Unpinned, the Lobster & Beer ad was added onto the Storehouse Short.
+      "Burger Bar": iVR7eoyqxWc       # Burger Bar Chicago Short, 12/10
+      "Lobster & Beer": vn3Uv19fnf4   # LA Lobster & Beer Short, 12/17
     sources:
       x_ads:
         - heinz_stadiumeats_x_ads.csv
