@@ -2222,10 +2222,14 @@ campaigns:
         # pro-skiing-expenses video, still tagged to the FOS Tonight group) are
         # keyword fallbacks.
         group_names: ["Stifel - Correspondent-led"]
-        match: ["Birds of Prey", "craziest expense", "What team would Mikaela Shiffrin invest in outside of skiing", "Correspondent-led"]
+        match: ["Birds of Prey", "craziest expense", "invest in outside of skiing", "Correspondent-led"]
         exclude: []
         impression_goal: 2000000
         budget_goal: 2000
+    # Google Ads campaign name -> YouTube video id. Measure also reports this ad's
+    # spend, so unpinned the two were added together ($379.56 + $202.36).
+    yt_ads_pairings:
+      "Birds of Prey": oMeH6HEiehw   # 12/18 correspondent-led Short
     sources:
       youtube_paid:
         - stifel_fostonight_yt_paid.csv
