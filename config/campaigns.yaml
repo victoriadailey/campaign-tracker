@@ -2293,8 +2293,16 @@ campaigns:
       # needed), Paid 1.85M→1.76M, Audio 210k→198k, Megaphone 190k→182k, .com
       # 50k→48k. LinkedIn 35k→517k, Threads&FB→1.054M, IG→38k, Discovery→59k.
       # X is the balancer at 5,466,300. Sum = 14,346,300.
-      - { group: impressions, label: "X",             impression_goal: 5_466_300 }
-      - { group: impressions, label: "AudienceLift",  impression_goal: 4_980_000 }  # Preferred Apps + Web Player
+      #
+      # Dec 22 adjustment: pull weight off X and put remaining budget into
+      # AudienceLift — it drives pod listens/downloads (the client's real KPI),
+      # where boosted X buys reach that doesn't convert. Moved 766,300 from X to
+      # AudienceLift (net-neutral): X 5,466,300→4,700,000 (eased as we stop
+      # boosting; coasts on organic + light paid), AudienceLift 4,980,000→5,746,300
+      # (full-send target — Preferred Apps to ~$15k cap + aggressive episode-promo
+      # web players). Sum still 14,346,300.
+      - { group: impressions, label: "X",             impression_goal: 4_700_000 }
+      - { group: impressions, label: "AudienceLift",  impression_goal: 5_746_300 }  # Preferred Apps + Web Player
       - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 1_760_000 }
       - { group: impressions, label: "LinkedIn",      impression_goal: 517_000 }
       - { group: impressions, label: "Threads & Facebook", impression_goal: 1_054_000 }
