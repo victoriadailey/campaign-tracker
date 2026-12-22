@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-22T21:38:52Z";
+window.LAST_REFRESHED = "2026-12-22T22:01:40Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-22T21:38:50Z",
+    "lastUpdatedMs": "2026-12-22T22:01:39Z",
     "lastUpdatedExports": "2026-12-22T19:48:24Z"
   },
   {
@@ -9378,7 +9378,24 @@ window.CAMPAIGNS = [
     "callouts": [],
     "brandxObjective": "",
     "brandxSecondaryObjective": "",
-    "pacingComponents": [],
+    "pacingComponents": [
+      {
+        "label": "Full Interviews (5)",
+        "metric": "impressions",
+        "impressions": {
+          "delivered": 0,
+          "goal": 10500000
+        }
+      },
+      {
+        "label": "Cutdowns (10)",
+        "metric": "impressions",
+        "impressions": {
+          "delivered": 0,
+          "goal": 3000000
+        }
+      }
+    ],
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
