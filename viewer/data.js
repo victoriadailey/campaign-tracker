@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-22T20:25:25Z";
+window.LAST_REFRESHED = "2026-12-22T21:31:50Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-22T20:25:23Z",
+    "lastUpdatedMs": "2026-12-22T21:31:48Z",
     "lastUpdatedExports": "2026-12-22T19:48:24Z"
   },
   {
@@ -58179,7 +58179,8 @@ window.DATA_HEALTH = {
     "microsoft_copilot_delivery_log.csv",
     "next_league_future_of_sports_meta_ads.csv",
     "portfolio_players_yt_paid.csv",
-    "stifel_fostonight_yt_organic.csv"
+    "stifel_fostonight_yt_organic.csv",
+    "stifel_fostonight_yt_paid.csv"
   ],
   "potentialDuplicates": [],
   "frozenMs": [
