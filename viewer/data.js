@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-22T19:43:01Z";
+window.LAST_REFRESHED = "2026-12-22T19:49:05Z";
 
 
 
@@ -6643,25 +6643,25 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 3638307,
+      "delivered": 3715758,
       "goal": 8500000
     },
     "budget": {
-      "delivered": 7565.2,
+      "delivered": 8039.22,
       "goal": 16008.0
     },
     "color": "ft-6",
     "leadFormat": "Social Video",
     "topChannel": "TikTok",
-    "er": 1.06,
-    "cpm": 2.8,
+    "er": 1.16,
+    "cpm": 2.89,
     "episodes": 0,
     "posts": 12,
     "blurb": "Four (4) short-form Stadium Eats videos traveling to an NFL stadium, sampling iconic game day foods and naturally integrating Heinz within the experience",
-    "views": 3564300,
+    "views": 3566647,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 38705,
+    "engagements": 43114,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -6683,6 +6683,22 @@ window.CAMPAIGNS = [
         "views": 2321457
       },
       {
+        "name": "YouTube Shorts",
+        "italic": "YouTube Shorts",
+        "impressions": 533867,
+        "eng": 31271,
+        "er": 5.86,
+        "cpm": 4.46,
+        "color": "#FF0033",
+        "delta": -70.7,
+        "bench": {
+          "er": 20.0,
+          "cpm": 3.25
+        },
+        "organicImpressions": 2533,
+        "views": 526300
+      },
+      {
         "name": "Instagram",
         "italic": "gram",
         "impressions": 465267,
@@ -6697,22 +6713,6 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 8440,
         "views": 451300
-      },
-      {
-        "name": "YouTube Shorts",
-        "italic": "YouTube Shorts",
-        "impressions": 456416,
-        "eng": 26862,
-        "er": 5.89,
-        "cpm": 4.18,
-        "color": "#FF0033",
-        "delta": -70.6,
-        "bench": {
-          "er": 20.0,
-          "cpm": 3.25
-        },
-        "organicImpressions": 2533,
-        "views": 523953
       },
       {
         "name": "X",
@@ -6799,8 +6799,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 48% of goal (4.0M of 8.5M) with 9 days left.",
-        "body": "At the current rate the campaign will fall ~4.5M impressions short of the 8.5M goal. Need to deliver 540K impr/day (12.2\u00d7 the current 44K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 49% of goal (4.1M of 8.5M) with 9 days left.",
+        "body": "At the current rate the campaign will fall ~4.4M impressions short of the 8.5M goal. Need to deliver 532K impr/day (11.7\u00d7 the current 45K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Heinz \u00b7 Pacing"
       }
     ],
@@ -6810,8 +6810,8 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-22T19:42:59Z",
-    "lastUpdatedExports": "2026-12-21T17:32:40Z"
+    "lastUpdatedMs": "2026-12-22T19:49:03Z",
+    "lastUpdatedExports": "2026-12-22T19:48:20Z"
   },
   {
     "id": "pwc_formula1",
@@ -9591,8 +9591,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 167665747,
-    "eng": 4899689,
+    "impressions": 167743198,
+    "eng": 4904098,
     "er": 2.92,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9602,7 +9602,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 93125,
-    "views": 35301961
+    "views": 35304308
   },
   {
     "name": "TikTok",
@@ -9748,8 +9748,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 48% of goal (4.0M of 8.5M) with 9 days left.",
-    "body": "At the current rate the campaign will fall ~4.5M impressions short of the 8.5M goal. Need to deliver 540K impr/day (12.2\u00d7 the current 44K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 49% of goal (4.1M of 8.5M) with 9 days left.",
+    "body": "At the current rate the campaign will fall ~4.4M impressions short of the 8.5M goal. Need to deliver 532K impr/day (11.7\u00d7 the current 45K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Heinz \u00b7 Pacing",
     "campaignId": "heinz_stadiumeats",
     "campaignPartner": "Heinz"
@@ -52371,14 +52371,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 214186,
-      "paidImpr": 212513,
+      "impr": 214168,
+      "paidImpr": 212495,
       "orgImpr": 1673,
       "views": 282443,
       "reach": 0,
-      "eng": 10644,
+      "eng": 10643,
       "er": 4.97,
-      "spend": 918.2,
+      "spend": 918.12,
       "watchTimeMin": 22018.5,
       "clicks": null,
       "ctr": 0.0,
@@ -52442,20 +52442,20 @@ window.POSTS_BY_CAMPAIGN = {
       "title": "Is LA's Lobster and Beer the best game day food in the country?",
       "platform": "YouTube Shorts",
       "accountName": "Stadium Eats",
-      "distKind": "organic",
-      "impr": 333,
-      "paidImpr": 0,
+      "distKind": "organic+boosted",
+      "impr": 77802,
+      "paidImpr": 77469,
       "orgImpr": 333,
-      "views": 1245,
+      "views": 3592,
       "reach": 0,
-      "eng": 59,
-      "er": 17.72,
-      "spend": 0,
+      "eng": 4469,
+      "er": 5.74,
+      "spend": 474.1,
       "watchTimeMin": 446.6,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": null,
+      "cpm": 6.12,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/vn3Uv19fnf4",
@@ -60207,8 +60207,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "youtube_paid",
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "heinz_stadiumeats_yt_paid.csv",
-    "fileSizeKb": 0.4,
-    "lastModified": "2026-12-21",
+    "fileSizeKb": 0.5,
+    "lastModified": "2026-12-22",
     "exists": true,
     "postsContributed": 0
   },
