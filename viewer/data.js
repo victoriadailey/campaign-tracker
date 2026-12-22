@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-22T08:56:39Z";
+window.LAST_REFRESHED = "2026-12-22T09:06:32Z";
 
 
 
@@ -6810,7 +6810,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-22T08:56:37Z",
+    "lastUpdatedMs": "2026-12-22T09:06:31Z",
     "lastUpdatedExports": "2026-12-21T17:32:40Z"
   },
   {
@@ -7723,7 +7723,7 @@ window.CAMPAIGNS = [
         "staleDays": 1,
         "impressions": {
           "delivered": 4015711,
-          "goal": 4700000
+          "goal": 4446300
         }
       },
       {
@@ -7737,7 +7737,7 @@ window.CAMPAIGNS = [
         "staleDays": 0,
         "impressions": {
           "delivered": 3782917,
-          "goal": 5746300
+          "goal": 6000000
         }
       },
       {
