@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T19:13:59Z";
+window.LAST_REFRESHED = "2026-12-23T19:22:29Z";
 
 
 
@@ -5750,11 +5750,11 @@ window.CAMPAIGNS = [
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
-      "delivered": 35931699,
+      "delivered": 36007400,
       "goal": 35000000
     },
     "budget": {
-      "delivered": 54919.12,
+      "delivered": 55039.06,
       "goal": 60000.0
     },
     "color": "ft-2",
@@ -5768,7 +5768,7 @@ window.CAMPAIGNS = [
     "views": 16874671,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 560168,
+    "engagements": 562124,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -5776,26 +5776,26 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 18410788,
-        "eng": 102176,
+        "impressions": 18484017,
+        "eng": 102402,
         "er": 0.55,
         "cpm": 0.82,
         "color": "#E00922",
-        "delta": 11.0,
+        "delta": 10.8,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
         },
         "organicImpressions": 12024,
-        "views": 142845
+        "views": 141480
       },
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 268354,
-        "eng": 186616,
-        "er": 69.54,
-        "cpm": 9.66,
+        "impressions": 270826,
+        "eng": 188346,
+        "er": 69.55,
+        "cpm": 9.67,
         "color": "#B0061B",
         "delta": -3.4,
         "bench": {
@@ -5803,7 +5803,7 @@ window.CAMPAIGNS = [
           "cpm": 14.0
         },
         "organicImpressions": 0,
-        "views": 136812
+        "views": 138177
       },
       {
         "name": "TikTok",
@@ -6116,7 +6116,7 @@ window.CAMPAIGNS = [
         "label": "From Here to There",
         "metric": "impressions",
         "impressions": {
-          "delivered": 23123818,
+          "delivered": 23199519,
           "goal": 23500000
         }
       },
@@ -6141,7 +6141,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-23T14:58:03Z"
+    "lastUpdatedExports": "2026-12-23T19:21:46Z"
   },
   {
     "id": "just_ingredients_2026",
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T19:13:57Z",
+    "lastUpdatedMs": "2026-12-23T19:22:27Z",
     "lastUpdatedExports": "2026-12-23T15:13:13Z"
   },
   {
@@ -9582,8 +9582,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 168502824,
-    "eng": 5053149,
+    "impressions": 168578525,
+    "eng": 5055105,
     "er": 3.0,
     "cpm": 1.13,
     "color": "#E00922",
@@ -26760,26 +26760,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "From Here to There",
       "date": "2026",
       "total": {
-        "impr": 23123818,
+        "impr": 23199519,
         "views": 4612297,
         "er": 0.65,
-        "eng": 334692,
-        "spend": 30302.22
+        "eng": 336648,
+        "spend": 30422.16
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 18410788,
-          "paidImpr": 18398764,
+          "impr": 18484017,
+          "paidImpr": 18471993,
           "orgImpr": 12024,
-          "views": 142845,
-          "eng": 102176,
-          "paidEng": 101911,
+          "views": 141480,
+          "eng": 102402,
+          "paidEng": 102137,
           "orgEng": 265,
           "er": 0.55,
           "cpm": 0.82,
-          "spend": 15010.9,
+          "spend": 15103.74,
           "posts": 2
         },
         {
@@ -26845,16 +26845,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 268354,
-          "paidImpr": 268354,
+          "impr": 270826,
+          "paidImpr": 270826,
           "orgImpr": 0,
-          "views": 136812,
-          "eng": 186616,
-          "paidEng": 186616,
+          "views": 138177,
+          "eng": 188346,
+          "paidEng": 188346,
           "orgEng": 0,
-          "er": 69.54,
-          "cpm": 9.66,
-          "spend": 2592.19,
+          "er": 69.55,
+          "cpm": 9.67,
+          "spend": 2619.29,
           "posts": 2
         },
         {
@@ -26894,15 +26894,30 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 8529921,
-          "paidImpr": 8524982,
+          "impr": 8603150,
+          "paidImpr": 8598211,
           "orgImpr": 4939,
-          "views": 11354,
-          "eng": 48274,
-          "er": 0.57,
-          "spend": 7867.17,
+          "views": 9989,
+          "eng": 48500,
+          "er": 0.56,
+          "spend": 7960.01,
           "url": "https://youtu.be/6BD6KYMijYI",
           "postedAt": "2026-12-09T15:28:00"
+        },
+        {
+          "title": "SSIM From Here to There Sandy Full Ep (pre-roll)",
+          "platform": "YouTube Pre-roll",
+          "accountName": null,
+          "distKind": "paid",
+          "impr": 142211,
+          "paidImpr": 142211,
+          "orgImpr": 0,
+          "views": 76660,
+          "eng": 101028,
+          "er": 71.04,
+          "spend": 1452.07,
+          "url": null,
+          "postedAt": null
         },
         {
           "title": "SSIM From Here to There Nneka Full Ep (pre-roll)",
@@ -26916,21 +26931,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "eng": 87318,
           "er": 67.89,
           "spend": 1167.22,
-          "url": null,
-          "postedAt": null
-        },
-        {
-          "title": "SSIM From Here to There Sandy Full Ep (pre-roll)",
-          "platform": "YouTube Pre-roll",
-          "accountName": null,
-          "distKind": "paid",
-          "impr": 139739,
-          "paidImpr": 139739,
-          "orgImpr": 0,
-          "views": 75295,
-          "eng": 99298,
-          "er": 71.06,
-          "spend": 1424.97,
           "url": null,
           "postedAt": null
         },
@@ -50711,23 +50711,47 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 8529921,
-      "paidImpr": 8524982,
+      "impr": 8603150,
+      "paidImpr": 8598211,
       "orgImpr": 4939,
-      "views": 72871,
+      "views": 71506,
       "reach": 0,
-      "eng": 48274,
-      "er": 0.57,
-      "spend": 7867.17,
+      "eng": 48500,
+      "er": 0.56,
+      "spend": 7960.01,
       "watchTimeMin": 165122.2,
       "clicks": null,
       "ctr": 0.36,
       "cpc": 2.95,
-      "cpm": 0.92,
+      "cpm": 0.93,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/6BD6KYMijYI",
       "postedAt": "2026-12-09T15:28:00",
+      "epId": "from_here_to_there"
+    },
+    {
+      "title": "SSIM From Here to There Sandy Full Ep (pre-roll)",
+      "platform": "YouTube Pre-roll",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 142211,
+      "paidImpr": 142211,
+      "orgImpr": 0,
+      "views": 76660,
+      "reach": 0,
+      "eng": 101028,
+      "er": 71.04,
+      "spend": 1452.07,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": 10.21,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null,
       "epId": "from_here_to_there"
     },
     {
@@ -50748,30 +50772,6 @@ window.POSTS_BY_CAMPAIGN = {
       "ctr": null,
       "cpc": null,
       "cpm": 9.08,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
-      "epId": "from_here_to_there"
-    },
-    {
-      "title": "SSIM From Here to There Sandy Full Ep (pre-roll)",
-      "platform": "YouTube Pre-roll",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 139739,
-      "paidImpr": 139739,
-      "orgImpr": 0,
-      "views": 75295,
-      "reach": 0,
-      "eng": 99298,
-      "er": 71.06,
-      "spend": 1424.97,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": null,
-      "cpc": null,
-      "cpm": 10.2,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
