@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T15:14:55Z";
+window.LAST_REFRESHED = "2026-12-23T15:16:33Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T15:14:53Z",
+    "lastUpdatedMs": "2026-12-23T15:16:31Z",
     "lastUpdatedExports": "2026-12-23T15:13:13Z"
   },
   {
@@ -8357,33 +8357,49 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 4940996,
+      "delivered": 5201395,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 24117.76,
+      "delivered": 25409.76,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
-    "topChannel": "YouTube",
-    "er": 3.31,
-    "cpm": 4.9,
+    "topChannel": "Instagram",
+    "er": 3.15,
+    "cpm": 4.91,
     "episodes": 0,
     "posts": 6,
     "blurb": "Two Fueling Dreams videos for Spectrum Business",
-    "views": 3963168,
+    "views": 4201650,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 163463,
+    "engagements": 163874,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
     "channels": [
       {
+        "name": "Instagram",
+        "italic": "gram",
+        "impressions": 1797873,
+        "eng": 9910,
+        "er": 0.55,
+        "cpm": 5.43,
+        "color": "#E4405F",
+        "delta": -83.3,
+        "bench": {
+          "er": 3.31,
+          "cpm": 5.1
+        },
+        "organicImpressions": 8455,
+        "views": 669468
+      },
+      {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1787777,
+        "impressions": 1787815,
         "eng": 143166,
         "er": 8.01,
         "cpm": 4.97,
@@ -8393,13 +8409,13 @@ window.CAMPAIGNS = [
           "er": 20.0,
           "cpm": 3.25
         },
-        "organicImpressions": 1411,
-        "views": 2152231
+        "organicImpressions": 1449,
+        "views": 2324422
       },
       {
         "name": "X",
         "italic": "X",
-        "impressions": 1615656,
+        "impressions": 1615707,
         "eng": 10798,
         "er": 0.67,
         "cpm": 4.25,
@@ -8409,24 +8425,8 @@ window.CAMPAIGNS = [
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 11803,
-        "views": 1207750
-      },
-      {
-        "name": "Instagram",
-        "italic": "gram",
-        "impressions": 1537563,
-        "eng": 9499,
-        "er": 0.62,
-        "cpm": 5.51,
-        "color": "#E4405F",
-        "delta": -81.3,
-        "bench": {
-          "er": 3.31,
-          "cpm": 5.1
-        },
-        "organicImpressions": 8428,
-        "views": 603187
+        "organicImpressions": 11854,
+        "views": 1207760
       }
     ],
     "topPosts": [],
@@ -8435,8 +8435,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 56% of goal (6.4M of 11.4M) with 8 days left.",
-        "body": "At the current rate the campaign will fall ~5.0M impressions short of the 11.4M goal. Need to deliver 807K impr/day (4.6\u00d7 the current 176K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 59% of goal (6.7M of 11.4M) with 8 days left.",
+        "body": "At the current rate the campaign will fall ~4.7M impressions short of the 11.4M goal. Need to deliver 775K impr/day (4.2\u00d7 the current 186K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Spectrum \u00b7 Pacing"
       }
     ],
@@ -8447,7 +8447,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-22T22:09:47Z"
+    "lastUpdatedExports": "2026-12-23T15:15:48Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9582,7 +9582,7 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 168418983,
+    "impressions": 168419021,
     "eng": 5042575,
     "er": 2.99,
     "cpm": 1.13,
@@ -9592,8 +9592,8 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 97274,
-    "views": 35744094
+    "organicImpressions": 97312,
+    "views": 35916285
   },
   {
     "name": "TikTok",
@@ -9614,23 +9614,23 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 48828408,
-    "eng": 1256958,
-    "er": 2.57,
+    "impressions": 49088718,
+    "eng": 1257369,
+    "er": 2.56,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -22.4,
+    "delta": -22.7,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
-    "organicImpressions": 634073,
-    "views": 44380189
+    "organicImpressions": 634100,
+    "views": 44446470
   },
   {
     "name": "X",
     "italic": "X",
-    "impressions": 39892381,
+    "impressions": 39892432,
     "eng": 827081,
     "er": 2.07,
     "cpm": 1.74,
@@ -9640,8 +9640,8 @@ window.CHANNELS = [
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 337562,
-    "views": 3930668
+    "organicImpressions": 337613,
+    "views": 3930678
   },
   {
     "name": "Facebook",
@@ -9739,8 +9739,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 56% of goal (6.4M of 11.4M) with 8 days left.",
-    "body": "At the current rate the campaign will fall ~5.0M impressions short of the 11.4M goal. Need to deliver 807K impr/day (4.6\u00d7 the current 176K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 59% of goal (6.7M of 11.4M) with 8 days left.",
+    "body": "At the current rate the campaign will fall ~4.7M impressions short of the 11.4M goal. Need to deliver 775K impr/day (4.2\u00d7 the current 186K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
@@ -56709,10 +56709,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 1040724,
+      "impr": 1040775,
       "paidImpr": 1028921,
-      "orgImpr": 11803,
-      "views": 739209,
+      "orgImpr": 11854,
+      "views": 739219,
       "reach": 0,
       "eng": 2514,
       "er": 0.24,
@@ -56733,15 +56733,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 859383,
+      "impr": 859421,
       "paidImpr": 857972,
-      "orgImpr": 1411,
-      "views": 1160618,
+      "orgImpr": 1449,
+      "views": 1160621,
       "reach": 0,
       "eng": 45780,
       "er": 5.33,
       "spend": 3699.62,
-      "watchTimeMin": 98077.0,
+      "watchTimeMin": 98077.1,
       "clicks": null,
       "ctr": null,
       "cpc": null,
@@ -56757,19 +56757,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 420288,
-      "paidImpr": 411860,
-      "orgImpr": 8428,
-      "views": 410604,
-      "reach": 278258,
-      "eng": 8117,
-      "er": 1.93,
-      "spend": 3092.0,
+      "impr": 446205,
+      "paidImpr": 437750,
+      "orgImpr": 8455,
+      "views": 435000,
+      "reach": 294042,
+      "eng": 8250,
+      "er": 1.85,
+      "spend": 3315.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": 0.09,
-      "cpc": 8.61,
-      "cpm": 7.51,
+      "cpc": 7.99,
+      "cpm": 7.57,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLIAMwTtmA/",
@@ -56781,19 +56781,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 1117275,
-      "paidImpr": 1117275,
+      "impr": 1351668,
+      "paidImpr": 1351668,
       "orgImpr": 0,
-      "views": 192583,
-      "reach": 984240,
-      "eng": 1382,
+      "views": 234468,
+      "reach": 1188286,
+      "eng": 1660,
       "er": 0.12,
-      "spend": 5328.0,
+      "spend": 6397.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": 0.04,
-      "cpc": 10.26,
-      "cpm": 4.77,
+      "cpc": 10.29,
+      "cpm": 4.73,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dg8dapWgouz/",
@@ -56808,12 +56808,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 928394,
       "paidImpr": 928394,
       "orgImpr": 0,
-      "views": 991613,
+      "views": 1163801,
       "reach": 0,
       "eng": 97386,
       "er": 10.49,
       "spend": 5177.1,
-      "watchTimeMin": 116917.2,
+      "watchTimeMin": 138324.4,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -60595,7 +60595,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "spectrum_fueling_dreams_ms.csv",
     "fileSizeKb": 6.7,
-    "lastModified": "2026-12-22",
+    "lastModified": "2026-12-23",
     "exists": true,
     "postsContributed": 5
   },
