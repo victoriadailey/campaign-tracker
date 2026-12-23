@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T15:12:49Z";
+window.LAST_REFRESHED = "2026-12-23T15:13:57Z";
 
 
 
@@ -6643,25 +6643,25 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 4311885,
+      "delivered": 4458027,
       "goal": 8500000
     },
     "budget": {
-      "delivered": 9155.04,
+      "delivered": 9717.23,
       "goal": 16008.0
     },
     "color": "ft-6",
     "leadFormat": "Social Video",
     "topChannel": "TikTok",
-    "er": 1.15,
-    "cpm": 2.88,
+    "er": 1.16,
+    "cpm": 2.93,
     "episodes": 0,
     "posts": 12,
     "blurb": "Four (4) short-form Stadium Eats videos traveling to an NFL stadium, sampling iconic game day foods and naturally integrating Heinz within the experience",
-    "views": 4132933,
+    "views": 4251465,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 49389,
+    "engagements": 51501,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -6683,6 +6683,22 @@ window.CAMPAIGNS = [
         "views": 2705574
       },
       {
+        "name": "X",
+        "italic": "X",
+        "impressions": 674308,
+        "eng": 9476,
+        "er": 1.41,
+        "cpm": 3.64,
+        "color": "#1d1d1f",
+        "delta": 52.7,
+        "bench": {
+          "er": 0.92,
+          "cpm": 1.1
+        },
+        "organicImpressions": 4065,
+        "views": 520453
+      },
+      {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
         "impressions": 533941,
@@ -6697,22 +6713,6 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 2607,
         "views": 525878
-      },
-      {
-        "name": "X",
-        "italic": "X",
-        "impressions": 528166,
-        "eng": 7364,
-        "er": 1.39,
-        "cpm": 3.58,
-        "color": "#1d1d1f",
-        "delta": 51.5,
-        "bench": {
-          "er": 0.92,
-          "cpm": 1.1
-        },
-        "organicImpressions": 4065,
-        "views": 401921
       },
       {
         "name": "Instagram",
@@ -6763,22 +6763,6 @@ window.CAMPAIGNS = [
         "insight": "",
         "url": "https://www.instagram.com/p/DhEAesBSUUf/",
         "postedAt": "2026-12-17T14:13:00"
-      },
-      {
-        "id": "2133654400551842188",
-        "rank": 3,
-        "partner": "Heinz",
-        "platform": "X",
-        "format": "Feed video",
-        "quote": "We\u2019re in LA looking for the best game day food in the country\u2026 and we may have found it with this\u2026",
-        "er": 2.14,
-        "eng": 3428,
-        "reach": 134664,
-        "organic": 0,
-        "metric": "er",
-        "insight": "",
-        "url": "https://twitter.com/stadium_eats_/status/2133654400551842188",
-        "postedAt": "2026-12-17T14:03:00"
       }
     ],
     "topPostsOrganic": [
@@ -6829,15 +6813,15 @@ window.CAMPAIGNS = [
       {
         "tag": "WIN",
         "kind": "pos",
-        "headline": "X post at 2.1% ER \u2014 2.3\u00d7 the benchmark.",
-        "body": "\"We\u2019re in LA looking for the best game day food in the country\u2026 and we may have f\u2026\" \u2014 135K reach, 3K engagements (0% organic). Strongest single asset on the campaign and well clear of the X benchmark. Feature it in the partner update.",
+        "headline": "X at 1.4% ER \u2014 1.5\u00d7 the benchmark.",
+        "body": "674K impressions, 9K engagements at 1.4% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
         "meta": "Heinz \u00b7 X"
       },
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 56% of goal (4.7M of 8.5M) with 8 days left.",
-        "body": "At the current rate the campaign will fall ~3.8M impressions short of the 8.5M goal. Need to deliver 524K impr/day (10.1\u00d7 the current 52K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 58% of goal (4.9M of 8.5M) with 8 days left.",
+        "body": "At the current rate the campaign will fall ~3.6M impressions short of the 8.5M goal. Need to deliver 505K impr/day (9.4\u00d7 the current 54K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Heinz \u00b7 Pacing"
       }
     ],
@@ -6847,8 +6831,8 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T15:12:47Z",
-    "lastUpdatedExports": "2026-12-22T19:48:24Z"
+    "lastUpdatedMs": "2026-12-23T15:13:56Z",
+    "lastUpdatedExports": "2026-12-23T15:13:10Z"
   },
   {
     "id": "pwc_formula1",
@@ -9630,18 +9614,18 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 39738165,
-    "eng": 824911,
-    "er": 2.08,
+    "impressions": 39884307,
+    "eng": 827023,
+    "er": 2.07,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 126.1,
+    "delta": 125.0,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
     },
     "organicImpressions": 330260,
-    "views": 3810373
+    "views": 3928905
   },
   {
     "name": "Facebook",
@@ -9739,20 +9723,20 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 56% of goal (4.7M of 8.5M) with 8 days left.",
-    "body": "At the current rate the campaign will fall ~3.8M impressions short of the 8.5M goal. Need to deliver 524K impr/day (10.1\u00d7 the current 52K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
-    "meta": "Heinz \u00b7 Pacing",
-    "campaignId": "heinz_stadiumeats",
-    "campaignPartner": "Heinz"
-  },
-  {
-    "tag": "WATCH",
-    "kind": "warn",
     "headline": "On pace for 56% of goal (6.4M of 11.4M) with 8 days left.",
     "body": "At the current rate the campaign will fall ~5.0M impressions short of the 11.4M goal. Need to deliver 807K impr/day (4.6\u00d7 the current 176K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
+  },
+  {
+    "tag": "WATCH",
+    "kind": "warn",
+    "headline": "On pace for 58% of goal (4.9M of 8.5M) with 8 days left.",
+    "body": "At the current rate the campaign will fall ~3.6M impressions short of the 8.5M goal. Need to deliver 505K impr/day (9.4\u00d7 the current 54K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "meta": "Heinz \u00b7 Pacing",
+    "campaignId": "heinz_stadiumeats",
+    "campaignPartner": "Heinz"
   },
   {
     "tag": "WATCH",
@@ -52440,19 +52424,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 160430,
-      "paidImpr": 159237,
+      "impr": 306572,
+      "paidImpr": 305379,
       "orgImpr": 1193,
-      "views": 134664,
+      "views": 253196,
       "reach": 0,
-      "eng": 3428,
-      "er": 2.14,
-      "spend": 593.82,
+      "eng": 5540,
+      "er": 1.81,
+      "spend": 1156.01,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 3.73,
+      "cpm": 3.79,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/stadium_eats_/status/2133654400551842188",
@@ -60268,7 +60252,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "heinz_stadiumeats_x_ads.csv",
     "fileSizeKb": 0.6,
-    "lastModified": "2026-12-22",
+    "lastModified": "2026-12-23",
     "exists": true,
     "postsContributed": 0
   },
