@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T19:59:09Z";
+window.LAST_REFRESHED = "2026-12-23T19:59:57Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T19:59:07Z",
+    "lastUpdatedMs": "2026-12-23T19:59:54Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -9335,7 +9335,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-23T19:58:31Z"
+    "lastUpdatedExports": "2026-12-23T19:59:07Z"
   },
   {
     "id": "prudential_fos_news_interviews",
