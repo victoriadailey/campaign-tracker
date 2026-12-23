@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-22T22:14:35Z";
+window.LAST_REFRESHED = "2026-12-23T09:04:39Z";
 
 
 
@@ -380,8 +380,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Players",
     "type": "content",
     "flight": "Jan 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 97.5,
-    "daysLeft": 9,
+    "elapsedPct": 97.8,
+    "daysLeft": 8,
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
@@ -3351,8 +3351,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "BrandX",
     "type": "brandx",
     "flight": "Jun 26 \u2014 Dec 31, 2026",
-    "elapsedPct": 95.2,
-    "daysLeft": 9,
+    "elapsedPct": 95.7,
+    "daysLeft": 8,
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
@@ -3402,7 +3402,7 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace to over-deliver \u2014 $3K (25%) of budget unspent with 9 days left.",
+        "headline": "On pace to over-deliver \u2014 $3K (25%) of budget unspent with 8 days left.",
         "body": "Impressions are 87% delivered while only 75% of budget has been spent \u2014 only 299K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
         "meta": "AT&T \u00b7 Budget surplus"
       }
@@ -4715,8 +4715,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Banking",
     "type": "social",
     "flight": "Aug 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 94.1,
-    "daysLeft": 9,
+    "elapsedPct": 94.7,
+    "daysLeft": 8,
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
@@ -4847,7 +4847,7 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 9 days left.",
+        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 8 days left.",
         "body": "Impressions are 88% delivered while only 76% of budget has been spent \u2014 only 458K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
         "meta": "Huntington Bank \u00b7 Budget surplus"
       }
@@ -5745,8 +5745,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "There",
     "type": "social",
     "flight": "Sep 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 92.6,
-    "daysLeft": 9,
+    "elapsedPct": 93.4,
+    "daysLeft": 8,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -6638,8 +6638,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Eats",
     "type": "social",
     "flight": "Oct 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 90.1,
-    "daysLeft": 9,
+    "elapsedPct": 91.2,
+    "daysLeft": 8,
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
@@ -6836,8 +6836,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 56% of goal (4.8M of 8.5M) with 9 days left.",
-        "body": "At the current rate the campaign will fall ~3.7M impressions short of the 8.5M goal. Need to deliver 465K impr/day (8.8\u00d7 the current 53K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 56% of goal (4.7M of 8.5M) with 8 days left.",
+        "body": "At the current rate the campaign will fall ~3.8M impressions short of the 8.5M goal. Need to deliver 524K impr/day (10.1\u00d7 the current 52K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Heinz \u00b7 Pacing"
       }
     ],
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-22T22:14:34Z",
+    "lastUpdatedMs": "2026-12-23T09:04:36Z",
     "lastUpdatedExports": "2026-12-22T19:48:24Z"
   },
   {
@@ -7289,8 +7289,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Tonight",
     "type": "social",
     "flight": "Sep 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 92.6,
-    "daysLeft": 9,
+    "elapsedPct": 93.4,
+    "daysLeft": 8,
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
@@ -7453,8 +7453,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 24% of goal (972K of 4.0M) with 9 days left.",
-        "body": "At the current rate the campaign will fall ~3.0M impressions short of the 4.0M goal. Need to deliver 344K impr/day (43.1\u00d7 the current 8K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 24% of goal (964K of 4.0M) with 8 days left.",
+        "body": "At the current rate the campaign will fall ~3.0M impressions short of the 4.0M goal. Need to deliver 387K impr/day (48.7\u00d7 the current 8K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Stifel \u00b7 Pacing"
       }
     ],
@@ -7491,16 +7491,16 @@ window.CAMPAIGNS = [
     "seriesItalic": "Partner",
     "type": "presenting",
     "flight": "Nov 30 \u2014 Dec 31, 2026",
-    "elapsedPct": 71.0,
-    "daysLeft": 9,
+    "elapsedPct": 74.2,
+    "daysLeft": 8,
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 11357638,
+      "delivered": 11377939,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 39221.22,
+      "delivered": 39346.22,
       "goal": 58500.0
     },
     "color": "ft-copilot",
@@ -7750,7 +7750,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 32,
         "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 4015711,
           "goal": 4446300
@@ -7763,10 +7763,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 2,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "staleDays": 0,
         "impressions": {
-          "delivered": 3782917,
+          "delivered": 3803218,
           "goal": 6000000
         }
       },
@@ -7778,7 +7778,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 2,
         "lastUpdated": "2026-12-22",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 1595461,
           "goal": 1760000
@@ -7792,7 +7792,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 4,
         "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 527960,
           "goal": 517000
@@ -7806,7 +7806,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 44,
         "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 982147,
           "goal": 1054000
@@ -7820,7 +7820,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 8,
         "lastUpdated": "2026-12-07",
-        "staleDays": 15,
+        "staleDays": 16,
         "impressions": {
           "delivered": 34691,
           "goal": 44000
@@ -7834,7 +7834,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 35888,
           "goal": 48000
@@ -7848,7 +7848,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 15,
         "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 34421,
           "goal": 38000
@@ -7862,7 +7862,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 51867,
           "goal": 59000
@@ -7876,7 +7876,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 17,
         "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 143315,
           "goal": 182000
@@ -7904,7 +7904,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-21",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 153260,
           "goal": 198000
@@ -7928,7 +7928,7 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 5378378,
+        "impressions": 5398679,
         "engagements": null,
         "er": null
       },
@@ -7966,7 +7966,7 @@ window.CAMPAIGNS = [
     "placements": 127,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-22T08:55:56Z"
+    "lastUpdatedExports": "2026-12-23T09:03:43Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -8352,8 +8352,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Dreams",
     "type": "social",
     "flight": "Nov 25 \u2014 Dec 31, 2026",
-    "elapsedPct": 75.0,
-    "daysLeft": 9,
+    "elapsedPct": 77.8,
+    "daysLeft": 8,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -8435,8 +8435,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 58% of goal (6.6M of 11.4M) with 9 days left.",
-        "body": "At the current rate the campaign will fall ~4.8M impressions short of the 11.4M goal. Need to deliver 718K impr/day (3.9\u00d7 the current 183K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 56% of goal (6.4M of 11.4M) with 8 days left.",
+        "body": "At the current rate the campaign will fall ~5.0M impressions short of the 11.4M goal. Need to deliver 807K impr/day (4.6\u00d7 the current 176K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Spectrum \u00b7 Pacing"
       }
     ],
@@ -8456,8 +8456,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Game",
     "type": "content",
     "flight": "Nov 25 \u2014 Dec 31, 2026",
-    "elapsedPct": 75.0,
-    "daysLeft": 9,
+    "elapsedPct": 77.8,
+    "daysLeft": 8,
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
@@ -9053,8 +9053,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Engineered",
     "type": "content",
     "flight": "Dec 10, 2026 \u2014 Jun 30, 2027",
-    "elapsedPct": 5.9,
-    "daysLeft": 190,
+    "elapsedPct": 6.4,
+    "daysLeft": 189,
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
@@ -9289,8 +9289,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Interviews",
     "type": "content",
     "flight": "Dec 15, 2026 \u2014 Jan 15, 2027",
-    "elapsedPct": 22.6,
-    "daysLeft": 24,
+    "elapsedPct": 25.8,
+    "daysLeft": 23,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -9730,8 +9730,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 24% of goal (972K of 4.0M) with 9 days left.",
-    "body": "At the current rate the campaign will fall ~3.0M impressions short of the 4.0M goal. Need to deliver 344K impr/day (43.1\u00d7 the current 8K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 24% of goal (964K of 4.0M) with 8 days left.",
+    "body": "At the current rate the campaign will fall ~3.0M impressions short of the 4.0M goal. Need to deliver 387K impr/day (48.7\u00d7 the current 8K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Stifel \u00b7 Pacing",
     "campaignId": "stifel_fostonight",
     "campaignPartner": "Stifel"
@@ -9739,8 +9739,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 56% of goal (4.8M of 8.5M) with 9 days left.",
-    "body": "At the current rate the campaign will fall ~3.7M impressions short of the 8.5M goal. Need to deliver 465K impr/day (8.8\u00d7 the current 53K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 56% of goal (4.7M of 8.5M) with 8 days left.",
+    "body": "At the current rate the campaign will fall ~3.8M impressions short of the 8.5M goal. Need to deliver 524K impr/day (10.1\u00d7 the current 52K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Heinz \u00b7 Pacing",
     "campaignId": "heinz_stadiumeats",
     "campaignPartner": "Heinz"
@@ -9748,8 +9748,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 58% of goal (6.6M of 11.4M) with 9 days left.",
-    "body": "At the current rate the campaign will fall ~4.8M impressions short of the 11.4M goal. Need to deliver 718K impr/day (3.9\u00d7 the current 183K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 56% of goal (6.4M of 11.4M) with 8 days left.",
+    "body": "At the current rate the campaign will fall ~5.0M impressions short of the 11.4M goal. Need to deliver 807K impr/day (4.6\u00d7 the current 176K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
