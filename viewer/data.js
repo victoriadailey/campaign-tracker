@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T19:59:57Z";
+window.LAST_REFRESHED = "2026-12-23T20:00:43Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T19:59:54Z",
+    "lastUpdatedMs": "2026-12-23T20:00:41Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -9113,45 +9113,29 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 3733517,
+      "delivered": 1538935,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 38199.31,
+      "delivered": 27568.96,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
-    "topChannel": "Instagram",
-    "er": 27.37,
-    "cpm": 10.29,
+    "topChannel": "YouTube",
+    "er": 62.25,
+    "cpm": 16.93,
     "episodes": 1,
-    "posts": 8,
+    "posts": 5,
     "blurb": "",
-    "views": 3733517,
+    "views": 1538935,
     "goalMetric": "views",
-    "totalImpressions": 3711722,
-    "engagements": 1015835,
+    "totalImpressions": 1628012,
+    "engagements": 1013462,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
     "channels": [
-      {
-        "name": "Instagram",
-        "italic": "gram",
-        "impressions": 2085843,
-        "eng": 2373,
-        "er": 0.11,
-        "cpm": 5.11,
-        "color": "#E4405F",
-        "delta": -96.6,
-        "bench": {
-          "er": 3.31,
-          "cpm": 5.1
-        },
-        "organicImpressions": 0,
-        "views": 2196971
-      },
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
@@ -9183,6 +9167,22 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 0,
         "views": 540330
+      },
+      {
+        "name": "Instagram",
+        "italic": "gram",
+        "impressions": 2133,
+        "eng": 0,
+        "er": 0.0,
+        "cpm": 10.19,
+        "color": "#E4405F",
+        "delta": -100.0,
+        "bench": {
+          "er": 3.31,
+          "cpm": 5.1
+        },
+        "organicImpressions": 0,
+        "views": 2389
       }
     ],
     "topPosts": [],
@@ -9211,7 +9211,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 664744,
+          "delivered": 354765,
           "goal": 620000
         }
       },
@@ -9219,10 +9219,10 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Made for Social Video",
         "metric": "views",
         "impressions": {
-          "delivered": 604611,
+          "delivered": 187954,
           "goal": 575000
         },
-        "posts": 2,
+        "posts": 1,
         "postRows": [
           {
             "title": "Three things that fans don\u2019t know about the Mercedes-AMG PETRONAS F1 Team",
@@ -9238,21 +9238,6 @@ window.CAMPAIGNS = [
             "spend": 1888.84,
             "url": "https://www.youtube.com/shorts/sOXZnvcOhBg",
             "postedAt": "2026-12-10T18:38:00"
-          },
-          {
-            "title": "FOS Engineered - F1 - Made for Social",
-            "platform": "Instagram",
-            "accountName": null,
-            "distKind": "paid",
-            "impr": 390497,
-            "paidImpr": 390497,
-            "orgImpr": 0,
-            "views": 416657,
-            "eng": 1777,
-            "er": 0.46,
-            "spend": 2958.18,
-            "url": null,
-            "postedAt": null
           }
         ]
       },
@@ -9260,27 +9245,9 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Added Value Post",
         "metric": "impressions",
         "impressions": {
-          "delivered": 1413105,
+          "delivered": 0,
           "goal": 1500000
-        },
-        "posts": 1,
-        "postRows": [
-          {
-            "title": "Microsoft - FOS Engineered 1 - AV",
-            "platform": "Instagram",
-            "accountName": null,
-            "distKind": "paid",
-            "impr": 1413105,
-            "paidImpr": 1413105,
-            "orgImpr": 0,
-            "views": 1467946,
-            "eng": 266,
-            "er": 0.02,
-            "spend": 5014.44,
-            "url": null,
-            "postedAt": null
-          }
-        ]
+        }
       },
       {
         "label": "Ep 02 - Hero + 2 Cutdowns + Added Value",
@@ -9669,18 +9636,18 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 49148089,
-    "eng": 1259925,
-    "er": 2.56,
+    "impressions": 47064379,
+    "eng": 1257552,
+    "er": 2.67,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -22.7,
+    "delta": -19.3,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
     "organicImpressions": 648908,
-    "views": 44506226
+    "views": 42311644
   },
   {
     "name": "X",
@@ -29945,11 +29912,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 1747870,
-        "views": 1660960,
-        "er": 11.37,
-        "eng": 950875,
-        "spend": 28337.85
+        "impr": 1467762,
+        "views": 1350981,
+        "er": 22.58,
+        "eng": 950545,
+        "spend": 25680.12
       },
       "perChannel": [
         {
@@ -29968,21 +29935,6 @@ window.EPISODES_BY_CAMPAIGN = {
           "posts": 1
         },
         {
-          "name": "Instagram",
-          "distKind": "paid",
-          "impr": 282241,
-          "paidImpr": 282241,
-          "orgImpr": 0,
-          "views": 312368,
-          "eng": 330,
-          "paidEng": 330,
-          "orgEng": 0,
-          "er": 0.12,
-          "cpm": 9.49,
-          "spend": 2679.47,
-          "posts": 2
-        },
-        {
           "name": "YouTube Shorts",
           "distKind": "paid",
           "impr": 278840,
@@ -29996,6 +29948,21 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 13.44,
           "spend": 3746.78,
           "posts": 2
+        },
+        {
+          "name": "Instagram",
+          "distKind": "paid",
+          "impr": 2133,
+          "paidImpr": 2133,
+          "orgImpr": 0,
+          "views": 2389,
+          "eng": 0,
+          "paidEng": 0,
+          "orgEng": 0,
+          "er": 0.0,
+          "cpm": 10.19,
+          "spend": 21.74,
+          "posts": 1
         }
       ],
       "posts": [
@@ -30045,32 +30012,17 @@ window.EPISODES_BY_CAMPAIGN = {
           "postedAt": "2026-12-10T17:39:00"
         },
         {
-          "title": "FOS Engineered - F1 - Cutdown 1",
+          "title": "Microsoft: FOS Engineered 1 (Formula 1) - Cutdowns",
           "platform": "Instagram",
           "accountName": null,
           "distKind": "paid",
-          "impr": 227205,
-          "paidImpr": 227205,
+          "impr": 2133,
+          "paidImpr": 2133,
           "orgImpr": 0,
-          "views": 246091,
-          "eng": 277,
-          "er": 0.12,
-          "spend": 2117.55,
-          "url": null,
-          "postedAt": null
-        },
-        {
-          "title": "FOS Engineered - F1 - Cutdown 2",
-          "platform": "Instagram",
-          "accountName": null,
-          "distKind": "paid",
-          "impr": 55036,
-          "paidImpr": 55036,
-          "orgImpr": 0,
-          "views": 66277,
-          "eng": 53,
-          "er": 0.1,
-          "spend": 561.92,
+          "views": 2389,
+          "eng": 0,
+          "er": 0.0,
+          "spend": 21.74,
           "url": null,
           "postedAt": null
         }
@@ -58019,95 +57971,23 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": "ep1"
     },
     {
-      "title": "Microsoft - FOS Engineered 1 - AV",
+      "title": "Microsoft: FOS Engineered 1 (Formula 1) - Cutdowns",
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 1413105,
-      "paidImpr": 1413105,
+      "impr": 2133,
+      "paidImpr": 2133,
       "orgImpr": 0,
-      "views": 1467946,
-      "reach": 508994,
-      "eng": 266,
-      "er": 0.02,
-      "spend": 5014.44,
+      "views": 2389,
+      "reach": 2093,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 21.74,
       "watchTimeMin": null,
-      "clicks": 821,
-      "ctr": 0.06,
-      "cpc": 6.11,
-      "cpm": 3.55,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
-      "epId": "ep1"
-    },
-    {
-      "title": "FOS Engineered - F1 - Made for Social",
-      "platform": "Instagram",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 390497,
-      "paidImpr": 390497,
-      "orgImpr": 0,
-      "views": 416657,
-      "reach": 306392,
-      "eng": 1777,
-      "er": 0.46,
-      "spend": 2958.18,
-      "watchTimeMin": null,
-      "clicks": 163,
-      "ctr": 0.04,
-      "cpc": 18.15,
-      "cpm": 7.58,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
-      "epId": "ep1"
-    },
-    {
-      "title": "FOS Engineered - F1 - Cutdown 1",
-      "platform": "Instagram",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 227205,
-      "paidImpr": 227205,
-      "orgImpr": 0,
-      "views": 246091,
-      "reach": 193792,
-      "eng": 277,
-      "er": 0.12,
-      "spend": 2117.55,
-      "watchTimeMin": null,
-      "clicks": 77,
-      "ctr": 0.03,
-      "cpc": 27.5,
-      "cpm": 9.32,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
-      "epId": "ep1"
-    },
-    {
-      "title": "FOS Engineered - F1 - Cutdown 2",
-      "platform": "Instagram",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 55036,
-      "paidImpr": 55036,
-      "orgImpr": 0,
-      "views": 66277,
-      "reach": 48295,
-      "eng": 53,
-      "er": 0.1,
-      "spend": 561.92,
-      "watchTimeMin": null,
-      "clicks": 13,
-      "ctr": 0.02,
-      "cpc": 43.22,
-      "cpm": 10.21,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": 10.19,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -58626,7 +58506,9 @@ window.UPLOAD_TARGETS = {
 window.MS_GROUPS = [];
 
 window.DATA_HEALTH = {
-  "generatedWarnings": [],
+  "generatedWarnings": [
+    "[microsoft_fos_engineered_26_27] microsoft_fos_engineered_26_27_meta_ads.csv: Meta Ads export is missing required columns: ['Amount spent (USD)', 'Reach']. Got: ['Reporting starts', 'Reporting ends', 'Campaign name', 'Ad delivery', 'Ad set name', 'Post shares', 'Post saves', 'Post reactions', 'Post comments', 'Post engagements', 'Impressions', 'Link clicks', 'CTR (all)', 'Views', 'Video plays', 'Video plays at 25%', 'Video plays at 50%', 'Video plays at 75%', 'Video plays at 100%', 'Video average play time']"
+  ],
   "msErrors": [],
   "orphanFiles": [
     "daktronics_stadiumstatus_yt_paid.csv",
@@ -61032,10 +60914,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "meta_ads",
     "sourceLabel": "Meta Ads",
     "filename": "microsoft_fos_engineered_26_27_meta_ads.csv",
-    "fileSizeKb": 2.9,
+    "fileSizeKb": 1.8,
     "lastModified": "2026-12-23",
     "exists": true,
-    "postsContributed": 4
+    "postsContributed": 1
   },
   {
     "campaignId": "microsoft_fos_engineered_26_27",
@@ -61046,7 +60928,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 0.6,
     "lastModified": "2026-12-11",
     "exists": true,
-    "postsContributed": 4
+    "postsContributed": 1
   }
 ];
 
