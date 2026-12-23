@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T20:01:39Z";
+window.LAST_REFRESHED = "2026-12-23T20:02:16Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T20:01:38Z",
+    "lastUpdatedMs": "2026-12-23T20:02:14Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -7294,25 +7294,25 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 1129170,
+      "delivered": 1074121,
       "goal": 4000000
     },
     "budget": {
-      "delivered": 3753.86,
+      "delivered": 3414.37,
       "goal": 10000.0
     },
     "color": "ft-11",
     "leadFormat": "Social Video",
     "topChannel": "Instagram",
-    "er": 3.26,
-    "cpm": 4.14,
+    "er": 2.75,
+    "cpm": 4.01,
     "episodes": 2,
     "posts": 35,
     "blurb": "Stifel x FOS Tonight native social coverage \u2014 FOST Coverage plus Correspondent-led Social",
-    "views": 832960,
+    "views": 840009,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 36795,
+    "engagements": 29591,
     "goalSplit": [],
     "benchmarkCategory": "Social Coverage Partner",
     "lifecycle": "active",
@@ -7336,18 +7336,18 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 245213,
-        "eng": 29817,
-        "er": 12.16,
-        "cpm": 5.76,
+        "impressions": 190164,
+        "eng": 22613,
+        "er": 11.89,
+        "cpm": 5.63,
         "color": "#FF0033",
-        "delta": -39.2,
+        "delta": -40.5,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
         },
         "organicImpressions": 5299,
-        "views": 43428
+        "views": 50477
       },
       {
         "name": "X",
@@ -7492,8 +7492,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 30% of goal (1.2M of 4.0M) with 8 days left.",
-        "body": "At the current rate the campaign will fall ~2.8M impressions short of the 4.0M goal. Need to deliver 359K impr/day (36.0\u00d7 the current 10K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 29% of goal (1.2M of 4.0M) with 8 days left.",
+        "body": "At the current rate the campaign will fall ~2.8M impressions short of the 4.0M goal. Need to deliver 366K impr/day (38.5\u00d7 the current 9K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Stifel \u00b7 Pacing"
       }
     ],
@@ -7512,7 +7512,7 @@ window.CAMPAIGNS = [
         "label": "Correspondent-led Social",
         "metric": "impressions",
         "impressions": {
-          "delivered": 397620,
+          "delivered": 342571,
           "goal": 2000000
         }
       }
@@ -9604,8 +9604,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 168858211,
-    "eng": 5105218,
+    "impressions": 168803162,
+    "eng": 5098014,
     "er": 3.02,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9615,7 +9615,7 @@ window.CHANNELS = [
       "cpm": 3.5
     },
     "organicImpressions": 98847,
-    "views": 35977228
+    "views": 35984277
   },
   {
     "name": "TikTok",
@@ -9752,8 +9752,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 30% of goal (1.2M of 4.0M) with 8 days left.",
-    "body": "At the current rate the campaign will fall ~2.8M impressions short of the 4.0M goal. Need to deliver 359K impr/day (36.0\u00d7 the current 10K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 29% of goal (1.2M of 4.0M) with 8 days left.",
+    "body": "At the current rate the campaign will fall ~2.8M impressions short of the 4.0M goal. Need to deliver 366K impr/day (38.5\u00d7 the current 9K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Stifel \u00b7 Pacing",
     "campaignId": "stifel_fostonight",
     "campaignPartner": "Stifel"
@@ -28951,26 +28951,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Correspondent-led Social",
       "date": "Dec 2026",
       "total": {
-        "impr": 397620,
-        "views": 195550,
-        "er": 8.93,
-        "eng": 35494,
-        "spend": 1505.07
+        "impr": 342571,
+        "views": 202599,
+        "er": 8.26,
+        "eng": 28290,
+        "spend": 1165.58
       },
       "perChannel": [
         {
           "name": "YouTube Shorts",
           "distKind": "organic+boosted",
-          "impr": 244092,
-          "paidImpr": 239914,
+          "impr": 189043,
+          "paidImpr": 184865,
           "orgImpr": 4178,
-          "views": 42427,
-          "eng": 29809,
-          "paidEng": 29750,
+          "views": 49476,
+          "eng": 22605,
+          "paidEng": 22546,
           "orgEng": 59,
-          "er": 12.21,
-          "cpm": 5.76,
-          "spend": 1381.07,
+          "er": 11.96,
+          "cpm": 5.63,
+          "spend": 1041.58,
           "posts": 3
         },
         {
@@ -28995,13 +28995,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 187114,
-          "paidImpr": 184865,
+          "impr": 83615,
+          "paidImpr": 81366,
           "orgImpr": 2249,
           "views": 38645,
-          "eng": 22575,
-          "er": 12.06,
-          "spend": 1041.58,
+          "eng": 9052,
+          "er": 10.83,
+          "spend": 472.22,
           "url": "https://www.youtube.com/shorts/oMeH6HEiehw",
           "postedAt": "2026-12-18T13:30:00"
         },
@@ -29025,13 +29025,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 29399,
-          "paidImpr": 27863,
+          "impr": 51476,
+          "paidImpr": 49940,
           "orgImpr": 1536,
-          "views": 2728,
-          "eng": 3025,
-          "er": 10.29,
-          "spend": 195.65,
+          "views": 5674,
+          "eng": 5169,
+          "er": 10.04,
+          "spend": 302.27,
           "url": "https://www.youtube.com/shorts/Lrg6CQEgqKk",
           "postedAt": "2026-12-20T16:00:00"
         },
@@ -29055,13 +29055,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 27579,
-          "paidImpr": 27186,
+          "impr": 53952,
+          "paidImpr": 53559,
           "orgImpr": 393,
-          "views": 1054,
-          "eng": 4209,
-          "er": 15.26,
-          "spend": 143.84,
+          "views": 5157,
+          "eng": 8384,
+          "er": 15.54,
+          "spend": 267.09,
           "url": "https://www.youtube.com/shorts/OuoI9EL6v0U",
           "postedAt": "2026-12-21T17:30:00"
         },
@@ -53966,14 +53966,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 187114,
-      "paidImpr": 184865,
+      "impr": 83615,
+      "paidImpr": 81366,
       "orgImpr": 2249,
       "views": 38645,
       "reach": 0,
-      "eng": 22575,
-      "er": 12.06,
-      "spend": 1041.58,
+      "eng": 9052,
+      "er": 10.83,
+      "spend": 472.22,
       "watchTimeMin": 3919.3,
       "clicks": null,
       "ctr": 0.0,
@@ -54014,19 +54014,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 29399,
-      "paidImpr": 27863,
+      "impr": 51476,
+      "paidImpr": 49940,
       "orgImpr": 1536,
-      "views": 2728,
+      "views": 5674,
       "reach": 0,
-      "eng": 3025,
-      "er": 10.29,
-      "spend": 195.65,
+      "eng": 5169,
+      "er": 10.04,
+      "spend": 302.27,
       "watchTimeMin": 921.0,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 7.02,
+      "cpm": 6.05,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/Lrg6CQEgqKk",
@@ -54062,19 +54062,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 27579,
-      "paidImpr": 27186,
+      "impr": 53952,
+      "paidImpr": 53559,
       "orgImpr": 393,
-      "views": 1054,
+      "views": 5157,
       "reach": 0,
-      "eng": 4209,
-      "er": 15.26,
-      "spend": 143.84,
+      "eng": 8384,
+      "er": 15.54,
+      "spend": 267.09,
       "watchTimeMin": 163.7,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 5.29,
+      "cpm": 4.99,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/OuoI9EL6v0U",
