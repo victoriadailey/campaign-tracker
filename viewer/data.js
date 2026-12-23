@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T19:30:09Z";
+window.LAST_REFRESHED = "2026-12-23T19:34:56Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T19:30:08Z",
+    "lastUpdatedMs": "2026-12-23T19:34:54Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -8461,11 +8461,11 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 28123772,
+      "delivered": 28142768,
       "goal": 30000000
     },
     "budget": {
-      "delivered": 37088.05,
+      "delivered": 37105.54,
       "goal": 40000.0
     },
     "color": "ft-1",
@@ -8479,7 +8479,7 @@ window.CAMPAIGNS = [
     "views": 9091879,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 570905,
+    "engagements": 570981,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8487,12 +8487,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 18047129,
-        "eng": 149676,
+        "impressions": 18066125,
+        "eng": 149752,
         "er": 0.83,
         "cpm": 0.74,
         "color": "#E00922",
-        "delta": 65.9,
+        "delta": 65.8,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
@@ -8855,7 +8855,7 @@ window.CAMPAIGNS = [
         "label": "Brandon Copeland \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12530512,
+          "delivered": 12549508,
           "goal": 12000000
         }
       },
@@ -9044,7 +9044,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-23T14:45:16Z"
+    "lastUpdatedExports": "2026-12-23T19:34:21Z"
   },
   {
     "id": "microsoft_fos_engineered_26_27",
@@ -9582,8 +9582,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 168603366,
-    "eng": 5056400,
+    "impressions": 168622362,
+    "eng": 5056476,
     "er": 3.0,
     "cpm": 1.13,
     "color": "#E00922",
@@ -29602,26 +29602,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Brandon Copeland",
       "date": "Dec 4",
       "total": {
-        "impr": 12530512,
+        "impr": 12549508,
         "views": 3208436,
         "er": 1.19,
-        "eng": 218835,
-        "spend": 13999.48
+        "eng": 218911,
+        "spend": 14016.97
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 9464976,
-          "paidImpr": 9459162,
+          "impr": 9483972,
+          "paidImpr": 9478158,
           "orgImpr": 5814,
           "views": 71412,
-          "eng": 74344,
-          "paidEng": 74259,
+          "eng": 74420,
+          "paidEng": 74335,
           "orgEng": 85,
-          "er": 0.79,
+          "er": 0.78,
           "cpm": 0.74,
-          "spend": 7042.02,
+          "spend": 7059.51,
           "posts": 1
         },
         {
@@ -29706,13 +29706,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports News",
           "distKind": "organic+boosted",
-          "impr": 9464976,
-          "paidImpr": 9459162,
+          "impr": 9483972,
+          "paidImpr": 9478158,
           "orgImpr": 5814,
           "views": 71412,
-          "eng": 74344,
-          "er": 0.79,
-          "spend": 7042.02,
+          "eng": 74420,
+          "er": 0.78,
+          "spend": 7059.51,
           "url": "https://youtu.be/_9Zmeg2-UBA",
           "postedAt": "2026-12-04T16:00:00"
         },
@@ -57239,14 +57239,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports News",
       "distKind": "organic+boosted",
-      "impr": 9464976,
-      "paidImpr": 9459162,
+      "impr": 9483972,
+      "paidImpr": 9478158,
       "orgImpr": 5814,
       "views": 71412,
       "reach": 0,
-      "eng": 74344,
-      "er": 0.79,
-      "spend": 7042.02,
+      "eng": 74420,
+      "er": 0.78,
+      "spend": 7059.51,
       "watchTimeMin": 249843.4,
       "clicks": null,
       "ctr": 0.32,
