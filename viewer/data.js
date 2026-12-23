@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T19:34:56Z";
+window.LAST_REFRESHED = "2026-12-23T19:35:41Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T19:34:54Z",
+    "lastUpdatedMs": "2026-12-23T19:35:39Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -8461,7 +8461,7 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 28142768,
+      "delivered": 28142889,
       "goal": 30000000
     },
     "budget": {
@@ -8476,10 +8476,10 @@ window.CAMPAIGNS = [
     "episodes": 2,
     "posts": 31,
     "blurb": "",
-    "views": 9091879,
+    "views": 9091967,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 570981,
+    "engagements": 571012,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8551,8 +8551,8 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 2262649,
-        "eng": 71166,
+        "impressions": 2262770,
+        "eng": 71173,
         "er": 3.15,
         "cpm": 1.75,
         "color": "#1d1d1f",
@@ -8562,7 +8562,7 @@ window.CAMPAIGNS = [
           "cpm": 1.1
         },
         "organicImpressions": 64749,
-        "views": 1965654
+        "views": 1965742
       },
       {
         "name": "Instagram",
@@ -8584,11 +8584,11 @@ window.CAMPAIGNS = [
         "name": "Facebook",
         "italic": "book",
         "impressions": 411603,
-        "eng": 289,
-        "er": 0.07,
+        "eng": 313,
+        "er": 0.08,
         "cpm": 3.05,
         "color": "#1877F2",
-        "delta": -95.4,
+        "delta": -95.0,
         "bench": {
           "er": 1.53,
           "cpm": 4.8
@@ -8612,7 +8612,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DgQmHkwhf46/",
-        "postedAt": "2026-11-27T15:03:00"
+        "postedAt": "2026-11-27T16:03:00"
       },
       {
         "id": "4045030849343836883",
@@ -8628,7 +8628,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/Dgi1iBAotLT/",
-        "postedAt": "2026-12-04T17:03:00"
+        "postedAt": "2026-12-04T18:03:00"
       },
       {
         "id": "4047867995413328195",
@@ -8644,7 +8644,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/Dgs6n7MSLFD/",
-        "postedAt": "2026-12-08T15:01:00"
+        "postedAt": "2026-12-08T16:01:00"
       },
       {
         "id": "2126364908371726396",
@@ -8654,13 +8654,13 @@ window.CAMPAIGNS = [
         "format": "Feed video",
         "quote": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild\u2026",
         "er": 5.27,
-        "eng": 44476,
-        "reach": 796059,
+        "eng": 44483,
+        "reach": 796134,
         "organic": 0,
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2126364908371726396",
-        "postedAt": "2026-11-27T11:17:00"
+        "postedAt": "2026-11-27T12:17:00"
       },
       {
         "id": "4046480168753899551",
@@ -8676,7 +8676,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/Dgn_EY5PSgf/",
-        "postedAt": "2026-12-06T17:03:00"
+        "postedAt": "2026-12-06T18:03:00"
       },
       {
         "id": "4041376464618937135",
@@ -8692,7 +8692,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DgV2nuBPFsv/",
-        "postedAt": "2026-11-29T16:03:00"
+        "postedAt": "2026-11-29T17:03:00"
       },
       {
         "id": "2126058663513399654",
@@ -8708,7 +8708,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2126058663513399654",
-        "postedAt": "2026-11-26T15:01:00"
+        "postedAt": "2026-11-26T16:01:00"
       },
       {
         "id": "4038431802181860472",
@@ -8724,7 +8724,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.instagram.com/p/DgLZFPasLx4/",
-        "postedAt": "2026-11-25T14:33:00"
+        "postedAt": "2026-11-25T15:33:00"
       },
       {
         "id": "2130407317883719858",
@@ -8735,12 +8735,12 @@ window.CAMPAIGNS = [
         "quote": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at\u2026",
         "er": 2.16,
         "eng": 7596,
-        "reach": 304073,
+        "reach": 304086,
         "organic": 0,
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2130407317883719858",
-        "postedAt": "2026-12-08T15:01:00"
+        "postedAt": "2026-12-08T16:01:00"
       },
       {
         "id": "2130769705833218377",
@@ -8756,7 +8756,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2130769705833218377",
-        "postedAt": "2026-12-09T15:01:00"
+        "postedAt": "2026-12-09T16:01:00"
       }
     ],
     "topPostsOrganic": [
@@ -8847,7 +8847,7 @@ window.CAMPAIGNS = [
         "label": "Justin Tuck \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12354126,
+          "delivered": 12354231,
           "goal": 12000000
         }
       },
@@ -8855,7 +8855,7 @@ window.CAMPAIGNS = [
         "label": "Brandon Copeland \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12549508,
+          "delivered": 12549524,
           "goal": 12000000
         }
       },
@@ -8881,7 +8881,7 @@ window.CAMPAIGNS = [
             "er": 4.48,
             "spend": 2521.62,
             "url": "https://www.youtube.com/shorts/x02RhKJvL8A",
-            "postedAt": "2026-11-27T16:30:00"
+            "postedAt": "2026-11-27T17:30:00"
           },
           {
             "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -8896,7 +8896,7 @@ window.CAMPAIGNS = [
             "er": 1.6,
             "spend": 805.0,
             "url": "https://twitter.com/FOS/status/2126443453202481432",
-            "postedAt": "2026-11-27T16:30:00"
+            "postedAt": "2026-11-27T17:30:00"
           },
           {
             "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -8911,7 +8911,7 @@ window.CAMPAIGNS = [
             "er": 3.37,
             "spend": 0,
             "url": "https://tiktok.com/@frontofficesports/video/7713693351157009677",
-            "postedAt": "2026-11-29T14:30:00"
+            "postedAt": "2026-11-29T15:30:00"
           },
           {
             "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -8926,7 +8926,7 @@ window.CAMPAIGNS = [
             "er": 3.4,
             "spend": 796.0,
             "url": "https://www.instagram.com/p/DgV2nuBPFsv/",
-            "postedAt": "2026-11-29T16:03:00"
+            "postedAt": "2026-11-29T17:03:00"
           },
           {
             "title": "Former New York Giants star Justin Tuck shares the biggest lessons he has learned in his transition from the NFL to weal",
@@ -8937,11 +8937,11 @@ window.CAMPAIGNS = [
             "paidImpr": 207839,
             "orgImpr": 282,
             "views": 194311,
-            "eng": 197,
-            "er": 0.09,
+            "eng": 204,
+            "er": 0.1,
             "spend": 627.0,
             "url": "https://www.facebook.com/1664211292385121/",
-            "postedAt": "2026-12-01T14:00:00"
+            "postedAt": "2026-12-01T15:00:00"
           }
         ]
       },
@@ -8967,7 +8967,7 @@ window.CAMPAIGNS = [
             "er": 6.22,
             "spend": 2520.65,
             "url": "https://www.youtube.com/shorts/gqfPZHbxwA8",
-            "postedAt": "2026-12-06T16:00:00"
+            "postedAt": "2026-12-06T17:00:00"
           },
           {
             "title": "What\u2019s the one financial mistake young athletes make? Brandon Copeland weighs in. Presented by @State Farm  #nfl #footba",
@@ -8982,7 +8982,7 @@ window.CAMPAIGNS = [
             "er": 2.37,
             "spend": 0,
             "url": "https://tiktok.com/@frontofficesports/video/7715565602953268494",
-            "postedAt": "2026-12-06T16:00:00"
+            "postedAt": "2026-12-06T17:00:00"
           },
           {
             "title": "What\u2019s the one financial mistake young athletes make? Brandon Copeland weighs in.\u2060 \u2060 Presented by @statefarm\u2060",
@@ -8997,7 +8997,7 @@ window.CAMPAIGNS = [
             "er": 3.47,
             "spend": 1035.0,
             "url": "https://www.instagram.com/p/Dgn_EY5PSgf/",
-            "postedAt": "2026-12-06T17:03:00"
+            "postedAt": "2026-12-06T18:03:00"
           },
           {
             "title": "What\u2019s the one financial mistake young athletes make? Brandon Copeland weighs in.  Presented by State Farm",
@@ -9008,11 +9008,11 @@ window.CAMPAIGNS = [
             "paidImpr": 203025,
             "orgImpr": 457,
             "views": 198432,
-            "eng": 92,
+            "eng": 109,
             "er": 0.05,
             "spend": 627.0,
             "url": "https://www.facebook.com/1671199151686335/",
-            "postedAt": "2026-12-07T09:52:00"
+            "postedAt": "2026-12-07T10:52:00"
           },
           {
             "title": "What\u2019s the one financial mistake young athletes make?  Brandon Copeland weighs in.  Presented by @StateFarm",
@@ -9027,7 +9027,7 @@ window.CAMPAIGNS = [
             "er": 0.41,
             "spend": 803.47,
             "url": "https://twitter.com/FOS/status/2130075130013315365",
-            "postedAt": "2026-12-07T17:01:00"
+            "postedAt": "2026-12-07T18:01:00"
           }
         ]
       },
@@ -9044,7 +9044,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-23T19:34:21Z"
+    "lastUpdatedExports": "2026-12-23T19:34:25Z"
   },
   {
     "id": "microsoft_fos_engineered_26_27",
@@ -9630,8 +9630,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 39931904,
-    "eng": 827557,
+    "impressions": 39932025,
+    "eng": 827564,
     "er": 2.07,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9641,13 +9641,13 @@ window.CHANNELS = [
       "cpm": 1.1
     },
     "organicImpressions": 337613,
-    "views": 3962780
+    "views": 3962868
   },
   {
     "name": "Facebook",
     "italic": "book",
     "impressions": 11864621,
-    "eng": 33564,
+    "eng": 33588,
     "er": 0.28,
     "cpm": 3.71,
     "color": "#1877F2",
@@ -29308,10 +29308,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How Justin Tuck Went From the New York Giants to Goldman Sachs",
       "date": "Nov 25",
       "total": {
-        "impr": 12354126,
-        "views": 3846023,
+        "impr": 12354231,
+        "views": 3846098,
         "er": 1.48,
-        "eng": 229414,
+        "eng": 229421,
         "spend": 13352.83
       },
       "perChannel": [
@@ -29348,12 +29348,12 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "X",
           "distKind": "organic+boosted",
-          "impr": 1154043,
-          "paidImpr": 1121512,
+          "impr": 1154148,
+          "paidImpr": 1121617,
           "orgImpr": 32531,
-          "views": 1048404,
-          "eng": 53359,
-          "paidEng": 53311,
+          "views": 1048479,
+          "eng": 53366,
+          "paidEng": 53318,
           "orgEng": 50,
           "er": 4.62,
           "cpm": 1.01,
@@ -29420,7 +29420,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.88,
           "spend": 6252.87,
           "url": "https://youtu.be/FrdiLz0Admo",
-          "postedAt": "2026-11-25T09:53:00"
+          "postedAt": "2026-11-25T10:53:00"
         },
         {
           "title": "State Farm: Ahead of the Game Full Ep: Justin Tuck (pre-roll)",
@@ -29450,7 +29450,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.04,
           "spend": 1829.0,
           "url": "https://tiktok.com/@frontofficesports/video/7712209053069479181",
-          "postedAt": "2026-11-25T14:30:00"
+          "postedAt": "2026-11-25T15:30:00"
         },
         {
           "title": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the pressures of working o",
@@ -29465,7 +29465,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.29,
           "spend": 357.0,
           "url": "https://www.instagram.com/p/DgLZFPasLx4/",
-          "postedAt": "2026-11-25T14:33:00"
+          "postedAt": "2026-11-25T15:33:00"
         },
         {
           "title": "How the NFL helped prepare Justin Tuck for a post-career on Wall Street",
@@ -29480,7 +29480,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.87,
           "spend": 1202.65,
           "url": "https://www.youtube.com/shorts/ElJ3YZmDqi0",
-          "postedAt": "2026-11-25T15:30:00"
+          "postedAt": "2026-11-25T16:30:00"
         },
         {
           "title": "\"I can guarantee you that adding an extra game is not going to be beneficial to the quality of life [after retirement].\"",
@@ -29495,7 +29495,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.27,
           "spend": 0,
           "url": "https://twitter.com/FOS/status/2125955466937159999",
-          "postedAt": "2026-11-26T08:10:00"
+          "postedAt": "2026-11-26T09:10:00"
         },
         {
           "title": "Former New York Giants star Justin Tuck tells FOS how his NFL career has helped him deal with the pressures of working o",
@@ -29510,22 +29510,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.93,
           "spend": 374.74,
           "url": "https://twitter.com/FOS/status/2126058663513399654",
-          "postedAt": "2026-11-26T15:01:00"
+          "postedAt": "2026-11-26T16:01:00"
         },
         {
           "title": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild relationships when you\u2019re hot.\u201d",
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 844076,
-          "paidImpr": 828410,
+          "impr": 844181,
+          "paidImpr": 828515,
           "orgImpr": 15666,
-          "views": 796059,
-          "eng": 44476,
+          "views": 796134,
+          "eng": 44483,
           "er": 5.27,
           "spend": 760.0,
           "url": "https://twitter.com/FOS/status/2126364908371726396",
-          "postedAt": "2026-11-27T11:17:00"
+          "postedAt": "2026-11-27T12:17:00"
         },
         {
           "title": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild relationships when you\u2019re hot.\u201d",
@@ -29540,7 +29540,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 6.52,
           "spend": 0,
           "url": "https://www.instagram.com/p/DgQmHkwhf46/",
-          "postedAt": "2026-11-27T15:03:00"
+          "postedAt": "2026-11-27T16:03:00"
         },
         {
           "title": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild relationships when you\u2019re hot.\u201d",
@@ -29555,7 +29555,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.68,
           "spend": 550.0,
           "url": "https://tiktok.com/@frontofficesports/video/7712904083744640270",
-          "postedAt": "2026-11-27T16:30:00"
+          "postedAt": "2026-11-27T17:30:00"
         },
         {
           "title": "Justin Tuck's advises NFL players to \"build relationships when you're hot\"",
@@ -29570,7 +29570,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 6.54,
           "spend": 1227.86,
           "url": "https://www.youtube.com/shorts/GrIJfzbGp5s",
-          "postedAt": "2026-11-27T16:30:00"
+          "postedAt": "2026-11-27T17:30:00"
         }
       ],
       "topPosts": [
@@ -29585,7 +29585,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "quote": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild r",
           "platform": "X",
           "er": 5.27,
-          "reach": 796059,
+          "reach": 796134,
           "url": "https://twitter.com/FOS/status/2126364908371726396"
         }
       ],
@@ -29602,8 +29602,8 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Brandon Copeland",
       "date": "Dec 4",
       "total": {
-        "impr": 12549508,
-        "views": 3208436,
+        "impr": 12549524,
+        "views": 3208449,
         "er": 1.19,
         "eng": 218911,
         "spend": 14016.97
@@ -29657,10 +29657,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "X",
           "distKind": "organic+boosted",
-          "impr": 569745,
-          "paidImpr": 554465,
+          "impr": 569761,
+          "paidImpr": 554481,
           "orgImpr": 15280,
-          "views": 483453,
+          "views": 483466,
           "eng": 12236,
           "paidEng": 12227,
           "orgEng": 9,
@@ -29714,7 +29714,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.78,
           "spend": 7059.51,
           "url": "https://youtu.be/_9Zmeg2-UBA",
-          "postedAt": "2026-12-04T16:00:00"
+          "postedAt": "2026-12-04T17:00:00"
         },
         {
           "title": "State Farm - Brandon Copeland Full Ep (pre-roll)",
@@ -29744,7 +29744,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.06,
           "spend": 550.0,
           "url": "https://tiktok.com/@frontofficesports/video/7715563284203719949",
-          "postedAt": "2026-12-04T17:00:00"
+          "postedAt": "2026-12-04T18:00:00"
         },
         {
           "title": "Brandon Copeland shares what matters when everyone knows how much you make.",
@@ -29759,7 +29759,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 7.19,
           "spend": 1433.01,
           "url": "https://www.youtube.com/shorts/LLPBdubqPLA",
-          "postedAt": "2026-12-04T17:00:00"
+          "postedAt": "2026-12-04T18:00:00"
         },
         {
           "title": "Brandon Copeland shares what matters when everyone knows how much you make.\u2060 \u2060 \u201cIt takes reps with your money. Providing",
@@ -29774,7 +29774,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.83,
           "spend": 361.0,
           "url": "https://www.instagram.com/p/Dgi1iBAotLT/",
-          "postedAt": "2026-12-04T17:03:00"
+          "postedAt": "2026-12-04T18:03:00"
         },
         {
           "title": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at 4:01 p.m. ET. Here\u2019s",
@@ -29789,7 +29789,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 0.08,
           "spend": 650.0,
           "url": "https://tiktok.com/@frontofficesports/video/7716593278740647181",
-          "postedAt": "2026-12-08T15:00:00"
+          "postedAt": "2026-12-08T16:00:00"
         },
         {
           "title": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money.",
@@ -29804,22 +29804,22 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 7.32,
           "spend": 1432.25,
           "url": "https://www.youtube.com/shorts/hPQecnPLuSU",
-          "postedAt": "2026-12-08T15:00:00"
+          "postedAt": "2026-12-08T16:00:00"
         },
         {
           "title": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at 4:01 p.m. ET.   Here",
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 352335,
-          "paidImpr": 343977,
+          "impr": 352351,
+          "paidImpr": 343993,
           "orgImpr": 8358,
-          "views": 304073,
+          "views": 304086,
           "eng": 7596,
           "er": 2.16,
           "spend": 710.0,
           "url": "https://twitter.com/FOS/status/2130407317883719858",
-          "postedAt": "2026-12-08T15:01:00"
+          "postedAt": "2026-12-08T16:01:00"
         },
         {
           "title": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at 4:01 p.m. ET. Here\u2019s",
@@ -29834,7 +29834,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 5.82,
           "spend": 361.0,
           "url": "https://www.instagram.com/p/Dgs6n7MSLFD/",
-          "postedAt": "2026-12-08T15:01:00"
+          "postedAt": "2026-12-08T16:01:00"
         },
         {
           "title": "Brandon Copeland shares what matters when everyone knows how much you make.  \u201cIt takes reps with your money. Providing m",
@@ -29849,7 +29849,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 2.13,
           "spend": 399.48,
           "url": "https://twitter.com/FOS/status/2130769705833218377",
-          "postedAt": "2026-12-09T15:01:00"
+          "postedAt": "2026-12-09T16:01:00"
         }
       ],
       "topPosts": [
@@ -56871,7 +56871,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/FrdiLz0Admo",
-      "postedAt": "2026-11-25T09:53:00",
+      "postedAt": "2026-11-25T10:53:00",
       "epId": "tuck_long"
     },
     {
@@ -56919,7 +56919,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7712209053069479181",
-      "postedAt": "2026-11-25T14:30:00",
+      "postedAt": "2026-11-25T15:30:00",
       "epId": "tuck_long"
     },
     {
@@ -56943,7 +56943,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLZFPasLx4/",
-      "postedAt": "2026-11-25T14:33:00",
+      "postedAt": "2026-11-25T15:33:00",
       "epId": "tuck_long"
     },
     {
@@ -56967,7 +56967,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/ElJ3YZmDqi0",
-      "postedAt": "2026-11-25T15:30:00",
+      "postedAt": "2026-11-25T16:30:00",
       "epId": "tuck_long"
     },
     {
@@ -56991,7 +56991,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2125955466937159999",
-      "postedAt": "2026-11-26T08:10:00",
+      "postedAt": "2026-11-26T09:10:00",
       "epId": "tuck_long"
     },
     {
@@ -57015,7 +57015,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2126058663513399654",
-      "postedAt": "2026-11-26T15:01:00",
+      "postedAt": "2026-11-26T16:01:00",
       "epId": "tuck_long"
     },
     {
@@ -57023,12 +57023,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 844076,
-      "paidImpr": 828410,
+      "impr": 844181,
+      "paidImpr": 828515,
       "orgImpr": 15666,
-      "views": 796059,
+      "views": 796134,
       "reach": 0,
-      "eng": 44476,
+      "eng": 44483,
       "er": 5.27,
       "spend": 760.0,
       "watchTimeMin": null,
@@ -57039,7 +57039,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2126364908371726396",
-      "postedAt": "2026-11-27T11:17:00",
+      "postedAt": "2026-11-27T12:17:00",
       "epId": "tuck_long"
     },
     {
@@ -57063,7 +57063,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgQmHkwhf46/",
-      "postedAt": "2026-11-27T15:03:00",
+      "postedAt": "2026-11-27T16:03:00",
       "epId": "tuck_long"
     },
     {
@@ -57087,7 +57087,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/x02RhKJvL8A",
-      "postedAt": "2026-11-27T16:30:00",
+      "postedAt": "2026-11-27T17:30:00",
       "epId": "tuck_long"
     },
     {
@@ -57111,7 +57111,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7712904083744640270",
-      "postedAt": "2026-11-27T16:30:00",
+      "postedAt": "2026-11-27T17:30:00",
       "epId": "tuck_long"
     },
     {
@@ -57135,7 +57135,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2126443453202481432",
-      "postedAt": "2026-11-27T16:30:00",
+      "postedAt": "2026-11-27T17:30:00",
       "epId": "tuck_long"
     },
     {
@@ -57159,7 +57159,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/GrIJfzbGp5s",
-      "postedAt": "2026-11-27T16:30:00",
+      "postedAt": "2026-11-27T17:30:00",
       "epId": "tuck_long"
     },
     {
@@ -57183,7 +57183,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7713693351157009677",
-      "postedAt": "2026-11-29T14:30:00",
+      "postedAt": "2026-11-29T15:30:00",
       "epId": "tuck_long"
     },
     {
@@ -57207,7 +57207,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgV2nuBPFsv/",
-      "postedAt": "2026-11-29T16:03:00",
+      "postedAt": "2026-11-29T17:03:00",
       "epId": "tuck_long"
     },
     {
@@ -57220,8 +57220,8 @@ window.POSTS_BY_CAMPAIGN = {
       "orgImpr": 282,
       "views": 194311,
       "reach": 0,
-      "eng": 197,
-      "er": 0.09,
+      "eng": 204,
+      "er": 0.1,
       "spend": 627.0,
       "watchTimeMin": null,
       "clicks": 3,
@@ -57231,7 +57231,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1664211292385121/",
-      "postedAt": "2026-12-01T14:00:00",
+      "postedAt": "2026-12-01T15:00:00",
       "epId": "tuck_long"
     },
     {
@@ -57255,7 +57255,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://youtu.be/_9Zmeg2-UBA",
-      "postedAt": "2026-12-04T16:00:00",
+      "postedAt": "2026-12-04T17:00:00",
       "epId": "copeland_long"
     },
     {
@@ -57303,7 +57303,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7715563284203719949",
-      "postedAt": "2026-12-04T17:00:00",
+      "postedAt": "2026-12-04T18:00:00",
       "epId": "copeland_long"
     },
     {
@@ -57327,7 +57327,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/LLPBdubqPLA",
-      "postedAt": "2026-12-04T17:00:00",
+      "postedAt": "2026-12-04T18:00:00",
       "epId": "copeland_long"
     },
     {
@@ -57351,7 +57351,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dgi1iBAotLT/",
-      "postedAt": "2026-12-04T17:03:00",
+      "postedAt": "2026-12-04T18:03:00",
       "epId": "copeland_long"
     },
     {
@@ -57375,7 +57375,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/gqfPZHbxwA8",
-      "postedAt": "2026-12-06T16:00:00",
+      "postedAt": "2026-12-06T17:00:00",
       "epId": "copeland_long"
     },
     {
@@ -57399,7 +57399,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7715565602953268494",
-      "postedAt": "2026-12-06T16:00:00",
+      "postedAt": "2026-12-06T17:00:00",
       "epId": "copeland_long"
     },
     {
@@ -57423,7 +57423,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dgn_EY5PSgf/",
-      "postedAt": "2026-12-06T17:03:00",
+      "postedAt": "2026-12-06T18:03:00",
       "epId": "copeland_long"
     },
     {
@@ -57436,7 +57436,7 @@ window.POSTS_BY_CAMPAIGN = {
       "orgImpr": 457,
       "views": 198432,
       "reach": 0,
-      "eng": 92,
+      "eng": 109,
       "er": 0.05,
       "spend": 627.0,
       "watchTimeMin": null,
@@ -57447,7 +57447,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1671199151686335/",
-      "postedAt": "2026-12-07T09:52:00",
+      "postedAt": "2026-12-07T10:52:00",
       "epId": "copeland_long"
     },
     {
@@ -57471,7 +57471,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130075130013315365",
-      "postedAt": "2026-12-07T17:01:00",
+      "postedAt": "2026-12-07T18:01:00",
       "epId": "copeland_long"
     },
     {
@@ -57495,7 +57495,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://tiktok.com/@frontofficesports/video/7716593278740647181",
-      "postedAt": "2026-12-08T15:00:00",
+      "postedAt": "2026-12-08T16:00:00",
       "epId": "copeland_long"
     },
     {
@@ -57519,7 +57519,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hPQecnPLuSU",
-      "postedAt": "2026-12-08T15:00:00",
+      "postedAt": "2026-12-08T16:00:00",
       "epId": "copeland_long"
     },
     {
@@ -57527,10 +57527,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 352335,
-      "paidImpr": 343977,
+      "impr": 352351,
+      "paidImpr": 343993,
       "orgImpr": 8358,
-      "views": 304073,
+      "views": 304086,
       "reach": 0,
       "eng": 7596,
       "er": 2.16,
@@ -57543,7 +57543,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130407317883719858",
-      "postedAt": "2026-12-08T15:01:00",
+      "postedAt": "2026-12-08T16:01:00",
       "epId": "copeland_long"
     },
     {
@@ -57567,7 +57567,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dgs6n7MSLFD/",
-      "postedAt": "2026-12-08T15:01:00",
+      "postedAt": "2026-12-08T16:01:00",
       "epId": "copeland_long"
     },
     {
@@ -57591,7 +57591,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130769705833218377",
-      "postedAt": "2026-12-09T15:01:00",
+      "postedAt": "2026-12-09T16:01:00",
       "epId": "copeland_long"
     }
   ],
@@ -60649,7 +60649,7 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "state_farm_football_q4_x_ads.csv",
-    "fileSizeKb": 1.5,
+    "fileSizeKb": 6.7,
     "lastModified": "2026-12-23",
     "exists": true,
     "postsContributed": 0
