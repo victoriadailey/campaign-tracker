@@ -2226,10 +2226,13 @@ campaigns:
         exclude: []
         impression_goal: 2000000
         budget_goal: 2000
-    # Google Ads campaign name -> YouTube video id. Measure also reports this ad's
-    # spend, so unpinned the two were added together ($379.56 + $202.36).
+    # Google Ads campaign name -> YouTube video id. Measure also reports these ads'
+    # spend, so unpinned the two get added together. Each needle must match ONE
+    # campaign: every Stifel campaign name starts "Birds of Prey".
     yt_ads_pairings:
-      "Birds of Prey": oMeH6HEiehw   # 12/18 correspondent-led Short
+      "Birds of Prey DITL":       oMeH6HEiehw   # 12/18 "Step inside Birds of Prey"
+      "Interview Compilation":    Lrg6CQEgqKk   # 12/20 "craziest expense in pro skiing"
+      "Mikaela Shiffrin (shorts)": OuoI9EL6v0U  # 12/21 "what would Shiffrin invest in"
     sources:
       youtube_paid:
         - stifel_fostonight_yt_paid.csv
