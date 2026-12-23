@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T09:04:39Z";
+window.LAST_REFRESHED = "2026-12-23T09:22:57Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T09:04:36Z",
+    "lastUpdatedMs": "2026-12-23T09:22:55Z",
     "lastUpdatedExports": "2026-12-22T19:48:24Z"
   },
   {
@@ -7496,20 +7496,20 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 11377939,
+      "delivered": 11963380,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 39346.22,
+      "delivered": 42084.66,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "Unknown",
-    "er": 1.11,
-    "cpm": 3.89,
+    "er": 1.05,
+    "cpm": 3.95,
     "episodes": 0,
-    "posts": 127,
+    "posts": 129,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 1021905,
     "goalMetric": "impressions",
@@ -7766,7 +7766,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-23",
         "staleDays": 0,
         "impressions": {
-          "delivered": 3803218,
+          "delivered": 4253955,
           "goal": 6000000
         }
       },
@@ -7777,10 +7777,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 2,
-        "lastUpdated": "2026-12-22",
-        "staleDays": 1,
+        "lastUpdated": "2026-12-23",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 1595461,
+          "delivered": 1689721,
           "goal": 1760000
         }
       },
@@ -7874,11 +7874,11 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "kpi": null,
         "inTotal": true,
-        "posts": 17,
-        "lastUpdated": "2026-12-21",
-        "staleDays": 2,
+        "posts": 19,
+        "lastUpdated": "2026-12-23",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 143315,
+          "delivered": 163265,
           "goal": 182000
         }
       },
@@ -7903,10 +7903,10 @@ window.CAMPAIGNS = [
         "kpi": "audio",
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-21",
-        "staleDays": 2,
+        "lastUpdated": "2026-12-23",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 153260,
+          "delivered": 173754,
           "goal": 198000
         }
       }
@@ -7928,7 +7928,7 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 5398679,
+        "impressions": 5943676,
         "engagements": null,
         "er": null
       },
@@ -7936,7 +7936,7 @@ window.CAMPAIGNS = [
         "placement": "Podcast Distribution",
         "channelsLabel": "Podcast Platforms / FOS Website",
         "metric": "Impression",
-        "count": 17,
+        "count": 19,
         "countMode": "episodes",
         "impressions": 87755,
         "engagements": null,
@@ -7948,7 +7948,7 @@ window.CAMPAIGNS = [
         "metric": "Ad Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 153260,
+        "impressions": 173754,
         "engagements": null,
         "er": null
       },
@@ -7956,17 +7956,17 @@ window.CAMPAIGNS = [
         "placement": "Intro & Outro Brand Mention",
         "channelsLabel": "Podcast Platforms",
         "metric": "Download/Stream",
-        "count": 17,
+        "count": 19,
         "countMode": "episodes",
-        "impressions": 143315,
+        "impressions": 163265,
         "engagements": null,
         "er": null
       }
     ],
-    "placements": 127,
+    "placements": 129,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-23T09:03:43Z"
+    "lastUpdatedExports": "2026-12-23T09:22:13Z"
   },
   {
     "id": "nylim_fosexplains",
