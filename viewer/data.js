@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T19:39:01Z";
+window.LAST_REFRESHED = "2026-12-23T19:39:47Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T19:38:58Z",
+    "lastUpdatedMs": "2026-12-23T19:39:45Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -8396,17 +8396,17 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 5285198,
+      "delivered": 5311378,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 25886.53,
+      "delivered": 26033.18,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "YouTube",
-    "er": 3.3,
+    "er": 3.35,
     "cpm": 4.92,
     "episodes": 0,
     "posts": 6,
@@ -8414,7 +8414,7 @@ window.CAMPAIGNS = [
     "views": 4201650,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 174448,
+    "engagements": 177708,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8422,12 +8422,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 1871618,
-        "eng": 153740,
-        "er": 8.21,
-        "cpm": 5.0,
+        "impressions": 1897798,
+        "eng": 157000,
+        "er": 8.27,
+        "cpm": 5.01,
         "color": "#FF0033",
-        "delta": -58.9,
+        "delta": -58.6,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -8475,7 +8475,7 @@ window.CAMPAIGNS = [
         "tag": "WATCH",
         "kind": "warn",
         "headline": "On pace for 60% of goal (6.8M of 11.4M) with 8 days left.",
-        "body": "At the current rate the campaign will fall ~4.6M impressions short of the 11.4M goal. Need to deliver 764K impr/day (4.1\u00d7 the current 189K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "body": "At the current rate the campaign will fall ~4.6M impressions short of the 11.4M goal. Need to deliver 761K impr/day (4.0\u00d7 the current 189K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Spectrum \u00b7 Pacing"
       }
     ],
@@ -8486,7 +8486,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-23T19:38:15Z"
+    "lastUpdatedExports": "2026-12-23T19:38:16Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9621,8 +9621,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 168804041,
-    "eng": 5079674,
+    "impressions": 168830221,
+    "eng": 5082934,
     "er": 3.01,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9779,7 +9779,7 @@ window.SIGNALS = [
     "tag": "WATCH",
     "kind": "warn",
     "headline": "On pace for 60% of goal (6.8M of 11.4M) with 8 days left.",
-    "body": "At the current rate the campaign will fall ~4.6M impressions short of the 11.4M goal. Need to deliver 764K impr/day (4.1\u00d7 the current 189K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "body": "At the current rate the campaign will fall ~4.6M impressions short of the 11.4M goal. Need to deliver 761K impr/day (4.0\u00d7 the current 189K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
@@ -56851,19 +56851,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 1012197,
-      "paidImpr": 1012197,
+      "impr": 1038377,
+      "paidImpr": 1038377,
       "orgImpr": 0,
       "views": 1163801,
       "reach": 0,
-      "eng": 107960,
-      "er": 10.67,
-      "spend": 5653.87,
+      "eng": 111220,
+      "er": 10.71,
+      "spend": 5800.52,
       "watchTimeMin": 138324.4,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 4.54,
+      "cpm": 10.61,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/JZa6JyeqVZY",
