@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-23T19:36:16Z";
+window.LAST_REFRESHED = "2026-12-23T19:39:01Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-23T19:36:15Z",
+    "lastUpdatedMs": "2026-12-23T19:38:58Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -8486,7 +8486,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-23T15:18:02Z"
+    "lastUpdatedExports": "2026-12-23T19:38:15Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -56771,7 +56771,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2125634504765415473",
-      "postedAt": "2026-11-25T10:00:00",
+      "postedAt": "2026-11-25T11:00:00",
       "epId": null
     },
     {
@@ -56795,7 +56795,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/5guaOI4cOjo",
-      "postedAt": "2026-11-25T12:00:00",
+      "postedAt": "2026-11-25T13:00:00",
       "epId": null
     },
     {
@@ -56819,7 +56819,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DgLIAMwTtmA/",
-      "postedAt": "2026-11-25T12:03:00",
+      "postedAt": "2026-11-25T13:03:00",
       "epId": null
     },
     {
@@ -56843,7 +56843,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/Dg8dapWgouz/",
-      "postedAt": "2026-12-14T15:50:00",
+      "postedAt": "2026-12-14T16:50:00",
       "epId": null
     },
     {
@@ -56867,7 +56867,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/JZa6JyeqVZY",
-      "postedAt": "2026-12-14T15:58:00",
+      "postedAt": "2026-12-14T16:58:00",
       "epId": null
     },
     {
