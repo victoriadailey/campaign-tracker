@@ -2815,6 +2815,10 @@ campaigns:
       # share (Measure, YouTube f7s5sVf25eA). Show all three as one pre-roll row.
       - ids: ["Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)", "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad", "f7s5sVf25eA"]
         title: "Microsoft: FOS Engineered 1 - Formula 1 (pre-roll)"
+      # Ep 02 (NFL) is the same: one pre-roll placement. Fold Measure's row for the
+      # long-form video (AnTHH5NlFbI, organic share only) into the Google Ads pre-roll.
+      - ids: ["Microsoft: FOS Engineered 2 - NFL (pre-roll)", "AnTHH5NlFbI"]
+        title: "Microsoft: FOS Engineered 2 - NFL (pre-roll)"
     pacing_components:
       - label: "Ep 01 - Hero Video (Full Episode)"
         metric: views
