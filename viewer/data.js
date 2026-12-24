@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-24T15:43:29Z";
+window.LAST_REFRESHED = "2026-12-24T15:58:31Z";
 
 
 
@@ -6831,7 +6831,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-24T15:43:27Z",
+    "lastUpdatedMs": "2026-12-24T15:58:30Z",
     "lastUpdatedExports": "2026-12-24T15:26:16Z"
   },
   {
@@ -8403,25 +8403,25 @@ window.CAMPAIGNS = [
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 6052203,
+      "delivered": 6087201,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 29866.54,
+      "delivered": 30017.66,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "YouTube",
-    "er": 3.52,
+    "er": 3.51,
     "cpm": 4.96,
     "episodes": 0,
     "posts": 9,
     "blurb": "Three Fueling Dreams videos for Spectrum Business",
-    "views": 4720949,
+    "views": 4749234,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 213264,
+    "engagements": 213360,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8461,18 +8461,18 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 1755484,
-        "eng": 11171,
-        "er": 0.64,
+        "impressions": 1790482,
+        "eng": 11267,
+        "er": 0.63,
         "cpm": 4.33,
         "color": "#1d1d1f",
-        "delta": -30.8,
+        "delta": -31.6,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 19533,
-        "views": 1316709
+        "views": 1344994
       }
     ],
     "topPosts": [],
@@ -8481,8 +8481,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 66% of goal (7.5M of 11.4M) with 7 days left.",
-        "body": "At the current rate the campaign will fall ~3.9M impressions short of the 11.4M goal. Need to deliver 764K impr/day (3.7\u00d7 the current 208K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 66% of goal (7.6M of 11.4M) with 7 days left.",
+        "body": "At the current rate the campaign will fall ~3.8M impressions short of the 11.4M goal. Need to deliver 759K impr/day (3.6\u00d7 the current 209K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Spectrum \u00b7 Pacing"
       }
     ],
@@ -8493,7 +8493,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-24T15:42:40Z"
+    "lastUpdatedExports": "2026-12-24T15:57:51Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9676,8 +9676,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 40353164,
-    "eng": 831741,
+    "impressions": 40388162,
+    "eng": 831837,
     "er": 2.06,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9687,7 +9687,7 @@ window.CHANNELS = [
       "cpm": 1.1
     },
     "organicImpressions": 373422,
-    "views": 4173332
+    "views": 4201617
   },
   {
     "name": "Facebook",
@@ -9785,8 +9785,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 66% of goal (7.5M of 11.4M) with 7 days left.",
-    "body": "At the current rate the campaign will fall ~3.9M impressions short of the 11.4M goal. Need to deliver 764K impr/day (3.7\u00d7 the current 208K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 66% of goal (7.6M of 11.4M) with 7 days left.",
+    "body": "At the current rate the campaign will fall ~3.8M impressions short of the 11.4M goal. Need to deliver 759K impr/day (3.6\u00d7 the current 209K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Spectrum \u00b7 Pacing",
     "campaignId": "spectrum_fueling_dreams",
     "campaignPartner": "Spectrum"
@@ -57242,19 +57242,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 139777,
-      "paidImpr": 132098,
+      "impr": 174775,
+      "paidImpr": 167096,
       "orgImpr": 7679,
-      "views": 108949,
+      "views": 137234,
       "reach": 0,
-      "eng": 373,
+      "eng": 469,
       "er": 0.27,
-      "spend": 700.0,
+      "spend": 851.12,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 5.3,
+      "cpm": 5.09,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135868570596745645",
