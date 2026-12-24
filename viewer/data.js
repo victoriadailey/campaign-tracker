@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-24T16:03:01Z";
+window.LAST_REFRESHED = "2026-12-24T16:14:45Z";
 
 
 
@@ -6643,25 +6643,25 @@ window.CAMPAIGNS = [
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
-      "delivered": 6544804,
+      "delivered": 6518416,
       "goal": 8500000
     },
     "budget": {
-      "delivered": 15456.12,
+      "delivered": 15283.26,
       "goal": 16008.0
     },
     "color": "ft-6",
     "leadFormat": "Social Video",
     "topChannel": "TikTok",
-    "er": 1.31,
-    "cpm": 2.92,
+    "er": 1.28,
+    "cpm": 2.91,
     "episodes": 0,
-    "posts": 17,
+    "posts": 16,
     "blurb": "Four (4) short-form Stadium Eats videos traveling to an NFL stadium, sampling iconic game day foods and naturally integrating Heinz within the experience",
     "views": 6170842,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 86032,
+    "engagements": 83648,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -6717,12 +6717,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 803024,
-        "eng": 47977,
-        "er": 5.97,
-        "cpm": 4.46,
+        "impressions": 776636,
+        "eng": 45593,
+        "er": 5.87,
+        "cpm": 4.39,
         "color": "#FF0033",
-        "delta": -70.1,
+        "delta": -70.6,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -6821,7 +6821,7 @@ window.CAMPAIGNS = [
         "tag": "WATCH",
         "kind": "warn",
         "headline": "On pace for 83% of goal (7.1M of 8.5M) with 7 days left.",
-        "body": "At the current rate the campaign will fall ~1.4M impressions short of the 8.5M goal. Need to deliver 279K impr/day (3.6\u00d7 the current 78K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "body": "At the current rate the campaign will fall ~1.4M impressions short of the 8.5M goal. Need to deliver 283K impr/day (3.6\u00d7 the current 78K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Heinz \u00b7 Pacing"
       }
     ],
@@ -6831,7 +6831,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-24T16:03:00Z",
+    "lastUpdatedMs": "2026-12-24T16:14:43Z",
     "lastUpdatedExports": "2026-12-24T15:26:16Z"
   },
   {
@@ -9628,8 +9628,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 169472109,
-    "eng": 5282312,
+    "impressions": 169445721,
+    "eng": 5279928,
     "er": 3.12,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9795,7 +9795,7 @@ window.SIGNALS = [
     "tag": "WATCH",
     "kind": "warn",
     "headline": "On pace for 83% of goal (7.1M of 8.5M) with 7 days left.",
-    "body": "At the current rate the campaign will fall ~1.4M impressions short of the 8.5M goal. Need to deliver 279K impr/day (3.6\u00d7 the current 78K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "body": "At the current rate the campaign will fall ~1.4M impressions short of the 8.5M goal. Need to deliver 283K impr/day (3.6\u00d7 the current 78K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Heinz \u00b7 Pacing",
     "campaignId": "heinz_stadiumeats",
     "campaignPartner": "Heinz"
@@ -52565,14 +52565,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 52186,
-      "paidImpr": 51755,
+      "impr": 268393,
+      "paidImpr": 267962,
       "orgImpr": 431,
       "views": 165716,
       "reach": 0,
-      "eng": 18746,
-      "er": 35.92,
-      "spend": 1496.29,
+      "eng": 14142,
+      "er": 5.27,
+      "spend": 1215.58,
       "watchTimeMin": 12880.7,
       "clicks": null,
       "ctr": 0.28,
@@ -52709,19 +52709,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 26683,
-      "paidImpr": 26388,
+      "impr": 52050,
+      "paidImpr": 51755,
       "orgImpr": 295,
-      "views": 1432,
+      "views": 3806,
       "reach": 0,
-      "eng": 2430,
-      "er": 9.11,
-      "spend": 172.86,
+      "eng": 4650,
+      "er": 8.93,
+      "spend": 280.71,
       "watchTimeMin": 559.1,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 6.55,
+      "cpm": 5.42,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/0eiNEqtGoL8",
@@ -60840,7 +60840,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 1.5,
     "lastModified": "2026-12-24",
     "exists": true,
-    "postsContributed": 1
+    "postsContributed": 0
   },
   {
     "campaignId": "heinz_stadiumeats",
