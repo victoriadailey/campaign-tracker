@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-24T15:05:54Z";
+window.LAST_REFRESHED = "2026-12-24T15:06:41Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-24T15:05:52Z",
+    "lastUpdatedMs": "2026-12-24T15:06:38Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -9120,25 +9120,25 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 3936417,
+      "delivered": 4005811,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 42229.76,
+      "delivered": 42439.91,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
     "topChannel": "Instagram",
-    "er": 29.48,
-    "cpm": 10.78,
+    "er": 28.98,
+    "cpm": 10.65,
     "episodes": 2,
-    "posts": 9,
+    "posts": 10,
     "blurb": "",
-    "views": 3936417,
+    "views": 4005811,
     "goalMetric": "views",
-    "totalImpressions": 3917404,
-    "engagements": 1154704,
+    "totalImpressions": 3983856,
+    "engagements": 1154711,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -9146,18 +9146,18 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 2111337,
-        "eng": 2381,
+        "impressions": 2177789,
+        "eng": 2388,
         "er": 0.11,
-        "cpm": 5.08,
+        "cpm": 5.03,
         "color": "#E4405F",
-        "delta": -96.6,
+        "delta": -96.7,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 2223356
+        "views": 2292750
       },
       {
         "name": "YouTube Pre-roll",
@@ -9174,6 +9174,22 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 0,
         "views": 1172790
+      },
+      {
+        "name": "YouTube In-feed",
+        "italic": "YouTube In-feed",
+        "impressions": 0,
+        "eng": 0,
+        "er": 0.0,
+        "cpm": 0.0,
+        "color": "#E00922",
+        "delta": -100.0,
+        "bench": {
+          "er": 0.5,
+          "cpm": 0.55
+        },
+        "organicImpressions": 0,
+        "views": 0
       },
       {
         "name": "YouTube Shorts",
@@ -9218,7 +9234,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 664751,
+          "delivered": 664766,
           "goal": 620000
         }
       },
@@ -9226,7 +9242,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Made for Social Video",
         "metric": "views",
         "impressions": {
-          "delivered": 604614,
+          "delivered": 604621,
           "goal": 575000
         },
         "posts": 2,
@@ -9244,20 +9260,20 @@ window.CAMPAIGNS = [
             "er": 39.25,
             "spend": 1888.72,
             "url": "https://www.youtube.com/shorts/sOXZnvcOhBg",
-            "postedAt": "2026-12-10T18:38:00"
+            "postedAt": "2026-12-10T17:38:00"
           },
           {
             "title": "FOS Engineered - F1 - Made for Social",
             "platform": "Instagram",
             "accountName": null,
             "distKind": "paid",
-            "impr": 390506,
-            "paidImpr": 390506,
+            "impr": 390510,
+            "paidImpr": 390510,
             "orgImpr": 0,
-            "views": 416675,
+            "views": 416682,
             "eng": 1777,
             "er": 0.46,
-            "spend": 2958.23,
+            "spend": 2958.27,
             "url": null,
             "postedAt": null
           }
@@ -9267,7 +9283,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Added Value Post",
         "metric": "impressions",
         "impressions": {
-          "delivered": 1438573,
+          "delivered": 1505013,
           "goal": 1500000
         },
         "posts": 1,
@@ -9277,13 +9293,13 @@ window.CAMPAIGNS = [
             "platform": "Instagram",
             "accountName": null,
             "distKind": "paid",
-            "impr": 1438573,
-            "paidImpr": 1438573,
+            "impr": 1505013,
+            "paidImpr": 1505013,
             "orgImpr": 0,
-            "views": 1494262,
-            "eng": 274,
+            "views": 1563634,
+            "eng": 281,
             "er": 0.02,
-            "spend": 5095.67,
+            "spend": 5305.69,
             "url": null,
             "postedAt": null
           }
@@ -9342,7 +9358,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-24T15:05:02Z"
+    "lastUpdatedExports": "2026-12-24T15:05:05Z"
   },
   {
     "id": "prudential_fos_news_interviews",
@@ -9676,8 +9692,8 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 49173583,
-    "eng": 1259933,
+    "impressions": 49240035,
+    "eng": 1259940,
     "er": 2.56,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -9687,7 +9703,7 @@ window.CHANNELS = [
       "cpm": 5.1
     },
     "organicImpressions": 648908,
-    "views": 44532611
+    "views": 44602005
   },
   {
     "name": "X",
@@ -29952,11 +29968,11 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 1823131,
-        "views": 1729174,
+        "impr": 1823139,
+        "views": 1729189,
         "er": 11.37,
         "eng": 1010716,
-        "spend": 29975.33
+        "spend": 29975.42
       },
       "perChannel": [
         {
@@ -29977,16 +29993,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "Instagram",
           "distKind": "paid",
-          "impr": 282258,
-          "paidImpr": 282258,
+          "impr": 282266,
+          "paidImpr": 282266,
           "orgImpr": 0,
-          "views": 312419,
+          "views": 312434,
           "eng": 330,
           "paidEng": 330,
           "orgEng": 0,
           "er": 0.12,
           "cpm": 9.49,
-          "spend": 2679.59,
+          "spend": 2679.68,
           "posts": 2
         },
         {
@@ -30019,7 +30035,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 75.03,
           "spend": 23550.79,
           "url": null,
-          "postedAt": "2026-12-10T17:35:00"
+          "postedAt": "2026-12-10T16:35:00"
         },
         {
           "title": "Mercedes-AMG PETRONAS F1 Team runs a 2,000-person operation across two factory sites",
@@ -30034,7 +30050,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 25.21,
           "spend": 1873.36,
           "url": "https://www.youtube.com/shorts/HPZ4gMZI9ZU",
-          "postedAt": "2026-12-10T17:38:00"
+          "postedAt": "2026-12-10T16:38:00"
         },
         {
           "title": "Weeks of F1 Engineering Now Take Days",
@@ -30049,20 +30065,20 @@ window.EPISODES_BY_CAMPAIGN = {
           "er": 20.7,
           "spend": 1871.59,
           "url": "https://www.youtube.com/shorts/hVum5x-1jwU",
-          "postedAt": "2026-12-10T17:39:00"
+          "postedAt": "2026-12-10T16:39:00"
         },
         {
           "title": "FOS Engineered - F1 - Cutdown 1",
           "platform": "Instagram",
           "accountName": null,
           "distKind": "paid",
-          "impr": 227212,
-          "paidImpr": 227212,
+          "impr": 227218,
+          "paidImpr": 227218,
           "orgImpr": 0,
-          "views": 246125,
+          "views": 246133,
           "eng": 277,
           "er": 0.12,
-          "spend": 2117.61,
+          "spend": 2117.69,
           "url": null,
           "postedAt": null
         },
@@ -30071,13 +30087,91 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "Instagram",
           "accountName": null,
           "distKind": "paid",
-          "impr": 55046,
-          "paidImpr": 55046,
+          "impr": 55048,
+          "paidImpr": 55048,
           "orgImpr": 0,
-          "views": 66294,
+          "views": 66301,
           "eng": 53,
           "er": 0.1,
-          "spend": 561.98,
+          "spend": 561.99,
+          "url": null,
+          "postedAt": null
+        }
+      ],
+      "topPosts": [],
+      "callouts": []
+    },
+    {
+      "n": "Ep 02",
+      "title": "FOS Engineered - NFL",
+      "date": "12/21",
+      "total": {
+        "impr": 104960,
+        "views": 108367,
+        "er": 0.0,
+        "eng": 79046,
+        "spend": 2311.81
+      },
+      "perChannel": [
+        {
+          "name": "YouTube Pre-roll",
+          "distKind": "paid",
+          "impr": 104960,
+          "paidImpr": 104960,
+          "orgImpr": 0,
+          "views": 108367,
+          "eng": 79046,
+          "paidEng": 79046,
+          "orgEng": 0,
+          "er": 75.31,
+          "cpm": 22.03,
+          "spend": 2311.81,
+          "posts": 1
+        },
+        {
+          "name": "YouTube In-feed",
+          "distKind": "organic",
+          "impr": 0,
+          "paidImpr": 0,
+          "orgImpr": 0,
+          "views": 0,
+          "eng": 0,
+          "paidEng": 0,
+          "orgEng": 0,
+          "er": 0.0,
+          "cpm": 0.0,
+          "spend": 0.0,
+          "posts": 1
+        }
+      ],
+      "posts": [
+        {
+          "title": "What\u2019s Really on an NFL Sideline Tablet?",
+          "platform": "YouTube In-feed",
+          "accountName": "Front Office Sports",
+          "distKind": "organic",
+          "impr": 0,
+          "paidImpr": 0,
+          "orgImpr": 0,
+          "views": 0,
+          "eng": 0,
+          "er": 0.0,
+          "spend": 0,
+          "url": "https://youtu.be/AnTHH5NlFbI",
+          "postedAt": "2026-12-23T13:39:00"
+        },
+        {
+          "title": "Microsoft: FOS Engineered 2 - NFL (pre-roll)",
+          "platform": "YouTube Pre-roll",
+          "accountName": null,
+          "distKind": "paid",
+          "impr": 104960,
+          "paidImpr": 104960,
+          "orgImpr": 0,
+          "views": 108367,
+          "eng": 79046,
+          "er": 75.31,
+          "spend": 2311.81,
           "url": null,
           "postedAt": null
         }
@@ -58022,7 +58116,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-10T17:35:00",
+      "postedAt": "2026-12-10T16:35:00",
       "epId": "ep1"
     },
     {
@@ -58038,7 +58132,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 32013,
       "er": 25.21,
       "spend": 1873.36,
-      "watchTimeMin": 37375.9,
+      "watchTimeMin": 40612.7,
       "clicks": null,
       "ctr": 0.0,
       "cpc": null,
@@ -58046,7 +58140,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/HPZ4gMZI9ZU",
-      "postedAt": "2026-12-10T17:38:00",
+      "postedAt": "2026-12-10T16:38:00",
       "epId": "ep1"
     },
     {
@@ -58062,7 +58156,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 31424,
       "er": 20.7,
       "spend": 1871.59,
-      "watchTimeMin": 36250.5,
+      "watchTimeMin": 39556.5,
       "clicks": null,
       "ctr": 0.0,
       "cpc": null,
@@ -58070,7 +58164,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/hVum5x-1jwU",
-      "postedAt": "2026-12-10T17:39:00",
+      "postedAt": "2026-12-10T16:39:00",
       "epId": "ep1"
     },
     {
@@ -58078,19 +58172,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 1438573,
-      "paidImpr": 1438573,
+      "impr": 1505013,
+      "paidImpr": 1505013,
       "orgImpr": 0,
-      "views": 1494262,
-      "reach": 512023,
-      "eng": 274,
+      "views": 1563634,
+      "reach": 523335,
+      "eng": 281,
       "er": 0.02,
-      "spend": 5095.67,
+      "spend": 5305.69,
       "watchTimeMin": null,
-      "clicks": 840,
+      "clicks": 880,
       "ctr": 0.06,
-      "cpc": 6.07,
-      "cpm": 3.54,
+      "cpc": 6.03,
+      "cpm": 3.53,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -58102,14 +58196,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 390506,
-      "paidImpr": 390506,
+      "impr": 390510,
+      "paidImpr": 390510,
       "orgImpr": 0,
-      "views": 416675,
+      "views": 416682,
       "reach": 306392,
       "eng": 1777,
       "er": 0.46,
-      "spend": 2958.23,
+      "spend": 2958.27,
       "watchTimeMin": null,
       "clicks": 163,
       "ctr": 0.04,
@@ -58126,14 +58220,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 227212,
-      "paidImpr": 227212,
+      "impr": 227218,
+      "paidImpr": 227218,
       "orgImpr": 0,
-      "views": 246125,
+      "views": 246133,
       "reach": 193792,
       "eng": 277,
       "er": 0.12,
-      "spend": 2117.61,
+      "spend": 2117.69,
       "watchTimeMin": null,
       "clicks": 77,
       "ctr": 0.03,
@@ -58150,14 +58244,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 55046,
-      "paidImpr": 55046,
+      "impr": 55048,
+      "paidImpr": 55048,
       "orgImpr": 0,
-      "views": 66294,
-      "reach": 48295,
+      "views": 66301,
+      "reach": 48321,
       "eng": 53,
       "er": 0.1,
-      "spend": 561.98,
+      "spend": 561.99,
       "watchTimeMin": null,
       "clicks": 13,
       "ctr": 0.02,
@@ -58168,6 +58262,30 @@ window.POSTS_BY_CAMPAIGN = {
       "url": null,
       "postedAt": null,
       "epId": "ep1"
+    },
+    {
+      "title": "What\u2019s Really on an NFL Sideline Tablet?",
+      "platform": "YouTube In-feed",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 0,
+      "paidImpr": 0,
+      "orgImpr": 0,
+      "views": 0,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": 0.81,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://youtu.be/AnTHH5NlFbI",
+      "postedAt": "2026-12-23T13:39:00",
+      "epId": "ep2"
     },
     {
       "title": "Microsoft: FOS Engineered 2 - NFL (pre-roll)",
@@ -58206,7 +58324,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 62891,
       "er": 39.25,
       "spend": 1888.72,
-      "watchTimeMin": 36128.4,
+      "watchTimeMin": 40313.6,
       "clicks": null,
       "ctr": 0.0,
       "cpc": null,
@@ -58214,7 +58332,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/sOXZnvcOhBg",
-      "postedAt": "2026-12-10T18:38:00",
+      "postedAt": "2026-12-10T17:38:00",
       "epId": null
     }
   ],
@@ -61089,10 +61207,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "microsoft_fos_engineered_26_27_ms.csv",
-    "fileSizeKb": 10.7,
-    "lastModified": "2026-12-23",
+    "fileSizeKb": 11.1,
+    "lastModified": "2026-12-24",
     "exists": true,
-    "postsContributed": 3
+    "postsContributed": 4
   },
   {
     "campaignId": "microsoft_fos_engineered_26_27",
@@ -61111,8 +61229,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "meta_ads",
     "sourceLabel": "Meta Ads",
     "filename": "microsoft_fos_engineered_26_27_meta_ads.csv",
-    "fileSizeKb": 2.7,
-    "lastModified": "2026-12-23",
+    "fileSizeKb": 2.9,
+    "lastModified": "2026-12-24",
     "exists": true,
     "postsContributed": 4
   },
