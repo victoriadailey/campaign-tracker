@@ -2076,6 +2076,9 @@ campaigns:
       # Unpinned, the Lobster & Beer ad was added onto the Storehouse Short.
       "Burger Bar": iVR7eoyqxWc       # Burger Bar Chicago Short, 12/10
       "Lobster & Beer": vn3Uv19fnf4   # LA Lobster & Beer Short, 12/17
+      # Unpinned, the Rams ad landed on the Lobster & Beer row (replacing its
+      # impressions) and Rams was counted again from Measure.
+      "Rams": 0eiNEqtGoL8             # LA Rams / SoFi Short, 12/22
     sources:
       x_ads:
         - heinz_stadiumeats_x_ads.csv
