@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-24T15:27:36Z";
+window.LAST_REFRESHED = "2026-12-24T15:37:03Z";
 
 
 
@@ -6831,7 +6831,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-24T15:27:34Z",
+    "lastUpdatedMs": "2026-12-24T15:37:01Z",
     "lastUpdatedExports": "2026-12-24T15:26:16Z"
   },
   {
@@ -52498,7 +52498,7 @@ window.POSTS_BY_CAMPAIGN = {
       "orgImpr": 1813,
       "views": 282013,
       "reach": 0,
-      "eng": 10639,
+      "eng": 10641,
       "er": 4.97,
       "spend": 917.98,
       "watchTimeMin": 22113.9,
