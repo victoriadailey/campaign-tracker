@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-24T15:06:41Z";
+window.LAST_REFRESHED = "2026-12-24T15:10:46Z";
 
 
 
@@ -6847,7 +6847,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-24T15:06:38Z",
+    "lastUpdatedMs": "2026-12-24T15:10:45Z",
     "lastUpdatedExports": "2026-12-23T19:26:25Z"
   },
   {
@@ -9133,7 +9133,7 @@ window.CAMPAIGNS = [
     "er": 28.98,
     "cpm": 10.65,
     "episodes": 2,
-    "posts": 10,
+    "posts": 9,
     "blurb": "",
     "views": 4005811,
     "goalMetric": "views",
@@ -9174,22 +9174,6 @@ window.CAMPAIGNS = [
         },
         "organicImpressions": 0,
         "views": 1172790
-      },
-      {
-        "name": "YouTube In-feed",
-        "italic": "YouTube In-feed",
-        "impressions": 0,
-        "eng": 0,
-        "er": 0.0,
-        "cpm": 0.0,
-        "color": "#E00922",
-        "delta": -100.0,
-        "bench": {
-          "er": 0.5,
-          "cpm": 0.55
-        },
-        "organicImpressions": 0,
-        "views": 0
       },
       {
         "name": "YouTube Shorts",
@@ -30127,101 +30111,23 @@ window.EPISODES_BY_CAMPAIGN = {
           "cpm": 22.03,
           "spend": 2311.81,
           "posts": 1
-        },
-        {
-          "name": "YouTube In-feed",
-          "distKind": "organic",
-          "impr": 0,
-          "paidImpr": 0,
-          "orgImpr": 0,
-          "views": 0,
-          "eng": 0,
-          "paidEng": 0,
-          "orgEng": 0,
-          "er": 0.0,
-          "cpm": 0.0,
-          "spend": 0.0,
-          "posts": 1
         }
       ],
       "posts": [
         {
-          "title": "What\u2019s Really on an NFL Sideline Tablet?",
-          "platform": "YouTube In-feed",
-          "accountName": "Front Office Sports",
-          "distKind": "organic",
-          "impr": 0,
-          "paidImpr": 0,
+          "title": "Microsoft: FOS Engineered 2 - NFL (pre-roll)",
+          "platform": "YouTube Pre-roll",
+          "accountName": null,
+          "distKind": "paid",
+          "impr": 104960,
+          "paidImpr": 104960,
           "orgImpr": 0,
-          "views": 0,
-          "eng": 0,
-          "er": 0.0,
-          "spend": 0,
-          "url": "https://youtu.be/AnTHH5NlFbI",
+          "views": 108367,
+          "eng": 79046,
+          "er": 75.31,
+          "spend": 2311.81,
+          "url": null,
           "postedAt": "2026-12-23T13:39:00"
-        },
-        {
-          "title": "Microsoft: FOS Engineered 2 - NFL (pre-roll)",
-          "platform": "YouTube Pre-roll",
-          "accountName": null,
-          "distKind": "paid",
-          "impr": 104960,
-          "paidImpr": 104960,
-          "orgImpr": 0,
-          "views": 108367,
-          "eng": 79046,
-          "er": 75.31,
-          "spend": 2311.81,
-          "url": null,
-          "postedAt": null
-        }
-      ],
-      "topPosts": [],
-      "callouts": []
-    },
-    {
-      "n": "Ep 02",
-      "title": "FOS Engineered - NFL",
-      "date": "12/21",
-      "total": {
-        "impr": 104960,
-        "views": 108367,
-        "er": 0.0,
-        "eng": 79046,
-        "spend": 2311.81
-      },
-      "perChannel": [
-        {
-          "name": "YouTube Pre-roll",
-          "distKind": "paid",
-          "impr": 104960,
-          "paidImpr": 104960,
-          "orgImpr": 0,
-          "views": 108367,
-          "eng": 79046,
-          "paidEng": 79046,
-          "orgEng": 0,
-          "er": 75.31,
-          "cpm": 22.03,
-          "spend": 2311.81,
-          "posts": 1
-        }
-      ],
-      "posts": [
-        {
-          "title": "Microsoft: FOS Engineered 2 - NFL (pre-roll)",
-          "platform": "YouTube Pre-roll",
-          "accountName": null,
-          "distKind": "paid",
-          "impr": 104960,
-          "paidImpr": 104960,
-          "orgImpr": 0,
-          "views": 108367,
-          "eng": 79046,
-          "er": 75.31,
-          "spend": 2311.81,
-          "url": null,
-          "postedAt": null
         }
       ],
       "topPosts": [],
@@ -58264,30 +58170,6 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": "ep1"
     },
     {
-      "title": "What\u2019s Really on an NFL Sideline Tablet?",
-      "platform": "YouTube In-feed",
-      "accountName": "Front Office Sports",
-      "distKind": "organic",
-      "impr": 0,
-      "paidImpr": 0,
-      "orgImpr": 0,
-      "views": 0,
-      "reach": 0,
-      "eng": 0,
-      "er": 0.0,
-      "spend": 0,
-      "watchTimeMin": null,
-      "clicks": null,
-      "ctr": 0.81,
-      "cpc": null,
-      "cpm": null,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": "https://youtu.be/AnTHH5NlFbI",
-      "postedAt": "2026-12-23T13:39:00",
-      "epId": "ep2"
-    },
-    {
       "title": "Microsoft: FOS Engineered 2 - NFL (pre-roll)",
       "platform": "YouTube Pre-roll",
       "accountName": null,
@@ -58308,7 +58190,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": null,
+      "postedAt": "2026-12-23T13:39:00",
       "epId": "ep2"
     },
     {
@@ -61210,7 +61092,7 @@ window.DATA_ARCHIVE = [
     "fileSizeKb": 11.1,
     "lastModified": "2026-12-24",
     "exists": true,
-    "postsContributed": 4
+    "postsContributed": 3
   },
   {
     "campaignId": "microsoft_fos_engineered_26_27",
