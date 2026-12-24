@@ -32,7 +32,7 @@ CHANNEL_ALIASES: dict[str, str] = {
     "linkedin": "LinkedIn",
     "threads": "Threads",
     "ig stories": "IG Stories", "instagram": "IG Stories", "ig": "IG Stories", "instagram stories": "IG Stories",
-    "baker & dan": "Baker & Dan", "baker/dan": "Baker & Dan", "baker and dan": "Baker & Dan", "baker": "Baker & Dan",
+    "baker": "Baker", "baker & dan": "Baker", "baker/dan": "Baker", "baker and dan": "Baker",  # Dan dropped 12/24 — Baker-only now; old aliases still route
     # Spotify discovery events (Megaphone-reported impressions on Spotify surfaces)
     "spotify discovery events": "Spotify Discovery Events", "discovery events": "Spotify Discovery Events",
     "discovery": "Spotify Discovery Events", "spotify discovery": "Spotify Discovery Events",

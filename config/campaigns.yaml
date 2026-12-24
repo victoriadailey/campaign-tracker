@@ -2327,7 +2327,7 @@ campaigns:
       - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 1_760_000 }
       - { group: impressions, label: "LinkedIn",      impression_goal: 517_000 }
       - { group: impressions, label: "Threads & Facebook", impression_goal: 1_054_000 }
-      - { group: impressions, label: "Baker & Dan",   impression_goal: 44_000 }
+      - { group: impressions, label: "Baker",         impression_goal: 44_000 }
       # .com homepage is a per-day placement (~2k/day, starting Fri Dec 4), not per-post.
       - { group: impressions, label: ".com homepage", impression_goal: 48_000 }
       - { group: impressions, label: "IG Stories",    impression_goal: 38_000 }
@@ -2362,7 +2362,7 @@ campaigns:
         metric: "Impression"
         count_mode: posts
         show_engagement: true
-        channels: ["X", "Threads & Facebook", "LinkedIn", "IG Stories", "Baker & Dan"]
+        channels: ["X", "Threads & Facebook", "LinkedIn", "IG Stories", "Baker"]
       - placement: "Paid Podcast Promotion"
         channels_label: "Spotify / Overcast / AudienceLift"
         metric: "Impression"
