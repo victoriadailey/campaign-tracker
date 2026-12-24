@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-24T15:59:18Z";
+window.LAST_REFRESHED = "2026-12-24T16:02:23Z";
 
 
 
@@ -6831,7 +6831,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-24T15:59:16Z",
+    "lastUpdatedMs": "2026-12-24T16:02:22Z",
     "lastUpdatedExports": "2026-12-24T15:26:16Z"
   },
   {
@@ -8507,7 +8507,7 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 28142889,
+      "delivered": 28142945,
       "goal": 30000000
     },
     "budget": {
@@ -8522,10 +8522,10 @@ window.CAMPAIGNS = [
     "episodes": 2,
     "posts": 31,
     "blurb": "",
-    "views": 9091967,
+    "views": 9092017,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 571012,
+    "engagements": 571014,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8597,8 +8597,8 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 2262770,
-        "eng": 71173,
+        "impressions": 2262826,
+        "eng": 71175,
         "er": 3.15,
         "cpm": 1.75,
         "color": "#1d1d1f",
@@ -8608,7 +8608,7 @@ window.CAMPAIGNS = [
           "cpm": 1.1
         },
         "organicImpressions": 64749,
-        "views": 1965742
+        "views": 1965792
       },
       {
         "name": "Instagram",
@@ -8700,8 +8700,8 @@ window.CAMPAIGNS = [
         "format": "Feed video",
         "quote": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild\u2026",
         "er": 5.27,
-        "eng": 44483,
-        "reach": 796134,
+        "eng": 44485,
+        "reach": 796172,
         "organic": 0,
         "metric": "er",
         "insight": "",
@@ -8781,7 +8781,7 @@ window.CAMPAIGNS = [
         "quote": "When it\u2019s a good Tuesday, Brandon Copeland would send his family a GIF of someone counting money at\u2026",
         "er": 2.16,
         "eng": 7596,
-        "reach": 304086,
+        "reach": 304098,
         "organic": 0,
         "metric": "er",
         "insight": "",
@@ -8893,7 +8893,7 @@ window.CAMPAIGNS = [
         "label": "Justin Tuck \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12354231,
+          "delivered": 12354274,
           "goal": 12000000
         }
       },
@@ -8901,7 +8901,7 @@ window.CAMPAIGNS = [
         "label": "Brandon Copeland \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12549524,
+          "delivered": 12549537,
           "goal": 12000000
         }
       },
@@ -9090,7 +9090,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-23T19:34:25Z"
+    "lastUpdatedExports": "2026-12-24T16:01:24Z"
   },
   {
     "id": "microsoft_fos_engineered_26_27",
@@ -9676,8 +9676,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 40388162,
-    "eng": 831837,
+    "impressions": 40388218,
+    "eng": 831839,
     "er": 2.06,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9687,7 +9687,7 @@ window.CHANNELS = [
       "cpm": 1.1
     },
     "organicImpressions": 373422,
-    "views": 4201617
+    "views": 4201667
   },
   {
     "name": "Facebook",
@@ -29361,10 +29361,10 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How Justin Tuck Went From the New York Giants to Goldman Sachs",
       "date": "Nov 25",
       "total": {
-        "impr": 12354231,
-        "views": 3846098,
+        "impr": 12354274,
+        "views": 3846136,
         "er": 1.48,
-        "eng": 229421,
+        "eng": 229423,
         "spend": 13352.83
       },
       "perChannel": [
@@ -29401,12 +29401,12 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "X",
           "distKind": "organic+boosted",
-          "impr": 1154148,
-          "paidImpr": 1121617,
+          "impr": 1154191,
+          "paidImpr": 1121660,
           "orgImpr": 32531,
-          "views": 1048479,
-          "eng": 53366,
-          "paidEng": 53318,
+          "views": 1048517,
+          "eng": 53368,
+          "paidEng": 53320,
           "orgEng": 50,
           "er": 4.62,
           "cpm": 1.01,
@@ -29570,11 +29570,11 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 844181,
-          "paidImpr": 828515,
+          "impr": 844224,
+          "paidImpr": 828558,
           "orgImpr": 15666,
-          "views": 796134,
-          "eng": 44483,
+          "views": 796172,
+          "eng": 44485,
           "er": 5.27,
           "spend": 760.0,
           "url": "https://twitter.com/FOS/status/2126364908371726396",
@@ -29638,7 +29638,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "quote": "Former New York Giants star Justin Tuck\u2019s business advice to current NFL players: \u201cBuild r",
           "platform": "X",
           "er": 5.27,
-          "reach": 796134,
+          "reach": 796172,
           "url": "https://twitter.com/FOS/status/2126364908371726396"
         }
       ],
@@ -29655,8 +29655,8 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Brandon Copeland",
       "date": "Dec 4",
       "total": {
-        "impr": 12549524,
-        "views": 3208449,
+        "impr": 12549537,
+        "views": 3208461,
         "er": 1.19,
         "eng": 218911,
         "spend": 14016.97
@@ -29710,10 +29710,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "X",
           "distKind": "organic+boosted",
-          "impr": 569761,
-          "paidImpr": 554481,
+          "impr": 569774,
+          "paidImpr": 554494,
           "orgImpr": 15280,
-          "views": 483466,
+          "views": 483478,
           "eng": 12236,
           "paidEng": 12227,
           "orgEng": 9,
@@ -29864,10 +29864,10 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "X",
           "accountName": "Front Office Sports",
           "distKind": "organic+boosted",
-          "impr": 352351,
-          "paidImpr": 343993,
+          "impr": 352364,
+          "paidImpr": 344006,
           "orgImpr": 8358,
-          "views": 304086,
+          "views": 304098,
           "eng": 7596,
           "er": 2.16,
           "spend": 710.0,
@@ -57484,12 +57484,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 844181,
-      "paidImpr": 828515,
+      "impr": 844224,
+      "paidImpr": 828558,
       "orgImpr": 15666,
-      "views": 796134,
+      "views": 796172,
       "reach": 0,
-      "eng": 44483,
+      "eng": 44485,
       "er": 5.27,
       "spend": 760.0,
       "watchTimeMin": null,
@@ -57988,10 +57988,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 352351,
-      "paidImpr": 343993,
+      "impr": 352364,
+      "paidImpr": 344006,
       "orgImpr": 8358,
-      "views": 304086,
+      "views": 304098,
       "reach": 0,
       "eng": 7596,
       "er": 2.16,
@@ -61134,8 +61134,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "state_farm_football_q4_x_ads.csv",
-    "fileSizeKb": 6.7,
-    "lastModified": "2026-12-23",
+    "fileSizeKb": 1.5,
+    "lastModified": "2026-12-24",
     "exists": true,
     "postsContributed": 0
   },
