@@ -2322,12 +2322,12 @@ campaigns:
       # Net-neutral: X+AL still 10,446,300; sum still 14,346,300. Trade-off: all-in
       # AL projects the campaign at ~14.05M (~98% of contract) — the ~300k given up
       # is X reach that wasn't converting to listens.
-      - { group: impressions, label: "X",             impression_goal: 4_446_300 }
+      - { group: impressions, label: "X",             impression_goal: 4_415_300 }  # 12/24: −31,000 → Baker
       - { group: impressions, label: "AudienceLift",  impression_goal: 6_000_000 }  # Preferred Apps + Web Player
       - { group: impressions, label: "Spotify/Overcast (Paid)", impression_goal: 1_760_000 }
       - { group: impressions, label: "LinkedIn",      impression_goal: 517_000 }
       - { group: impressions, label: "Threads & Facebook", impression_goal: 1_054_000 }
-      - { group: impressions, label: "Baker",         impression_goal: 44_000 }
+      - { group: impressions, label: "Baker",         impression_goal: 75_000 }  # 12/24: +31,000 from X — Baker posting far beyond plan (19 X + 18 LinkedIn)
       # .com homepage is a per-day placement (~2k/day, starting Fri Dec 4), not per-post.
       - { group: impressions, label: ".com homepage", impression_goal: 48_000 }
       - { group: impressions, label: "IG Stories",    impression_goal: 38_000 }
