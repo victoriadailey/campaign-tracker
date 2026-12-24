@@ -2580,7 +2580,7 @@ campaigns:
     budget_goal: 26000
     color: ft-7
     lead_format: Social Video
-    blurb: Two Fueling Dreams videos for Spectrum Business
+    blurb: Three Fueling Dreams videos for Spectrum Business
 
     sources:
       youtube_paid:
@@ -2600,6 +2600,7 @@ campaigns:
     yt_ads_pairings:
       "Mr Throwback": 5guaOI4cOjo   # 11/25 "Inside one of the most popular vintage sports…"
       "Blazers":      JZa6JyeqVZY   # 12/14 "Running a dedicated women's sports bar…"
+      "HMBL":         F_74XV1teHo   # 12/23 "How a New York City basketball gym became a thriving business"
     # Shows as "organic+boosted" only because of token organic noise; label it paid only.
     paid_only_post_ids:
       - "JZa6JyeqVZY"   # YT Short 12/14 — "Running a dedicated women's sports bar takes more than just putting games on a screen."

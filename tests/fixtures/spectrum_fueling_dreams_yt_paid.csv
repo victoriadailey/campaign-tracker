@@ -1,6 +1,15 @@
-FOS Reporting
-"September 1, 2026 - December 23, 2026"
-Campaign,Currency code,Budget,Campaign status,Campaign type,TrueView avg. CPV,TrueView views,Avg. CPM,Impr.,Cost,Engagements
-Spectrum: Fueling Dreams - Blazers (Shorts) - Views,USD,0,Eligible,Video,0.060,"31,793",10.61,"180,043",1910.74,"54,534"
-Spectrum: Fueling Dreams - Blazers (Shorts),USD,0,Eligible,Video,0.155,"25,123",4.53,"858,334",3889.78,"56,686"
-Spectrum: Fueling Dreams - Mr Throwback (Shorts),USD,0,Ended,Video,0.183,"20,187",4.31,"857,972",3699.62,"45,536"
+Campaign report
+"November 1, 2026 - December 24, 2026"
+Campaign status,Campaign,Budget,Budget name,Budget type,Currency code,Status,Status reasons,Campaign subtype,Campaign type,Bid strategy type,YouTube public views,TrueView views,TrueView avg. CPV,Impr.,Avg. CPM,Cost,Clicks,CTR,Optimization score,Engagements
+Enabled,Spectrum: Fueling Dreams - Blazers (Shorts),6000.00, --,Campaign Total,USD,Eligible,,Efficient reach,Video,Target CPM,"1,312,085","27,781",0.153,"945,670",4.50,4260.22,0,0.00%,87.57,"62,404"
+Enabled,Spectrum: Fueling Dreams - HMBL (Shorts) - Views,7850.00, --,Campaign Total,USD,Eligible,,Video views,Video,Target CPV,"195,666","11,505",0.094,"173,427",6.24,1081.98,0,0.00%,100.00,"22,422"
+Enabled,Spectrum: Fueling Dreams - Blazers (Shorts) - Views,2100.00, --,Campaign Total,USD,Ended,campaign ended,Video views,Video,Target CPV,"254,040","35,216",0.060,"197,616",10.63,2100.11,0,0.00%, --,"60,316"
+Enabled,Spectrum: Fueling Dreams - Mr Throwback (Shorts),3700.00, --,Campaign Total,USD,Ended,campaign ended,Efficient reach,Video,Target CPM,"1,182,345","20,187",0.183,"857,972",4.31,3699.62,0,0.00%, --,"45,536"
+Enabled,Spectrum: Fueling Dreams - HMBL (Shorts),650.00, --,Campaign Total,USD,Eligible,,Efficient reach,Video,Target CPM,"21,951",308,0.336,"19,145",5.41,103.57,0,0.00%,100.00,743
+Total: Campaigns, --, --, --, --,USD, --,,Standard, --, --,"2,966,087","94,997",0.118,"2,193,830",5.13,11245.50,0,0.00%, --,"191,421"
+Total: Account,,,,,USD,,,,,,"14,013,913","1,646,299",0.068,"57,985,312",2.63,152499.83,"451,084",0.78%,,"2,539,308"
+Total: App,,,,,USD,,,,App,,0,209,0.077,"731,272",24.27,17745.04,"19,774",2.70%,,377
+Total: Demand Gen,,,,,USD,,,,Demand Gen,,"45,956","3,269",0.111,"8,629,729",2.57,22206.08,"410,316",4.75%,,"9,216"
+Total: Video,,,,,USD,,,,Video,,"13,967,957","1,642,821",0.068,"48,616,418",2.29,111203.65,"19,752",0.04%,,"2,529,715"
+Total: Search,,,,,USD,,,,Search,,0,0,0,"7,893",170.41,1345.06,"1,242",15.74%,,0
+Total: Display,,,,,USD,,,,Display,,0,0,0,0,0,0.00,0, --,,0
