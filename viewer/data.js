@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-26T11:52:19Z";
+window.LAST_REFRESHED = "2026-12-26T11:56:09Z";
 
 
 
@@ -6831,7 +6831,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-26T11:52:17Z",
+    "lastUpdatedMs": "2026-12-26T11:56:07Z",
     "lastUpdatedExports": "2026-12-24T15:26:16Z"
   },
   {
@@ -8005,7 +8005,7 @@ window.CAMPAIGNS = [
     "placements": 142,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-26T11:51:33Z"
+    "lastUpdatedExports": "2026-12-26T11:55:22Z"
   },
   {
     "id": "nylim_fosexplains",
