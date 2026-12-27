@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-27T20:16:08Z";
+window.LAST_REFRESHED = "2026-12-27T20:18:52Z";
 
 
 
@@ -3353,25 +3353,25 @@ window.CAMPAIGNS = [
     "flight": "Jun 26 \u2014 Dec 31, 2026",
     "elapsedPct": 97.9,
     "daysLeft": 4,
-    "status": "At Risk",
-    "statusKind": "warn",
+    "status": "On Track",
+    "statusKind": "on",
     "impressions": {
-      "delivered": 1922798,
+      "delivered": 2178853,
       "goal": 2222222
     },
     "budget": {
-      "delivered": 7467.87,
+      "delivered": 8318.22,
       "goal": 10000.0
     },
     "color": "ft-11",
     "leadFormat": "Paid Social",
     "topChannel": "Instagram",
     "er": 0.0,
-    "cpm": 3.88,
+    "cpm": 3.82,
     "episodes": 0,
     "posts": 10,
     "blurb": "AT&T performance-focused paid social (BrandX). Awareness primary; clicks secondary.",
-    "views": 1922798,
+    "views": 2178853,
     "goalMetric": "impressions",
     "totalImpressions": null,
     "engagements": 0,
@@ -3382,10 +3382,10 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 1922798,
+        "impressions": 2178853,
         "eng": 0,
         "er": 0.0,
-        "cpm": 3.88,
+        "cpm": 3.82,
         "color": "#E4405F",
         "delta": -100.0,
         "bench": {
@@ -3393,7 +3393,7 @@ window.CAMPAIGNS = [
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 1922798
+        "views": 2178853
       }
     ],
     "topPosts": [],
@@ -3402,8 +3402,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace to over-deliver \u2014 $3K (25%) of budget unspent with 4 days left.",
-        "body": "Impressions are 87% delivered while only 75% of budget has been spent \u2014 only 299K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
+        "headline": "On pace to over-deliver \u2014 $2K (17%) of budget unspent with 4 days left.",
+        "body": "Impressions are 98% delivered while only 83% of budget has been spent \u2014 only 43K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
         "meta": "AT&T \u00b7 Budget surplus"
       }
     ],
@@ -3414,7 +3414,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-21T18:13:50Z"
+    "lastUpdatedExports": "2026-12-27T20:18:19Z"
   },
   {
     "id": "ally_nwsl",
@@ -6845,7 +6845,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-27T20:16:06Z",
+    "lastUpdatedMs": "2026-12-27T20:18:50Z",
     "lastUpdatedExports": "2026-12-27T19:57:24Z"
   },
   {
@@ -9675,18 +9675,18 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 52297941,
+    "impressions": 52553996,
     "eng": 1274010,
-    "er": 2.44,
+    "er": 2.42,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -26.3,
+    "delta": -26.9,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
     "organicImpressions": 719750,
-    "views": 47416624
+    "views": 47672679
   },
   {
     "name": "X",
@@ -47425,6 +47425,30 @@ window.POSTS_BY_CAMPAIGN = {
   ],
   "att_brandx": [
     {
+      "title": "AT&T_ShesConnected_KelleyOhara_Impressions",
+      "platform": "Instagram",
+      "accountName": null,
+      "distKind": "paid",
+      "impr": 432186,
+      "paidImpr": 432186,
+      "orgImpr": 0,
+      "views": 432186,
+      "reach": 159794,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 1028.99,
+      "watchTimeMin": null,
+      "clicks": 278,
+      "ctr": 0.06,
+      "cpc": 3.7,
+      "cpm": 2.38,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": null,
+      "epId": null
+    },
+    {
       "title": "AT&T_ShesConnected_JewellLoyd_Impressions",
       "platform": "Instagram",
       "accountName": null,
@@ -47449,23 +47473,23 @@ window.POSTS_BY_CAMPAIGN = {
       "epId": null
     },
     {
-      "title": "AT&T_ShesConnected_KelleyOhara_Impressions",
+      "title": "AT&T_ShesConnected_KelleyO'Hara_Clicks",
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 255506,
-      "paidImpr": 255506,
+      "impr": 279957,
+      "paidImpr": 279957,
       "orgImpr": 0,
-      "views": 255506,
-      "reach": 111451,
+      "views": 279957,
+      "reach": 199072,
       "eng": 0,
       "er": 0.0,
-      "spend": 649.82,
+      "spend": 1778.59,
       "watchTimeMin": null,
-      "clicks": 176,
-      "ctr": 0.07,
-      "cpc": 3.69,
-      "cpm": 2.54,
+      "clicks": 10657,
+      "ctr": 3.81,
+      "cpc": 0.17,
+      "cpm": 6.35,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -47538,30 +47562,6 @@ window.POSTS_BY_CAMPAIGN = {
       "ctr": 0.06,
       "cpc": 3.33,
       "cpm": 2.07,
-      "videoViews100Pct": null,
-      "videoViews3s": null,
-      "url": null,
-      "postedAt": null,
-      "epId": null
-    },
-    {
-      "title": "AT&T_ShesConnected_KelleyO'Hara_Clicks",
-      "platform": "Instagram",
-      "accountName": null,
-      "distKind": "paid",
-      "impr": 200582,
-      "paidImpr": 200582,
-      "orgImpr": 0,
-      "views": 200582,
-      "reach": 144429,
-      "eng": 0,
-      "er": 0.0,
-      "spend": 1307.41,
-      "watchTimeMin": null,
-      "clicks": 7813,
-      "ctr": 3.9,
-      "cpc": 0.17,
-      "cpm": 6.52,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -60527,7 +60527,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "att_brandx_meta_ads.csv",
     "fileSizeKb": 2.8,
-    "lastModified": "2026-12-21",
+    "lastModified": "2026-12-27",
     "exists": true,
     "postsContributed": 10
   },
