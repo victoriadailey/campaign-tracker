@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-27T20:36:33Z";
+window.LAST_REFRESHED = "2026-12-27T20:46:36Z";
 
 
 
@@ -6845,7 +6845,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-27T20:36:31Z",
+    "lastUpdatedMs": "2026-12-27T20:46:34Z",
     "lastUpdatedExports": "2026-12-27T19:57:24Z"
   },
   {
@@ -8530,17 +8530,17 @@ window.CAMPAIGNS = [
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
-      "delivered": 28190749,
+      "delivered": 28464630,
       "goal": 30000000
     },
     "budget": {
-      "delivered": 37146.21,
+      "delivered": 37405.65,
       "goal": 40000.0
     },
     "color": "ft-1",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 2.03,
+    "er": 2.01,
     "cpm": 1.39,
     "episodes": 2,
     "posts": 31,
@@ -8548,7 +8548,7 @@ window.CAMPAIGNS = [
     "views": 9092017,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 571265,
+    "engagements": 572771,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8556,12 +8556,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube In-feed",
         "italic": "YouTube In-feed",
-        "impressions": 18113929,
-        "eng": 150003,
-        "er": 0.83,
+        "impressions": 18387820,
+        "eng": 151509,
+        "er": 0.82,
         "cpm": 0.74,
         "color": "#E00922",
-        "delta": 65.6,
+        "delta": 64.8,
         "bench": {
           "er": 0.5,
           "cpm": 0.55
@@ -8604,7 +8604,7 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 3172996,
+        "impressions": 3172986,
         "eng": 188350,
         "er": 5.94,
         "cpm": 3.27,
@@ -8916,7 +8916,7 @@ window.CAMPAIGNS = [
         "label": "Justin Tuck \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12354257,
+          "delivered": 12354249,
           "goal": 12000000
         }
       },
@@ -8924,7 +8924,7 @@ window.CAMPAIGNS = [
         "label": "Brandon Copeland \u2014 Full Ep + Cutdowns",
         "metric": "impressions",
         "impressions": {
-          "delivered": 12597358,
+          "delivered": 12871257,
           "goal": 12000000
         }
       },
@@ -8932,7 +8932,7 @@ window.CAMPAIGNS = [
         "label": "Justin Tuck \u2014 Made for Social Cut",
         "metric": "impressions",
         "impressions": {
-          "delivered": 1566367,
+          "delivered": 1566360,
           "goal": 1500000
         },
         "posts": 5,
@@ -8942,13 +8942,13 @@ window.CAMPAIGNS = [
             "platform": "YouTube Shorts",
             "accountName": "Front Office Sports",
             "distKind": "organic+boosted",
-            "impr": 927463,
-            "paidImpr": 926019,
+            "impr": 927456,
+            "paidImpr": 926012,
             "orgImpr": 1444,
             "views": 413395,
             "eng": 41587,
             "er": 4.48,
-            "spend": 2521.62,
+            "spend": 2521.61,
             "url": "https://www.youtube.com/shorts/x02RhKJvL8A",
             "postedAt": "2026-11-27T17:30:00"
           },
@@ -9018,7 +9018,7 @@ window.CAMPAIGNS = [
         "label": "Brandon Copeland \u2014 Made for Social Cut",
         "metric": "impressions",
         "impressions": {
-          "delivered": 1672767,
+          "delivered": 1672764,
           "goal": 1500000
         },
         "posts": 5,
@@ -9028,13 +9028,13 @@ window.CAMPAIGNS = [
             "platform": "YouTube Shorts",
             "accountName": "Front Office Sports",
             "distKind": "organic+boosted",
-            "impr": 1022296,
-            "paidImpr": 1020657,
+            "impr": 1022293,
+            "paidImpr": 1020654,
             "orgImpr": 1639,
             "views": 463763,
             "eng": 63557,
             "er": 6.22,
-            "spend": 2520.65,
+            "spend": 2520.64,
             "url": "https://www.youtube.com/shorts/gqfPZHbxwA8",
             "postedAt": "2026-12-06T17:00:00"
           },
@@ -9113,7 +9113,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-24T16:01:25Z"
+    "lastUpdatedExports": "2026-12-27T20:45:57Z"
   },
   {
     "id": "microsoft_fos_engineered_26_27",
@@ -9659,12 +9659,12 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 170074886,
-    "eng": 5934062,
-    "er": 3.49,
+    "impressions": 170348767,
+    "eng": 5935568,
+    "er": 3.48,
     "cpm": 1.13,
     "color": "#E00922",
-    "delta": -82.5,
+    "delta": -82.6,
     "bench": {
       "er": 20.0,
       "cpm": 3.5
@@ -29383,18 +29383,18 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "How Justin Tuck Went From the New York Giants to Goldman Sachs",
       "date": "Nov 25",
       "total": {
-        "impr": 12354257,
+        "impr": 12354249,
         "views": 3846136,
         "er": 1.48,
         "eng": 229423,
-        "spend": 13352.83
+        "spend": 13352.82
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 8582136,
-          "paidImpr": 8570753,
+          "impr": 8582128,
+          "paidImpr": 8570745,
           "orgImpr": 11383,
           "views": 63839,
           "eng": 75332,
@@ -29402,7 +29402,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "orgEng": 151,
           "er": 0.88,
           "cpm": 0.73,
-          "spend": 6252.87,
+          "spend": 6252.86,
           "posts": 1
         },
         {
@@ -29487,13 +29487,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports News",
           "distKind": "organic+boosted",
-          "impr": 8582136,
-          "paidImpr": 8570753,
+          "impr": 8582128,
+          "paidImpr": 8570745,
           "orgImpr": 11383,
           "views": 63839,
           "eng": 75332,
           "er": 0.88,
-          "spend": 6252.87,
+          "spend": 6252.86,
           "url": "https://youtu.be/FrdiLz0Admo",
           "postedAt": "2026-11-25T10:53:00"
         },
@@ -29677,26 +29677,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "Brandon Copeland",
       "date": "Dec 4",
       "total": {
-        "impr": 12597358,
+        "impr": 12871257,
         "views": 3208461,
-        "er": 1.19,
-        "eng": 219162,
-        "spend": 14057.64
+        "er": 1.17,
+        "eng": 220668,
+        "spend": 14317.11
       },
       "perChannel": [
         {
           "name": "YouTube In-feed",
           "distKind": "organic+boosted",
-          "impr": 9531793,
-          "paidImpr": 9525979,
+          "impr": 9805692,
+          "paidImpr": 9799878,
           "orgImpr": 5814,
           "views": 71412,
-          "eng": 74671,
-          "paidEng": 74586,
+          "eng": 76177,
+          "paidEng": 76092,
           "orgEng": 85,
           "er": 0.78,
           "cpm": 0.75,
-          "spend": 7100.18,
+          "spend": 7359.65,
           "posts": 1
         },
         {
@@ -29781,13 +29781,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube In-feed",
           "accountName": "Front Office Sports News",
           "distKind": "organic+boosted",
-          "impr": 9531793,
-          "paidImpr": 9525979,
+          "impr": 9805692,
+          "paidImpr": 9799878,
           "orgImpr": 5814,
           "views": 71412,
-          "eng": 74671,
+          "eng": 76177,
           "er": 0.78,
-          "spend": 7100.18,
+          "spend": 7359.65,
           "url": "https://youtu.be/_9Zmeg2-UBA",
           "postedAt": "2026-12-04T17:00:00"
         },
@@ -57458,14 +57458,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports News",
       "distKind": "organic+boosted",
-      "impr": 8582136,
-      "paidImpr": 8570753,
+      "impr": 8582128,
+      "paidImpr": 8570745,
       "orgImpr": 11383,
       "views": 63839,
       "reach": 0,
       "eng": 75332,
       "er": 0.88,
-      "spend": 6252.87,
+      "spend": 6252.86,
       "watchTimeMin": 213650.8,
       "clicks": null,
       "ctr": 0.23,
@@ -57674,14 +57674,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 927463,
-      "paidImpr": 926019,
+      "impr": 927456,
+      "paidImpr": 926012,
       "orgImpr": 1444,
       "views": 413395,
       "reach": 0,
       "eng": 41587,
       "er": 4.48,
-      "spend": 2521.62,
+      "spend": 2521.61,
       "watchTimeMin": 38298.3,
       "clicks": null,
       "ctr": 1.14,
@@ -57842,14 +57842,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube In-feed",
       "accountName": "Front Office Sports News",
       "distKind": "organic+boosted",
-      "impr": 9531793,
-      "paidImpr": 9525979,
+      "impr": 9805692,
+      "paidImpr": 9799878,
       "orgImpr": 5814,
       "views": 71412,
       "reach": 0,
-      "eng": 74671,
+      "eng": 76177,
       "er": 0.78,
-      "spend": 7100.18,
+      "spend": 7359.65,
       "watchTimeMin": 249843.4,
       "clicks": null,
       "ctr": 0.32,
@@ -57962,14 +57962,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 1022296,
-      "paidImpr": 1020657,
+      "impr": 1022293,
+      "paidImpr": 1020654,
       "orgImpr": 1639,
       "views": 463763,
       "reach": 0,
       "eng": 63557,
       "er": 6.22,
-      "spend": 2520.65,
+      "spend": 2520.64,
       "watchTimeMin": 58006.7,
       "clicks": null,
       "ctr": 0.83,
@@ -61270,7 +61270,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "state_farm_football_q4_yt_paid.csv",
     "fileSizeKb": 1.3,
-    "lastModified": "2026-12-24",
+    "lastModified": "2026-12-27",
     "exists": true,
     "postsContributed": 2
   },
