@@ -2743,7 +2743,7 @@ campaigns:
     # Contracted on VIEWS (except each episode's added-value post, which has an
     # IMPRESSIONS goal). Headline goal / pace status / callouts all track views:
     #   Ep 1 = hero 1,047,268 + 2 cutdowns 620,000 + made for social 575,000 = 2,242,268
-    #   Ep 2 = hero + 2 cutdowns + added value                           = 1,829,897
+    #   Ep 2 = hero 1,075,000 + 2 cutdowns 754,897                       = 1,829,897
     #   Ep 3 = same structure + goals as Ep 1 (2,242,268)
     #   Ep 4 = same structure + goals as Ep 2 (1,829,897)
     #   Headline views goal = 2 x 2,242,268 + 2 x 1,829,897 = 8,144,330
@@ -2847,14 +2847,17 @@ campaigns:
         impression_goal: 1_500_000
         post_ids:
           - "Microsoft - FOS Engineered 1 - AV"   # Meta Ads row (appears once it delivers)
-      # Ep 2's 1,829,897 views covers hero + 2 cutdowns + added value; the split
-      # per piece isn't set yet, so it is one card. Added-value post: add its id
-      # to post_ids. Split into separate cards (as for Ep 1) once goals are known.
-      - label: "Ep 02 - Hero + 2 Cutdowns + Added Value"
+      # Ep 2's 1,829,897 views = hero 1,075,000 + 2 cutdowns 754,897 (split set 12/27).
+      - label: "Ep 02 - Hero Video (Full Episode)"
         metric: views
-        views_goal: 1_829_897
+        views_goal: 1_075_000
         episode_ids: [ep2]
-        post_ids: []
+        content: full_episode
+      - label: "Ep 02 - 2 Cutdowns"
+        metric: views
+        views_goal: 754_897
+        episode_ids: [ep2]
+        content: cutdowns
       # Ep 3 models Ep 1 (hero / 2 cutdowns / made-for-social / added value).
       - label: "Ep 03 - Hero Video (Full Episode)"
         metric: views
