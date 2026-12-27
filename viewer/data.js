@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-27T19:41:04Z";
+window.LAST_REFRESHED = "2026-12-27T19:41:42Z";
 
 
 
@@ -6831,7 +6831,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-27T19:41:02Z",
+    "lastUpdatedMs": "2026-12-27T19:41:40Z",
     "lastUpdatedExports": "2026-12-24T15:26:16Z"
   },
   {
@@ -9319,7 +9319,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-27T19:40:15Z"
+    "lastUpdatedExports": "2026-12-27T19:40:17Z"
   },
   {
     "id": "prudential_fos_news_interviews",
@@ -58087,7 +58087,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 32003,
       "er": 25.21,
       "spend": 1872.88,
-      "watchTimeMin": 40612.7,
+      "watchTimeMin": 40683.5,
       "clicks": null,
       "ctr": 0.0,
       "cpc": null,
@@ -58111,7 +58111,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 31417,
       "er": 20.69,
       "spend": 1871.17,
-      "watchTimeMin": 39556.5,
+      "watchTimeMin": 40095.3,
       "clicks": null,
       "ctr": 0.0,
       "cpc": null,
@@ -58255,7 +58255,7 @@ window.POSTS_BY_CAMPAIGN = {
       "eng": 62868,
       "er": 39.24,
       "spend": 1888.25,
-      "watchTimeMin": 40313.6,
+      "watchTimeMin": 41212.9,
       "clicks": null,
       "ctr": 0.0,
       "cpc": null,
@@ -61138,8 +61138,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "microsoft_fos_engineered_26_27_ms.csv",
-    "fileSizeKb": 11.1,
-    "lastModified": "2026-12-24",
+    "fileSizeKb": 11.2,
+    "lastModified": "2026-12-27",
     "exists": true,
     "postsContributed": 3
   },
