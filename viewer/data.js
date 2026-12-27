@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-27T20:35:47Z";
+window.LAST_REFRESHED = "2026-12-27T20:36:33Z";
 
 
 
@@ -6845,7 +6845,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-27T20:35:44Z",
+    "lastUpdatedMs": "2026-12-27T20:36:31Z",
     "lastUpdatedExports": "2026-12-27T19:57:24Z"
   },
   {
@@ -7526,25 +7526,25 @@ window.CAMPAIGNS = [
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
-      "delivered": 14433094,
+      "delivered": 14501115,
       "goal": 14346300
     },
     "budget": {
-      "delivered": 50113.48,
+      "delivered": 50713.25,
       "goal": 58500.0
     },
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "Unknown",
-    "er": 0.93,
-    "cpm": 4.05,
+    "er": 1.0,
+    "cpm": 4.07,
     "episodes": 0,
     "posts": 147,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
-    "views": 1269047,
+    "views": 1269133,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 133758,
+    "engagements": 144991,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7552,12 +7552,12 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 4494928,
-        "eng": 118639,
-        "er": 2.64,
-        "cpm": 1.73,
+        "impressions": 4562863,
+        "eng": 129872,
+        "er": 2.85,
+        "cpm": 1.84,
         "color": "#1d1d1f",
-        "delta": 186.9,
+        "delta": 209.4,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
@@ -7568,7 +7568,7 @@ window.CAMPAIGNS = [
       {
         "name": "Facebook",
         "italic": "book",
-        "impressions": 884266,
+        "impressions": 884353,
         "eng": 146,
         "er": 0.02,
         "cpm": 2.7,
@@ -7579,7 +7579,7 @@ window.CAMPAIGNS = [
           "cpm": 4.8
         },
         "organicImpressions": 22064,
-        "views": 889602
+        "views": 889689
       },
       {
         "name": "LinkedIn",
@@ -7600,7 +7600,7 @@ window.CAMPAIGNS = [
       {
         "name": "Threads",
         "italic": "Threads",
-        "impressions": 323661,
+        "impressions": 323660,
         "eng": 205,
         "er": 0.06,
         "cpm": 2.56,
@@ -7611,7 +7611,7 @@ window.CAMPAIGNS = [
           "cpm": 0.0
         },
         "organicImpressions": 200732,
-        "views": 323661
+        "views": 323660
       },
       {
         "name": "Instagram Stories",
@@ -7664,8 +7664,24 @@ window.CAMPAIGNS = [
         "postedAt": "2026-12-16T12:30:00"
       },
       {
-        "id": "2127471239262605612",
+        "id": "2135805136681513349",
         "rank": 3,
+        "partner": "Microsoft Copilot",
+        "platform": "X",
+        "format": "Text post",
+        "quote": "Nate Burleson on Travis Kelce's future in TV: \"Whoever is going after Travis, they're gonna have to\u2026",
+        "er": 3.82,
+        "eng": 11096,
+        "reach": 290786,
+        "organic": 9,
+        "metric": "er",
+        "insight": "",
+        "url": "https://twitter.com/FOS/status/2135805136681513349",
+        "postedAt": "2026-12-23T12:30:00"
+      },
+      {
+        "id": "2127471239262605612",
+        "rank": 4,
         "partner": "Microsoft Copilot",
         "platform": "X",
         "format": "Image post",
@@ -7681,7 +7697,7 @@ window.CAMPAIGNS = [
       },
       {
         "id": "2133630809026256927",
-        "rank": 4,
+        "rank": 5,
         "partner": "Microsoft Copilot",
         "platform": "X",
         "format": "Text post",
@@ -7697,7 +7713,7 @@ window.CAMPAIGNS = [
       },
       {
         "id": "2127832606410678275",
-        "rank": 5,
+        "rank": 6,
         "partner": "Microsoft Copilot",
         "platform": "X",
         "format": "Text post",
@@ -7713,7 +7729,7 @@ window.CAMPAIGNS = [
       },
       {
         "id": "2127398491618251090",
-        "rank": 6,
+        "rank": 7,
         "partner": "Microsoft Copilot",
         "platform": "X",
         "format": "Image post",
@@ -7729,7 +7745,7 @@ window.CAMPAIGNS = [
       },
       {
         "id": "urn:li:ugcPost:7533518087581532160",
-        "rank": 7,
+        "rank": 8,
         "partner": "Microsoft Copilot",
         "platform": "LinkedIn",
         "format": "Image post",
@@ -7745,15 +7761,15 @@ window.CAMPAIGNS = [
       },
       {
         "id": "2135366998473216285",
-        "rank": 8,
+        "rank": 9,
         "partner": "Microsoft Copilot",
         "platform": "X",
         "format": "Image post",
         "quote": "Who made 2026\u2019s biggest deal? Editor-in-chief @readDanwrite and deals reporter @BenHorney discuss\u2026",
-        "er": 2.16,
-        "eng": 1372,
-        "reach": 63408,
-        "organic": 10,
+        "er": 2.34,
+        "eng": 2471,
+        "reach": 105780,
+        "organic": 6,
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2135366998473216285",
@@ -7780,8 +7796,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WIN",
         "kind": "pos",
-        "headline": "X at 2.6% ER \u2014 2.9\u00d7 the benchmark.",
-        "body": "4.5M impressions, 119K engagements at 2.6% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
+        "headline": "X post at 3.8% ER \u2014 4.2\u00d7 the benchmark.",
+        "body": "\"Nate Burleson on Travis Kelce's future in TV: \"Whoever is going after Travis, th\u2026\" \u2014 291K reach, 11K engagements (9% organic). Strongest single asset on the campaign and well clear of the X benchmark. Feature it in the partner update.",
         "meta": "Microsoft Copilot \u00b7 X"
       },
       {
@@ -7790,13 +7806,6 @@ window.CAMPAIGNS = [
         "headline": "Threads resonating \u2014 62% of delivery is organic.",
         "body": "201K organic impressions on Threads (0.1% ER) \u2014 the algorithm is rewarding this content. Strong signal that the creative direction and cadence fit Threads; lean into more of the same.",
         "meta": "Microsoft Copilot \u00b7 Threads"
-      },
-      {
-        "tag": "WATCH",
-        "kind": "warn",
-        "headline": "Campaign averaging 0.93% ER \u2014 below the 1% floor.",
-        "body": "0.93% engagement rate across 14.4M impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
-        "meta": "Microsoft Copilot \u00b7 Engagement"
       }
     ],
     "brandxObjective": "",
@@ -7812,7 +7821,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-27",
         "staleDays": 0,
         "impressions": {
-          "delivered": 4494928,
+          "delivered": 4562863,
           "goal": 4415300
         }
       },
@@ -7868,7 +7877,7 @@ window.CAMPAIGNS = [
         "lastUpdated": "2026-12-27",
         "staleDays": 0,
         "impressions": {
-          "delivered": 1189271,
+          "delivered": 1189357,
           "goal": 1054000
         }
       },
@@ -7978,9 +7987,9 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": 119,
         "countMode": "posts",
-        "impressions": 6601615,
-        "engagements": 133758,
-        "er": 2.03
+        "impressions": 6669636,
+        "engagements": 144991,
+        "er": 2.17
       },
       {
         "placement": "Paid Podcast Promotion",
@@ -8026,7 +8035,7 @@ window.CAMPAIGNS = [
     "placements": 147,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-27T20:35:03Z"
+    "lastUpdatedExports": "2026-12-27T20:35:06Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -9698,12 +9707,12 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 41599116,
-    "eng": 838188,
-    "er": 2.01,
+    "impressions": 41667051,
+    "eng": 849421,
+    "er": 2.04,
     "cpm": 1.74,
     "color": "#1d1d1f",
-    "delta": 118.5,
+    "delta": 121.7,
     "bench": {
       "er": 0.92,
       "cpm": 1.1
@@ -9714,7 +9723,7 @@ window.CHANNELS = [
   {
     "name": "Facebook",
     "italic": "book",
-    "impressions": 11900779,
+    "impressions": 11900866,
     "eng": 33681,
     "er": 0.28,
     "cpm": 3.71,
@@ -9725,7 +9734,7 @@ window.CHANNELS = [
       "cpm": 4.8
     },
     "organicImpressions": 29211,
-    "views": 6439114
+    "views": 6439201
   },
   {
     "name": "LinkedIn",
@@ -9825,11 +9834,11 @@ window.SIGNALS = [
   {
     "tag": "WIN",
     "kind": "pos",
-    "headline": "X at 3.1% ER \u2014 3.4\u00d7 the benchmark.",
-    "body": "2.3M impressions, 71K engagements at 3.1% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
-    "meta": "State Farm \u00b7 X",
-    "campaignId": "state_farm_football_q4",
-    "campaignPartner": "State Farm"
+    "headline": "X post at 3.8% ER \u2014 4.2\u00d7 the benchmark.",
+    "body": "\"Nate Burleson on Travis Kelce's future in TV: \"Whoever is going after Travis, th\u2026\" \u2014 291K reach, 11K engagements (9% organic). Strongest single asset on the campaign and well clear of the X benchmark. Feature it in the partner update.",
+    "meta": "Microsoft Copilot \u00b7 X",
+    "campaignId": "microsoft_copilot",
+    "campaignPartner": "Microsoft Copilot"
   }
 ];
 
@@ -55820,19 +55829,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 86150,
-      "paidImpr": 78210,
+      "impr": 111713,
+      "paidImpr": 103773,
       "orgImpr": 7940,
       "views": 0,
       "reach": 0,
-      "eng": 275,
-      "er": 0.32,
-      "spend": 283.64,
+      "eng": 336,
+      "er": 0.3,
+      "spend": 398.64,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 3.63,
+      "cpm": 3.84,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135080364783571058",
@@ -55868,19 +55877,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 63408,
-      "paidImpr": 56843,
+      "impr": 105780,
+      "paidImpr": 99215,
       "orgImpr": 6565,
       "views": 0,
       "reach": 0,
-      "eng": 1372,
-      "er": 2.16,
-      "spend": 140.31,
+      "eng": 2471,
+      "er": 2.34,
+      "spend": 250.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 2.47,
+      "cpm": 2.52,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135366998473216285",
@@ -56041,14 +56050,14 @@ window.POSTS_BY_CAMPAIGN = {
       "orgImpr": 26415,
       "views": 0,
       "reach": 0,
-      "eng": 1023,
-      "er": 0.35,
-      "spend": 0,
+      "eng": 11096,
+      "er": 3.82,
+      "spend": 375.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": null,
+      "cpm": 1.42,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135805136681513349",
@@ -56492,18 +56501,18 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Facebook",
       "accountName": null,
       "distKind": "paid",
-      "impr": 17380,
-      "paidImpr": 17380,
+      "impr": 17467,
+      "paidImpr": 17467,
       "orgImpr": 0,
-      "views": 17380,
-      "reach": 12244,
+      "views": 17467,
+      "reach": 12284,
       "eng": 0,
       "er": 0.0,
-      "spend": 44.57,
+      "spend": 44.65,
       "watchTimeMin": null,
-      "clicks": 40,
+      "clicks": 41,
       "ctr": 0.23,
-      "cpc": 1.11,
+      "cpc": 1.09,
       "cpm": 2.56,
       "videoViews100Pct": null,
       "videoViews3s": null,
@@ -56876,10 +56885,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": null,
       "distKind": "paid",
-      "impr": 2598,
-      "paidImpr": 2598,
+      "impr": 2597,
+      "paidImpr": 2597,
       "orgImpr": 0,
-      "views": 2598,
+      "views": 2597,
       "reach": 1862,
       "eng": 0,
       "er": 0.0,
@@ -61106,8 +61115,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "x_ads",
     "sourceLabel": "X Ads",
     "filename": "microsoft_copilot_x_ads.csv",
-    "fileSizeKb": 3.8,
-    "lastModified": "2026-12-23",
+    "fileSizeKb": 4.0,
+    "lastModified": "2026-12-27",
     "exists": true,
     "postsContributed": 0
   },
@@ -61117,8 +61126,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "meta_ads",
     "sourceLabel": "Meta Ads",
     "filename": "microsoft_copilot_meta_ads.csv",
-    "fileSizeKb": 9.3,
-    "lastModified": "2026-12-23",
+    "fileSizeKb": 9.2,
+    "lastModified": "2026-12-27",
     "exists": true,
     "postsContributed": 31
   },
