@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-27T19:41:42Z";
+window.LAST_REFRESHED = "2026-12-27T19:48:08Z";
 
 
 
@@ -6831,7 +6831,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-27T19:41:40Z",
+    "lastUpdatedMs": "2026-12-27T19:48:06Z",
     "lastUpdatedExports": "2026-12-24T15:26:16Z"
   },
   {
@@ -9267,11 +9267,19 @@ window.CAMPAIGNS = [
         ]
       },
       {
-        "label": "Ep 02 - Hero + 2 Cutdowns + Added Value",
+        "label": "Ep 02 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
           "delivered": 745878,
-          "goal": 1829897
+          "goal": 1075000
+        }
+      },
+      {
+        "label": "Ep 02 - 2 Cutdowns",
+        "metric": "views",
+        "impressions": {
+          "delivered": 0,
+          "goal": 754897
         }
       },
       {
