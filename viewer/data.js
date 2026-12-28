@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-28T14:29:24Z";
+window.LAST_REFRESHED = "2026-12-28T14:30:27Z";
 
 
 
@@ -6846,7 +6846,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-28T14:29:22Z",
+    "lastUpdatedMs": "2026-12-28T14:30:25Z",
     "lastUpdatedExports": "2026-12-27T19:57:24Z"
   },
   {
@@ -9128,25 +9128,25 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 5152288,
+      "delivered": 5318588,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 61867.0,
+      "delivered": 62304.36,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
-    "topChannel": "YouTube",
-    "er": 35.23,
-    "cpm": 11.95,
+    "topChannel": "Instagram",
+    "er": 34.15,
+    "cpm": 11.66,
     "episodes": 2,
     "posts": 9,
     "blurb": "",
-    "views": 5152288,
+    "views": 5318588,
     "goalMetric": "views",
-    "totalImpressions": 5178674,
-    "engagements": 1824472,
+    "totalImpressions": 5342829,
+    "engagements": 1824489,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -9154,18 +9154,18 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 2533231,
-        "eng": 2438,
-        "er": 0.1,
-        "cpm": 4.71,
+        "impressions": 2697386,
+        "eng": 2455,
+        "er": 0.09,
+        "cpm": 4.59,
         "color": "#E4405F",
-        "delta": -97.1,
+        "delta": -97.3,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 2656359
+        "views": 2822659
       },
       {
         "name": "YouTube Pre-roll",
@@ -9275,7 +9275,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Added Value Post",
         "metric": "impressions",
         "impressions": {
-          "delivered": 1860455,
+          "delivered": 2024610,
           "goal": 1500000
         },
         "posts": 1,
@@ -9285,13 +9285,13 @@ window.CAMPAIGNS = [
             "platform": "Instagram",
             "accountName": null,
             "distKind": "paid",
-            "impr": 1860455,
-            "paidImpr": 1860455,
+            "impr": 2024610,
+            "paidImpr": 2024610,
             "orgImpr": 0,
-            "views": 1927243,
-            "eng": 331,
+            "views": 2093543,
+            "eng": 348,
             "er": 0.02,
-            "spend": 6300.0,
+            "spend": 6737.36,
             "url": null,
             "postedAt": null
           }
@@ -9358,7 +9358,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-28T14:28:16Z"
+    "lastUpdatedExports": "2026-12-28T14:29:52Z"
   },
   {
     "id": "prudential_fos_news_interviews",
@@ -9676,18 +9676,18 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 53559898,
-    "eng": 1274307,
-    "er": 2.38,
+    "impressions": 53724053,
+    "eng": 1274324,
+    "er": 2.37,
     "cpm": 4.48,
     "color": "#E4405F",
-    "delta": -28.1,
+    "delta": -28.4,
     "bench": {
       "er": 3.31,
       "cpm": 5.1
     },
     "organicImpressions": 722275,
-    "views": 48648387
+    "views": 48814687
   },
   {
     "name": "TikTok",
@@ -58287,19 +58287,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 1860455,
-      "paidImpr": 1860455,
+      "impr": 2024610,
+      "paidImpr": 2024610,
       "orgImpr": 0,
-      "views": 1927243,
-      "reach": 595674,
-      "eng": 331,
+      "views": 2093543,
+      "reach": 629457,
+      "eng": 348,
       "er": 0.02,
-      "spend": 6300.0,
+      "spend": 6737.36,
       "watchTimeMin": null,
-      "clicks": 1098,
+      "clicks": 1200,
       "ctr": 0.06,
-      "cpc": 5.74,
-      "cpm": 3.39,
+      "cpc": 5.61,
+      "cpm": 3.33,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -61329,7 +61329,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "microsoft_fos_engineered_26_27_meta_ads.csv",
     "fileSizeKb": 2.9,
-    "lastModified": "2026-12-27",
+    "lastModified": "2026-12-28",
     "exists": true,
     "postsContributed": 4
   },
