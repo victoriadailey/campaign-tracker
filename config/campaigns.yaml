@@ -2743,7 +2743,7 @@ campaigns:
     # Contracted on VIEWS (except each episode's added-value post, which has an
     # IMPRESSIONS goal). Headline goal / pace status / callouts all track views:
     #   Ep 1 = hero 1,047,268 + 2 cutdowns 620,000 + made for social 575,000 = 2,242,268
-    #   Ep 2 = hero 1,075,000 + 2 cutdowns 754,897                       = 1,829,897
+    #   Ep 2 = hero video only (cutdowns delayed, 12/28)                 = 1,829,897
     #   Ep 3 = same structure + goals as Ep 1 (2,242,268)
     #   Ep 4 = same structure + goals as Ep 2 (1,829,897)
     #   Headline views goal = 2 x 2,242,268 + 2 x 1,829,897 = 8,144,330
@@ -2844,25 +2844,16 @@ campaigns:
           - "FOS Engineered - F1 - Made for Social"   # Instagram (Meta Ads row)
       - label: "Ep 01 - Added Value Post"
         metric: impressions          # added-value cards have IMPRESSIONS goals
-        impression_goal: 2_000_000
+        impression_goal: 2_200_000
         post_ids:
           - "Microsoft - FOS Engineered 1 - AV"   # Meta Ads row (appears once it delivers)
-      # Ep 2's 1,829,897 views = hero 1,075,000 + 2 cutdowns 754,897 (split set 12/27).
+      # Ep 02 is the hero video only for now: the cutdowns are delayed (12/28), and
+      # it has no added-value post.
       - label: "Ep 02 - Hero Video (Full Episode)"
         metric: views
-        views_goal: 1_075_000
+        views_goal: 1_829_897
         episode_ids: [ep2]
         content: full_episode
-      - label: "Ep 02 - 2 Cutdowns"
-        metric: views
-        views_goal: 754_897
-        episode_ids: [ep2]
-        content: cutdowns
-      # Pin the Ep 02 added-value ad's id here once it's live, so it doesn't count as a cutdown.
-      - label: "Ep 02 - Added Value Post"
-        metric: impressions
-        impression_goal: 200_000
-        post_ids: []
       # Ep 3 models Ep 1 (hero / 2 cutdowns / made-for-social / added value).
       - label: "Ep 03 - Hero Video (Full Episode)"
         metric: views
