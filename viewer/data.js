@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-28T16:15:10Z";
+window.LAST_REFRESHED = "2026-12-28T18:42:49Z";
 
 
 
@@ -6839,7 +6839,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-28T16:15:08Z",
+    "lastUpdatedMs": "2026-12-28T18:42:47Z",
     "lastUpdatedExports": "2026-12-28T15:24:05Z"
   },
   {
@@ -9128,25 +9128,25 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 5318588,
+      "delivered": 5362975,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 62304.36,
+      "delivered": 63492.3,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
-    "topChannel": "Instagram",
-    "er": 34.15,
-    "cpm": 11.66,
+    "topChannel": "YouTube",
+    "er": 34.6,
+    "cpm": 11.77,
     "episodes": 2,
     "posts": 9,
     "blurb": "",
-    "views": 5318588,
+    "views": 5362975,
     "goalMetric": "views",
-    "totalImpressions": 5342829,
-    "engagements": 1824489,
+    "totalImpressions": 5396604,
+    "engagements": 1867493,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -9170,23 +9170,23 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 2206475,
-        "eng": 1695753,
-        "er": 76.85,
-        "cpm": 20.08,
+        "impressions": 2260251,
+        "eng": 1738757,
+        "er": 76.93,
+        "cpm": 20.12,
         "color": "#B0061B",
-        "delta": 6.7,
+        "delta": 6.8,
         "bench": {
           "er": 72.0,
           "cpm": 14.0
         },
         "organicImpressions": 0,
-        "views": 1955752
+        "views": 2000140
       },
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 438968,
+        "impressions": 438967,
         "eng": 126281,
         "er": 28.77,
         "cpm": 12.83,
@@ -9197,7 +9197,7 @@ window.CAMPAIGNS = [
           "cpm": 3.25
         },
         "organicImpressions": 0,
-        "views": 540177
+        "views": 540176
       }
     ],
     "topPosts": [],
@@ -9218,7 +9218,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 1130669,
+          "delivered": 1130668,
           "goal": 1047268
         }
       },
@@ -9226,7 +9226,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 664706,
+          "delivered": 664705,
           "goal": 620000
         }
       },
@@ -9301,7 +9301,7 @@ window.CAMPAIGNS = [
         "label": "Ep 02 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 825083,
+          "delivered": 869472,
           "goal": 1075000
         }
       },
@@ -9366,7 +9366,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-28T14:29:52Z"
+    "lastUpdatedExports": "2026-12-28T18:42:15Z"
   },
   {
     "id": "prudential_fos_news_interviews",
@@ -9668,18 +9668,18 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 171194223,
-    "eng": 6039411,
-    "er": 3.53,
+    "impressions": 171247998,
+    "eng": 6082415,
+    "er": 3.55,
     "cpm": 1.13,
     "color": "#E00922",
-    "delta": -82.3,
+    "delta": -82.2,
     "bench": {
       "er": 20.0,
       "cpm": 3.5
     },
     "organicImpressions": 107084,
-    "views": 38474565
+    "views": 38518952
   },
   {
     "name": "Instagram",
@@ -29977,8 +29977,8 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 1906632,
-        "views": 1795375,
+        "impr": 1906631,
+        "views": 1795373,
         "er": 11.36,
         "eng": 1079341,
         "spend": 31878.77
@@ -29990,7 +29990,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1345599,
           "paidImpr": 1345599,
           "orgImpr": 0,
-          "views": 1130669,
+          "views": 1130668,
           "eng": 1015597,
           "paidEng": 1015597,
           "orgEng": 0,
@@ -30017,10 +30017,10 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "paid",
-          "impr": 278767,
-          "paidImpr": 278767,
+          "impr": 278766,
+          "paidImpr": 278766,
           "orgImpr": 0,
-          "views": 352272,
+          "views": 352271,
           "eng": 63414,
           "paidEng": 63414,
           "orgEng": 0,
@@ -30039,7 +30039,7 @@ window.EPISODES_BY_CAMPAIGN = {
           "impr": 1345599,
           "paidImpr": 1345599,
           "orgImpr": 0,
-          "views": 1130669,
+          "views": 1130668,
           "eng": 1015597,
           "er": 75.48,
           "spend": 25455.4,
@@ -30051,10 +30051,10 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "paid",
-          "impr": 126955,
-          "paidImpr": 126955,
+          "impr": 126954,
+          "paidImpr": 126954,
           "orgImpr": 0,
-          "views": 161479,
+          "views": 161478,
           "eng": 32000,
           "er": 25.21,
           "spend": 1872.7,
@@ -30115,26 +30115,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - NFL",
       "date": "12/21",
       "total": {
-        "impr": 860876,
-        "views": 825083,
+        "impr": 914652,
+        "views": 869472,
         "er": 0.0,
-        "eng": 680156,
-        "spend": 18841.8
+        "eng": 723160,
+        "spend": 20029.74
       },
       "perChannel": [
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 860876,
-          "paidImpr": 860876,
+          "impr": 914652,
+          "paidImpr": 914652,
           "orgImpr": 0,
-          "views": 825083,
-          "eng": 680156,
-          "paidEng": 680156,
+          "views": 869472,
+          "eng": 723160,
+          "paidEng": 723160,
           "orgEng": 0,
-          "er": 79.01,
-          "cpm": 21.89,
-          "spend": 18841.8,
+          "er": 79.06,
+          "cpm": 21.9,
+          "spend": 20029.74,
           "posts": 1
         }
       ],
@@ -30144,13 +30144,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 860876,
-          "paidImpr": 860876,
+          "impr": 914652,
+          "paidImpr": 914652,
           "orgImpr": 0,
-          "views": 825083,
-          "eng": 680156,
-          "er": 79.01,
-          "spend": 18841.8,
+          "views": 869472,
+          "eng": 723160,
+          "er": 79.06,
+          "spend": 20029.74,
           "url": null,
           "postedAt": "2026-12-23T13:39:00"
         }
@@ -58226,7 +58226,7 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1345599,
       "paidImpr": 1345599,
       "orgImpr": 0,
-      "views": 1130669,
+      "views": 1130668,
       "reach": 0,
       "eng": 1015597,
       "er": 75.48,
@@ -58247,10 +58247,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 126955,
-      "paidImpr": 126955,
+      "impr": 126954,
+      "paidImpr": 126954,
       "orgImpr": 0,
-      "views": 161479,
+      "views": 161478,
       "reach": 0,
       "eng": 32000,
       "er": 25.21,
@@ -58391,19 +58391,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 860876,
-      "paidImpr": 860876,
+      "impr": 914652,
+      "paidImpr": 914652,
       "orgImpr": 0,
-      "views": 825083,
+      "views": 869472,
       "reach": 0,
-      "eng": 680156,
-      "er": 79.01,
-      "spend": 18841.8,
+      "eng": 723160,
+      "er": 79.06,
+      "spend": 20029.74,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 21.89,
+      "cpm": 21.9,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
