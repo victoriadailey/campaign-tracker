@@ -2843,8 +2843,8 @@ campaigns:
           - "sOXZnvcOhBg"           # YouTube Short 12/10
           - "FOS Engineered - F1 - Made for Social"   # Instagram (Meta Ads row)
       - label: "Ep 01 - Added Value Post"
-        metric: impressions          # the one component with an IMPRESSIONS goal
-        impression_goal: 1_500_000
+        metric: impressions          # added-value cards have IMPRESSIONS goals
+        impression_goal: 2_000_000
         post_ids:
           - "Microsoft - FOS Engineered 1 - AV"   # Meta Ads row (appears once it delivers)
       # Ep 2's 1,829,897 views = hero 1,075,000 + 2 cutdowns 754,897 (split set 12/27).
@@ -2858,6 +2858,11 @@ campaigns:
         views_goal: 754_897
         episode_ids: [ep2]
         content: cutdowns
+      # Pin the Ep 02 added-value ad's id here once it's live, so it doesn't count as a cutdown.
+      - label: "Ep 02 - Added Value Post"
+        metric: impressions
+        impression_goal: 200_000
+        post_ids: []
       # Ep 3 models Ep 1 (hero / 2 cutdowns / made-for-social / added value).
       - label: "Ep 03 - Hero Video (Full Episode)"
         metric: views
