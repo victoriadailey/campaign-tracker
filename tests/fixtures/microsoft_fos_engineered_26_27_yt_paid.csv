@@ -1,16 +1,16 @@
 Campaign report
-"October 1, 2026 - December 27, 2026"
+"October 1, 2026 - December 28, 2026"
 Campaign status,Campaign,Budget,Budget name,Budget type,Currency code,Status,Status reasons,Campaign subtype,Campaign type,Bid strategy type,YouTube public views,TrueView views,TrueView avg. CPV,Impr.,Avg. CPM,Cost,Clicks,CTR,Optimization score,Engagements
-Enabled,Microsoft: FOS Engineered 2 - NFL (pre-roll),35000.00, --,Campaign Total,USD,Eligible,,Video views,Video,Target CPV,"745,878","479,258",0.036,"784,830",22.01,17277.79,663,0.08%,81.90,"618,094"
-Paused,Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended,Video views,Video,Target CPV,"161,489","20,183",0.093,"126,961",14.75,1872.88,0,0.00%, --,"32,003"
+Paused,Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended,Video views,Video,Target CPV,"161,479","20,181",0.093,"126,955",14.75,1872.70,0,0.00%, --,"32,000"
+Paused,Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended,Video views,Video,Target CPV,"190,793","19,151",0.098,"151,812",12.32,1870.99,0,0.00%, --,"31,414"
 Paused,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad,2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended,Video views,Video,Target CPV,"34,448","19,812",0.024,"40,265",11.89,478.58,129,0.32%, --,"26,153"
-Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),25000.00, --,Campaign Total,USD,Ended,campaign ended,Video views,Video,Target CPV,"1,096,288","734,263",0.034,"1,305,430",19.13,24979.35,"2,542",0.19%, --,"989,547"
-Paused,Microsoft: FOS Engineered - F1 - Made For Social (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended,Video views,Video,Target CPV,"187,909","40,010",0.047,"160,208",11.79,1888.25,0,0.00%, --,"62,868"
-Paused,Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended,Video views,Video,Target CPV,"190,808","19,153",0.098,"151,822",12.32,1871.17,0,0.00%, --,"31,417"
-Total: Campaigns, --, --, --, --,USD, --,,Standard, --, --,"2,416,820","1,312,679",0.037,"2,569,516",18.82,48368.02,"3,334",0.13%, --,"1,760,082"
-Total: Account,,,,,USD,,,,,,"20,458,173","2,617,486",0.063,"86,307,984",2.61,225138.10,"662,895",0.77%,,"4,051,828"
-Total: Search,,,,,USD,,,,Search,,0,0,0,"16,686",172.27,2874.55,"2,457",14.72%,,0
-Total: Video,,,,,USD,,,,Video,,"20,389,919","2,612,267",0.063,"71,446,257",2.30,164524.05,"27,143",0.04%,,"4,015,420"
-Total: Demand Gen,,,,,USD,,,,Demand Gen,,"68,254","4,741",0.120,"13,655,943",2.27,31058.18,"597,933",4.38%,,"15,200"
+Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),25000.00, --,Campaign Total,USD,Ended,campaign ended,Video views,Video,Target CPV,"1,096,221","734,194",0.034,"1,305,334",19.13,24976.82,"2,540",0.19%, --,"989,444"
+Enabled,Microsoft: FOS Engineered 2 - NFL (pre-roll),26000.00, --,Campaign Total,USD,Eligible,,Video views,Video,Target CPV,"825,083","528,211",0.036,"860,876",21.89,18841.80,694,0.08%,81.90,"680,156"
+Paused,Microsoft: FOS Engineered - F1 - Made For Social (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended,Video views,Video,Target CPV,"187,905","40,008",0.047,"160,201",11.79,1888.16,0,0.00%, --,"62,867"
+Total: Campaigns, --, --, --, --,USD, --,,Standard, --, --,"2,495,892","1,361,534",0.037,"2,645,416",18.87,49928.38,"3,363",0.13%, --,"1,821,997"
+Total: Account,,,,,USD,,,,,,"20,694,677","2,679,695",0.063,"86,643,198",2.64,228526.50,"672,338",0.78%,,"4,135,713"
+Total: App,,,,,USD,,,,App,,0,480,0.101,"1,199,086",22.67,27177.77,"35,961",3.00%,,"21,210"
+Total: Demand Gen,,,,,USD,,,,Demand Gen,,"78,637","4,845",0.118,"13,749,746",2.28,31341.07,"606,706",4.41%,,"15,566"
+Total: Search,,,,,USD,,,,Search,,0,0,0,"16,693",172.50,2879.51,"2,459",14.73%,,0
 Total: Display,,,,,USD,,,,Display,,0,0,0,0,0,0.00,0, --,,0
-Total: App,,,,,USD,,,,App,,0,478,0.101,"1,189,098",22.44,26681.31,"35,362",2.97%,,"21,208"
+Total: Video,,,,,USD,,,,Video,,"20,616,133","2,674,406",0.062,"71,677,828",2.33,167129.93,"27,216",0.04%,,"4,098,984"
