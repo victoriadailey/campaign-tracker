@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-28T14:15:18Z";
+window.LAST_REFRESHED = "2026-12-28T14:16:05Z";
 
 
 
@@ -6845,7 +6845,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-28T14:15:16Z",
+    "lastUpdatedMs": "2026-12-28T14:16:03Z",
     "lastUpdatedExports": "2026-12-27T19:57:24Z"
   },
   {
