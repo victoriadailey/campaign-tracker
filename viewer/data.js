@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-28T14:31:12Z";
+window.LAST_REFRESHED = "2026-12-28T14:36:04Z";
 
 
 
@@ -6846,7 +6846,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-28T14:31:09Z",
+    "lastUpdatedMs": "2026-12-28T14:36:02Z",
     "lastUpdatedExports": "2026-12-27T19:57:24Z"
   },
   {
@@ -9276,7 +9276,7 @@ window.CAMPAIGNS = [
         "metric": "impressions",
         "impressions": {
           "delivered": 2024610,
-          "goal": 1500000
+          "goal": 2000000
         },
         "posts": 1,
         "postRows": [
@@ -9311,6 +9311,14 @@ window.CAMPAIGNS = [
         "impressions": {
           "delivered": 0,
           "goal": 754897
+        }
+      },
+      {
+        "label": "Ep 02 - Added Value Post",
+        "metric": "impressions",
+        "impressions": {
+          "delivered": 0,
+          "goal": 200000
         }
       },
       {
