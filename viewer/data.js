@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-28T18:43:36Z";
+window.LAST_REFRESHED = "2026-12-28T21:28:39Z";
 
 
 
@@ -6839,7 +6839,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-28T18:43:34Z",
+    "lastUpdatedMs": "2026-12-28T21:28:37Z",
     "lastUpdatedExports": "2026-12-28T15:24:05Z"
   },
   {
@@ -9276,7 +9276,7 @@ window.CAMPAIGNS = [
         "metric": "impressions",
         "impressions": {
           "delivered": 2024610,
-          "goal": 2000000
+          "goal": 2200000
         },
         "posts": 1,
         "postRows": [
@@ -9302,23 +9302,7 @@ window.CAMPAIGNS = [
         "metric": "views",
         "impressions": {
           "delivered": 869472,
-          "goal": 1075000
-        }
-      },
-      {
-        "label": "Ep 02 - 2 Cutdowns",
-        "metric": "views",
-        "impressions": {
-          "delivered": 0,
-          "goal": 754897
-        }
-      },
-      {
-        "label": "Ep 02 - Added Value Post",
-        "metric": "impressions",
-        "impressions": {
-          "delivered": 0,
-          "goal": 200000
+          "goal": 1829897
         }
       },
       {
