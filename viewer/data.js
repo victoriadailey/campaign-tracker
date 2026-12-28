@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-28T14:16:05Z";
+window.LAST_REFRESHED = "2026-12-28T14:22:45Z";
 
 
 
@@ -3353,25 +3353,25 @@ window.CAMPAIGNS = [
     "flight": "Jun 26 \u2014 Dec 31, 2026",
     "elapsedPct": 98.4,
     "daysLeft": 3,
-    "status": "At Risk",
-    "statusKind": "warn",
+    "status": "Goal Hit",
+    "statusKind": "on",
     "impressions": {
-      "delivered": 2178853,
+      "delivered": 2226172,
       "goal": 2222222
     },
     "budget": {
-      "delivered": 8318.22,
+      "delivered": 8433.99,
       "goal": 10000.0
     },
     "color": "ft-11",
     "leadFormat": "Paid Social",
     "topChannel": "Instagram",
     "er": 0.0,
-    "cpm": 3.82,
+    "cpm": 3.79,
     "episodes": 0,
     "posts": 10,
     "blurb": "AT&T performance-focused paid social (BrandX). Awareness primary; clicks secondary.",
-    "views": 2178853,
+    "views": 2226172,
     "goalMetric": "impressions",
     "totalImpressions": null,
     "engagements": 0,
@@ -3382,10 +3382,10 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 2178853,
+        "impressions": 2226172,
         "eng": 0,
         "er": 0.0,
-        "cpm": 3.82,
+        "cpm": 3.79,
         "color": "#E4405F",
         "delta": -100.0,
         "bench": {
@@ -3393,18 +3393,19 @@ window.CAMPAIGNS = [
           "cpm": 5.1
         },
         "organicImpressions": 0,
-        "views": 2178853
+        "views": 2226172
       }
     ],
     "topPosts": [],
     "topPostsOrganic": [],
     "callouts": [
       {
-        "tag": "WATCH",
-        "kind": "warn",
-        "headline": "On pace to over-deliver \u2014 $2K (17%) of budget unspent with 3 days left.",
-        "body": "Impressions are 98% delivered while only 83% of budget has been spent \u2014 only 43K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
-        "meta": "AT&T \u00b7 Budget surplus"
+        "tag": "WIN",
+        "kind": "pos",
+        "milestone": true,
+        "headline": "Goal hit with $2K (16%) of budget still unspent.",
+        "body": "Delivered the 2.2M impression goal on only 84% of the $10K budget \u2014 $2K in savings that can shift to other components of the campaign or be banked. Strong efficiency win; call it out in the partner update.",
+        "meta": "AT&T \u00b7 Goal hit"
       }
     ],
     "brandxObjective": "impressions",
@@ -3414,7 +3415,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-27T20:18:19Z"
+    "lastUpdatedExports": "2026-12-28T14:22:03Z"
   },
   {
     "id": "ally_nwsl",
@@ -6845,7 +6846,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-28T14:16:03Z",
+    "lastUpdatedMs": "2026-12-28T14:22:43Z",
     "lastUpdatedExports": "2026-12-27T19:57:24Z"
   },
   {
@@ -9675,7 +9676,7 @@ window.CHANNELS = [
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 53512579,
+    "impressions": 53559898,
     "eng": 1274307,
     "er": 2.38,
     "cpm": 4.48,
@@ -9686,7 +9687,7 @@ window.CHANNELS = [
       "cpm": 5.1
     },
     "organicImpressions": 722275,
-    "views": 48601068
+    "views": 48648387
   },
   {
     "name": "TikTok",
@@ -9839,6 +9840,16 @@ window.SIGNALS = [
     "meta": "Microsoft Copilot \u00b7 X",
     "campaignId": "microsoft_copilot",
     "campaignPartner": "Microsoft Copilot"
+  },
+  {
+    "tag": "WIN",
+    "kind": "pos",
+    "milestone": true,
+    "headline": "Goal hit with $2K (16%) of budget still unspent.",
+    "body": "Delivered the 2.2M impression goal on only 84% of the $10K budget \u2014 $2K in savings that can shift to other components of the campaign or be banked. Strong efficiency win; call it out in the partner update.",
+    "meta": "AT&T \u00b7 Goal hit",
+    "campaignId": "att_brandx",
+    "campaignPartner": "AT&T"
   }
 ];
 
@@ -47454,19 +47465,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 432186,
-      "paidImpr": 432186,
+      "impr": 455632,
+      "paidImpr": 455632,
       "orgImpr": 0,
-      "views": 432186,
-      "reach": 159794,
+      "views": 455632,
+      "reach": 164082,
       "eng": 0,
       "er": 0.0,
-      "spend": 1028.99,
+      "spend": 1072.28,
       "watchTimeMin": null,
-      "clicks": 278,
+      "clicks": 286,
       "ctr": 0.06,
-      "cpc": 3.7,
-      "cpm": 2.38,
+      "cpc": 3.75,
+      "cpm": 2.35,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -47502,19 +47513,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": null,
       "distKind": "paid",
-      "impr": 279957,
-      "paidImpr": 279957,
+      "impr": 303830,
+      "paidImpr": 303830,
       "orgImpr": 0,
-      "views": 279957,
-      "reach": 199072,
+      "views": 303830,
+      "reach": 221043,
       "eng": 0,
       "er": 0.0,
-      "spend": 1778.59,
+      "spend": 1851.07,
       "watchTimeMin": null,
-      "clicks": 10657,
-      "ctr": 3.81,
+      "clicks": 11085,
+      "ctr": 3.65,
       "cpc": 0.17,
-      "cpm": 6.35,
+      "cpm": 6.09,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -59096,6 +59107,10 @@ window.PULSE_STATE = {
       "date": "2026-09-25"
     },
     {
+      "id": "att_brandx",
+      "date": "2026-12-28"
+    },
+    {
       "id": "betmgm",
       "date": "2026-09-01"
     },
@@ -60676,7 +60691,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Meta Ads",
     "filename": "att_brandx_meta_ads.csv",
     "fileSizeKb": 2.8,
-    "lastModified": "2026-12-27",
+    "lastModified": "2026-12-28",
     "exists": true,
     "postsContributed": 10
   },
