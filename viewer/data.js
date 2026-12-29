@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-28T21:28:39Z";
+window.LAST_REFRESHED = "2026-12-29T19:41:10Z";
 
 
 
@@ -380,8 +380,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Players",
     "type": "content",
     "flight": "Jan 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 99.2,
-    "daysLeft": 3,
+    "elapsedPct": 99.5,
+    "daysLeft": 2,
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
@@ -3351,8 +3351,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "BrandX",
     "type": "brandx",
     "flight": "Jun 26 \u2014 Dec 31, 2026",
-    "elapsedPct": 98.4,
-    "daysLeft": 3,
+    "elapsedPct": 98.9,
+    "daysLeft": 2,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -4716,8 +4716,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Banking",
     "type": "social",
     "flight": "Aug 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 98.0,
-    "daysLeft": 3,
+    "elapsedPct": 98.7,
+    "daysLeft": 2,
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
@@ -4848,7 +4848,7 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 3 days left.",
+        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 2 days left.",
         "body": "Impressions are 88% delivered while only 76% of budget has been spent \u2014 only 458K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
         "meta": "Huntington Bank \u00b7 Budget surplus"
       }
@@ -5746,8 +5746,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "There",
     "type": "social",
     "flight": "Sep 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 97.5,
-    "daysLeft": 3,
+    "elapsedPct": 98.3,
+    "daysLeft": 2,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -6639,8 +6639,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Eats",
     "type": "social",
     "flight": "Oct 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 96.7,
-    "daysLeft": 3,
+    "elapsedPct": 97.8,
+    "daysLeft": 2,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -6839,7 +6839,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-28T21:28:37Z",
+    "lastUpdatedMs": "2026-12-29T19:41:07Z",
     "lastUpdatedExports": "2026-12-28T15:24:05Z"
   },
   {
@@ -7281,8 +7281,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Tonight",
     "type": "social",
     "flight": "Sep 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 97.5,
-    "daysLeft": 3,
+    "elapsedPct": 98.3,
+    "daysLeft": 2,
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
@@ -7475,17 +7475,10 @@ window.CAMPAIGNS = [
     "topPostsOrganic": [],
     "callouts": [
       {
-        "tag": "WIN",
-        "kind": "pos",
-        "headline": "Instagram post at 7.2% ER \u2014 2.2\u00d7 the benchmark.",
-        "body": "\"What team would @mikaelashiffrin invest in outside of skiing? \ud83d\udc40\u2060 \u2060 Presented by \u2026\" \u2014 45K reach, 3K engagements (41% organic). Strongest single asset on the campaign and well clear of the Instagram benchmark. Feature it in the partner update.",
-        "meta": "Stifel \u00b7 Instagram"
-      },
-      {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 33% of goal (1.3M of 4.0M) with 3 days left.",
-        "body": "At the current rate the campaign will fall ~2.7M impressions short of the 4.0M goal. Need to deliver 907K impr/day (83.1\u00d7 the current 11K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 32% of goal (1.3M of 4.0M) with 2 days left.",
+        "body": "At the current rate the campaign will fall ~2.7M impressions short of the 4.0M goal. Need to deliver 1.4M impr/day (123.2\u00d7 the current 11K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Stifel \u00b7 Pacing"
       }
     ],
@@ -7522,8 +7515,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Partner",
     "type": "presenting",
     "flight": "Nov 30 \u2014 Dec 31, 2026",
-    "elapsedPct": 90.3,
-    "daysLeft": 3,
+    "elapsedPct": 93.5,
+    "daysLeft": 2,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -7820,7 +7813,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 38,
         "lastUpdated": "2026-12-27",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 4562863,
           "goal": 4415300
@@ -7834,7 +7827,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 2,
         "lastUpdated": "2026-12-26",
-        "staleDays": 2,
+        "staleDays": 3,
         "impressions": {
           "delivered": 5414903,
           "goal": 6000000
@@ -7848,7 +7841,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 2,
         "lastUpdated": "2026-12-28",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 1866161,
           "goal": 1760000
@@ -7862,7 +7855,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 6,
         "lastUpdated": "2026-12-27",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 789128,
           "goal": 517000
@@ -7876,7 +7869,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 49,
         "lastUpdated": "2026-12-27",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 1189357,
           "goal": 1054000
@@ -7890,7 +7883,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 7,
         "lastUpdated": "2026-12-24",
-        "staleDays": 4,
+        "staleDays": 5,
         "impressions": {
           "delivered": 72505,
           "goal": 75000
@@ -7904,7 +7897,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-28",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 47736,
           "goal": 48000
@@ -7918,7 +7911,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 19,
         "lastUpdated": "2026-12-27",
-        "staleDays": 1,
+        "staleDays": 2,
         "impressions": {
           "delivered": 55783,
           "goal": 38000
@@ -7932,7 +7925,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-28",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 63357,
           "goal": 59000
@@ -7946,7 +7939,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 21,
         "lastUpdated": "2026-12-28",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 236609,
           "goal": 182000
@@ -7974,7 +7967,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-28",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 247234,
           "goal": 198000
@@ -8422,8 +8415,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Dreams",
     "type": "social",
     "flight": "Nov 25 \u2014 Dec 31, 2026",
-    "elapsedPct": 91.7,
-    "daysLeft": 3,
+    "elapsedPct": 94.4,
+    "daysLeft": 2,
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
@@ -8526,8 +8519,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Game",
     "type": "content",
     "flight": "Nov 25 \u2014 Dec 31, 2026",
-    "elapsedPct": 91.7,
-    "daysLeft": 3,
+    "elapsedPct": 94.4,
+    "daysLeft": 2,
     "status": "On Track",
     "statusKind": "on",
     "impressions": {
@@ -9123,30 +9116,30 @@ window.CAMPAIGNS = [
     "seriesItalic": "Engineered",
     "type": "content",
     "flight": "Dec 10, 2026 \u2014 Jun 30, 2027",
-    "elapsedPct": 8.9,
-    "daysLeft": 184,
+    "elapsedPct": 9.4,
+    "daysLeft": 183,
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 5362975,
+      "delivered": 5757055,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 63492.3,
+      "delivered": 71665.16,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 34.6,
-    "cpm": 11.77,
+    "er": 37.49,
+    "cpm": 12.42,
     "episodes": 2,
     "posts": 9,
     "blurb": "",
-    "views": 5362975,
+    "views": 5757055,
     "goalMetric": "views",
-    "totalImpressions": 5396604,
-    "engagements": 1867493,
+    "totalImpressions": 5768202,
+    "engagements": 2162287,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -9170,24 +9163,24 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 2260251,
-        "eng": 1738757,
-        "er": 76.93,
-        "cpm": 20.12,
+        "impressions": 2631860,
+        "eng": 2033555,
+        "er": 77.27,
+        "cpm": 20.39,
         "color": "#B0061B",
-        "delta": 6.8,
+        "delta": 7.3,
         "bench": {
           "er": 72.0,
           "cpm": 14.0
         },
         "organicImpressions": 0,
-        "views": 2000140
+        "views": 2394236
       },
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 438967,
-        "eng": 126281,
+        "impressions": 438956,
+        "eng": 126277,
         "er": 28.77,
         "cpm": 12.83,
         "color": "#FF0033",
@@ -9197,7 +9190,7 @@ window.CAMPAIGNS = [
           "cpm": 3.25
         },
         "organicImpressions": 0,
-        "views": 540176
+        "views": 540160
       }
     ],
     "topPosts": [],
@@ -9218,7 +9211,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 1130668,
+          "delivered": 1128542,
           "goal": 1047268
         }
       },
@@ -9226,7 +9219,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - 2 Cutdowns",
         "metric": "views",
         "impressions": {
-          "delivered": 664705,
+          "delivered": 664697,
           "goal": 620000
         }
       },
@@ -9234,7 +9227,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Made for Social Video",
         "metric": "views",
         "impressions": {
-          "delivered": 604587,
+          "delivered": 604579,
           "goal": 575000
         },
         "posts": 2,
@@ -9244,13 +9237,13 @@ window.CAMPAIGNS = [
             "platform": "YouTube Shorts",
             "accountName": "Front Office Sports",
             "distKind": "paid",
-            "impr": 160201,
-            "paidImpr": 160201,
+            "impr": 160198,
+            "paidImpr": 160198,
             "orgImpr": 0,
-            "views": 187905,
-            "eng": 62867,
+            "views": 187897,
+            "eng": 62864,
             "er": 39.24,
-            "spend": 1888.16,
+            "spend": 1888.1,
             "url": "https://www.youtube.com/shorts/sOXZnvcOhBg",
             "postedAt": "2026-12-10T17:38:00"
           },
@@ -9301,7 +9294,7 @@ window.CAMPAIGNS = [
         "label": "Ep 02 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 869472,
+          "delivered": 1265694,
           "goal": 1829897
         }
       },
@@ -9350,7 +9343,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-28T18:42:15Z"
+    "lastUpdatedExports": "2026-12-29T19:40:24Z"
   },
   {
     "id": "prudential_fos_news_interviews",
@@ -9359,8 +9352,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Interviews",
     "type": "content",
     "flight": "Dec 15, 2026 \u2014 Jan 15, 2027",
-    "elapsedPct": 41.9,
-    "daysLeft": 18,
+    "elapsedPct": 45.2,
+    "daysLeft": 17,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -9652,18 +9645,18 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 171247998,
-    "eng": 6082415,
-    "er": 3.55,
+    "impressions": 171619596,
+    "eng": 6377209,
+    "er": 3.72,
     "cpm": 1.13,
     "color": "#E00922",
-    "delta": -82.2,
+    "delta": -81.4,
     "bench": {
       "er": 20.0,
       "cpm": 3.5
     },
     "organicImpressions": 107084,
-    "views": 38518952
+    "views": 38913032
   },
   {
     "name": "Instagram",
@@ -9800,8 +9793,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 33% of goal (1.3M of 4.0M) with 3 days left.",
-    "body": "At the current rate the campaign will fall ~2.7M impressions short of the 4.0M goal. Need to deliver 907K impr/day (83.1\u00d7 the current 11K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 32% of goal (1.3M of 4.0M) with 2 days left.",
+    "body": "At the current rate the campaign will fall ~2.7M impressions short of the 4.0M goal. Need to deliver 1.4M impr/day (123.2\u00d7 the current 11K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Stifel \u00b7 Pacing",
     "campaignId": "stifel_fostonight",
     "campaignPartner": "Stifel"
@@ -29961,26 +29954,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 1906631,
-        "views": 1795373,
+        "impr": 1905652,
+        "views": 1793239,
         "er": 11.36,
-        "eng": 1079341,
-        "spend": 31878.77
+        "eng": 1078789,
+        "spend": 31871.94
       },
       "perChannel": [
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 1345599,
-          "paidImpr": 1345599,
+          "impr": 1344628,
+          "paidImpr": 1344628,
           "orgImpr": 0,
-          "views": 1130668,
-          "eng": 1015597,
-          "paidEng": 1015597,
+          "views": 1128542,
+          "eng": 1015046,
+          "paidEng": 1015046,
           "orgEng": 0,
-          "er": 75.48,
-          "cpm": 18.92,
-          "spend": 25455.4,
+          "er": 75.49,
+          "cpm": 18.93,
+          "spend": 25448.66,
           "posts": 1
         },
         {
@@ -30001,16 +29994,16 @@ window.EPISODES_BY_CAMPAIGN = {
         {
           "name": "YouTube Shorts",
           "distKind": "paid",
-          "impr": 278766,
-          "paidImpr": 278766,
+          "impr": 278758,
+          "paidImpr": 278758,
           "orgImpr": 0,
-          "views": 352271,
-          "eng": 63414,
-          "paidEng": 63414,
+          "views": 352263,
+          "eng": 63413,
+          "paidEng": 63413,
           "orgEng": 0,
           "er": 22.75,
           "cpm": 13.43,
-          "spend": 3743.69,
+          "spend": 3743.6,
           "posts": 2
         }
       ],
@@ -30020,13 +30013,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 1345599,
-          "paidImpr": 1345599,
+          "impr": 1344628,
+          "paidImpr": 1344628,
           "orgImpr": 0,
-          "views": 1130668,
-          "eng": 1015597,
-          "er": 75.48,
-          "spend": 25455.4,
+          "views": 1128542,
+          "eng": 1015046,
+          "er": 75.49,
+          "spend": 25448.66,
           "url": null,
           "postedAt": "2026-12-10T16:35:00"
         },
@@ -30035,10 +30028,10 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "paid",
-          "impr": 126954,
-          "paidImpr": 126954,
+          "impr": 126950,
+          "paidImpr": 126950,
           "orgImpr": 0,
-          "views": 161478,
+          "views": 161473,
           "eng": 32000,
           "er": 25.21,
           "spend": 1872.7,
@@ -30050,13 +30043,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Shorts",
           "accountName": "Front Office Sports",
           "distKind": "paid",
-          "impr": 151812,
-          "paidImpr": 151812,
+          "impr": 151808,
+          "paidImpr": 151808,
           "orgImpr": 0,
-          "views": 190793,
-          "eng": 31414,
+          "views": 190790,
+          "eng": 31413,
           "er": 20.69,
-          "spend": 1870.99,
+          "spend": 1870.9,
           "url": "https://www.youtube.com/shorts/hVum5x-1jwU",
           "postedAt": "2026-12-10T16:39:00"
         },
@@ -30099,26 +30092,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - NFL",
       "date": "12/21",
       "total": {
-        "impr": 914652,
-        "views": 869472,
+        "impr": 1287232,
+        "views": 1265694,
         "er": 0.0,
-        "eng": 723160,
-        "spend": 20029.74
+        "eng": 1018509,
+        "spend": 28209.49
       },
       "perChannel": [
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 914652,
-          "paidImpr": 914652,
+          "impr": 1287232,
+          "paidImpr": 1287232,
           "orgImpr": 0,
-          "views": 869472,
-          "eng": 723160,
-          "paidEng": 723160,
+          "views": 1265694,
+          "eng": 1018509,
+          "paidEng": 1018509,
           "orgEng": 0,
-          "er": 79.06,
-          "cpm": 21.9,
-          "spend": 20029.74,
+          "er": 79.12,
+          "cpm": 21.91,
+          "spend": 28209.49,
           "posts": 1
         }
       ],
@@ -30128,13 +30121,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 914652,
-          "paidImpr": 914652,
+          "impr": 1287232,
+          "paidImpr": 1287232,
           "orgImpr": 0,
-          "views": 869472,
-          "eng": 723160,
-          "er": 79.06,
-          "spend": 20029.74,
+          "views": 1265694,
+          "eng": 1018509,
+          "er": 79.12,
+          "spend": 28209.49,
           "url": null,
           "postedAt": "2026-12-23T13:39:00"
         }
@@ -58207,19 +58200,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 1345599,
-      "paidImpr": 1345599,
+      "impr": 1344628,
+      "paidImpr": 1344628,
       "orgImpr": 0,
-      "views": 1130668,
+      "views": 1128542,
       "reach": 0,
-      "eng": 1015597,
-      "er": 75.48,
-      "spend": 25455.4,
+      "eng": 1015046,
+      "er": 75.49,
+      "spend": 25448.66,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 18.92,
+      "cpm": 18.93,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -58231,10 +58224,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 126954,
-      "paidImpr": 126954,
+      "impr": 126950,
+      "paidImpr": 126950,
       "orgImpr": 0,
-      "views": 161478,
+      "views": 161473,
       "reach": 0,
       "eng": 32000,
       "er": 25.21,
@@ -58255,14 +58248,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 151812,
-      "paidImpr": 151812,
+      "impr": 151808,
+      "paidImpr": 151808,
       "orgImpr": 0,
-      "views": 190793,
+      "views": 190790,
       "reach": 0,
-      "eng": 31414,
+      "eng": 31413,
       "er": 20.69,
-      "spend": 1870.99,
+      "spend": 1870.9,
       "watchTimeMin": 40095.3,
       "clicks": null,
       "ctr": 0.0,
@@ -58375,19 +58368,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 914652,
-      "paidImpr": 914652,
+      "impr": 1287232,
+      "paidImpr": 1287232,
       "orgImpr": 0,
-      "views": 869472,
+      "views": 1265694,
       "reach": 0,
-      "eng": 723160,
-      "er": 79.06,
-      "spend": 20029.74,
+      "eng": 1018509,
+      "er": 79.12,
+      "spend": 28209.49,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 21.9,
+      "cpm": 21.91,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -58399,14 +58392,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 160201,
-      "paidImpr": 160201,
+      "impr": 160198,
+      "paidImpr": 160198,
       "orgImpr": 0,
-      "views": 187905,
+      "views": 187897,
       "reach": 0,
-      "eng": 62867,
+      "eng": 62864,
       "er": 39.24,
-      "spend": 1888.16,
+      "spend": 1888.1,
       "watchTimeMin": 41212.9,
       "clicks": null,
       "ctr": 0.0,
@@ -61313,8 +61306,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "youtube_paid",
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "microsoft_fos_engineered_26_27_yt_paid.csv",
-    "fileSizeKb": 2.3,
-    "lastModified": "2026-12-28",
+    "fileSizeKb": 2.6,
+    "lastModified": "2026-12-29",
     "exists": true,
     "postsContributed": 2
   },
