@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-30T08:53:44Z";
+window.LAST_REFRESHED = "2026-12-30T18:40:26Z";
 
 
 
@@ -6644,7 +6644,7 @@ window.CAMPAIGNS = [
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
-      "delivered": 8708060,
+      "delivered": 8708189,
       "goal": 8500000
     },
     "budget": {
@@ -6659,10 +6659,10 @@ window.CAMPAIGNS = [
     "episodes": 0,
     "posts": 16,
     "blurb": "Four (4) short-form Stadium Eats videos traveling to an NFL stadium, sampling iconic game day foods and naturally integrating Heinz within the experience",
-    "views": 8460013,
+    "views": 8460108,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 113826,
+    "engagements": 113827,
     "goalSplit": [],
     "benchmarkCategory": "Original Content",
     "lifecycle": "active",
@@ -6686,8 +6686,8 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 1266880,
-        "eng": 17391,
+        "impressions": 1267009,
+        "eng": 17392,
         "er": 1.37,
         "cpm": 3.01,
         "color": "#1d1d1f",
@@ -6697,7 +6697,7 @@ window.CAMPAIGNS = [
           "cpm": 1.1
         },
         "organicImpressions": 15921,
-        "views": 1015738
+        "views": 1015833
       },
       {
         "name": "Instagram",
@@ -6839,8 +6839,8 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-30T08:53:42Z",
-    "lastUpdatedExports": "2026-12-28T15:24:05Z"
+    "lastUpdatedMs": "2026-12-30T18:40:24Z",
+    "lastUpdatedExports": "2026-12-30T18:39:42Z"
   },
   {
     "id": "pwc_formula1",
@@ -9685,8 +9685,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 41970123,
-    "eng": 851049,
+    "impressions": 41970252,
+    "eng": 851050,
     "er": 2.03,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9696,7 +9696,7 @@ window.CHANNELS = [
       "cpm": 1.1
     },
     "organicImpressions": 471535,
-    "views": 5151328
+    "views": 5151423
   },
   {
     "name": "Facebook",
@@ -52710,12 +52710,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Stadium Eats",
       "distKind": "organic+boosted",
-      "impr": 515561,
-      "paidImpr": 505657,
+      "impr": 515690,
+      "paidImpr": 505786,
       "orgImpr": 9904,
-      "views": 433244,
+      "views": 433339,
       "reach": 0,
-      "eng": 7035,
+      "eng": 7036,
       "er": 1.36,
       "spend": 1000.0,
       "watchTimeMin": null,
@@ -61152,7 +61152,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "heinz_stadiumeats_x_ads.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-12-28",
+    "lastModified": "2026-12-30",
     "exists": true,
     "postsContributed": 0
   },
