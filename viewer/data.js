@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-30T18:42:16Z";
+window.LAST_REFRESHED = "2026-12-30T19:17:13Z";
 
 
 
@@ -6855,7 +6855,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-30T18:42:14Z",
+    "lastUpdatedMs": "2026-12-30T19:17:12Z",
     "lastUpdatedExports": "2026-12-30T18:39:46Z"
   },
   {
@@ -8443,25 +8443,25 @@ window.CAMPAIGNS = [
     "status": "At Risk",
     "statusKind": "warn",
     "impressions": {
-      "delivered": 10372090,
+      "delivered": 10392661,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 49531.08,
+      "delivered": 49598.17,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "Instagram",
     "er": 3.13,
-    "cpm": 4.8,
+    "cpm": 4.79,
     "episodes": 0,
     "posts": 9,
     "blurb": "Three Fueling Dreams videos for Spectrum Business",
-    "views": 9159690,
+    "views": 9175463,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 324852,
+    "engagements": 324896,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8501,18 +8501,18 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 2520430,
-        "eng": 12797,
+        "impressions": 2541001,
+        "eng": 12841,
         "er": 0.51,
-        "cpm": 4.17,
+        "cpm": 4.16,
         "color": "#1d1d1f",
-        "delta": -44.8,
+        "delta": -45.1,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
         "organicImpressions": 20288,
-        "views": 1933346
+        "views": 1949119
       }
     ],
     "topPosts": [],
@@ -8521,8 +8521,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "X CPM at $4.17 \u2014 3.8\u00d7 the benchmark.",
-        "body": "$4.17 CPM vs. $1.10 FOS benchmark. At 3.8\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
+        "headline": "X CPM at $4.16 \u2014 3.8\u00d7 the benchmark.",
+        "body": "$4.16 CPM vs. $1.10 FOS benchmark. At 3.8\u00d7 over, this is on track to throw the campaign budget off. Tighten targeting or pause the highest-CPM creative now.",
         "meta": "Spectrum \u00b7 X"
       }
     ],
@@ -8533,7 +8533,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-28T13:42:21Z"
+    "lastUpdatedExports": "2026-12-30T19:16:36Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9701,8 +9701,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 41971677,
-    "eng": 851051,
+    "impressions": 41992248,
+    "eng": 851095,
     "er": 2.03,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9712,7 +9712,7 @@ window.CHANNELS = [
       "cpm": 1.1
     },
     "organicImpressions": 472960,
-    "views": 5151578
+    "views": 5167351
   },
   {
     "name": "Facebook",
@@ -57547,19 +57547,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 904723,
-      "paidImpr": 896289,
+      "impr": 925294,
+      "paidImpr": 916860,
       "orgImpr": 8434,
-      "views": 725586,
+      "views": 741359,
       "reach": 0,
-      "eng": 1999,
+      "eng": 2043,
       "er": 0.22,
-      "spend": 3593.09,
+      "spend": 3660.18,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 4.01,
+      "cpm": 3.99,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135868570596745645",
@@ -61421,7 +61421,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "X Ads",
     "filename": "spectrum_fueling_dreams_x_ads.csv",
     "fileSizeKb": 0.8,
-    "lastModified": "2026-12-28",
+    "lastModified": "2026-12-30",
     "exists": true,
     "postsContributed": 1
   },
