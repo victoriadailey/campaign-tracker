@@ -1,16 +1,16 @@
 Campaign report
-"December 1, 2026 - December 29, 2026"
+"June 1, 2026 - December 30, 2026"
 Campaign status,Campaign,Budget,Budget name,Budget type,Currency code,Status,Status reasons,Optimization score,Campaign type,YouTube public views,TrueView avg. CPV,Avg. CPM,Impr.,Interactions,Interaction rate,Avg. cost,Cost,Conv. (Platform Comparable),Cost / Conv. (Platform Comparable),Conv. value / Cost (Platform Comparable),Engagements,Avg. watch time / impr.,TrueView views
-Paused,Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended, --,Video,"161,473",0.093,14.75,"126,950","32,000",25.21%,0.06,1872.70,0.00,0,0.00,"32,000",8.7,"20,181"
+Enabled,Microsoft: FOS Engineered 2 - NFL (pre-roll),46000.00, --,Campaign Total,USD,Eligible,,81.90,Video,"1,630,760",0.036,21.62,"1,617,333","1,270,371",78.55%,0.03,34959.88,0.00,0,0.00,"1,270,371",136,"976,349"
+Paused,Microsoft: FOS Engineered - F1 - Cutdown 1 (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended, --,Video,"161,471",0.093,14.75,"126,947","32,000",25.21%,0.06,1872.70,0.00,0,0.00,"32,000",8.7,"20,181"
 Paused,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll) - Broad,2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended, --,Video,"34,448",0.024,11.89,"40,265","26,153",64.95%,0.02,478.58,0.00,0,0.00,"26,153", --,"19,812"
-Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),25000.00, --,Campaign Total,USD,Ended,campaign ended, --,Video,"1,094,094",0.034,19.14,"1,304,363","989,090",75.83%,0.03,24970.08,0.00,0,0.00,"988,893", --,"734,021"
-Paused,Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended, --,Video,"190,790",0.098,12.32,"151,808","31,413",20.69%,0.06,1870.90,0.00,0,0.00,"31,413",5.5,"19,150"
-Paused,Microsoft: FOS Engineered - F1 - Made For Social (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended, --,Video,"187,897",0.047,11.79,"160,198","62,864",39.24%,0.03,1888.10,0.00,0,0.00,"62,864",8.4,"40,005"
-Enabled,Microsoft: FOS Engineered 2 - NFL (pre-roll),46000.00, --,Campaign Total,USD,Eligible,,81.90,Video,"1,265,694",0.036,21.91,"1,287,232","1,018,509",79.12%,0.03,28209.49,0.00,0,0.00,"1,018,509", --,"786,435"
-Total: Campaigns, --, --, --, --,USD, --,, --, --,"2,934,396",0.037,19.31,"3,070,816","2,160,029",70.34%,0.03,59289.85,0.00,0,0.00,"2,159,832", --,"1,619,604"
-Total: Account,,,,,USD,,,,,"11,803,098",0.053,3.45,"41,232,474","3,496,717",8.48%,0.04,142254.04,7.00,20322.01,0.00,"3,192,340",38.4,"2,231,981"
+Enabled,Microsoft: FOS Engineered 1 - Formula 1 (pre-roll),25000.00, --,Campaign Total,USD,Ended,campaign ended, --,Video,"1,094,035",0.034,19.16,"1,303,130","989,039",75.90%,0.03,24968.39,0.00,0,0.00,"988,842", --,"733,983"
+Paused,Microsoft: FOS Engineered - F1 - Made For Social (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended, --,Video,"187,896",0.047,11.79,"160,193","62,864",39.24%,0.03,1888.10,0.00,0,0.00,"62,864",8.4,"40,005"
+Paused,Microsoft: FOS Engineered - F1 - Cutdown 2 (Shorts),2000.00, --,Campaign Total,USD,Paused,campaign paused; campaign ended, --,Video,"190,783",0.098,12.32,"151,801","31,412",20.69%,0.06,1870.90,0.00,0,0.00,"31,412",5.5,"19,150"
+Total: Campaigns, --, --, --, --,USD, --,, --, --,"3,299,393",0.036,19.42,"3,399,669","2,411,839",70.94%,0.03,66038.54,0.00,0,0.00,"2,411,642", --,"1,809,480"
+Total: Account,,,,,USD,,,,,"38,924,372",0.059,1.93,"209,663,023","9,905,125",4.72%,0.04,404233.84,29.00,13939.12,0.00,"7,296,761",20.2,"4,720,662"
 Total: Display,,,,,USD,,,,Display,0,0,0,0,0, --,0,0.00,0.00,0,0,0, --,0
-Total: Video,,,,,USD,,,,Video,"11,730,752",0.053,3.29,"35,598,005","3,186,804",8.95%,0.04,117265.33,0.00,0,0.00,"3,181,787",38.7,"2,228,802"
-Total: Search,,,,,USD,,,,Search,0,0,170.14,"4,288",406,9.47%,1.80,729.57,0.00,0,0.00,0, --,0
-Total: App,,,,,USD,,,,App,0,0.094,37.87,"254,269","11,835",4.65%,0.81,9630.04,0.00,0,0.00,182, --,58
-Total: Demand Gen,,,,,USD,,,,Demand Gen,"72,346",0.114,2.72,"5,375,912","297,672",5.54%,0.05,14629.10,7.00,2089.87,0.00,"10,371",2.2,"3,121"
+Total: Video,,,,,USD,,,,Video,"38,823,897",0.059,1.94,"144,078,650","7,259,525",5.04%,0.04,279472.01,0.00,0,0.00,"7,240,996",20.2,"4,713,919"
+Total: App,,,,,USD,,,,App,0,0.098,27.84,"1,356,541","86,726",6.39%,0.44,37760.66,0.00,0,0.00,"33,986", --,565
+Total: Search,,,,,USD,,,,Search,0,0,178.68,"26,571","4,093",15.40%,1.16,4747.75,0.00,0,0.00,0, --,0
+Total: Demand Gen,,,,,USD,,,,Demand Gen,"100,475",0.118,1.28,"64,201,261","2,554,781",3.98%,0.03,82253.42,29.00,2836.33,0.00,"21,779",2.6,"6,178"
