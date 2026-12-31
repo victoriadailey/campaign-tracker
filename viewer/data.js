@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-31T17:08:04Z";
+window.LAST_REFRESHED = "2026-12-31T18:23:21Z";
 
 
 
@@ -6855,7 +6855,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-31T17:08:02Z",
+    "lastUpdatedMs": "2026-12-31T18:23:18Z",
     "lastUpdatedExports": "2026-12-30T18:39:46Z"
   },
   {
@@ -8443,17 +8443,17 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 11394752,
+      "delivered": 11398400,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 54466.94,
+      "delivered": 54501.7,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "Instagram",
-    "er": 3.2,
+    "er": 3.21,
     "cpm": 4.8,
     "episodes": 0,
     "posts": 9,
@@ -8461,7 +8461,7 @@ window.CAMPAIGNS = [
     "views": 10250182,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 364796,
+    "engagements": 365649,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8485,12 +8485,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 3036510,
-        "eng": 340316,
-        "er": 11.21,
+        "impressions": 3040158,
+        "eng": 341169,
+        "er": 11.22,
         "cpm": 6.1,
         "color": "#FF0033",
-        "delta": -44.0,
+        "delta": -43.9,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -8533,7 +8533,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-31T17:05:29Z"
+    "lastUpdatedExports": "2026-12-31T18:22:42Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9757,8 +9757,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 172531553,
-    "eng": 6862844,
+    "impressions": 172535201,
+    "eng": 6863697,
     "er": 3.98,
     "cpm": 1.13,
     "color": "#E00922",
@@ -57705,7 +57705,7 @@ window.POSTS_BY_CAMPAIGN = {
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 4.46,
+      "cpm": 10.62,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/JZa6JyeqVZY",
@@ -57765,19 +57765,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 693981,
-      "paidImpr": 691324,
+      "impr": 697629,
+      "paidImpr": 694972,
       "orgImpr": 2657,
       "views": 764243,
       "reach": 0,
-      "eng": 148555,
-      "er": 21.41,
-      "spend": 6955.14,
+      "eng": 149408,
+      "er": 21.42,
+      "spend": 6989.9,
       "watchTimeMin": 194713.4,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 10.89,
+      "cpm": 4.41,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/F_74XV1teHo",
