@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-31T19:00:01Z";
+window.LAST_REFRESHED = "2026-12-31T19:01:56Z";
 
 
 
@@ -6855,7 +6855,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-31T18:59:59Z",
+    "lastUpdatedMs": "2026-12-31T19:01:55Z",
     "lastUpdatedExports": "2026-12-30T18:39:46Z"
   },
   {
@@ -8443,25 +8443,25 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 10925442,
+      "delivered": 11399793,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 52532.64,
+      "delivered": 54513.73,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "Instagram",
-    "er": 3.12,
-    "cpm": 4.83,
+    "er": 3.21,
+    "cpm": 4.8,
     "episodes": 0,
     "posts": 9,
     "blurb": "Three Fueling Dreams videos for Spectrum Business",
     "views": 10250182,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 340859,
+    "engagements": 365939,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8485,12 +8485,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 2567200,
-        "eng": 316379,
-        "er": 12.32,
-        "cpm": 6.46,
+        "impressions": 3041551,
+        "eng": 341459,
+        "er": 11.23,
+        "cpm": 6.1,
         "color": "#FF0033",
-        "delta": -38.4,
+        "delta": -43.9,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -8533,7 +8533,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-31T18:55:54Z"
+    "lastUpdatedExports": "2026-12-31T19:01:09Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9757,12 +9757,12 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 172062243,
-    "eng": 6838907,
-    "er": 3.97,
+    "impressions": 172536594,
+    "eng": 6863987,
+    "er": 3.98,
     "cpm": 1.13,
     "color": "#E00922",
-    "delta": -80.2,
+    "delta": -80.1,
     "bench": {
       "er": 20.0,
       "cpm": 3.5
@@ -57621,19 +57621,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 385492,
-      "paidImpr": 383866,
+      "impr": 859598,
+      "paidImpr": 857972,
       "orgImpr": 1626,
       "views": 1160648,
       "reach": 0,
-      "eng": 20753,
-      "er": 5.38,
-      "spend": 1720.47,
+      "eng": 45781,
+      "er": 5.33,
+      "spend": 3699.62,
       "watchTimeMin": 98081.0,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 4.48,
+      "cpm": 4.31,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/5guaOI4cOjo",
@@ -57765,14 +57765,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 698777,
-      "paidImpr": 696120,
+      "impr": 699022,
+      "paidImpr": 696365,
       "orgImpr": 2657,
       "views": 764243,
       "reach": 0,
-      "eng": 149646,
+      "eng": 149698,
       "er": 21.42,
-      "spend": 6999.99,
+      "spend": 7001.93,
       "watchTimeMin": 194713.4,
       "clicks": null,
       "ctr": 0.0,
