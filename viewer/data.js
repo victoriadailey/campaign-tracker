@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-31T14:29:44Z";
+window.LAST_REFRESHED = "2026-12-31T14:36:19Z";
 
 
 
@@ -6855,7 +6855,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-31T14:29:41Z",
+    "lastUpdatedMs": "2026-12-31T14:36:17Z",
     "lastUpdatedExports": "2026-12-30T18:39:46Z"
   },
   {
@@ -7536,7 +7536,7 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 15852467,
+      "delivered": 15902366,
       "goal": 14346300
     },
     "budget": {
@@ -7549,12 +7549,12 @@ window.CAMPAIGNS = [
     "er": 0.92,
     "cpm": 4.0,
     "episodes": 0,
-    "posts": 155,
+    "posts": 159,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
-    "views": 1333723,
+    "views": 1364701,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 146226,
+    "engagements": 146412,
     "goalSplit": [],
     "benchmarkCategory": "",
     "lifecycle": "active",
@@ -7562,23 +7562,23 @@ window.CAMPAIGNS = [
       {
         "name": "X",
         "italic": "X",
-        "impressions": 4597947,
-        "eng": 129943,
-        "er": 2.83,
+        "impressions": 4606367,
+        "eng": 129953,
+        "er": 2.82,
         "cpm": 1.84,
         "color": "#1d1d1f",
-        "delta": 207.2,
+        "delta": 206.6,
         "bench": {
           "er": 0.92,
           "cpm": 1.1
         },
-        "organicImpressions": 425047,
+        "organicImpressions": 433467,
         "views": 1
       },
       {
         "name": "Facebook",
         "italic": "book",
-        "impressions": 884497,
+        "impressions": 884503,
         "eng": 148,
         "er": 0.02,
         "cpm": 2.7,
@@ -7588,30 +7588,30 @@ window.CAMPAIGNS = [
           "er": 1.53,
           "cpm": 4.8
         },
-        "organicImpressions": 22208,
-        "views": 889833
+        "organicImpressions": 22214,
+        "views": 889839
       },
       {
         "name": "LinkedIn",
         "italic": "LinkedIn",
-        "impressions": 821051,
-        "eng": 15321,
-        "er": 1.87,
+        "impressions": 831552,
+        "eng": 15446,
+        "er": 1.86,
         "cpm": 11.31,
         "color": "#0A66C2",
-        "delta": -50.4,
+        "delta": -50.6,
         "bench": {
           "er": 3.76,
           "cpm": 0.0
         },
-        "organicImpressions": 784752,
+        "organicImpressions": 795253,
         "views": 0
       },
       {
         "name": "Threads",
         "italic": "Threads",
-        "impressions": 388106,
-        "eng": 814,
+        "impressions": 416506,
+        "eng": 865,
         "er": 0.21,
         "cpm": 2.56,
         "color": "#666666",
@@ -7620,13 +7620,13 @@ window.CAMPAIGNS = [
           "er": 0.0,
           "cpm": 0.0
         },
-        "organicImpressions": 265178,
-        "views": 388106
+        "organicImpressions": 293578,
+        "views": 416506
       },
       {
         "name": "Instagram Stories",
         "italic": "Instagram Stories",
-        "impressions": 55783,
+        "impressions": 58355,
         "eng": 0,
         "er": 0.0,
         "cpm": 0.0,
@@ -7636,8 +7636,8 @@ window.CAMPAIGNS = [
           "er": 3.31,
           "cpm": 5.1
         },
-        "organicImpressions": 55783,
-        "views": 55783
+        "organicImpressions": 58355,
+        "views": 58355
       }
     ],
     "topPosts": [
@@ -7655,7 +7655,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2130369320064630872",
-        "postedAt": "2026-12-08T19:30:00"
+        "postedAt": "2026-12-08T13:30:00"
       },
       {
         "id": "2133268422847029400",
@@ -7671,7 +7671,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2133268422847029400",
-        "postedAt": "2026-12-16T19:30:00"
+        "postedAt": "2026-12-16T13:30:00"
       },
       {
         "id": "2135805136681513349",
@@ -7687,7 +7687,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2135805136681513349",
-        "postedAt": "2026-12-23T19:30:00"
+        "postedAt": "2026-12-23T13:30:00"
       },
       {
         "id": "2127471239262605612",
@@ -7703,7 +7703,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2127471239262605612",
-        "postedAt": "2026-11-30T19:34:00"
+        "postedAt": "2026-11-30T13:34:00"
       },
       {
         "id": "2133630809026256927",
@@ -7714,12 +7714,12 @@ window.CAMPAIGNS = [
         "quote": "Iowa at Tennessee: $646 and rising. Boise State at Texas: $89 and falling. The College Football\u2026",
         "er": 3.44,
         "eng": 10365,
-        "reach": 301313,
+        "reach": 301330,
         "organic": 7,
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2133630809026256927",
-        "postedAt": "2026-12-17T19:30:00"
+        "postedAt": "2026-12-17T13:30:00"
       },
       {
         "id": "2127832606410678275",
@@ -7735,7 +7735,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2127832606410678275",
-        "postedAt": "2026-12-01T19:30:00"
+        "postedAt": "2026-12-01T13:30:00"
       },
       {
         "id": "2127398491618251090",
@@ -7751,7 +7751,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2127398491618251090",
-        "postedAt": "2026-11-30T14:45:00"
+        "postedAt": "2026-11-30T08:45:00"
       },
       {
         "id": "urn:li:ugcPost:7533518087581532160",
@@ -7767,7 +7767,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533518087581532160",
-        "postedAt": "2026-12-01T14:11:00"
+        "postedAt": "2026-12-01T08:11:00"
       },
       {
         "id": "2135366998473216285",
@@ -7783,7 +7783,7 @@ window.CAMPAIGNS = [
         "metric": "er",
         "insight": "",
         "url": "https://twitter.com/FOS/status/2135366998473216285",
-        "postedAt": "2026-12-22T14:29:00"
+        "postedAt": "2026-12-22T08:29:00"
       }
     ],
     "topPostsOrganic": [
@@ -7794,8 +7794,8 @@ window.CAMPAIGNS = [
         "platform": "LinkedIn",
         "format": "Image post",
         "quote": "Sources tell FOS Troy Aikman's camp says Joe Buck \"backstabbed\" him during negotiations with ESPN.\u2026",
-        "organicReach": 487847,
-        "totalReach": 505825,
+        "organicReach": 487864,
+        "totalReach": 505842,
         "organicPct": 96.4,
         "er": 1.9,
         "insight": "",
@@ -7813,8 +7813,8 @@ window.CAMPAIGNS = [
       {
         "tag": "OPPORTUNITY",
         "kind": "info",
-        "headline": "Threads resonating \u2014 68% of delivery is organic.",
-        "body": "265K organic impressions on Threads (0.2% ER) \u2014 the algorithm is rewarding this content. Strong signal that the creative direction and cadence fit Threads; lean into more of the same.",
+        "headline": "Threads resonating \u2014 70% of delivery is organic.",
+        "body": "294K organic impressions on Threads (0.2% ER) \u2014 the algorithm is rewarding this content. Strong signal that the creative direction and cadence fit Threads; lean into more of the same.",
         "meta": "Microsoft Copilot \u00b7 Threads"
       },
       {
@@ -7834,11 +7834,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 42,
-        "lastUpdated": "2026-12-30",
-        "staleDays": 1,
+        "posts": 43,
+        "lastUpdated": "2026-12-31",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 4597947,
+          "delivered": 4606367,
           "goal": 4415300
         }
       },
@@ -7876,11 +7876,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 6,
-        "lastUpdated": "2026-12-30",
-        "staleDays": 1,
+        "posts": 7,
+        "lastUpdated": "2026-12-31",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 821051,
+          "delivered": 831552,
           "goal": 517000
         }
       },
@@ -7890,11 +7890,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 51,
-        "lastUpdated": "2026-12-30",
-        "staleDays": 1,
+        "posts": 52,
+        "lastUpdated": "2026-12-31",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 1253819,
+          "delivered": 1282219,
           "goal": 1054000
         }
       },
@@ -7932,11 +7932,11 @@ window.CAMPAIGNS = [
         "card": null,
         "kpi": null,
         "inTotal": true,
-        "posts": 19,
-        "lastUpdated": "2026-12-30",
-        "staleDays": 1,
+        "posts": 20,
+        "lastUpdated": "2026-12-31",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 55783,
+          "delivered": 58355,
           "goal": 38000
         }
       },
@@ -8002,11 +8002,11 @@ window.CAMPAIGNS = [
         "placement": "Podcast Promotion",
         "channelsLabel": "X / Threads / Facebook / LinkedIn / IG Stories / Host Promo",
         "metric": "Impression",
-        "count": 125,
+        "count": 129,
         "countMode": "posts",
-        "impressions": 6801105,
-        "engagements": 146226,
-        "er": 2.15
+        "impressions": 6850998,
+        "engagements": 146412,
+        "er": 2.14
       },
       {
         "placement": "Paid Podcast Promotion",
@@ -8049,10 +8049,10 @@ window.CAMPAIGNS = [
         "er": null
       }
     ],
-    "placements": 155,
+    "placements": 159,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-30T08:53:09Z"
+    "lastUpdatedExports": "2026-12-31T14:35:39Z"
   },
   {
     "id": "nylim_fosexplains",
@@ -9805,8 +9805,8 @@ window.CHANNELS = [
   {
     "name": "X",
     "italic": "X",
-    "impressions": 41992617,
-    "eng": 851096,
+    "impressions": 42001037,
+    "eng": 851106,
     "er": 2.03,
     "cpm": 1.74,
     "color": "#1d1d1f",
@@ -9815,13 +9815,13 @@ window.CHANNELS = [
       "er": 0.92,
       "cpm": 1.1
     },
-    "organicImpressions": 473329,
+    "organicImpressions": 481749,
     "views": 5167379
   },
   {
     "name": "Facebook",
     "italic": "book",
-    "impressions": 11901050,
+    "impressions": 11901056,
     "eng": 33693,
     "er": 0.28,
     "cpm": 3.71,
@@ -9831,23 +9831,23 @@ window.CHANNELS = [
       "er": 1.53,
       "cpm": 4.8
     },
-    "organicImpressions": 29395,
-    "views": 6439385
+    "organicImpressions": 29401,
+    "views": 6439391
   },
   {
     "name": "LinkedIn",
     "italic": "LinkedIn",
-    "impressions": 4190757,
-    "eng": 108855,
-    "er": 2.6,
+    "impressions": 4201258,
+    "eng": 108980,
+    "er": 2.59,
     "cpm": 8.66,
     "color": "#0A66C2",
-    "delta": -30.9,
+    "delta": -31.1,
     "bench": {
       "er": 3.76,
       "cpm": 0.0
     },
-    "organicImpressions": 1413340,
+    "organicImpressions": 1423841,
     "views": 1096074
   },
   {
@@ -9932,8 +9932,8 @@ window.SIGNALS = [
   {
     "tag": "OPPORTUNITY",
     "kind": "info",
-    "headline": "Threads resonating \u2014 68% of delivery is organic.",
-    "body": "265K organic impressions on Threads (0.2% ER) \u2014 the algorithm is rewarding this content. Strong signal that the creative direction and cadence fit Threads; lean into more of the same.",
+    "headline": "Threads resonating \u2014 70% of delivery is organic.",
+    "body": "294K organic impressions on Threads (0.2% ER) \u2014 the algorithm is rewarding this content. Strong signal that the creative direction and cadence fit Threads; lean into more of the same.",
     "meta": "Microsoft Copilot \u00b7 Threads",
     "campaignId": "microsoft_copilot",
     "campaignPartner": "Microsoft Copilot"
@@ -54354,7 +54354,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127398491618251090",
-      "postedAt": "2026-11-30T14:45:00",
+      "postedAt": "2026-11-30T08:45:00",
       "epId": null
     },
     {
@@ -54378,7 +54378,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-11-30T14:45:00",
+      "postedAt": "2026-11-30T08:45:00",
       "epId": null
     },
     {
@@ -54402,7 +54402,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgXoIBGka0f",
-      "postedAt": "2026-11-30T15:32:00",
+      "postedAt": "2026-11-30T09:32:00",
       "epId": null
     },
     {
@@ -54426,7 +54426,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127471239262605612",
-      "postedAt": "2026-11-30T19:34:00",
+      "postedAt": "2026-11-30T13:34:00",
       "epId": null
     },
     {
@@ -54450,7 +54450,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127471386369413360",
-      "postedAt": "2026-11-30T19:34:00",
+      "postedAt": "2026-11-30T13:34:00",
       "epId": null
     },
     {
@@ -54474,7 +54474,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533518087581532160",
-      "postedAt": "2026-12-01T14:11:00",
+      "postedAt": "2026-12-01T08:11:00",
       "epId": null
     },
     {
@@ -54498,7 +54498,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127757105188794819",
-      "postedAt": "2026-12-01T14:30:00",
+      "postedAt": "2026-12-01T08:30:00",
       "epId": null
     },
     {
@@ -54522,7 +54522,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgaF31dgMMI",
-      "postedAt": "2026-12-01T14:30:00",
+      "postedAt": "2026-12-01T08:30:00",
       "epId": null
     },
     {
@@ -54546,7 +54546,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-01T15:41:00",
+      "postedAt": "2026-12-01T09:41:00",
       "epId": null
     },
     {
@@ -54570,7 +54570,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2127832606410678275",
-      "postedAt": "2026-12-01T19:30:00",
+      "postedAt": "2026-12-01T13:30:00",
       "epId": null
     },
     {
@@ -54594,7 +54594,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-02T14:05:00",
+      "postedAt": "2026-12-02T08:05:00",
       "epId": null
     },
     {
@@ -54618,7 +54618,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128119494275146107",
-      "postedAt": "2026-12-02T14:30:00",
+      "postedAt": "2026-12-02T08:30:00",
       "epId": null
     },
     {
@@ -54642,7 +54642,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dgcqnldjq18",
-      "postedAt": "2026-12-02T14:30:00",
+      "postedAt": "2026-12-02T08:30:00",
       "epId": null
     },
     {
@@ -54666,7 +54666,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128194992342520084",
-      "postedAt": "2026-12-02T19:30:00",
+      "postedAt": "2026-12-02T13:30:00",
       "epId": null
     },
     {
@@ -54690,7 +54690,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534237913446830082",
-      "postedAt": "2026-12-03T13:51:00",
+      "postedAt": "2026-12-03T07:51:00",
       "epId": null
     },
     {
@@ -54714,7 +54714,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgfPY6zACcN",
-      "postedAt": "2026-12-03T14:30:00",
+      "postedAt": "2026-12-03T08:30:00",
       "epId": null
     },
     {
@@ -54722,9 +54722,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 6554,
+      "impr": 6558,
       "paidImpr": 0,
-      "orgImpr": 6554,
+      "orgImpr": 6558,
       "views": 0,
       "reach": 0,
       "eng": 5,
@@ -54738,7 +54738,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128482132410724567",
-      "postedAt": "2026-12-03T14:31:00",
+      "postedAt": "2026-12-03T08:31:00",
       "epId": null
     },
     {
@@ -54762,7 +54762,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-03T15:51:00",
+      "postedAt": "2026-12-03T09:51:00",
       "epId": null
     },
     {
@@ -54786,7 +54786,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128557380824863136",
-      "postedAt": "2026-12-03T19:30:00",
+      "postedAt": "2026-12-03T13:30:00",
       "epId": null
     },
     {
@@ -54810,7 +54810,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128844273202459097",
-      "postedAt": "2026-12-04T14:30:00",
+      "postedAt": "2026-12-04T08:30:00",
       "epId": null
     },
     {
@@ -54834,7 +54834,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dgh0MWLijWk",
-      "postedAt": "2026-12-04T14:30:00",
+      "postedAt": "2026-12-04T08:30:00",
       "epId": null
     },
     {
@@ -54858,7 +54858,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-04T16:08:00",
+      "postedAt": "2026-12-04T10:08:00",
       "epId": null
     },
     {
@@ -54882,7 +54882,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2128919514100404539",
-      "postedAt": "2026-12-04T19:29:00",
+      "postedAt": "2026-12-04T13:29:00",
       "epId": null
     },
     {
@@ -54906,7 +54906,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2129931180287905979",
-      "postedAt": "2026-12-07T14:29:00",
+      "postedAt": "2026-12-07T08:29:00",
       "epId": null
     },
     {
@@ -54930,7 +54930,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgpinRiEb3V",
-      "postedAt": "2026-12-07T14:30:00",
+      "postedAt": "2026-12-07T08:30:00",
       "epId": null
     },
     {
@@ -54954,7 +54954,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-07T15:50:00",
+      "postedAt": "2026-12-07T09:50:00",
       "epId": null
     },
     {
@@ -54978,7 +54978,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130006932614418505",
-      "postedAt": "2026-12-07T19:30:00",
+      "postedAt": "2026-12-07T13:30:00",
       "epId": null
     },
     {
@@ -55002,7 +55002,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535819440622387200",
-      "postedAt": "2026-12-07T22:36:00",
+      "postedAt": "2026-12-07T16:36:00",
       "epId": null
     },
     {
@@ -55026,7 +55026,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130293568141168729",
-      "postedAt": "2026-12-08T14:29:00",
+      "postedAt": "2026-12-08T08:29:00",
       "epId": null
     },
     {
@@ -55050,7 +55050,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgsHX7aAhk6",
-      "postedAt": "2026-12-08T14:30:00",
+      "postedAt": "2026-12-08T08:30:00",
       "epId": null
     },
     {
@@ -55074,7 +55074,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-08T15:47:00",
+      "postedAt": "2026-12-08T09:47:00",
       "epId": null
     },
     {
@@ -55098,7 +55098,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130369320064630872",
-      "postedAt": "2026-12-08T19:30:00",
+      "postedAt": "2026-12-08T13:30:00",
       "epId": null
     },
     {
@@ -55122,7 +55122,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130652433982398951",
-      "postedAt": "2026-12-09T14:15:00",
+      "postedAt": "2026-12-09T08:15:00",
       "epId": null
     },
     {
@@ -55146,7 +55146,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DguqbQWgpHf",
-      "postedAt": "2026-12-09T14:15:00",
+      "postedAt": "2026-12-09T08:15:00",
       "epId": null
     },
     {
@@ -55170,7 +55170,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-09T15:58:00",
+      "postedAt": "2026-12-09T09:58:00",
       "epId": null
     },
     {
@@ -55194,7 +55194,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2130731705044734406",
-      "postedAt": "2026-12-09T19:30:00",
+      "postedAt": "2026-12-09T13:30:00",
       "epId": null
     },
     {
@@ -55218,7 +55218,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2131018344010858874",
-      "postedAt": "2026-12-10T14:29:00",
+      "postedAt": "2026-12-10T08:29:00",
       "epId": null
     },
     {
@@ -55226,10 +55226,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 2598,
+      "impr": 2599,
       "paidImpr": 0,
-      "orgImpr": 2598,
-      "views": 2598,
+      "orgImpr": 2599,
+      "views": 2599,
       "reach": 0,
       "eng": 2,
       "er": 0.08,
@@ -55242,7 +55242,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DgxRAh0AhuN",
-      "postedAt": "2026-12-10T14:30:00",
+      "postedAt": "2026-12-10T08:30:00",
       "epId": null
     },
     {
@@ -55266,7 +55266,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-10T15:18:00",
+      "postedAt": "2026-12-10T09:18:00",
       "epId": null
     },
     {
@@ -55290,7 +55290,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2131094094999146619",
-      "postedAt": "2026-12-10T19:30:00",
+      "postedAt": "2026-12-10T13:30:00",
       "epId": null
     },
     {
@@ -55314,7 +55314,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2131380990933086480",
-      "postedAt": "2026-12-11T14:30:00",
+      "postedAt": "2026-12-11T08:30:00",
       "epId": null
     },
     {
@@ -55322,10 +55322,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 313,
+      "impr": 314,
       "paidImpr": 0,
-      "orgImpr": 313,
-      "views": 313,
+      "orgImpr": 314,
+      "views": 314,
       "reach": 0,
       "eng": 0,
       "er": 0.0,
@@ -55338,7 +55338,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dgz1xS7CPY0",
-      "postedAt": "2026-12-11T14:30:00",
+      "postedAt": "2026-12-11T08:30:00",
       "epId": null
     },
     {
@@ -55362,7 +55362,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-11T16:53:00",
+      "postedAt": "2026-12-11T10:53:00",
       "epId": null
     },
     {
@@ -55386,7 +55386,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2131456484290781236",
-      "postedAt": "2026-12-11T19:30:00",
+      "postedAt": "2026-12-11T13:30:00",
       "epId": null
     },
     {
@@ -55410,7 +55410,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2132468151346508223",
-      "postedAt": "2026-12-14T14:30:00",
+      "postedAt": "2026-12-14T08:30:00",
       "epId": null
     },
     {
@@ -55418,10 +55418,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 357,
+      "impr": 359,
       "paidImpr": 0,
-      "orgImpr": 357,
-      "views": 357,
+      "orgImpr": 359,
+      "views": 359,
       "reach": 0,
       "eng": 0,
       "er": 0.0,
@@ -55434,7 +55434,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dg7kLwICsgM",
-      "postedAt": "2026-12-14T14:30:00",
+      "postedAt": "2026-12-14T08:30:00",
       "epId": null
     },
     {
@@ -55458,7 +55458,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-14T17:18:00",
+      "postedAt": "2026-12-14T11:18:00",
       "epId": null
     },
     {
@@ -55482,7 +55482,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2132543644217286996",
-      "postedAt": "2026-12-14T19:30:00",
+      "postedAt": "2026-12-14T13:30:00",
       "epId": null
     },
     {
@@ -55506,7 +55506,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2132830283150000496",
-      "postedAt": "2026-12-15T14:29:00",
+      "postedAt": "2026-12-15T08:29:00",
       "epId": null
     },
     {
@@ -55514,10 +55514,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 505,
+      "impr": 507,
       "paidImpr": 0,
-      "orgImpr": 505,
-      "views": 505,
+      "orgImpr": 507,
+      "views": 507,
       "reach": 0,
       "eng": 1,
       "er": 0.2,
@@ -55530,7 +55530,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/Dg-I3qBCKFS",
-      "postedAt": "2026-12-15T14:29:00",
+      "postedAt": "2026-12-15T08:29:00",
       "epId": null
     },
     {
@@ -55554,7 +55554,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-15T15:29:00",
+      "postedAt": "2026-12-15T09:29:00",
       "epId": null
     },
     {
@@ -55578,7 +55578,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2132945030222430524",
-      "postedAt": "2026-12-15T22:04:00",
+      "postedAt": "2026-12-15T16:04:00",
       "epId": null
     },
     {
@@ -55602,7 +55602,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2133187499283681682",
-      "postedAt": "2026-12-16T14:08:00",
+      "postedAt": "2026-12-16T08:08:00",
       "epId": null
     },
     {
@@ -55610,10 +55610,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 605,
+      "impr": 607,
       "paidImpr": 0,
-      "orgImpr": 605,
-      "views": 605,
+      "orgImpr": 607,
+      "views": 607,
       "reach": 0,
       "eng": 0,
       "er": 0.0,
@@ -55626,7 +55626,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DhArP_fEYLc",
-      "postedAt": "2026-12-16T14:08:00",
+      "postedAt": "2026-12-16T08:08:00",
       "epId": null
     },
     {
@@ -55650,7 +55650,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-16T15:49:00",
+      "postedAt": "2026-12-16T09:49:00",
       "epId": null
     },
     {
@@ -55674,7 +55674,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2133268422847029400",
-      "postedAt": "2026-12-16T19:30:00",
+      "postedAt": "2026-12-16T13:30:00",
       "epId": null
     },
     {
@@ -55682,9 +55682,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 7530,
+      "impr": 7535,
       "paidImpr": 0,
-      "orgImpr": 7530,
+      "orgImpr": 7535,
       "views": 0,
       "reach": 0,
       "eng": 11,
@@ -55698,7 +55698,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2133555059141275815",
-      "postedAt": "2026-12-17T14:29:00",
+      "postedAt": "2026-12-17T08:29:00",
       "epId": null
     },
     {
@@ -55706,10 +55706,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 863,
+      "impr": 865,
       "paidImpr": 0,
-      "orgImpr": 863,
-      "views": 863,
+      "orgImpr": 865,
+      "views": 865,
       "reach": 0,
       "eng": 1,
       "er": 0.12,
@@ -55722,7 +55722,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DhDSjpZjclO",
-      "postedAt": "2026-12-17T14:30:00",
+      "postedAt": "2026-12-17T08:30:00",
       "epId": null
     },
     {
@@ -55746,7 +55746,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1683035957169321/",
-      "postedAt": "2026-12-17T17:15:00",
+      "postedAt": "2026-12-17T11:15:00",
       "epId": null
     },
     {
@@ -55754,12 +55754,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 505825,
+      "impr": 505842,
       "paidImpr": 17978,
-      "orgImpr": 487847,
+      "orgImpr": 487864,
       "views": 0,
       "reach": 0,
-      "eng": 9628,
+      "eng": 9630,
       "er": 1.9,
       "spend": 183.66,
       "watchTimeMin": null,
@@ -55770,7 +55770,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7539353306104705024",
-      "postedAt": "2026-12-17T18:30:00",
+      "postedAt": "2026-12-17T12:30:00",
       "epId": null
     },
     {
@@ -55794,7 +55794,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-17T18:55:00",
+      "postedAt": "2026-12-17T12:55:00",
       "epId": null
     },
     {
@@ -55802,9 +55802,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 301313,
+      "impr": 301330,
       "paidImpr": 281659,
-      "orgImpr": 19654,
+      "orgImpr": 19671,
       "views": 0,
       "reach": 0,
       "eng": 10365,
@@ -55818,7 +55818,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2133630809026256927",
-      "postedAt": "2026-12-17T19:30:00",
+      "postedAt": "2026-12-17T13:30:00",
       "epId": null
     },
     {
@@ -55842,7 +55842,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2133917703803216240",
-      "postedAt": "2026-12-18T14:30:00",
+      "postedAt": "2026-12-18T08:30:00",
       "epId": null
     },
     {
@@ -55866,7 +55866,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-18T17:45:00",
+      "postedAt": "2026-12-18T11:45:00",
       "epId": null
     },
     {
@@ -55890,7 +55890,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2134017103569338569",
-      "postedAt": "2026-12-18T21:05:00",
+      "postedAt": "2026-12-18T15:05:00",
       "epId": null
     },
     {
@@ -55914,7 +55914,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135005132945563971",
-      "postedAt": "2026-12-21T14:31:00",
+      "postedAt": "2026-12-21T08:31:00",
       "epId": null
     },
     {
@@ -55938,7 +55938,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-21T15:36:00",
+      "postedAt": "2026-12-21T09:36:00",
       "epId": null
     },
     {
@@ -55962,7 +55962,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135080364783571058",
-      "postedAt": "2026-12-21T19:30:00",
+      "postedAt": "2026-12-21T13:30:00",
       "epId": null
     },
     {
@@ -55970,12 +55970,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 20367,
+      "impr": 20432,
       "paidImpr": 0,
-      "orgImpr": 20367,
+      "orgImpr": 20432,
       "views": 0,
       "reach": 0,
-      "eng": 152,
+      "eng": 153,
       "er": 0.75,
       "spend": 0,
       "watchTimeMin": null,
@@ -55986,7 +55986,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7540774884575191040",
-      "postedAt": "2026-12-21T19:30:00",
+      "postedAt": "2026-12-21T13:30:00",
       "epId": null
     },
     {
@@ -56010,7 +56010,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135366998473216285",
-      "postedAt": "2026-12-22T14:29:00",
+      "postedAt": "2026-12-22T08:29:00",
       "epId": null
     },
     {
@@ -56034,7 +56034,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-22T16:07:00",
+      "postedAt": "2026-12-22T10:07:00",
       "epId": null
     },
     {
@@ -56042,10 +56042,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 185599,
+      "impr": 185627,
       "paidImpr": 0,
-      "orgImpr": 185599,
-      "views": 185599,
+      "orgImpr": 185627,
+      "views": 185627,
       "reach": 0,
       "eng": 693,
       "er": 0.37,
@@ -56058,7 +56058,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DhSxT-kEY4F",
-      "postedAt": "2026-12-23T14:47:00",
+      "postedAt": "2026-12-23T08:47:00",
       "epId": null
     },
     {
@@ -56066,10 +56066,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Facebook",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 18784,
+      "impr": 18790,
       "paidImpr": 0,
-      "orgImpr": 18784,
-      "views": 18784,
+      "orgImpr": 18790,
+      "views": 18790,
       "reach": 0,
       "eng": 92,
       "er": 0.49,
@@ -56082,7 +56082,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.facebook.com/1689607399845510/",
-      "postedAt": "2026-12-23T14:50:00",
+      "postedAt": "2026-12-23T08:50:00",
       "epId": null
     },
     {
@@ -56106,7 +56106,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135737789195174020",
-      "postedAt": "2026-12-23T15:02:00",
+      "postedAt": "2026-12-23T09:02:00",
       "epId": null
     },
     {
@@ -56130,7 +56130,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-23T15:13:00",
+      "postedAt": "2026-12-23T09:13:00",
       "epId": null
     },
     {
@@ -56138,12 +56138,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "LinkedIn",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 270973,
+      "impr": 276404,
       "paidImpr": 0,
-      "orgImpr": 270973,
+      "orgImpr": 276404,
       "views": 0,
       "reach": 0,
-      "eng": 5130,
+      "eng": 5226,
       "er": 1.89,
       "spend": 0,
       "watchTimeMin": null,
@@ -56154,7 +56154,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7541501206872010754",
-      "postedAt": "2026-12-23T15:15:00",
+      "postedAt": "2026-12-23T09:15:00",
       "epId": null
     },
     {
@@ -56178,7 +56178,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2135805136681513349",
-      "postedAt": "2026-12-23T19:30:00",
+      "postedAt": "2026-12-23T13:30:00",
       "epId": null
     },
     {
@@ -56186,9 +56186,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 7024,
+      "impr": 7078,
       "paidImpr": 0,
-      "orgImpr": 7024,
+      "orgImpr": 7078,
       "views": 0,
       "reach": 0,
       "eng": 8,
@@ -56202,7 +56202,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2136095800744710476",
-      "postedAt": "2026-12-24T14:45:00",
+      "postedAt": "2026-12-24T08:45:00",
       "epId": null
     },
     {
@@ -56226,7 +56226,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
-      "postedAt": "2026-12-24T17:31:00",
+      "postedAt": "2026-12-24T11:31:00",
       "epId": null
     },
     {
@@ -56234,10 +56234,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 1672,
+      "impr": 1678,
       "paidImpr": 0,
-      "orgImpr": 1672,
-      "views": 1672,
+      "orgImpr": 1678,
+      "views": 1678,
       "reach": 0,
       "eng": 8,
       "er": 0.48,
@@ -56250,7 +56250,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DhVpKfzkbBO",
-      "postedAt": "2026-12-24T17:34:00",
+      "postedAt": "2026-12-24T11:34:00",
       "epId": null
     },
     {
@@ -56258,9 +56258,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 13582,
+      "impr": 13665,
       "paidImpr": 0,
-      "orgImpr": 13582,
+      "orgImpr": 13665,
       "views": 0,
       "reach": 0,
       "eng": 98,
@@ -56274,7 +56274,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2136167527965450583",
-      "postedAt": "2026-12-24T19:30:00",
+      "postedAt": "2026-12-24T13:30:00",
       "epId": null
     },
     {
@@ -56282,13 +56282,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 9465,
+      "impr": 9517,
       "paidImpr": 0,
-      "orgImpr": 9465,
+      "orgImpr": 9517,
       "views": 0,
       "reach": 0,
-      "eng": 12,
-      "er": 0.13,
+      "eng": 11,
+      "er": 0.12,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -56298,7 +56298,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2137560305899368730",
-      "postedAt": "2026-12-28T15:44:00",
+      "postedAt": "2026-12-28T09:44:00",
       "epId": null
     },
     {
@@ -56306,12 +56306,12 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 58976,
+      "impr": 63690,
       "paidImpr": 0,
-      "orgImpr": 58976,
-      "views": 58976,
+      "orgImpr": 63690,
+      "views": 63690,
       "reach": 0,
-      "eng": 67,
+      "eng": 72,
       "er": 0.11,
       "spend": 0,
       "watchTimeMin": null,
@@ -56322,7 +56322,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DhfxzhVmIPB",
-      "postedAt": "2026-12-28T16:02:00",
+      "postedAt": "2026-12-28T10:02:00",
       "epId": null
     },
     {
@@ -56330,13 +56330,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 8306,
+      "impr": 8367,
       "paidImpr": 0,
-      "orgImpr": 8306,
+      "orgImpr": 8367,
       "views": 0,
       "reach": 0,
       "eng": 27,
-      "er": 0.33,
+      "er": 0.32,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -56346,7 +56346,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2137617326375665680",
-      "postedAt": "2026-12-28T19:31:00",
+      "postedAt": "2026-12-28T13:31:00",
       "epId": null
     },
     {
@@ -56354,9 +56354,9 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 8204,
+      "impr": 8387,
       "paidImpr": 0,
-      "orgImpr": 8204,
+      "orgImpr": 8387,
       "views": 0,
       "reach": 0,
       "eng": 29,
@@ -56370,7 +56370,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2137927168596349058",
-      "postedAt": "2026-12-29T16:02:00",
+      "postedAt": "2026-12-29T10:02:00",
       "epId": null
     },
     {
@@ -56378,13 +56378,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Threads",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 5179,
+      "impr": 28195,
       "paidImpr": 0,
-      "orgImpr": 5179,
-      "views": 5179,
+      "orgImpr": 28195,
+      "views": 28195,
       "reach": 0,
-      "eng": 26,
-      "er": 0.5,
+      "eng": 70,
+      "er": 0.25,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -56394,7 +56394,7 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.threads.com/@frontofficesports/post/DhimDnVj-x7",
-      "postedAt": "2026-12-29T18:17:00",
+      "postedAt": "2026-12-29T12:17:00",
       "epId": null
     },
     {
@@ -56402,13 +56402,13 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "X",
       "accountName": "Front Office Sports",
       "distKind": "organic",
-      "impr": 7419,
+      "impr": 7661,
       "paidImpr": 0,
-      "orgImpr": 7419,
+      "orgImpr": 7661,
       "views": 0,
       "reach": 0,
-      "eng": 12,
-      "er": 0.16,
+      "eng": 13,
+      "er": 0.17,
       "spend": 0,
       "watchTimeMin": null,
       "clicks": null,
@@ -56418,7 +56418,103 @@ window.POSTS_BY_CAMPAIGN = {
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://twitter.com/FOS/status/2138002363705364914",
-      "postedAt": "2026-12-29T21:01:00",
+      "postedAt": "2026-12-29T15:01:00",
+      "epId": null
+    },
+    {
+      "title": "Who owned 2026?  FOS's editor-in-chief @dannyrobs joins @bakermachado to reveal who listeners chose as 2026's biggest wi",
+      "platform": "Threads",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 626,
+      "paidImpr": 0,
+      "orgImpr": 626,
+      "views": 626,
+      "reach": 0,
+      "eng": 2,
+      "er": 0.32,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.threads.com/@frontofficesports/post/Dhk8qt2Dxz5",
+      "postedAt": "2026-12-30T10:13:00",
+      "epId": null
+    },
+    {
+      "title": "Who owned 2026?   FOS's editor-in-chief Daniel Roberts joins Baker Machado to reveal who listeners chose as 2026's bigge",
+      "platform": "LinkedIn",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 4988,
+      "paidImpr": 0,
+      "orgImpr": 4988,
+      "views": 0,
+      "reach": 0,
+      "eng": 26,
+      "er": 0.52,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7544058940955992064",
+      "postedAt": "2026-12-30T10:16:00",
+      "epId": null
+    },
+    {
+      "title": "Presented by @microsoftcopilot  FOS\u2019s editor-in-chief @dannyrobs joins @bakermachado to reveal who listeners chose as 20",
+      "platform": "Instagram Stories",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 2572,
+      "paidImpr": 0,
+      "orgImpr": 2572,
+      "views": 2572,
+      "reach": 0,
+      "eng": 0,
+      "er": 0.0,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": null,
+      "postedAt": "2026-12-30T10:21:00",
+      "epId": null
+    },
+    {
+      "title": "Who owned 2026?  FOS's editor-in-chief @readDanwrite joins @BakerMachado to reveal who listeners chose as 2026's biggest",
+      "platform": "X",
+      "accountName": "Front Office Sports",
+      "distKind": "organic",
+      "impr": 7719,
+      "paidImpr": 0,
+      "orgImpr": 7719,
+      "views": 0,
+      "reach": 0,
+      "eng": 10,
+      "er": 0.13,
+      "spend": 0,
+      "watchTimeMin": null,
+      "clicks": null,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "videoViews100Pct": null,
+      "videoViews3s": null,
+      "url": "https://twitter.com/FOS/status/2138296555614441513",
+      "postedAt": "2026-12-30T10:30:00",
       "epId": null
     },
     {
@@ -61503,10 +61599,10 @@ window.DATA_ARCHIVE = [
     "sourceKind": "measure_studio",
     "sourceLabel": "Measure Studio",
     "filename": "microsoft_copilot_ms.csv",
-    "fileSizeKb": 218.5,
-    "lastModified": "2026-12-30",
+    "fileSizeKb": 52.0,
+    "lastModified": "2026-12-31",
     "exists": true,
-    "postsContributed": 87
+    "postsContributed": 91
   },
   {
     "campaignId": "microsoft_copilot",
