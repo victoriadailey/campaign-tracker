@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-31T13:35:44Z";
+window.LAST_REFRESHED = "2026-12-31T13:38:56Z";
 
 
 
@@ -6855,7 +6855,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-31T13:35:42Z",
+    "lastUpdatedMs": "2026-12-31T13:38:54Z",
     "lastUpdatedExports": "2026-12-30T18:39:46Z"
   },
   {
@@ -9144,25 +9144,25 @@ window.CAMPAIGNS = [
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
-      "delivered": 6377171,
+      "delivered": 6599708,
       "goal": 8144330
     },
     "budget": {
-      "delivered": 79076.5,
+      "delivered": 83900.82,
       "goal": 180000.0
     },
     "color": "ft-11",
     "leadFormat": "Longform Video",
     "topChannel": "YouTube",
-    "er": 38.04,
-    "cpm": 12.46,
+    "er": 39.35,
+    "cpm": 12.74,
     "episodes": 2,
     "posts": 9,
     "blurb": "",
-    "views": 6377171,
+    "views": 6599708,
     "goalMetric": "views",
-    "totalImpressions": 6346262,
-    "engagements": 2414119,
+    "totalImpressions": 6586937,
+    "engagements": 2592279,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -9170,18 +9170,18 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Pre-roll",
         "italic": "YouTube Pre-roll",
-        "impressions": 2960728,
-        "eng": 2285366,
-        "er": 77.19,
-        "cpm": 20.4,
+        "impressions": 3201403,
+        "eng": 2463526,
+        "er": 76.95,
+        "cpm": 20.38,
         "color": "#B0061B",
-        "delta": 7.2,
+        "delta": 6.9,
         "bench": {
           "er": 72.0,
           "cpm": 14.0
         },
         "organicImpressions": 0,
-        "views": 2759243
+        "views": 2981780
       },
       {
         "name": "Instagram",
@@ -9234,7 +9234,7 @@ window.CAMPAIGNS = [
         "label": "Ep 01 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 1128483,
+          "delivered": 1128461,
           "goal": 1047268
         }
       },
@@ -9317,7 +9317,7 @@ window.CAMPAIGNS = [
         "label": "Ep 02 - Hero Video (Full Episode)",
         "metric": "views",
         "impressions": {
-          "delivered": 1630760,
+          "delivered": 1853319,
           "goal": 1829897
         }
       },
@@ -9366,7 +9366,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-30T19:34:05Z"
+    "lastUpdatedExports": "2026-12-31T13:38:18Z"
   },
   {
     "id": "prudential_fos_news_interviews",
@@ -9668,18 +9668,18 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 172078418,
-    "eng": 6667388,
-    "er": 3.87,
+    "impressions": 172319093,
+    "eng": 6845548,
+    "er": 3.97,
     "cpm": 1.13,
     "color": "#E00922",
-    "delta": -80.7,
+    "delta": -80.2,
     "bench": {
       "er": 20.0,
       "cpm": 3.5
     },
     "organicImpressions": 108059,
-    "views": 39615470
+    "views": 39838007
   },
   {
     "name": "Instagram",
@@ -29977,26 +29977,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - Formula 1 (part 1)",
       "date": "12/10",
       "total": {
-        "impr": 1904409,
-        "views": 1793171,
+        "impr": 1904370,
+        "views": 1793149,
         "er": 11.36,
-        "eng": 1078737,
-        "spend": 31870.25
+        "eng": 1078709,
+        "spend": 31869.51
       },
       "perChannel": [
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 1343395,
-          "paidImpr": 1343395,
+          "impr": 1343356,
+          "paidImpr": 1343356,
           "orgImpr": 0,
-          "views": 1128483,
-          "eng": 1014995,
-          "paidEng": 1014995,
+          "views": 1128461,
+          "eng": 1014967,
+          "paidEng": 1014967,
           "orgEng": 0,
           "er": 75.55,
           "cpm": 18.94,
-          "spend": 25446.97,
+          "spend": 25446.23,
           "posts": 1
         },
         {
@@ -30036,13 +30036,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 1343395,
-          "paidImpr": 1343395,
+          "impr": 1343356,
+          "paidImpr": 1343356,
           "orgImpr": 0,
-          "views": 1128483,
-          "eng": 1014995,
+          "views": 1128461,
+          "eng": 1014967,
           "er": 75.55,
-          "spend": 25446.97,
+          "spend": 25446.23,
           "url": null,
           "postedAt": "2026-12-10T17:35:00"
         },
@@ -30115,26 +30115,26 @@ window.EPISODES_BY_CAMPAIGN = {
       "title": "FOS Engineered - NFL",
       "date": "12/21",
       "total": {
-        "impr": 1617333,
-        "views": 1630760,
+        "impr": 1858047,
+        "views": 1853319,
         "er": 0.0,
-        "eng": 1270371,
-        "spend": 34959.88
+        "eng": 1448559,
+        "spend": 39784.94
       },
       "perChannel": [
         {
           "name": "YouTube Pre-roll",
           "distKind": "paid",
-          "impr": 1617333,
-          "paidImpr": 1617333,
+          "impr": 1858047,
+          "paidImpr": 1858047,
           "orgImpr": 0,
-          "views": 1630760,
-          "eng": 1270371,
-          "paidEng": 1270371,
+          "views": 1853319,
+          "eng": 1448559,
+          "paidEng": 1448559,
           "orgEng": 0,
-          "er": 78.55,
-          "cpm": 21.62,
-          "spend": 34959.88,
+          "er": 77.96,
+          "cpm": 21.41,
+          "spend": 39784.94,
           "posts": 1
         }
       ],
@@ -30144,13 +30144,13 @@ window.EPISODES_BY_CAMPAIGN = {
           "platform": "YouTube Pre-roll",
           "accountName": null,
           "distKind": "paid",
-          "impr": 1617333,
-          "paidImpr": 1617333,
+          "impr": 1858047,
+          "paidImpr": 1858047,
           "orgImpr": 0,
-          "views": 1630760,
-          "eng": 1270371,
-          "er": 78.55,
-          "spend": 34959.88,
+          "views": 1853319,
+          "eng": 1448559,
+          "er": 77.96,
+          "spend": 39784.94,
           "url": null,
           "postedAt": "2026-12-23T14:39:00"
         }
@@ -58367,14 +58367,14 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 1343395,
-      "paidImpr": 1343395,
+      "impr": 1343356,
+      "paidImpr": 1343356,
       "orgImpr": 0,
-      "views": 1128483,
+      "views": 1128461,
       "reach": 0,
-      "eng": 1014995,
+      "eng": 1014967,
       "er": 75.55,
-      "spend": 25446.97,
+      "spend": 25446.23,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
@@ -58535,19 +58535,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Pre-roll",
       "accountName": null,
       "distKind": "paid",
-      "impr": 1617333,
-      "paidImpr": 1617333,
+      "impr": 1858047,
+      "paidImpr": 1858047,
       "orgImpr": 0,
-      "views": 1630760,
+      "views": 1853319,
       "reach": 0,
-      "eng": 1270371,
-      "er": 78.55,
-      "spend": 34959.88,
+      "eng": 1448559,
+      "er": 77.96,
+      "spend": 39784.94,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": null,
       "cpc": null,
-      "cpm": 21.62,
+      "cpm": 21.41,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": null,
@@ -61473,8 +61473,8 @@ window.DATA_ARCHIVE = [
     "sourceKind": "youtube_paid",
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "microsoft_fos_engineered_26_27_yt_paid.csv",
-    "fileSizeKb": 2.6,
-    "lastModified": "2026-12-30",
+    "fileSizeKb": 3.0,
+    "lastModified": "2026-12-31",
     "exists": true,
     "postsContributed": 2
   },
