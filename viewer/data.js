@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-30T23:23:00Z";
+window.LAST_REFRESHED = "2026-12-31T13:31:08Z";
 
 
 
@@ -380,8 +380,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Players",
     "type": "content",
     "flight": "Jan 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 99.7,
-    "daysLeft": 1,
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
@@ -3351,8 +3351,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "BrandX",
     "type": "brandx",
     "flight": "Jun 26 \u2014 Dec 31, 2026",
-    "elapsedPct": 99.5,
-    "daysLeft": 1,
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -4716,10 +4716,10 @@ window.CAMPAIGNS = [
     "seriesItalic": "Banking",
     "type": "social",
     "flight": "Aug 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 99.3,
-    "daysLeft": 1,
-    "status": "At Risk",
-    "statusKind": "warn",
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
+    "status": "Goal Missed",
+    "statusKind": "danger",
     "impressions": {
       "delivered": 3392055,
       "goal": 3850000
@@ -4848,7 +4848,7 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 1 days left.",
+        "headline": "On pace to over-deliver \u2014 $3K (24%) of budget unspent with 0 days left.",
         "body": "Impressions are 88% delivered while only 76% of budget has been spent \u2014 only 458K impressions left to hit goal. Pause boosting on the lowest-performing cutdowns once the impression goal hits to bank the surplus instead of overspending into already-delivered territory.",
         "meta": "Huntington Bank \u00b7 Budget surplus"
       }
@@ -5746,8 +5746,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "There",
     "type": "social",
     "flight": "Sep 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 99.2,
-    "daysLeft": 1,
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -6639,8 +6639,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Eats",
     "type": "social",
     "flight": "Oct 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 98.9,
-    "daysLeft": 1,
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
     "status": "Goal Hit",
     "statusKind": "on",
     "impressions": {
@@ -6855,7 +6855,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-30T23:22:57Z",
+    "lastUpdatedMs": "2026-12-31T13:31:06Z",
     "lastUpdatedExports": "2026-12-30T18:39:46Z"
   },
   {
@@ -7297,8 +7297,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Tonight",
     "type": "social",
     "flight": "Sep 1 \u2014 Dec 31, 2026",
-    "elapsedPct": 99.2,
-    "daysLeft": 1,
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
     "status": "On Pace",
     "statusKind": "on",
     "impressions": {
@@ -7493,8 +7493,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "On pace for 32% of goal (1.3M of 4.0M) with 1 days left.",
-        "body": "At the current rate the campaign will fall ~2.7M impressions short of the 4.0M goal. Need to deliver 2.7M impr/day (264.2\u00d7 the current 10K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+        "headline": "On pace for 32% of goal (1.3M of 4.0M) with 0 days left.",
+        "body": "At the current rate the campaign will fall ~2.7M impressions short of the 4.0M goal. Need to ramp delivery significantly to hit the 4.0M goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
         "meta": "Stifel \u00b7 Pacing"
       }
     ],
@@ -7531,8 +7531,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Partner",
     "type": "presenting",
     "flight": "Nov 30 \u2014 Dec 31, 2026",
-    "elapsedPct": 96.8,
-    "daysLeft": 1,
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
@@ -7806,8 +7806,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WIN",
         "kind": "pos",
-        "headline": "X post at 3.8% ER \u2014 4.1\u00d7 the benchmark.",
-        "body": "\"Nate Burleson on Travis Kelce's future in TV: \"Whoever is going after Travis, th\u2026\" \u2014 291K reach, 11K engagements (9% organic). Strongest single asset on the campaign and well clear of the X benchmark. Feature it in the partner update.",
+        "headline": "X at 2.8% ER \u2014 3.1\u00d7 the benchmark.",
+        "body": "4.6M impressions, 130K engagements at 2.8% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
         "meta": "Microsoft Copilot \u00b7 X"
       },
       {
@@ -7836,7 +7836,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 42,
         "lastUpdated": "2026-12-30",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 4597947,
           "goal": 4415300
@@ -7850,7 +7850,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 2,
         "lastUpdated": "2026-12-30",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 5795597,
           "goal": 6000000
@@ -7864,7 +7864,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 2,
         "lastUpdated": "2026-12-30",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 2580287,
           "goal": 1760000
@@ -7878,7 +7878,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 6,
         "lastUpdated": "2026-12-30",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 821051,
           "goal": 517000
@@ -7892,7 +7892,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 51,
         "lastUpdated": "2026-12-30",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 1253819,
           "goal": 1054000
@@ -7906,7 +7906,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 7,
         "lastUpdated": "2026-12-24",
-        "staleDays": 6,
+        "staleDays": 7,
         "impressions": {
           "delivered": 72505,
           "goal": 75000
@@ -7920,7 +7920,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-28",
-        "staleDays": 2,
+        "staleDays": 3,
         "impressions": {
           "delivered": 47736,
           "goal": 48000
@@ -7934,7 +7934,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 19,
         "lastUpdated": "2026-12-30",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 55783,
           "goal": 38000
@@ -7948,7 +7948,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-28",
-        "staleDays": 2,
+        "staleDays": 3,
         "impressions": {
           "delivered": 63357,
           "goal": 59000
@@ -7962,7 +7962,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 23,
         "lastUpdated": "2026-12-30",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 267407,
           "goal": 182000
@@ -7990,7 +7990,7 @@ window.CAMPAIGNS = [
         "inTotal": true,
         "posts": 1,
         "lastUpdated": "2026-12-30",
-        "staleDays": 0,
+        "staleDays": 1,
         "impressions": {
           "delivered": 278194,
           "goal": 198000
@@ -8438,30 +8438,30 @@ window.CAMPAIGNS = [
     "seriesItalic": "Dreams",
     "type": "social",
     "flight": "Nov 25 \u2014 Dec 31, 2026",
-    "elapsedPct": 97.2,
-    "daysLeft": 1,
-    "status": "On Track",
-    "statusKind": "on",
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
+    "status": "Goal Missed",
+    "statusKind": "danger",
     "impressions": {
-      "delivered": 11181466,
+      "delivered": 11242572,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 53205.49,
+      "delivered": 53983.74,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "Instagram",
-    "er": 3.1,
-    "cpm": 4.78,
+    "er": 3.23,
+    "cpm": 4.82,
     "episodes": 0,
     "posts": 9,
     "blurb": "Three Fueling Dreams videos for Spectrum Business",
     "views": 10025563,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 346104,
+    "engagements": 363205,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8485,12 +8485,12 @@ window.CAMPAIGNS = [
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 2968843,
-        "eng": 321651,
-        "er": 10.83,
-        "cpm": 5.95,
+        "impressions": 3029949,
+        "eng": 338752,
+        "er": 11.18,
+        "cpm": 6.09,
         "color": "#FF0033",
-        "delta": -45.8,
+        "delta": -44.1,
         "bench": {
           "er": 20.0,
           "cpm": 3.25
@@ -8533,7 +8533,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-30T19:16:39Z"
+    "lastUpdatedExports": "2026-12-31T13:30:29Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -8542,10 +8542,10 @@ window.CAMPAIGNS = [
     "seriesItalic": "Game",
     "type": "content",
     "flight": "Nov 25 \u2014 Dec 31, 2026",
-    "elapsedPct": 97.2,
-    "daysLeft": 1,
-    "status": "At Risk",
-    "statusKind": "warn",
+    "elapsedPct": 100.0,
+    "daysLeft": 0,
+    "status": "Goal Missed",
+    "statusKind": "danger",
     "impressions": {
       "delivered": 28522178,
       "goal": 30000000
@@ -9139,8 +9139,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Engineered",
     "type": "content",
     "flight": "Dec 10, 2026 \u2014 Jun 30, 2027",
-    "elapsedPct": 9.9,
-    "daysLeft": 182,
+    "elapsedPct": 10.4,
+    "daysLeft": 181,
     "status": "Pacing Ahead",
     "statusKind": "on",
     "impressions": {
@@ -9375,8 +9375,8 @@ window.CAMPAIGNS = [
     "seriesItalic": "Interviews",
     "type": "content",
     "flight": "Dec 15, 2026 \u2014 Jan 15, 2027",
-    "elapsedPct": 48.4,
-    "daysLeft": 16,
+    "elapsedPct": 51.6,
+    "daysLeft": 15,
     "status": "Behind Pace",
     "statusKind": "danger",
     "impressions": {
@@ -9668,8 +9668,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 172017102,
-    "eng": 6650077,
+    "impressions": 172078208,
+    "eng": 6667178,
     "er": 3.87,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9816,8 +9816,8 @@ window.SIGNALS = [
   {
     "tag": "WATCH",
     "kind": "warn",
-    "headline": "On pace for 32% of goal (1.3M of 4.0M) with 1 days left.",
-    "body": "At the current rate the campaign will fall ~2.7M impressions short of the 4.0M goal. Need to deliver 2.7M impr/day (264.2\u00d7 the current 10K/day) to hit goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
+    "headline": "On pace for 32% of goal (1.3M of 4.0M) with 0 days left.",
+    "body": "At the current rate the campaign will fall ~2.7M impressions short of the 4.0M goal. Need to ramp delivery significantly to hit the 4.0M goal. Optimize the highest-efficiency channels or extend the flight before launch slots disappear.",
     "meta": "Stifel \u00b7 Pacing",
     "campaignId": "stifel_fostonight",
     "campaignPartner": "Stifel"
@@ -9843,11 +9843,11 @@ window.SIGNALS = [
   {
     "tag": "WIN",
     "kind": "pos",
-    "headline": "X post at 3.8% ER \u2014 4.1\u00d7 the benchmark.",
-    "body": "\"Nate Burleson on Travis Kelce's future in TV: \"Whoever is going after Travis, th\u2026\" \u2014 291K reach, 11K engagements (9% organic). Strongest single asset on the campaign and well clear of the X benchmark. Feature it in the partner update.",
-    "meta": "Microsoft Copilot \u00b7 X",
-    "campaignId": "microsoft_copilot",
-    "campaignPartner": "Microsoft Copilot"
+    "headline": "X at 3.1% ER \u2014 3.4\u00d7 the benchmark.",
+    "body": "2.3M impressions, 71K engagements at 3.1% ER vs. the 0.9% X FOS benchmark. Strongest channel this campaign \u2014 feature in the partner update.",
+    "meta": "State Farm \u00b7 X",
+    "campaignId": "state_farm_football_q4",
+    "campaignPartner": "State Farm"
   },
   {
     "tag": "WIN",
@@ -57499,19 +57499,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "paid",
-      "impr": 1482993,
-      "paidImpr": 1482993,
+      "impr": 1482931,
+      "paidImpr": 1482931,
       "orgImpr": 0,
       "views": 2013568,
       "reach": 0,
-      "eng": 145984,
+      "eng": 145980,
       "er": 9.84,
-      "spend": 7835.23,
+      "spend": 7834.96,
       "watchTimeMin": 226263.6,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 10.62,
+      "cpm": 4.46,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/JZa6JyeqVZY",
@@ -57571,19 +57571,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 626275,
-      "paidImpr": 623805,
+      "impr": 687443,
+      "paidImpr": 684973,
       "orgImpr": 2470,
       "views": 675581,
       "reach": 0,
-      "eng": 129886,
-      "er": 20.74,
-      "spend": 6111.42,
+      "eng": 146991,
+      "er": 21.38,
+      "spend": 6889.94,
       "watchTimeMin": 159271.0,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
-      "cpm": 10.69,
+      "cpm": 4.41,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.youtube.com/shorts/F_74XV1teHo",
@@ -61408,7 +61408,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Google Ads (YT Paid)",
     "filename": "spectrum_fueling_dreams_yt_paid.csv",
     "fileSizeKb": 0.7,
-    "lastModified": "2026-12-30",
+    "lastModified": "2026-12-31",
     "exists": true,
     "postsContributed": 0
   },
