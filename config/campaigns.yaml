@@ -2973,5 +2973,7 @@ campaigns:
         exclude: []
 
     sources:
+      youtube_paid:
+        - prudential_fos_news_interviews_yt_paid.csv
       measure_studio:
         - prudential_fos_news_interviews_ms.csv
