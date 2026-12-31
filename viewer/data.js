@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2026-12-31T13:31:08Z";
+window.LAST_REFRESHED = "2026-12-31T13:31:54Z";
 
 
 
@@ -6855,7 +6855,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2026-12-31T13:31:06Z",
+    "lastUpdatedMs": "2026-12-31T13:31:52Z",
     "lastUpdatedExports": "2026-12-30T18:39:46Z"
   },
   {
@@ -8443,25 +8443,25 @@ window.CAMPAIGNS = [
     "status": "Goal Missed",
     "statusKind": "danger",
     "impressions": {
-      "delivered": 11242572,
+      "delivered": 11388401,
       "goal": 11400000
     },
     "budget": {
-      "delivered": 53983.74,
+      "delivered": 54401.74,
       "goal": 26000.0
     },
     "color": "ft-7",
     "leadFormat": "Social Video",
     "topChannel": "Instagram",
-    "er": 3.23,
-    "cpm": 4.82,
+    "er": 3.19,
+    "cpm": 4.8,
     "episodes": 0,
     "posts": 9,
     "blurb": "Three Fueling Dreams videos for Spectrum Business",
-    "views": 10025563,
+    "views": 10250182,
     "goalMetric": "impressions",
     "totalImpressions": null,
-    "engagements": 363205,
+    "engagements": 363442,
     "goalSplit": [],
     "benchmarkCategory": "Branded Content",
     "lifecycle": "active",
@@ -8469,25 +8469,25 @@ window.CAMPAIGNS = [
       {
         "name": "Instagram",
         "italic": "gram",
-        "impressions": 5671253,
-        "eng": 11611,
+        "impressions": 5816872,
+        "eng": 11638,
         "er": 0.2,
-        "cpm": 4.44,
+        "cpm": 4.4,
         "color": "#E4405F",
-        "delta": -93.8,
+        "delta": -94.0,
         "bench": {
           "er": 3.31,
           "cpm": 5.1
         },
-        "organicImpressions": 25777,
-        "views": 4226625
+        "organicImpressions": 26124,
+        "views": 4362911
       },
       {
         "name": "YouTube Shorts",
         "italic": "YouTube Shorts",
-        "impressions": 3029949,
-        "eng": 338752,
-        "er": 11.18,
+        "impressions": 3030159,
+        "eng": 338962,
+        "er": 11.19,
         "cpm": 6.09,
         "color": "#FF0033",
         "delta": -44.1,
@@ -8495,8 +8495,8 @@ window.CAMPAIGNS = [
           "er": 20.0,
           "cpm": 3.25
         },
-        "organicImpressions": 4073,
-        "views": 3849791
+        "organicImpressions": 4283,
+        "views": 3938124
       },
       {
         "name": "X",
@@ -8533,7 +8533,7 @@ window.CAMPAIGNS = [
     "placements": 0,
     "tagCompliancePct": null,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2026-12-31T13:30:29Z"
+    "lastUpdatedExports": "2026-12-31T13:30:30Z"
   },
   {
     "id": "state_farm_football_q4",
@@ -9668,8 +9668,8 @@ window.CHANNELS = [
   {
     "name": "YouTube",
     "italic": "Tube",
-    "impressions": 172078208,
-    "eng": 6667178,
+    "impressions": 172078418,
+    "eng": 6667388,
     "er": 3.87,
     "cpm": 1.13,
     "color": "#E00922",
@@ -9678,14 +9678,14 @@ window.CHANNELS = [
       "er": 20.0,
       "cpm": 3.5
     },
-    "organicImpressions": 107849,
-    "views": 39527137
+    "organicImpressions": 108059,
+    "views": 39615470
   },
   {
     "name": "Instagram",
     "italic": "gram",
-    "impressions": 54826184,
-    "eng": 1283655,
+    "impressions": 54971803,
+    "eng": 1283682,
     "er": 2.34,
     "cpm": 4.48,
     "color": "#E4405F",
@@ -9694,8 +9694,8 @@ window.CHANNELS = [
       "er": 3.31,
       "cpm": 5.1
     },
-    "organicImpressions": 742386,
-    "views": 49877338
+    "organicImpressions": 742733,
+    "views": 50013624
   },
   {
     "name": "TikTok",
@@ -57427,10 +57427,10 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 859575,
+      "impr": 859598,
       "paidImpr": 857972,
-      "orgImpr": 1603,
-      "views": 1160642,
+      "orgImpr": 1626,
+      "views": 1160648,
       "reach": 0,
       "eng": 45781,
       "er": 5.33,
@@ -57456,7 +57456,7 @@ window.POSTS_BY_CAMPAIGN = {
       "orgImpr": 8474,
       "views": 450465,
       "reach": 308280,
-      "eng": 8342,
+      "eng": 8341,
       "er": 1.8,
       "spend": 3453.0,
       "watchTimeMin": null,
@@ -57502,12 +57502,12 @@ window.POSTS_BY_CAMPAIGN = {
       "impr": 1482931,
       "paidImpr": 1482931,
       "orgImpr": 0,
-      "views": 2013568,
+      "views": 2013233,
       "reach": 0,
       "eng": 145980,
       "er": 9.84,
       "spend": 7834.96,
-      "watchTimeMin": 226263.6,
+      "watchTimeMin": 226246.6,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -57523,19 +57523,19 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "Instagram",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 3768108,
-      "paidImpr": 3750805,
-      "orgImpr": 17303,
-      "views": 3522109,
-      "reach": 1743722,
-      "eng": 1436,
+      "impr": 3913727,
+      "paidImpr": 3896077,
+      "orgImpr": 17650,
+      "views": 3658395,
+      "reach": 1754094,
+      "eng": 1464,
       "er": 0.04,
-      "spend": 14781.0,
+      "spend": 15199.0,
       "watchTimeMin": null,
       "clicks": null,
       "ctr": 0.04,
-      "cpc": 8.98,
-      "cpm": 3.94,
+      "cpc": 8.99,
+      "cpm": 3.9,
       "videoViews100Pct": null,
       "videoViews3s": null,
       "url": "https://www.instagram.com/p/DhTmNbioBuS/",
@@ -57571,15 +57571,15 @@ window.POSTS_BY_CAMPAIGN = {
       "platform": "YouTube Shorts",
       "accountName": "Front Office Sports",
       "distKind": "organic+boosted",
-      "impr": 687443,
+      "impr": 687630,
       "paidImpr": 684973,
-      "orgImpr": 2470,
-      "views": 675581,
+      "orgImpr": 2657,
+      "views": 764243,
       "reach": 0,
-      "eng": 146991,
-      "er": 21.38,
+      "eng": 147201,
+      "er": 21.41,
       "spend": 6889.94,
-      "watchTimeMin": 159271.0,
+      "watchTimeMin": 194713.4,
       "clicks": null,
       "ctr": 0.0,
       "cpc": 0.0,
@@ -61397,7 +61397,7 @@ window.DATA_ARCHIVE = [
     "sourceLabel": "Measure Studio",
     "filename": "spectrum_fueling_dreams_ms.csv",
     "fileSizeKb": 8.5,
-    "lastModified": "2026-12-30",
+    "lastModified": "2026-12-31",
     "exists": true,
     "postsContributed": 8
   },
