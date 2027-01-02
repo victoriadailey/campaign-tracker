@@ -8,7 +8,7 @@
 
 
 
-window.LAST_REFRESHED = "2027-01-02T08:18:18Z";
+window.LAST_REFRESHED = "2027-01-02T08:36:47Z";
 
 
 
@@ -6846,7 +6846,7 @@ window.CAMPAIGNS = [
     "reportPlacements": [],
     "placements": 0,
     "tagCompliancePct": null,
-    "lastUpdatedMs": "2027-01-02T08:18:16Z",
+    "lastUpdatedMs": "2027-01-02T08:36:45Z",
     "lastUpdatedExports": "2026-12-30T18:39:46Z"
   },
   {
@@ -7527,7 +7527,7 @@ window.CAMPAIGNS = [
     "status": "Goal Exceeded",
     "statusKind": "on",
     "impressions": {
-      "delivered": 15924330,
+      "delivered": 16031521,
       "goal": 14346300
     },
     "budget": {
@@ -7537,10 +7537,10 @@ window.CAMPAIGNS = [
     "color": "ft-copilot",
     "leadFormat": "Presenting Partner",
     "topChannel": "Unknown",
-    "er": 0.92,
-    "cpm": 4.0,
+    "er": 0.91,
+    "cpm": 3.99,
     "episodes": 0,
-    "posts": 162,
+    "posts": 164,
     "blurb": "Microsoft Copilot \u2014 presenting partner of FOS Today (~23 weekday episodes, Nov 30\u2013Dec 31). Scored on cumulative impressions vs the 14.3M contracted goal across promo + podcast, from the per-episode delivery log.",
     "views": 1370108,
     "goalMetric": "impressions",
@@ -7811,8 +7811,8 @@ window.CAMPAIGNS = [
       {
         "tag": "WATCH",
         "kind": "warn",
-        "headline": "Campaign averaging 0.92% ER \u2014 below the 1% floor.",
-        "body": "0.92% engagement rate across 15.9M impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
+        "headline": "Campaign averaging 0.91% ER \u2014 below the 1% floor.",
+        "body": "0.91% engagement rate across 16.0M impressions is under the 1% threshold FOS uses as a healthy baseline. If engagement is a partner priority, consider reallocating spend toward the highest-ER channels (or pausing the lowest-ER placements) before the next push.",
         "meta": "Microsoft Copilot \u00b7 Engagement"
       }
     ],
@@ -7854,10 +7854,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 2,
-        "lastUpdated": "2026-12-30",
-        "staleDays": 3,
+        "lastUpdated": "2027-01-02",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 2580287,
+          "delivered": 2617700,
           "goal": 1760000
         }
       },
@@ -7910,10 +7910,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-28",
-        "staleDays": 5,
+        "lastUpdated": "2027-01-02",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 47736,
+          "delivered": 56306,
           "goal": 48000
         }
       },
@@ -7938,10 +7938,10 @@ window.CAMPAIGNS = [
         "kpi": null,
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-28",
-        "staleDays": 5,
+        "lastUpdated": "2027-01-02",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 63357,
+          "delivered": 71060,
           "goal": 59000
         }
       },
@@ -7951,11 +7951,11 @@ window.CAMPAIGNS = [
         "card": "Megaphone",
         "kpi": null,
         "inTotal": true,
-        "posts": 23,
-        "lastUpdated": "2026-12-30",
-        "staleDays": 3,
+        "posts": 25,
+        "lastUpdated": "2027-01-02",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 267407,
+          "delivered": 294548,
           "goal": 182000
         }
       },
@@ -7980,10 +7980,10 @@ window.CAMPAIGNS = [
         "kpi": "audio",
         "inTotal": true,
         "posts": 1,
-        "lastUpdated": "2026-12-30",
-        "staleDays": 3,
+        "lastUpdated": "2027-01-02",
+        "staleDays": 0,
         "impressions": {
-          "delivered": 278194,
+          "delivered": 304558,
           "goal": 198000
         }
       }
@@ -8005,7 +8005,7 @@ window.CAMPAIGNS = [
         "metric": "Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 8375884,
+        "impressions": 8413297,
         "engagements": null,
         "er": null
       },
@@ -8013,9 +8013,9 @@ window.CAMPAIGNS = [
         "placement": "Podcast Distribution",
         "channelsLabel": "Podcast Platforms / FOS Website",
         "metric": "Impression",
-        "count": 23,
+        "count": 25,
         "countMode": "episodes",
-        "impressions": 111093,
+        "impressions": 127366,
         "engagements": null,
         "er": null
       },
@@ -8025,7 +8025,7 @@ window.CAMPAIGNS = [
         "metric": "Ad Impression",
         "count": null,
         "countMode": "dynamic",
-        "impressions": 278194,
+        "impressions": 304558,
         "engagements": null,
         "er": null
       },
@@ -8033,17 +8033,17 @@ window.CAMPAIGNS = [
         "placement": "Intro & Outro Brand Mention",
         "channelsLabel": "Podcast Platforms",
         "metric": "Download/Stream",
-        "count": 23,
+        "count": 25,
         "countMode": "episodes",
-        "impressions": 267407,
+        "impressions": 294548,
         "engagements": null,
         "er": null
       }
     ],
-    "placements": 162,
+    "placements": 164,
     "tagCompliancePct": 100.0,
     "lastUpdatedMs": "",
-    "lastUpdatedExports": "2027-01-02T08:17:41Z"
+    "lastUpdatedExports": "2027-01-02T08:36:08Z"
   },
   {
     "id": "nylim_fosexplains",
